@@ -5247,8 +5247,8 @@
     "brand": "ASUS",
     "category": "mouse",
     "price_range_usd": [
-      130,
-      160
+      120,
+      120
     ],
     "product_url": "https://www.amazon.com/dp/B0BPHG9FQR?tag=gearmatch-20",
     "recommendation_tags": [
@@ -5261,7 +5261,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-01"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.2,
@@ -5547,8 +5547,8 @@
     "brand": "ASUS",
     "category": "mouse",
     "price_range_usd": [
-      164,
-      164
+      110,
+      159
     ],
     "product_url": "https://www.amazon.com/dp/B0D3CX3WFL?tag=gearmatch-20",
     "recommendation_tags": [
@@ -5562,7 +5562,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 8.1,
@@ -5571,7 +5571,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "flagship",
+      "price_tier": "premium",
       "platform_fit": [
         "pc"
       ],
@@ -5970,8 +5970,8 @@
     "brand": "ASUS",
     "category": "mouse",
     "price_range_usd": [
-      147,
-      322
+      190,
+      190
     ],
     "product_url": "https://www.amazon.com/dp/B09726KT4R?tag=gearmatch-20",
     "retailer_urls": {
@@ -5986,7 +5986,7 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
@@ -11768,8 +11768,8 @@
     "brand": "BenQ",
     "category": "mouse",
     "price_range_usd": [
-      120,
-      140
+      150,
+      150
     ],
     "product_url": "https://www.amazon.com/dp/B0F1XD5MK8?tag=gearmatch-20",
     "recommendation_tags": [
@@ -11784,7 +11784,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 5.7,
@@ -22126,8 +22126,8 @@
     "brand": "Endgame Gear",
     "category": "mouse",
     "price_range_usd": [
-      80,
-      100
+      40,
+      40
     ],
     "product_url": "https://www.amazon.com/dp/B0DG5YN8VT?tag=gearmatch-20",
     "recommendation_tags": [
@@ -22141,7 +22141,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-01"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 6.4,
@@ -22151,7 +22151,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "upper_midrange",
+      "price_tier": "lower_midrange",
       "platform_fit": [
         "pc",
         "mac"
@@ -30262,8 +30262,8 @@
     "brand": "Glorious",
     "category": "mouse",
     "price_range_usd": [
-      70,
-      160
+      150,
+      150
     ],
     "product_url": "https://www.amazon.com/dp/B0FQDXXGM2?tag=gearmatch-20",
     "retailer_urls": {
@@ -30279,7 +30279,7 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
@@ -30335,7 +30335,7 @@
     "category": "mouse",
     "price_range_usd": [
       70,
-      160
+      70
     ],
     "product_url": "https://www.amazon.com/dp/B0FQDP9FMQ?tag=gearmatch-20",
     "retailer_urls": {
@@ -30350,12 +30350,12 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "premium",
+      "price_tier": "midrange",
       "platform_fit": [
         "pc"
       ],
@@ -31266,8 +31266,8 @@
     "brand": "GLORIOUS",
     "category": "mouse",
     "price_range_usd": [
-      50,
-      80
+      124,
+      130
     ],
     "image_url": "https://m.media-amazon.com/images/I/61qcFSZ1gnL._AC_SL1500_.jpg",
     "product_url": "https://www.amazon.com/dp/B0FQFSFV1H?tag=gearmatch-20",
@@ -31283,7 +31283,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.7,
@@ -31292,7 +31292,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "premium",
       "platform_fit": [
         "pc"
       ],
@@ -39799,8 +39799,8 @@
     "brand": "LAMZU",
     "category": "mouse",
     "price_range_usd": [
-      120,
-      140
+      100,
+      120
     ],
     "product_url": "https://www.amazon.com/dp/B0DFGYHVPZ?tag=gearmatch-20",
     "recommendation_tags": [
@@ -39815,7 +39815,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-01"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 6.6,
@@ -41395,8 +41395,8 @@
     "brand": "Logitech",
     "category": "mouse",
     "price_range_usd": [
-      200,
-      200
+      110,
+      120
     ],
     "image_url": "https://i5.walmartimages.com/asr/e634e21e-65ee-4bb3-a8ce-46b2d6399eb6.5ec692d7505f183519e414c35ef7a2e3.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0CJ4TPLRM?tag=gearmatch-20",
@@ -41415,7 +41415,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.2,
@@ -41425,7 +41425,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "flagship",
+      "price_tier": "premium",
       "platform_fit": [
         "pc",
         "mac"
@@ -41568,8 +41568,8 @@
     "brand": "Logitech",
     "category": "mouse",
     "price_range_usd": [
-      90,
-      130
+      150,
+      150
     ],
     "image_url": "https://c1.neweggimages.com/productimage/nb300/26-197-629-12.jpg",
     "product_url": "https://www.amazon.com/dp/B087LXCTFJ?tag=gearmatch-20",
@@ -41588,7 +41588,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.2,
@@ -41654,8 +41654,8 @@
     "brand": "Logitech",
     "category": "mouse",
     "price_range_usd": [
-      90,
-      130
+      130,
+      160
     ],
     "image_url": "https://i5.walmartimages.com/asr/2c6850d1-4e6e-4a66-9f9d-cb004c9f764c.a1a44046e879391996561c8da3e2db26.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B09NBWQDKX?tag=gearmatch-20",
@@ -41677,7 +41677,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7,
@@ -41909,8 +41909,8 @@
     "brand": "Logitech",
     "category": "mouse",
     "price_range_usd": [
-      90,
-      130
+      120,
+      150
     ],
     "image_url": "https://i5.walmartimages.com/asr/5ae38bc9-a4a5-4202-9e1f-fb23553d7259.38f4d7421e0d9f681ebc7b5360c0a09c.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0FFM4WLD5?tag=gearmatch-20",
@@ -41932,7 +41932,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.2,
@@ -42843,7 +42843,7 @@
     "brand": "Logitech",
     "category": "mouse",
     "price_range_usd": [
-      70,
+      50,
       90
     ],
     "image_url": "https://i5.walmartimages.com/asr/9a3c87a5-56e6-472e-a969-c6e398105660.dcb5e1098d9c7ab9d9283c9a1a6225ac.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
@@ -42860,7 +42860,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-01"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.3,
@@ -42870,7 +42870,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "upper_midrange",
+      "price_tier": "midrange",
       "platform_fit": [
         "pc",
         "mac"
@@ -43547,7 +43547,7 @@
     "category": "mouse",
     "price_range_usd": [
       90,
-      210
+      120
     ],
     "image_url": "https://m.media-amazon.com/images/I/61t-YGvswzL._AC_SL1500_.jpg",
     "product_url": "https://www.amazon.com/dp/B07QKC4WWD?tag=gearmatch-20",
@@ -43567,7 +43567,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 8.3,
@@ -43639,8 +43639,8 @@
     "brand": "Logitech",
     "category": "mouse",
     "price_range_usd": [
-      60,
-      90
+      40,
+      100
     ],
     "image_url": "https://i5.walmartimages.com/asr/166bb6fc-cd56-4257-b788-5623eac87390.245dacf2412053b0d33d972442db5f54.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0943HXDVM?tag=gearmatch-20",
@@ -43657,7 +43657,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.6,
@@ -43667,7 +43667,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "upper_midrange",
+      "price_tier": "midrange",
       "platform_fit": [
         "pc"
       ],
@@ -43721,8 +43721,8 @@
     "brand": "Logitech",
     "category": "mouse",
     "price_range_usd": [
-      150,
-      165
+      120,
+      160
     ],
     "image_url": "https://i5.walmartimages.com/asr/a1c08b9f-1240-4dea-bee6-481c805ec61d.7e1c6e6c0a9b2f88e3dd2105b6a66f74.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B092CB69Q4?tag=gearmatch-20",
@@ -43741,7 +43741,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 8.3,
@@ -44270,7 +44270,7 @@
     "category": "mouse",
     "price_range_usd": [
       50,
-      80
+      100
     ],
     "image_url": "https://c1.neweggimages.com/productimage/nb300/26-197-342-01.jpg",
     "product_url": "https://www.amazon.com/dp/B07NS8PV9S?tag=gearmatch-20",
@@ -44282,7 +44282,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-01"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.2,
@@ -44292,7 +44292,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -44865,8 +44865,8 @@
     "brand": "Logitech",
     "category": "mouse",
     "price_range_usd": [
-      12,
-      24
+      10,
+      15
     ],
     "image_url": "https://i5.walmartimages.com/asr/ff11bf8e-b430-4adb-b5f1-8be4dc0fc7ef.b96288e31517c3b31dcbd08b3b4f5b46.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B074L9L5KZ?tag=gearmatch-20",
@@ -44885,7 +44885,7 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
@@ -45240,7 +45240,7 @@
     "category": "mouse",
     "price_range_usd": [
       18,
-      29
+      18
     ],
     "image_url": "https://i5.walmartimages.com/asr/11840db3-e8e2-4d0e-a663-53a9c50508ad.eef7ad6e182c60aa6c62e16a413e2d6d.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B087Z6P16M?tag=gearmatch-20",
@@ -45259,7 +45259,7 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
@@ -45311,8 +45311,8 @@
     "brand": "Logitech",
     "category": "mouse",
     "price_range_usd": [
-      20,
-      35
+      10,
+      15
     ],
     "image_url": "https://m.media-amazon.com/images/I/61Y0zPErIxL._AC_SL1500_.jpg",
     "product_url": "https://www.amazon.com/dp/B0D9N7RY1D?tag=gearmatch-20",
@@ -45325,11 +45325,11 @@
       "data_confidence": "low",
       "primary_source_type": "community_poll",
       "source_name": "Reddit",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "budget",
       "platform_fit": [
         "pc"
       ],
@@ -45491,8 +45491,8 @@
     "brand": "Logitech",
     "category": "mouse",
     "price_range_usd": [
-      14,
-      15
+      15,
+      23
     ],
     "image_url": "https://i5.walmartimages.com/asr/1801134c-aaf4-421e-8f25-179e985ffc25.a585cdf2aa35f0e8758edc3f9ac6fc20.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0BXNR9DB6?tag=gearmatch-20",
@@ -45508,7 +45508,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 6.2,
@@ -45793,8 +45793,8 @@
     "brand": "Logitech",
     "category": "mouse",
     "price_range_usd": [
-      25,
-      40
+      20,
+      30
     ],
     "product_url": "https://www.amazon.com/dp/B09HSMKBNM?tag=gearmatch-20",
     "retailer_urls": {
@@ -45811,11 +45811,11 @@
       "data_confidence": "high",
       "primary_source_type": "manufacturer",
       "source_name": "Logitech",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "lower_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -46310,8 +46310,8 @@
     "brand": "Logitech",
     "category": "mouse",
     "price_range_usd": [
-      38,
-      38
+      45,
+      45
     ],
     "image_url": "https://i5.walmartimages.com/asr/62ac29da-c3b0-4540-a065-856e035ddf49.cafb9673318ef6800727cac703e2fe62.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B087Z6LSHW?tag=gearmatch-20",
@@ -46330,7 +46330,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 8.3,
@@ -46340,7 +46340,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "lower_midrange",
+      "price_tier": "midrange",
       "platform_fit": [
         "pc",
         "mac"
@@ -46546,8 +46546,8 @@
     "brand": "Logitech",
     "category": "mouse",
     "price_range_usd": [
-      75,
-      116
+      70,
+      90
     ],
     "image_url": "https://i5.walmartimages.com/asr/a8a56bae-e4c1-447e-bc1c-70dca61f8745.4055a735bb1419b5a1de1f3befce7c23.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0BPY4ZQXG?tag=gearmatch-20",
@@ -46564,7 +46564,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.4,
@@ -47150,8 +47150,8 @@
     "brand": "Logitech",
     "category": "mouse",
     "price_range_usd": [
-      80,
-      100
+      100,
+      120
     ],
     "image_url": "https://c1.neweggimages.com/productimage/nb300/26-197-313-01.jpg",
     "product_url": "https://www.amazon.com/dp/B07FNJB8TT?tag=gearmatch-20",
@@ -47164,7 +47164,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-01"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.3,
@@ -47174,7 +47174,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "upper_midrange",
+      "price_tier": "premium",
       "platform_fit": [
         "pc",
         "mac"
@@ -47423,8 +47423,8 @@
     "brand": "Logitech",
     "category": "mouse",
     "price_range_usd": [
-      19,
-      36
+      20,
+      25
     ],
     "image_url": "https://i5.walmartimages.com/asr/880b3cb3-8509-4ff5-bcee-44b0674059bb.5ed1746de73acfd769855518b28e6d2e.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0BT4GFFGR?tag=gearmatch-20",
@@ -47443,7 +47443,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 5.9,
@@ -47453,7 +47453,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "lower_midrange",
+      "price_tier": "budget",
       "platform_fit": [
         "pc",
         "mac"
@@ -47504,8 +47504,8 @@
     "brand": "Logitech",
     "category": "mouse",
     "price_range_usd": [
-      30,
-      45
+      20,
+      30
     ],
     "product_url": "https://www.amazon.com/dp/B09K1WLJJV?tag=gearmatch-20",
     "retailer_urls": {
@@ -47522,11 +47522,11 @@
       "data_confidence": "high",
       "primary_source_type": "manufacturer",
       "source_name": "Logitech",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "lower_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -52211,7 +52211,8 @@
     "recommendation_tags": [
       "large_hands_friendly",
       "mmo_specialist",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -52283,7 +52284,9 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/e78c14f7-75fd-484a-ae83-fcff8172a0f0.1e6d111240c3c72b181344f88ce208fb.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B00006B7HB?tag=gearmatch-20",
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
@@ -52487,7 +52490,9 @@
       0
     ],
     "product_url": "https://www.amazon.com/dp/B00XJZ59Y0?tag=gearmatch-20",
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
@@ -52548,8 +52553,8 @@
     "brand": "Mionix",
     "category": "mouse",
     "price_range_usd": [
-      0,
-      0
+      37,
+      37
     ],
     "product_url": "https://www.amazon.com/dp/B09GB9GK48?tag=gearmatch-20",
     "recommendation_tags": [],
@@ -52557,12 +52562,12 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "lower_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -52620,7 +52625,8 @@
     "product_url": "https://www.amazon.com/dp/B0046Y0Y20?tag=gearmatch-20",
     "recommendation_tags": [
       "large_hands_friendly",
-      "mmo_specialist"
+      "mmo_specialist",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -52692,7 +52698,8 @@
     "product_url": "https://www.amazon.com/dp/B00HGKQ6VY?tag=gearmatch-20",
     "recommendation_tags": [
       "large_hands_friendly",
-      "mmo_specialist"
+      "mmo_specialist",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -52765,7 +52772,8 @@
     "product_url": "https://www.amazon.com/dp/B00ANIRU7U?tag=gearmatch-20",
     "recommendation_tags": [
       "large_hands_friendly",
-      "mmo_specialist"
+      "mmo_specialist",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -52910,7 +52918,8 @@
     "product_url": "https://www.amazon.com/dp/B01LXB7BL6?tag=gearmatch-20",
     "recommendation_tags": [
       "large_hands_friendly",
-      "mmo_specialist"
+      "mmo_specialist",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -58030,8 +58039,8 @@
     "brand": "Pulsar",
     "category": "mouse",
     "price_range_usd": [
-      169,
-      179
+      110,
+      110
     ],
     "product_url": "https://www.amazon.com/dp/B0DZGHZQ7V?tag=gearmatch-20",
     "recommendation_tags": [
@@ -58045,12 +58054,12 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "premium",
       "platform_fit": [
         "pc"
       ],
@@ -58184,8 +58193,8 @@
     "brand": "Pulsar",
     "category": "mouse",
     "price_range_usd": [
-      119,
-      129
+      90,
+      90
     ],
     "product_url": "https://www.amazon.com/s?k=Pulsar%20Susanto-X&tag=gearmatch-20",
     "recommendation_tags": [
@@ -58199,12 +58208,12 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -58496,8 +58505,8 @@
     "brand": "Pulsar",
     "category": "mouse",
     "price_range_usd": [
-      110,
-      110
+      70,
+      130
     ],
     "product_url": "https://www.amazon.com/dp/B0DVXCYJHD?tag=gearmatch-20",
     "recommendation_tags": [
@@ -58512,7 +58521,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.2,
@@ -58522,7 +58531,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "premium",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -58576,8 +58585,8 @@
     "brand": "Pulsar",
     "category": "mouse",
     "price_range_usd": [
-      120,
-      140
+      60,
+      100
     ],
     "product_url": "https://www.amazon.com/dp/B0DV8X6RKW?tag=gearmatch-20",
     "recommendation_tags": [
@@ -58592,7 +58601,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-01"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.1,
@@ -58602,7 +58611,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "premium",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -58731,8 +58740,8 @@
     "brand": "Pulsar",
     "category": "mouse",
     "price_range_usd": [
-      100,
-      120
+      75,
+      100
     ],
     "product_url": "https://www.amazon.com/dp/B0DP9BHBXN?tag=gearmatch-20",
     "recommendation_tags": [
@@ -58747,7 +58756,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-01"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.1,
@@ -58757,7 +58766,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "premium",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -58812,8 +58821,8 @@
     "brand": "Pulsar",
     "category": "mouse",
     "price_range_usd": [
-      99,
-      109
+      130,
+      130
     ],
     "product_url": "https://www.amazon.com/dp/B0FFGN4381?tag=gearmatch-20",
     "recommendation_tags": [
@@ -58827,12 +58836,12 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "premium",
       "platform_fit": [
         "pc"
       ],
@@ -59116,8 +59125,8 @@
     "brand": "Pulsar",
     "category": "mouse",
     "price_range_usd": [
-      109,
-      129
+      50,
+      50
     ],
     "product_url": "https://www.amazon.com/dp/B0DLWK2TQJ?tag=gearmatch-20",
     "recommendation_tags": [
@@ -59130,7 +59139,7 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
@@ -59343,8 +59352,8 @@
     "brand": "Pulsar",
     "category": "mouse",
     "price_range_usd": [
-      125,
-      130
+      80,
+      100
     ],
     "product_url": "https://www.amazon.com/dp/B0DLWGYXWF?tag=gearmatch-20",
     "recommendation_tags": [
@@ -59358,12 +59367,12 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "premium",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -59634,8 +59643,8 @@
     "brand": "Pulsar",
     "category": "mouse",
     "price_range_usd": [
-      129,
-      130
+      70,
+      70
     ],
     "product_url": "https://www.amazon.com/s?k=Pulsar%20ZywOo%0AThe%20Chosen%20Mouse%20-%20Mini&tag=gearmatch-20",
     "recommendation_tags": [
@@ -59649,7 +59658,7 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
@@ -64525,7 +64534,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B00G3BRDXM?tag=gearmatch-20",
     "recommendation_tags": [
-      "safe_shape"
+      "safe_shape",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -64736,7 +64746,8 @@
       "amazon": "https://www.amazon.com/dp/B07MHMYRBY?tag=gearmatch-20"
     },
     "recommendation_tags": [
-      "mmo_specialist"
+      "mmo_specialist",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -65029,8 +65040,8 @@
     "brand": "Razer",
     "category": "mouse",
     "price_range_usd": [
-      79,
-      79
+      55,
+      55
     ],
     "image_url": "https://i5.walmartimages.com/asr/94fa28a6-cd59-4e1c-97e9-1f636f7954e0.f2ecc609f278d01c52ac6ffd4600baec.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B09C13PZX7?tag=gearmatch-20",
@@ -65046,7 +65057,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.5,
@@ -65055,7 +65066,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "upper_midrange",
+      "price_tier": "midrange",
       "platform_fit": [
         "pc"
       ],
@@ -65110,8 +65121,8 @@
     "brand": "Razer",
     "category": "mouse",
     "price_range_usd": [
-      110,
-      290
+      70,
+      100
     ],
     "image_url": "https://i5.walmartimages.com/asr/658e8ecc-c007-477f-b9ad-fef231b8555d.e76527538ce19cd4ea20f295ee29306e.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0B42XQNMH?tag=gearmatch-20",
@@ -65133,7 +65144,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 8.6,
@@ -65143,7 +65154,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "flagship",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -65204,8 +65215,8 @@
     "brand": "Razer",
     "category": "mouse",
     "price_range_usd": [
-      110,
-      290
+      120,
+      170
     ],
     "image_url": "https://i5.walmartimages.com/asr/658e8ecc-c007-477f-b9ad-fef231b8555d.e76527538ce19cd4ea20f295ee29306e.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0DDC9PPH6?tag=gearmatch-20",
@@ -65229,7 +65240,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 8.6,
@@ -65239,7 +65250,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "flagship",
+      "price_tier": "premium",
       "platform_fit": [
         "pc",
         "mac"
@@ -65300,8 +65311,8 @@
     "brand": "Razer",
     "category": "mouse",
     "price_range_usd": [
-      60,
-      80
+      45,
+      70
     ],
     "image_url": "https://i5.walmartimages.com/asr/0f632c3e-aa6d-4eb0-8d52-28674cc337c8.d66c24e951779c85b59cd71b4b66d1b5.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0BXBC26X8?tag=gearmatch-20",
@@ -65317,7 +65328,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-01"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.5,
@@ -65539,7 +65550,7 @@
     "brand": "Razer",
     "category": "mouse",
     "price_range_usd": [
-      100,
+      80,
       100
     ],
     "image_url": "https://i5.walmartimages.com/asr/35d2734a-20ce-4e82-a633-c7468862ef20.61151c555c9ef639d46c1b340543eb9f.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
@@ -65561,7 +65572,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.6,
@@ -65628,8 +65639,8 @@
     "brand": "Razer",
     "category": "mouse",
     "price_range_usd": [
-      110,
-      149
+      70,
+      130
     ],
     "image_url": "https://i5.walmartimages.com/asr/d00c5c3d-f3fc-48a6-b1d8-49b223778807.c72c5b3a425efcf1940f833032f8b274.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0C61F4R8Q?tag=gearmatch-20",
@@ -65651,7 +65662,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.4,
@@ -65661,7 +65672,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "premium",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc",
         "mac"
@@ -65719,7 +65730,8 @@
     ],
     "product_url": "https://www.amazon.com/s?k=Razer%20Copperhead&tag=gearmatch-20",
     "recommendation_tags": [
-      "large_hands_friendly"
+      "large_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -65923,8 +65935,8 @@
     "brand": "Razer",
     "category": "mouse",
     "price_range_usd": [
-      22,
-      22
+      19,
+      30
     ],
     "image_url": "https://i5.walmartimages.com/asr/318e8fbf-fb2c-4abe-938e-e880a048da19.04fb37fa416bdd014d7178ea776c7054.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B094PS5RZQ?tag=gearmatch-20",
@@ -65938,7 +65950,7 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
@@ -66000,7 +66012,8 @@
       "walmart": "https://www.walmart.com/ip/991934229"
     },
     "recommendation_tags": [
-      "large_hands_friendly"
+      "large_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -66220,8 +66233,8 @@
     "brand": "Razer",
     "category": "mouse",
     "price_range_usd": [
-      99,
-      140
+      45,
+      70
     ],
     "image_url": "https://i5.walmartimages.com/asr/0306cf73-0ae7-4753-a0f0-f54016e183bd.095a4c801ae706d5f20c04d8f95dc2e2.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0B6XTRDJS?tag=gearmatch-20",
@@ -66243,7 +66256,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 6.4,
@@ -66253,7 +66266,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "premium",
+      "price_tier": "midrange",
       "platform_fit": [
         "pc"
       ],
@@ -66303,8 +66316,8 @@
     "brand": "Razer",
     "category": "mouse",
     "price_range_usd": [
-      74,
-      154
+      60,
+      100
     ],
     "image_url": "https://i5.walmartimages.com/asr/0306cf73-0ae7-4753-a0f0-f54016e183bd.095a4c801ae706d5f20c04d8f95dc2e2.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0D4RF55EQ?tag=gearmatch-20",
@@ -66323,7 +66336,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.3,
@@ -66333,7 +66346,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "premium",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -66475,8 +66488,8 @@
     "brand": "Razer",
     "category": "mouse",
     "price_range_usd": [
-      100,
-      120
+      150,
+      170
     ],
     "image_url": "https://i5.walmartimages.com/asr/ecca8721-3982-4b29-b5aa-580cb594ac2b.7523fc3032f40a70ae9786ad628f3eff.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0F3QCXL82?tag=gearmatch-20",
@@ -66499,7 +66512,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.3,
@@ -66509,7 +66522,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "premium",
+      "price_tier": "flagship",
       "platform_fit": [
         "pc"
       ],
@@ -66567,7 +66580,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B0152YTWJS?tag=gearmatch-20",
     "recommendation_tags": [
-      "large_hands_friendly"
+      "large_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -66638,7 +66652,8 @@
       "walmart": "https://www.walmart.com/ip/5735873666"
     },
     "recommendation_tags": [
-      "mmo_specialist"
+      "mmo_specialist",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -66918,7 +66933,8 @@
     },
     "recommendation_tags": [
       "large_hands_friendly",
-      "mmo_specialist"
+      "mmo_specialist",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -67289,7 +67305,7 @@
     "brand": "Razer",
     "category": "mouse",
     "price_range_usd": [
-      100,
+      60,
       100
     ],
     "image_url": "https://c1.neweggimages.com/productimage/nb300/26-153-336-06.jpg",
@@ -67308,7 +67324,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 8.8,
@@ -67610,7 +67626,8 @@
     "product_url": "https://www.amazon.com/dp/B07DLTLSZV?tag=gearmatch-20",
     "recommendation_tags": [
       "small_hands_friendly",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -67683,7 +67700,8 @@
     },
     "recommendation_tags": [
       "small_hands_friendly",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -67744,8 +67762,8 @@
     "brand": "Razer",
     "category": "mouse",
     "price_range_usd": [
-      35,
-      70
+      40,
+      40
     ],
     "image_url": "https://c1.neweggimages.com/productimage/nb300/32K-000N-00162-V01.jpg",
     "product_url": "https://www.amazon.com/dp/B0916MW7CG?tag=gearmatch-20",
@@ -67766,7 +67784,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 6.9,
@@ -67776,7 +67794,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "lower_midrange",
       "platform_fit": [
         "pc",
         "mac"
@@ -67840,7 +67858,8 @@
     },
     "recommendation_tags": [
       "mmo_specialist",
-      "safe_shape"
+      "safe_shape",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -68670,8 +68689,8 @@
     "brand": "Razer",
     "category": "mouse",
     "price_range_usd": [
-      130,
-      180
+      99,
+      160
     ],
     "image_url": "https://i5.walmartimages.com/asr/d8dca55a-87ae-4efe-a0bb-2a4f27b06a3d.40328e25ac5d8b66bd50275ec3117163.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0CW25XR5R?tag=gearmatch-20",
@@ -68696,7 +68715,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 6.5,
@@ -70993,7 +71012,9 @@
     "retailer_urls": {
       "walmart": "https://www.walmart.com/ip/602085349"
     },
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
@@ -71206,7 +71227,8 @@
     },
     "recommendation_tags": [
       "large_hands_friendly",
-      "mmo_specialist"
+      "mmo_specialist",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -72153,8 +72175,8 @@
     "brand": "SteelSeries",
     "category": "mouse",
     "price_range_usd": [
-      60,
-      99
+      45,
+      60
     ],
     "image_url": "https://i5.walmartimages.com/asr/b8385659-7b39-4f01-9416-f2aea028866a.685141d9b672ce2b584b9028c6338e05.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B08LQX2GXZ?tag=gearmatch-20",
@@ -72171,12 +72193,12 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "upper_midrange",
+      "price_tier": "midrange",
       "platform_fit": [
         "pc"
       ],
@@ -72291,8 +72313,8 @@
     "brand": "SteelSeries",
     "category": "mouse",
     "price_range_usd": [
-      65,
-      80
+      113,
+      130
     ],
     "image_url": "https://i5.walmartimages.com/asr/4e47908b-e11a-413f-acfa-48ff3124b410.34b5ac723ebb3da6b8d90c7a1a4e0c0f.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B09VP2NV53?tag=gearmatch-20",
@@ -72308,7 +72330,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.1,
@@ -72317,7 +72339,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "upper_midrange",
+      "price_tier": "premium",
       "platform_fit": [
         "pc"
       ],
@@ -72459,7 +72481,9 @@
       0
     ],
     "product_url": "https://www.amazon.com/dp/B00EVNR25I?tag=gearmatch-20",
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
@@ -72524,7 +72548,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B007AP8RJ4?tag=gearmatch-20",
     "recommendation_tags": [
-      "safe_shape"
+      "safe_shape",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -72597,7 +72622,8 @@
       "walmart": "https://www.walmart.com/ip/1133256395"
     },
     "recommendation_tags": [
-      "safe_shape"
+      "safe_shape",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -72668,7 +72694,8 @@
       "walmart": "https://www.walmart.com/ip/996783321"
     },
     "recommendation_tags": [
-      "safe_shape"
+      "safe_shape",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -72940,8 +72967,8 @@
     "brand": "SteelSeries",
     "category": "mouse",
     "price_range_usd": [
-      50,
-      106
+      56,
+      60
     ],
     "image_url": "https://i5.walmartimages.com/asr/9f19bf80-ee87-4534-8bae-408d6dda4f20.bfef49060cc9e7afbd9d45daf1128b18.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0F69R79PH?tag=gearmatch-20",
@@ -72960,7 +72987,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 6.3,
@@ -72969,7 +72996,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "upper_midrange",
+      "price_tier": "midrange",
       "platform_fit": [
         "pc",
         "mac"
@@ -73098,7 +73125,8 @@
       "walmart": "https://www.walmart.com/ip/737122625"
     },
     "recommendation_tags": [
-      "large_hands_friendly"
+      "large_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -73315,7 +73343,8 @@
       "walmart": "https://www.walmart.com/ip/737122625"
     },
     "recommendation_tags": [
-      "mmo_specialist"
+      "mmo_specialist",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -73599,7 +73628,8 @@
     "product_url": "https://www.amazon.com/dp/B073WGB8G6?tag=gearmatch-20",
     "recommendation_tags": [
       "large_hands_friendly",
-      "safe_shape"
+      "safe_shape",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -79876,8 +79906,8 @@
     "brand": "WLmouse",
     "category": "mouse",
     "price_range_usd": [
-      130,
-      150
+      110,
+      110
     ],
     "product_url": "https://www.amazon.com/dp/B0DX25WFD7?tag=gearmatch-20",
     "recommendation_tags": [
@@ -79892,7 +79922,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-01"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7,
@@ -79958,8 +79988,8 @@
     "brand": "WLmouse",
     "category": "mouse",
     "price_range_usd": [
-      149,
-      155
+      124,
+      145
     ],
     "product_url": "https://www.amazon.com/dp/B0DJ9RW9JY?tag=gearmatch-20",
     "recommendation_tags": [
@@ -79973,12 +80003,12 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "premium",
       "platform_fit": [
         "pc"
       ],
@@ -81980,7 +82010,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B0073SX2S4?tag=gearmatch-20",
     "recommendation_tags": [
-      "large_hands_friendly"
+      "large_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -83213,7 +83244,8 @@
     "product_url": "https://www.amazon.com/dp/B00518C8CY?tag=gearmatch-20",
     "recommendation_tags": [
       "safe_shape",
-      "small_hands_friendly"
+      "small_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -83657,8 +83689,8 @@
     "brand": "Zowie",
     "category": "mouse",
     "price_range_usd": [
-      141,
-      197
+      100,
+      150
     ],
     "product_url": "https://www.amazon.com/dp/B0DJTXYTPD?tag=gearmatch-20",
     "retailer_urls": {
@@ -83674,12 +83706,12 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "flagship",
+      "price_tier": "premium",
       "platform_fit": [
         "pc"
       ],
@@ -83729,8 +83761,8 @@
     "brand": "Zowie",
     "category": "mouse",
     "price_range_usd": [
-      70,
-      150
+      100,
+      120
     ],
     "product_url": "https://www.amazon.com/dp/B0DM6L24C6?tag=gearmatch-20",
     "recommendation_tags": [
@@ -83743,7 +83775,7 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
@@ -83942,7 +83974,8 @@
     "product_url": "https://www.amazon.com/dp/B08BZTQL9B?tag=gearmatch-20",
     "recommendation_tags": [
       "ergonomic",
-      "large_hands_friendly"
+      "large_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -84201,8 +84234,8 @@
     "brand": "Zowie",
     "category": "mouse",
     "price_range_usd": [
-      150,
-      160
+      100,
+      120
     ],
     "product_url": "https://www.amazon.com/dp/B0DJTYXS4W?tag=gearmatch-20",
     "retailer_urls": {
@@ -84219,7 +84252,7 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
@@ -84274,7 +84307,7 @@
     "brand": "Logitech",
     "category": "mouse",
     "price_range_usd": [
-      160,
+      130,
       180
     ],
     "product_url": "https://www.amazon.com/dp/B0G12HGHGM?tag=gearmatch-20",
@@ -84292,11 +84325,11 @@
       "data_confidence": "high",
       "primary_source_type": "manufacturer",
       "source_name": "Logitech",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "premium",
+      "price_tier": "flagship",
       "platform_fit": [
         "pc",
         "mac"
@@ -84354,6 +84387,2251 @@
       "mouse_feet_quality": "great",
       "mouse_coating": "matte",
       "mouse_value_pick": false
+    }
+  },
+  {
+    "id": "razer_viper_v4_pro",
+    "name": "Razer Viper V4 Pro",
+    "brand": "Razer",
+    "category": "mouse",
+    "price_range_usd": [
+      135,
+      160
+    ],
+    "image_url": "https://assets2.razerzone.com/images/pnx.assets/16c63955eb02ec0e357921bbd2e21410/razer-viper-v4-pro-og-image-1200x630.webp",
+    "product_url": "https://www.razer.com/gaming-mice/razer-viper-v4-pro",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "large_hands_friendly",
+      "premium_build",
+      "safe_shape",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Razer, TechPowerUp",
+      "last_verified": "2026-12",
+      "notes": "Black 49 g, white 50 g."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 180,
+      "latency_class": "very_low",
+      "software_support": "great",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 49,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 127.1,
+      "mouse_width_mm": 63.9,
+      "mouse_height_mm": 39.9,
+      "mouse_size_class": "large",
+      "mouse_shape_profile": "rear_hump",
+      "mouse_grip_fit": [
+        "claw",
+        "fingertip",
+        "palm"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "safe_shape",
+        "esports_shape",
+        "competitive",
+        "ultralight",
+        "premium_feel"
+      ],
+      "mouse_value_pick": false
+    }
+  },
+  {
+    "id": "razer_naga_v3_pro",
+    "name": "Razer Naga V3 Pro",
+    "brand": "Razer",
+    "category": "mouse",
+    "price_range_usd": [
+      180,
+      180
+    ],
+    "product_url": "https://www.razer.com/gaming-mice/razer-naga-v3-pro",
+    "recommendation_tags": [
+      "ergonomic",
+      "mmo_specialist",
+      "premium_build",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Razer, Windows Central, PC Gamer",
+      "last_verified": "2026-12",
+      "notes": "1000 Hz with the included dongle; 8000 Hz needs a separate Mouse Dock Pro or HyperPolling dongle. Sources disagree on what the 117 g figure includes; side plates weigh 15-20 g. 23 buttons with the 12-button plate."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 155,
+      "latency_class": "low",
+      "software_support": "great",
+      "availability_class": "easy",
+      "mouse_handedness": "right",
+      "mouse_weight_g": 117,
+      "mouse_weight_class": "heavy",
+      "mouse_length_mm": 119.5,
+      "mouse_width_mm": 75.5,
+      "mouse_height_mm": 43.5,
+      "mouse_size_class": "large",
+      "mouse_shape_profile": "center_hump",
+      "mouse_grip_fit": [
+        "palm",
+        "claw"
+      ],
+      "mouse_game_fit": [
+        "mmo",
+        "moba",
+        "general"
+      ],
+      "mouse_button_count": 23,
+      "mouse_button_count_class": "mmo_grid",
+      "mouse_scroll_features": [
+        "tilt_left_right",
+        "free_scroll",
+        "smart_reel"
+      ],
+      "mouse_polling_rate_max_hz": "1000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "mmo_buttons",
+        "mmo_friendly",
+        "feature_rich",
+        "ergonomic",
+        "large_hands_friendly",
+        "premium_feel",
+        "rgb"
+      ],
+      "mouse_value_pick": false
+    },
+    "image_url": "https://medias-p1.phoenix.razer.com/sys-master-phoenix-images-container/hf7/he7/10268566880286/naga-v3-pro-500x500.png"
+  },
+  {
+    "id": "razer_basilisk_v4_pro",
+    "name": "Razer Basilisk V4 Pro",
+    "brand": "Razer",
+    "category": "mouse",
+    "price_range_usd": [
+      170,
+      170
+    ],
+    "product_url": "https://www.razer.com/gaming-mice/razer-basilisk-v4-pro",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "large_hands_friendly",
+      "mmo_specialist",
+      "premium_build",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Razer, Tom's Hardware",
+      "last_verified": "2026-12",
+      "notes": "Button count is Razer's 14 customizable controls; Tom's Hardware lists 12 programmable buttons."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 200,
+      "latency_class": "very_low",
+      "software_support": "great",
+      "availability_class": "easy",
+      "mouse_handedness": "right",
+      "mouse_weight_g": 100,
+      "mouse_weight_class": "heavy",
+      "mouse_length_mm": 127.5,
+      "mouse_width_mm": 75.8,
+      "mouse_height_mm": 42.5,
+      "mouse_size_class": "large",
+      "mouse_shape_profile": "rear_hump",
+      "mouse_grip_fit": [
+        "palm",
+        "claw"
+      ],
+      "mouse_game_fit": [
+        "general",
+        "moba",
+        "mmo"
+      ],
+      "mouse_button_count": 14,
+      "mouse_button_count_class": "high",
+      "mouse_scroll_features": [
+        "tilt_left_right",
+        "free_scroll"
+      ],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "thumb_rest",
+        "feature_rich",
+        "premium_feel",
+        "large_hands_friendly",
+        "rgb",
+        "free_scroll"
+      ],
+      "mouse_value_pick": false
+    },
+    "image_url": "https://medias-p1.phoenix.razer.com/sys-master-phoenix-images-container/hd0/hb2/10458042105886/basilisk-v4-pro-black-500x500.png"
+  },
+  {
+    "id": "logitech_g_pro_x3_superstrike",
+    "name": "Logitech G PRO X3 SUPERSTRIKE",
+    "brand": "Logitech",
+    "category": "mouse",
+    "price_range_usd": [
+      200,
+      200
+    ],
+    "product_url": "https://www.logitechg.com/en-us/shop/p/pro-x3-superstrike-mouse",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "large_hands_friendly",
+      "premium_build",
+      "safe_shape",
+      "top_tier_competitive_fps",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "expert_judgment",
+      "source_name": "Tom's Hardware",
+      "last_verified": "2026-12",
+      "notes": "59 g global version; European version is reported at 61 g. Haptic analog clicks with adjustable actuation."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 135,
+      "latency_class": "very_low",
+      "software_support": "great",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 59,
+      "mouse_weight_class": "light",
+      "mouse_length_mm": 125,
+      "mouse_width_mm": 63.5,
+      "mouse_height_mm": 40,
+      "mouse_size_class": "large",
+      "mouse_shape_profile": "center_hump",
+      "mouse_grip_fit": [
+        "claw",
+        "fingertip",
+        "palm"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "safe_shape",
+        "esports_shape",
+        "competitive",
+        "premium_feel"
+      ],
+      "mouse_value_pick": false
+    },
+    "image_url": "https://resource.logitechg.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/pro-x3-superstrike-pdp/gallery/pro-x3-superstrike-mouse-midnight-black-top-angle-gallery-1.png"
+  },
+  {
+    "id": "logitech_g305_x_superlight",
+    "name": "Logitech G305 X SUPERLIGHT",
+    "brand": "Logitech",
+    "category": "mouse",
+    "price_range_usd": [
+      60,
+      80
+    ],
+    "product_url": "https://www.logitechg.com/en-us/shop/p/g305-x-superlight",
+    "recommendation_tags": [
+      "safe_shape",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Logitech G, PC Gamer",
+      "last_verified": "2026-12",
+      "notes": "1000 Hz as sold; 8000 Hz needs an optional receiver sold separately."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "midrange",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 130,
+      "latency_class": "low",
+      "software_support": "great",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 59,
+      "mouse_weight_class": "light",
+      "mouse_length_mm": 117.3,
+      "mouse_width_mm": 63.9,
+      "mouse_height_mm": 38.2,
+      "mouse_size_class": "medium",
+      "mouse_shape_profile": "rear_hump",
+      "mouse_grip_fit": [
+        "claw",
+        "fingertip",
+        "palm"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 6,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "1000",
+      "mouse_sensor_class": "great",
+      "mouse_build_quality": "good",
+      "mouse_feet_quality": "ok",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "safe_shape",
+        "versatile",
+        "portable",
+        "rgb"
+      ],
+      "mouse_value_pick": true
+    },
+    "image_url": "https://resource.logitechg.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g305-x-superlight-pdp/gallery/g305-x-superlight-top-angle-black-gallery-1.png"
+  },
+  {
+    "id": "steelseries_rival_pro",
+    "name": "SteelSeries Rival Pro",
+    "brand": "SteelSeries",
+    "category": "mouse",
+    "price_range_usd": [
+      180,
+      190
+    ],
+    "product_url": "https://steelseries.com/gaming-mice/sensei-rival-pro?mouse-shape=ergonomic&mouseSize=fullSize&color=white",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "large_hands_friendly",
+      "premium_build",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "SteelSeries",
+      "last_verified": "2026-12",
+      "notes": "Wireless uses a 6 GHz ultra-wideband dongle, not 2.4 GHz (closest schema value used); no wired mode. Two hot-swap batteries, 60 h each at 1000 Hz. Black 53 g, white 54 g."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle"
+      ],
+      "wireless": true,
+      "battery_life_hr": 60,
+      "latency_class": "very_low",
+      "software_support": "great",
+      "availability_class": "easy",
+      "mouse_handedness": "right",
+      "mouse_weight_g": 53,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 125.7,
+      "mouse_width_mm": 68.2,
+      "mouse_height_mm": 42.2,
+      "mouse_size_class": "large",
+      "mouse_shape_profile": "center_hump",
+      "mouse_grip_fit": [
+        "palm",
+        "claw"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 6,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "ergo_right",
+        "competitive",
+        "ultralight",
+        "premium_feel",
+        "large_hands_friendly"
+      ],
+      "mouse_value_pick": false
+    },
+    "image_url": "https://us.maxgaming.com/bilder/artiklar/40719.jpg?m=1787040208"
+  },
+  {
+    "id": "steelseries_sensei_pro",
+    "name": "SteelSeries Sensei Pro",
+    "brand": "SteelSeries",
+    "category": "mouse",
+    "price_range_usd": [
+      180,
+      180
+    ],
+    "product_url": "https://steelseries.com/gaming-mice/sensei-rival-pro?mouse-shape=symmetrical&mouseSize=fullSize&color=black",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "large_hands_friendly",
+      "premium_build",
+      "safe_shape",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "SteelSeries, PC Gamer",
+      "last_verified": "2026-12",
+      "notes": "Wireless uses a 6 GHz ultra-wideband dongle, not 2.4 GHz (closest schema value used); no wired mode. Two hot-swap batteries, 60 h each at 1000 Hz. Side buttons on the left only."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle"
+      ],
+      "wireless": true,
+      "battery_life_hr": 60,
+      "latency_class": "very_low",
+      "software_support": "great",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 53,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 125.6,
+      "mouse_width_mm": 66.5,
+      "mouse_height_mm": 38.6,
+      "mouse_size_class": "large",
+      "mouse_shape_profile": "rear_hump",
+      "mouse_grip_fit": [
+        "claw",
+        "fingertip",
+        "palm"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "safe_shape",
+        "esports_shape",
+        "competitive",
+        "ultralight",
+        "premium_feel"
+      ],
+      "mouse_value_pick": false
+    },
+    "image_url": "https://us.maxgaming.com/bilder/artiklar/40721.jpg?m=1787040252"
+  },
+  {
+    "id": "corsair_nightsword_v2_wireless_sd",
+    "name": "Corsair NIGHTSWORD v2 WIRELESS SD",
+    "brand": "Corsair",
+    "category": "mouse",
+    "price_range_usd": [
+      100,
+      130
+    ],
+    "product_url": "https://www.corsair.com/us/en/p/corsair/CH-931E010-WW/nightsword-v2-wireless-stream-deck-gaming-mouse-ch-931e010-ww",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "large_hands_friendly",
+      "mmo_specialist",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "Corsair",
+      "last_verified": "2026-12",
+      "notes": "Has a dedicated Stream Deck launch button."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 170,
+      "latency_class": "very_low",
+      "software_support": "great",
+      "availability_class": "easy",
+      "mouse_handedness": "right",
+      "mouse_weight_g": 89,
+      "mouse_weight_class": "mid",
+      "mouse_length_mm": 129.6,
+      "mouse_width_mm": 78,
+      "mouse_height_mm": 40.9,
+      "mouse_size_class": "large",
+      "mouse_shape_profile": "center_hump",
+      "mouse_grip_fit": [
+        "palm",
+        "claw"
+      ],
+      "mouse_game_fit": [
+        "general",
+        "moba",
+        "mmo",
+        "productivity"
+      ],
+      "mouse_button_count": 11,
+      "mouse_button_count_class": "high",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "great",
+      "mouse_build_quality": "good",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "thumb_rest",
+        "feature_rich",
+        "large_hands_friendly",
+        "rgb",
+        "ergonomic"
+      ],
+      "mouse_value_pick": false
+    },
+    "image_url": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mice/NIGHTSWORD-v2-WIRELESS/Gallery/NIGHTSWORLD_v2_WIRELESS_SD_Artboard01_AA.webp"
+  },
+  {
+    "id": "corsair_sabre_v2_pro_wireless_cf",
+    "name": "Corsair SABRE v2 PRO WIRELESS CF",
+    "brand": "Corsair",
+    "category": "mouse",
+    "price_range_usd": [
+      149,
+      200
+    ],
+    "product_url": "https://www.corsair.com/eu/en/p/gaming-mouse/ch-931g200-ww/sabre-v2-pro-carbon-fiber-wireless-gaming-mouse-black-ch-931g200-ww",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "premium_build",
+      "top_tier_competitive_fps",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Corsair, Tom's Hardware",
+      "last_verified": "2026-12",
+      "notes": "Carbon fiber shell; heavier and different build from the 36 g plastic Sabre v2 Pro."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 120,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 55,
+      "mouse_weight_class": "light",
+      "mouse_length_mm": 122.9,
+      "mouse_width_mm": 64.1,
+      "mouse_height_mm": 38.8,
+      "mouse_size_class": "medium",
+      "mouse_shape_profile": "center_hump",
+      "mouse_grip_fit": [
+        "claw",
+        "fingertip",
+        "palm"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "esports_shape",
+        "competitive",
+        "premium_feel"
+      ],
+      "mouse_value_pick": false
+    },
+    "image_url": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Mice/CH-931G200-WW/gallery/sabre_v2_pro_wl_cf_01.webp"
+  },
+  {
+    "id": "corsair_sabre_v3_pro_purevector_ultralight",
+    "name": "Corsair SABRE v3 PRO PureVector ULTRALIGHT",
+    "brand": "Corsair",
+    "category": "mouse",
+    "price_range_usd": [
+      150,
+      180
+    ],
+    "product_url": "https://www.corsair.com/us/en/s/sabre-v3-pro-purevector-series",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "small_hands_friendly",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Corsair, TechRadar, Geektopia",
+      "last_verified": "2026-12",
+      "notes": "Symmetrical plastic version. Dimensions come from one retailer-style spec database (Geektopia)."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 140,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 37,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 119.2,
+      "mouse_width_mm": 62.5,
+      "mouse_height_mm": 38.2,
+      "mouse_size_class": "medium",
+      "mouse_shape_profile": "center_hump",
+      "mouse_grip_fit": [
+        "claw",
+        "fingertip",
+        "palm"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "good",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "esports_shape",
+        "competitive",
+        "ultralight",
+        "fast"
+      ],
+      "mouse_value_pick": false
+    },
+    "image_url": "https://assets.corsair.com/image/upload/v1789410060/products/Gaming-Mice/sabre-v3-pro/landing-page/full-spec/08_Sabre-v3-LP_full-lineup_symmetric_ultralight.png"
+  },
+  {
+    "id": "asus_rog_gladius_iv_ace",
+    "name": "ASUS ROG Gladius IV Ace",
+    "brand": "ASUS",
+    "category": "mouse",
+    "price_range_usd": [
+      170,
+      170
+    ],
+    "product_url": "https://rog.asus.com/us/mice-mouse-pads/mice/wireless/rog-gladius-iv-ace/",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "large_hands_friendly",
+      "premium_build",
+      "top_tier_competitive_fps",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "ASUS ROG",
+      "last_verified": "2026-12",
+      "notes": "Included 3, 5 and 7 g weights raise it to as much as 71 g. Release month is approximate (reported as end of September to October 2026). Button count is left, right, wheel and two side buttons."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "right",
+      "mouse_weight_g": 56,
+      "mouse_weight_class": "light",
+      "mouse_length_mm": 127.5,
+      "mouse_width_mm": 67.7,
+      "mouse_height_mm": 44.15,
+      "mouse_size_class": "large",
+      "mouse_shape_profile": "rear_hump",
+      "mouse_grip_fit": [
+        "palm",
+        "claw"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "ergo_right",
+        "adjustable_weight",
+        "competitive",
+        "large_hands_friendly",
+        "premium_feel"
+      ],
+      "mouse_value_pick": false
+    },
+    "image_url": "https://dlcdnwebimgs.asus.com/gain/CCA600C1-6ED2-46CE-8F78-FA0553D300EB"
+  },
+  {
+    "id": "hyperx_pulsefire_haste_3_pro",
+    "name": "HyperX Pulsefire Haste 3 Pro",
+    "brand": "HyperX",
+    "category": "mouse",
+    "price_range_usd": [
+      130,
+      130
+    ],
+    "product_url": "https://www.hp.com/us-en/shop/pdp/hyperx-pulsefire-haste-3-pro-wireless-gaming-mouse",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "large_hands_friendly",
+      "premium_build",
+      "safe_shape",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "HP/HyperX, EloShapes",
+      "last_verified": "2026-12",
+      "notes": "Button count is left, right, wheel and two side buttons. Carbon fiber-infused shell."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 150,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 47,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 127.1,
+      "mouse_width_mm": 66.9,
+      "mouse_height_mm": 38.3,
+      "mouse_size_class": "large",
+      "mouse_shape_profile": "center_hump",
+      "mouse_grip_fit": [
+        "claw",
+        "palm"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "safe_shape",
+        "competitive",
+        "ultralight",
+        "premium_feel",
+        "large_hands_friendly"
+      ],
+      "mouse_value_pick": false
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0561/8345/5901/files/hyperx_pulsefire_haste_3_pro_d6gj3aa_main_1_6be8ed76-cc34-420b-8050-4723558ef5df.jpg?v=1791546151"
+  },
+  {
+    "id": "hyperx_pulsefire_haste_3_wireless",
+    "name": "HyperX Pulsefire Haste 3 Wireless",
+    "brand": "HyperX",
+    "category": "mouse",
+    "price_range_usd": [
+      80,
+      90
+    ],
+    "product_url": "https://www.hp.com/us-en/shop/pdp/hyperx-pulsefire-haste-3-wireless-gaming-mouse",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "large_hands_friendly",
+      "safe_shape",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "HP/HyperX, EloShapes",
+      "last_verified": "2026-12",
+      "notes": "Button count is left, right, wheel and two side buttons. Release month taken from the family launch coverage."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "upper_midrange",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 150,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 51,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 127.1,
+      "mouse_width_mm": 66.9,
+      "mouse_height_mm": 38.3,
+      "mouse_size_class": "large",
+      "mouse_shape_profile": "center_hump",
+      "mouse_grip_fit": [
+        "claw",
+        "palm"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "good",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "safe_shape",
+        "competitive",
+        "ultralight",
+        "large_hands_friendly"
+      ],
+      "mouse_value_pick": false
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0561/8345/5901/files/hyperx_pulsefire_haste_3_wireless_d9ls2aa_main_1.jpg?v=1791546151"
+  },
+  {
+    "id": "endgame_gear_el1",
+    "name": "Endgame Gear EL1",
+    "brand": "Endgame Gear",
+    "category": "mouse",
+    "price_range_usd": [
+      89,
+      90
+    ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0698/4538/5436/files/Final.EGG-EL1-top-down_blk.png?v=1796053367",
+    "product_url": "https://www.endgamegear.com/products/el1-wired-gaming-mouse",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "large_hands_friendly",
+      "premium_build",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wired"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "Endgame Gear",
+      "last_verified": "2026-12",
+      "notes": "Wired only, fixed USB-A cable."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "upper_midrange",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wired_usb"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ergo_right",
+      "mouse_weight_g": 48,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 132.5,
+      "mouse_width_mm": 68,
+      "mouse_height_mm": 38.5,
+      "mouse_size_class": "large",
+      "mouse_shape_profile": "rear_hump",
+      "mouse_grip_fit": [
+        "palm",
+        "claw"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "ergo_right",
+        "niche_shape",
+        "hot_swap_switches",
+        "competitive",
+        "ultralight",
+        "large_hands_friendly"
+      ],
+      "mouse_value_pick": false
+    }
+  },
+  {
+    "id": "pulsar_x5",
+    "name": "Pulsar X5",
+    "brand": "Pulsar",
+    "category": "mouse",
+    "price_range_usd": [
+      130,
+      130
+    ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0455/0914/8840/files/X5_black_top.png?v=1796970448",
+    "product_url": "https://www.pulsar.gg/products/x5-medium-gaming-mouse",
+    "recommendation_tags": [
+      "8k_polling",
+      "ergonomic",
+      "esports_grade_latency",
+      "large_hands_friendly",
+      "premium_build",
+      "top_tier_competitive_fps",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "Pulsar",
+      "last_verified": "2026-12",
+      "notes": "Sixth button is a detachable magnetic snipe button. Battery figure is at 1000 Hz."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 183,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ergo_right",
+      "mouse_weight_g": 62,
+      "mouse_weight_class": "light",
+      "mouse_length_mm": 134.5,
+      "mouse_width_mm": 80,
+      "mouse_height_mm": 44,
+      "mouse_size_class": "large",
+      "mouse_shape_profile": "rear_hump",
+      "mouse_grip_fit": [
+        "palm"
+      ],
+      "mouse_game_fit": [
+        "general",
+        "fps",
+        "productivity"
+      ],
+      "mouse_button_count": 6,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "thumb_rest",
+        "ergonomic",
+        "large_hands_friendly",
+        "versatile"
+      ],
+      "mouse_value_pick": false
+    }
+  },
+  {
+    "id": "pulsar_x3_lhd_crazylight",
+    "name": "Pulsar X3 LHD CrazyLight",
+    "brand": "Pulsar",
+    "category": "mouse",
+    "price_range_usd": [
+      130,
+      130
+    ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0455/0914/8840/files/X3_LHD_crazylight_black_medium_Top_M.png?v=1776076001",
+    "product_url": "https://www.pulsar.gg/products/x3-lhd-crazylight-medium-gaming-mouse",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "large_hands_friendly",
+      "premium_build",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "Pulsar",
+      "last_verified": "2026-12",
+      "notes": "Left-handed ergonomic shape. 48 g with regular skates, 46 g with dot skates. Button count read from product photos."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "left",
+      "mouse_weight_g": 48,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 124.7,
+      "mouse_width_mm": 69.5,
+      "mouse_height_mm": 43.1,
+      "mouse_size_class": "large",
+      "mouse_shape_profile": "rear_hump",
+      "mouse_grip_fit": [
+        "palm",
+        "claw"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "competitive",
+        "ultralight",
+        "large_hands_friendly"
+      ],
+      "mouse_value_pick": false
+    }
+  },
+  {
+    "id": "pulsar_x2_crazylight_2",
+    "name": "Pulsar X2 CrazyLight 2",
+    "brand": "Pulsar",
+    "category": "mouse",
+    "price_range_usd": [
+      130,
+      130
+    ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0455/0914/8840/files/X2-crazylight-2-black_medium_top.png?v=1794874659",
+    "product_url": "https://www.pulsar.gg/products/x2-crazylight-2-medium-gaming-mouse",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "premium_build",
+      "safe_shape",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "Pulsar",
+      "last_verified": "2026-12",
+      "notes": "Medium size; a Mini size is also sold. 43 g with regular skates, 41 g with dot skates."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 43,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 120.4,
+      "mouse_width_mm": 63,
+      "mouse_height_mm": 38,
+      "mouse_size_class": "medium",
+      "mouse_shape_profile": "rear_hump",
+      "mouse_grip_fit": [
+        "claw",
+        "fingertip"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "safe_shape",
+        "esports_shape",
+        "competitive",
+        "ultralight"
+      ],
+      "mouse_value_pick": false
+    }
+  },
+  {
+    "id": "pulsar_es_fs_1",
+    "name": "Pulsar eS FS-1",
+    "brand": "Pulsar",
+    "category": "mouse",
+    "price_range_usd": [
+      180,
+      180
+    ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0455/0914/8840/files/Pulsar-eS-fs1-tournament-blue-top.png?v=1789554850",
+    "product_url": "https://www.pulsar.gg/products/pulsar-es-fs-1-blue-gaming-mouse",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "premium_build",
+      "safe_shape",
+      "top_tier_competitive_fps",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "Pulsar",
+      "last_verified": "2026-12",
+      "notes": "Made with VAXEE. Weight excludes skates. Button count read from product photos."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 160,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 56,
+      "mouse_weight_class": "light",
+      "mouse_length_mm": 124,
+      "mouse_width_mm": 64,
+      "mouse_height_mm": 37,
+      "mouse_size_class": "medium",
+      "mouse_shape_profile": "low_hump",
+      "mouse_grip_fit": [
+        "palm",
+        "claw"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "safe_shape",
+        "esports_shape",
+        "competitive",
+        "premium_feel"
+      ],
+      "mouse_value_pick": false
+    }
+  },
+  {
+    "id": "lamzu_thorn_v2",
+    "name": "LAMZU THORN V2",
+    "brand": "LAMZU",
+    "category": "mouse",
+    "price_range_usd": [
+      100,
+      130
+    ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0581/9675/4466/files/1_ff95c640-6e49-4e04-a7ef-ce95afb96313.jpg?v=1781664433",
+    "product_url": "https://lamzu.com/products/lamzu-thorn-v2",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "premium_build",
+      "top_tier_competitive_fps",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "LAMZU, MaxGaming",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "right",
+      "mouse_weight_g": 55,
+      "mouse_weight_class": "light",
+      "mouse_length_mm": 124,
+      "mouse_width_mm": 66,
+      "mouse_height_mm": 42,
+      "mouse_size_class": "medium",
+      "mouse_shape_profile": "center_hump",
+      "mouse_grip_fit": [
+        "palm",
+        "claw"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "ergo_right",
+        "competitive",
+        "fast"
+      ],
+      "mouse_value_pick": false
+    }
+  },
+  {
+    "id": "lamzu_maya_x_v2",
+    "name": "LAMZU MAYA X V2",
+    "brand": "LAMZU",
+    "category": "mouse",
+    "price_range_usd": [
+      120,
+      120
+    ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0581/9675/4466/files/main_pic.jpg?v=1793347702",
+    "product_url": "https://lamzu.com/products/lamzu-maya-x-v2",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "large_hands_friendly",
+      "premium_build",
+      "safe_shape",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "LAMZU, MaxGaming",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 180,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 47,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 124,
+      "mouse_width_mm": 64,
+      "mouse_height_mm": 40,
+      "mouse_size_class": "medium",
+      "mouse_shape_profile": "center_hump",
+      "mouse_grip_fit": [
+        "claw",
+        "palm"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "safe_shape",
+        "esports_shape",
+        "competitive",
+        "ultralight"
+      ],
+      "mouse_value_pick": false
+    }
+  },
+  {
+    "id": "keychron_t1_he",
+    "name": "Keychron T1 HE",
+    "brand": "Keychron",
+    "category": "mouse",
+    "price_range_usd": [
+      60,
+      60
+    ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0059/0630/1017/files/T1-HE-Features.jpg?v=1794450394",
+    "product_url": "https://www.keychron.com/products/keychron-t1-he-wireless-adjustable-trackball-mouse",
+    "recommendation_tags": [
+      "budget_value",
+      "ergonomic",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "Keychron",
+      "last_verified": "2026-12",
+      "notes": "34 mm adjustable thumb trackball. Some colors were out of stock when checked."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "midrange",
+      "platform_fit": [
+        "pc",
+        "mac"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 98,
+      "latency_class": "low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ergo_right",
+      "mouse_weight_g": 160,
+      "mouse_weight_class": "heavy",
+      "mouse_length_mm": 119.4,
+      "mouse_width_mm": 81.3,
+      "mouse_height_mm": 53.3,
+      "mouse_size_class": "large",
+      "mouse_shape_profile": "ergo_hump",
+      "mouse_grip_fit": [
+        "palm"
+      ],
+      "mouse_game_fit": [
+        "productivity",
+        "general"
+      ],
+      "mouse_button_count": 6,
+      "mouse_button_count_class": "medium",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "1000",
+      "mouse_sensor_class": "budget_ok",
+      "mouse_build_quality": "good",
+      "mouse_feet_quality": "basic",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "trackball",
+        "stationary",
+        "ergonomic",
+        "productivity",
+        "multi_device"
+      ],
+      "mouse_value_pick": true
+    }
+  },
+  {
+    "id": "keychron_g6_he",
+    "name": "Keychron G6 HE",
+    "brand": "Keychron",
+    "category": "mouse",
+    "price_range_usd": [
+      75,
+      90
+    ],
+    "product_url": "https://www.keychron.com/products/keychron-g6-he-ultra-light-wireless-mouse",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "safe_shape",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Keychron, EloShapes",
+      "last_verified": "2026-12",
+      "notes": "49 g is the swappable-battery version in wireless use; the built-in battery version ($74.99) is about 42 g. Magnetic-optical switches with adjustable actuation."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "upper_midrange",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 49,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 123.7,
+      "mouse_width_mm": 63,
+      "mouse_height_mm": 41,
+      "mouse_size_class": "medium",
+      "mouse_shape_profile": "center_hump",
+      "mouse_grip_fit": [
+        "palm",
+        "claw"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "good",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "safe_shape",
+        "competitive",
+        "ultralight",
+        "feature_rich",
+        "multi_device"
+      ],
+      "mouse_value_pick": false
+    },
+    "image_url": "https://www.keychron.com/cdn/shop/files/Keychron-G6-HE-UltraLight-Wireless-Mouse-Black-new.jpg?v=1791546336&width=1920"
+  },
+  {
+    "id": "mchose_a7_v3_ultra_plus",
+    "name": "MCHOSE A7 V3 Ultra+",
+    "brand": "MCHOSE",
+    "category": "mouse",
+    "price_range_usd": [
+      71,
+      84
+    ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0846/5727/5175/files/A7-V3-Ultra_-Black-Gold-Dock_ccf84f40-6fa6-413c-8bff-442edffcef2a.png?v=1797393240",
+    "product_url": "https://www.mchose.store/products/mchose-a7-v3-series-lightweight-wireless-gaming-mouse",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "large_hands_friendly",
+      "top_tier_competitive_fps",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "MCHOSE",
+      "last_verified": "2026-12",
+      "notes": "Includes a magnetic charging dock. Battery is the maker's \"up to\" figure for the series. Cheaper Pro and Pro+ versions use a PAW3950 sensor."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "upper_midrange",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 384,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 59,
+      "mouse_weight_class": "light",
+      "mouse_length_mm": 125.8,
+      "mouse_width_mm": 63.2,
+      "mouse_height_mm": 39.8,
+      "mouse_size_class": "large",
+      "mouse_shape_profile": "center_hump",
+      "mouse_grip_fit": [
+        "claw",
+        "palm"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "good",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "competitive",
+        "fast",
+        "large_hands_friendly"
+      ],
+      "mouse_value_pick": true
+    }
+  },
+  {
+    "id": "mchose_v7",
+    "name": "MCHOSE V7",
+    "brand": "MCHOSE",
+    "category": "mouse",
+    "price_range_usd": [
+      33,
+      34
+    ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0846/5727/5175/files/mchose-official-black-mchose-v7-lightweight-ergonomic-wireless-gaming-mouse-1256766916.jpg?v=1788355754",
+    "product_url": "https://www.mchose.store/products/mchose-v7-lightweight-ergonomic-wireless-gaming-mouse",
+    "recommendation_tags": [
+      "budget_value",
+      "ergonomic",
+      "large_hands_friendly",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "MCHOSE",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "lower_midrange",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "latency_class": "low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ergo_right",
+      "mouse_weight_g": 59,
+      "mouse_weight_class": "light",
+      "mouse_length_mm": 127.4,
+      "mouse_width_mm": 72.25,
+      "mouse_height_mm": 42.89,
+      "mouse_size_class": "large",
+      "mouse_shape_profile": "center_hump",
+      "mouse_grip_fit": [
+        "palm",
+        "claw"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "1000",
+      "mouse_sensor_class": "great",
+      "mouse_build_quality": "good",
+      "mouse_feet_quality": "ok",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "ergo_right",
+        "ergonomic",
+        "large_hands_friendly",
+        "versatile"
+      ],
+      "mouse_value_pick": true
+    }
+  },
+  {
+    "id": "mchose_k5_ultra",
+    "name": "MCHOSE K5 Ultra",
+    "brand": "MCHOSE",
+    "category": "mouse",
+    "price_range_usd": [
+      75,
+      76
+    ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0846/5727/5175/files/K5_Shopify_WhiteBG_BlackGold_FrontSide_2000x20001124_922671b6-4a42-4f67-8f8e-5f3c0b1d8a91.png?v=1796893021",
+    "product_url": "https://www.mchose.store/products/mchose-k5-series-lightweight-wireless-gaming-mouse",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "small_hands_friendly",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "MCHOSE",
+      "last_verified": "2026-12",
+      "notes": "A cheaper K5 Pro version uses a PAW3395 sensor."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "upper_midrange",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 45,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 122.8,
+      "mouse_width_mm": 62.6,
+      "mouse_height_mm": 37.4,
+      "mouse_size_class": "medium",
+      "mouse_shape_profile": "center_hump",
+      "mouse_grip_fit": [
+        "claw",
+        "fingertip"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "good",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "competitive",
+        "ultralight",
+        "small_hands_friendly",
+        "fast"
+      ],
+      "mouse_value_pick": true
+    }
+  },
+  {
+    "id": "wlmouse_beast_x_v2_med",
+    "name": "WLmouse Beast X V2 Med",
+    "brand": "WLmouse",
+    "category": "mouse",
+    "price_range_usd": [
+      159,
+      169
+    ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0774/7531/6010/files/1_1ab21ecd-9ae5-44df-acd0-f3fa5fd896bf.png?v=1789720021",
+    "product_url": "https://wlmouse.com/products/bxv2-med-silver",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "premium_build",
+      "safe_shape",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "WLmouse",
+      "last_verified": "2026-12",
+      "notes": "Magnesium alloy, sold as the TheShy collaboration. Mini and Max sizes also exist. Battery is about 180-200 h at 1000 Hz."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 180,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 45,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 122,
+      "mouse_width_mm": 62,
+      "mouse_height_mm": 37,
+      "mouse_size_class": "medium",
+      "mouse_shape_profile": "center_hump",
+      "mouse_grip_fit": [
+        "claw",
+        "palm"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "competitive",
+        "ultralight",
+        "premium_feel",
+        "fast"
+      ],
+      "mouse_value_pick": false
+    }
+  },
+  {
+    "id": "atk_f1_v3_ultimate_plus",
+    "name": "ATK F1 V3 Ultimate+",
+    "brand": "ATK",
+    "category": "mouse",
+    "price_range_usd": [
+      65,
+      90
+    ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0691/4942/5882/files/308f16e04a2ebe3414304d40b04f9ee7.jpg?v=1792388651",
+    "product_url": "https://www.atk.store/products/atk-blazing-sky-f1-v3-series-esports-wireless-mouse",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "safe_shape",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "ATK, MaxGaming",
+      "last_verified": "2026-12",
+      "notes": "The Frosted Edition weighs 41 g; the Extreme+ version weighs 36 g and uses Omron switches."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "upper_midrange",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 300,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 37,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 118.2,
+      "mouse_width_mm": 62.4,
+      "mouse_height_mm": 38.8,
+      "mouse_size_class": "medium",
+      "mouse_shape_profile": "rear_hump",
+      "mouse_grip_fit": [
+        "claw",
+        "palm"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "good",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "safe_shape",
+        "competitive",
+        "ultralight",
+        "fast"
+      ],
+      "mouse_value_pick": true
+    }
+  },
+  {
+    "id": "ninjutso_sora_v3",
+    "name": "Ninjutso Sora V3",
+    "brand": "Ninjutso",
+    "category": "mouse",
+    "price_range_usd": [
+      100,
+      140
+    ],
+    "product_url": "https://ninjutso.com/products/sora-v3-wireless-ultralight-gaming-mouse",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "premium_build",
+      "safe_shape",
+      "small_hands_friendly",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Ninjutso, EloShapes",
+      "last_verified": "2026-12",
+      "notes": "Same shape as the Sora V2."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 40,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 119.2,
+      "mouse_width_mm": 62,
+      "mouse_height_mm": 37.7,
+      "mouse_size_class": "medium",
+      "mouse_shape_profile": "rear_hump",
+      "mouse_grip_fit": [
+        "claw",
+        "fingertip"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "safe_shape",
+        "competitive",
+        "ultralight",
+        "small_hands_friendly"
+      ],
+      "mouse_value_pick": false
+    },
+    "image_url": "https://ninjutso.com/cdn/shop/files/Sora-V3.jpg?v=1781173022"
+  },
+  {
+    "id": "g_wolves_lycan_8k",
+    "name": "G-Wolves Lycan 8K",
+    "brand": "G-Wolves",
+    "category": "mouse",
+    "price_range_usd": [
+      132,
+      145
+    ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0540/7981/5877/files/02-01_c59c5478-950c-409d-8c03-28f0c210e462.png?v=1770702130",
+    "product_url": "https://www.g-wolves.com/products/lycan-8k-wireless-mouse",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "safe_shape",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "G-Wolves",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "latency_class": "very_low",
+      "software_support": "basic",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 28.8,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 119,
+      "mouse_width_mm": 63,
+      "mouse_height_mm": 37,
+      "mouse_size_class": "medium",
+      "mouse_shape_profile": "mid_hump",
+      "mouse_grip_fit": [
+        "claw",
+        "fingertip"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "good",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "competitive",
+        "ultralight",
+        "fast"
+      ],
+      "mouse_value_pick": false
+    }
+  },
+  {
+    "id": "attack_shark_v8",
+    "name": "Attack Shark V8",
+    "brand": "Attack Shark",
+    "category": "mouse",
+    "price_range_usd": [
+      68,
+      80
+    ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0823/5050/6282/files/1_5cc1a7ca-93fa-421c-8049-53520c3aa5a6.png?v=1767865628",
+    "product_url": "https://attackshark.com/products/attack-shark-v8-ultra-light-ergonomic-wireless-gaming-mouse",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "large_hands_friendly",
+      "top_tier_competitive_fps",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "Attack Shark",
+      "last_verified": "2026-12",
+      "notes": "Dimensions are the maker's stated size; EloShapes lists 127.7 x 67.8 x 42.8 mm."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "midrange",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ergo_right",
+      "mouse_weight_g": 59,
+      "mouse_weight_class": "light",
+      "mouse_length_mm": 126.37,
+      "mouse_width_mm": 67.8,
+      "mouse_height_mm": 40.7,
+      "mouse_size_class": "large",
+      "mouse_shape_profile": "center_hump",
+      "mouse_grip_fit": [
+        "palm",
+        "claw"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "good",
+      "mouse_feet_quality": "ok",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "ergo_right",
+        "competitive",
+        "large_hands_friendly"
+      ],
+      "mouse_value_pick": true
     }
   }
 ]

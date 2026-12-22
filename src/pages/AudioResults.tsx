@@ -175,7 +175,7 @@ const AudioResults = () => {
             Your Curated Audio Matches
           </h1>
           <div className="mx-auto max-w-2xl">
-            <AnswerSummary answers={answers} category="audio" quizPath="/quiz/audio" searchParams={searchParams} />
+            <AnswerSummary answers={answers} category="audio" />
           </div>
         </div>
 

@@ -430,10 +430,10 @@ export const budgetRule: ScoringRule<AudioQuizAnswers, AudioProduct> = {
 
     // Map budget preferences to acceptable price tiers
     const budgetTierMap: Record<string, { ideal: PriceTier[]; acceptable: PriceTier[] }> = {
-      budget: { ideal: ["budget"], acceptable: ["midrange"] },
-      "mid-range": { ideal: ["midrange", "upper_midrange"], acceptable: ["budget", "premium"] },
+      budget: { ideal: ["budget"], acceptable: ["lower_midrange", "midrange"] },
+      "mid-range": { ideal: ["lower_midrange", "midrange", "upper_midrange"], acceptable: ["budget", "premium"] },
       premium: { ideal: ["upper_midrange", "premium"], acceptable: ["midrange", "flagship"] },
-      "no-limit": { ideal: ["premium", "flagship"], acceptable: ["upper_midrange", "midrange", "budget"] },
+      "no-limit": { ideal: ["premium", "flagship"], acceptable: ["upper_midrange", "midrange", "lower_midrange", "budget"] },
     };
 
     const priceDisplay =

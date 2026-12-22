@@ -4,6 +4,7 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
+import { KEYBOARD_FORM_FACTOR_LABELS } from "@/lib/keyboard-labels";
 import type { MouseProduct, AudioProduct, KeyboardProduct, MonitorProduct } from "@/types/products";
 import { cn } from "@/lib/utils";
 
@@ -103,14 +104,7 @@ function formatKeyboard(products: KeyboardProduct[]): SpecRow[] {
   return [
     {
       label: "Form Factor",
-      values: products.map(p => {
-        const ffMap: Record<string, string> = {
-          "60_percent": "60%", "65_percent": "65%", "75_percent": "75%",
-          "tkl_80_percent": "TKL", "full_size_100_percent": "Full-Size",
-          "96_percent": "96%", "alice": "Alice", "ortholinear": "Ortho", "split": "Split",
-        };
-        return ffMap[p.core_attributes.keyboard_form_factor] ?? p.core_attributes.keyboard_form_factor;
-      }),
+      values: products.map(p => KEYBOARD_FORM_FACTOR_LABELS[p.core_attributes.keyboard_form_factor]),
     },
     {
       label: "Switch Type",

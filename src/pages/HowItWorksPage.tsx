@@ -256,16 +256,16 @@ const HowItWorksPage = () => {
               Our <span className="text-gradient">Database</span>
             </h2>
             <p className="text-muted-foreground text-lg">
-              2,218+ products across 4 categories, with detailed specs and real performance data.
+              2,300+ products across 4 categories, with detailed specs and real performance data.
             </p>
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-4xl mx-auto mb-12">
             {[
-              { icon: MousePointer2, count: "1,130", label: "Mice", color: "text-primary" },
-              { icon: Headphones, count: "432", label: "Audio", color: "text-accent" },
-              { icon: Keyboard, count: "278", label: "Keyboards", color: "text-white" },
-              { icon: Monitor, count: "378", label: "Monitors", color: "text-violet-500" },
+              { icon: MousePointer2, count: "1,154", label: "Mice", color: "text-primary" },
+              { icon: Headphones, count: "484", label: "Audio", color: "text-accent" },
+              { icon: Keyboard, count: "312", label: "Keyboards", color: "text-white" },
+              { icon: Monitor, count: "432", label: "Monitors", color: "text-violet-500" },
             ].map((cat) => (
               <div key={cat.label} className="bg-card border border-border rounded-xl p-6 text-center">
                 <cat.icon className={`w-8 h-8 mx-auto mb-3 ${cat.color}`} />

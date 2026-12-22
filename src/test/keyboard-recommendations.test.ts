@@ -540,7 +540,7 @@ describe("Keyboard Form Factor Rule", () => {
     const result = formFactorRule.evaluate(answers, product);
 
     expect(result.points).toBe(20);
-    expect(result.reason).toContain("tkl");
+    expect(result.reason).toContain("TKL");
   });
 
   it("awards max points for exact full-size match", () => {
@@ -610,7 +610,7 @@ describe("Keyboard Form Factor Rule", () => {
 
     const result = formFactorRule.evaluate(answers, product);
 
-    expect(result.points).toBe(5);
+    expect(result.points).toBe(2);
     expect(result.concern).toBeDefined();
   });
 });

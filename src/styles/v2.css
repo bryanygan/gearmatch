@@ -34,6 +34,32 @@
   --v2-font-ui: 'Chakra Petch', sans-serif;
 }
 
+/* ---- QUIZ SCOPE (quiz and results) ---- */
+/* Points the shared Tailwind/shadcn accent at the V2 neon green. */
+.v2-quiz {
+  --primary: 157 100% 50%;
+  --primary-foreground: 240 30% 4%;
+  --ring: 157 100% 50%;
+}
+
+.v2-quiz h1 {
+  font-family: var(--v2-font-display);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-wrap: balance;
+}
+
+/* Keyboard hints: only where a keyboard is likely */
+.quiz-shortcuts {
+  display: none;
+}
+
+@media (min-width: 768px) and (hover: hover) and (pointer: fine) {
+  .quiz-shortcuts {
+    display: inline-flex;
+  }
+}
+
 /* ---- ROOT SCOPE (landing page layout) ---- */
 .v2-root {
   background: var(--v2-bg);

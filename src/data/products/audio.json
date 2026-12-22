@@ -251,7 +251,8 @@
       "planar_magnetic",
       "wireless_gaming",
       "great_mic",
-      "music_first"
+      "music_first",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -613,7 +614,7 @@
     "brand": "Astro",
     "category": "audio",
     "price_range_usd": [
-      380,
+      300,
       400
     ],
     "product_url": "https://www.amazon.com/dp/B0BRXJDQC1?tag=gearmatch-20",
@@ -634,7 +635,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 5.7,
@@ -645,7 +646,7 @@
     },
     "core_attributes": {
       "category_subtype": "headset",
-      "price_tier": "premium",
+      "price_tier": "flagship",
       "platform_fit": [
         "pc",
         "playstation",
@@ -840,8 +841,8 @@
     "brand": "Logitech",
     "category": "audio",
     "price_range_usd": [
-      45,
-      64
+      40,
+      80
     ],
     "product_url": "https://www.amazon.com/dp/B07MRMHML9?tag=gearmatch-20",
     "retailer_urls": {
@@ -859,7 +860,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 4.8,
@@ -870,7 +871,7 @@
     },
     "core_attributes": {
       "category_subtype": "headset",
-      "price_tier": "budget",
+      "price_tier": "lower_midrange",
       "platform_fit": [
         "pc",
         "playstation",
@@ -1489,8 +1490,8 @@
     "brand": "Razer",
     "category": "audio",
     "price_range_usd": [
-      250,
-      290
+      180,
+      180
     ],
     "product_url": "https://www.amazon.com/dp/B09Z1KLJ7L?tag=gearmatch-20",
     "retailer_urls": {
@@ -1508,7 +1509,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 7.8,
@@ -3006,8 +3007,8 @@
     "brand": "HyperX",
     "category": "audio",
     "price_range_usd": [
-      126,
-      126
+      115,
+      200
     ],
     "product_url": "https://www.amazon.com/dp/B09TRW57WB?tag=gearmatch-20",
     "retailer_urls": {
@@ -3027,7 +3028,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 4.8,
@@ -3081,7 +3082,7 @@
     "brand": "Razer",
     "category": "audio",
     "price_range_usd": [
-      130,
+      110,
       200
     ],
     "product_url": "https://www.amazon.com/dp/B0BY1FXC9N?tag=gearmatch-20",
@@ -3103,7 +3104,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 6.9,
@@ -3161,8 +3162,8 @@
     "brand": "Logitech",
     "category": "audio",
     "price_range_usd": [
-      120,
-      150
+      90,
+      120
     ],
     "product_url": "https://www.amazon.com/dp/B07W7KT2B3?tag=gearmatch-20",
     "recommendation_tags": [
@@ -3176,7 +3177,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-01"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 5.3,
@@ -3187,7 +3188,7 @@
     },
     "core_attributes": {
       "category_subtype": "headset",
-      "price_tier": "upper_midrange",
+      "price_tier": "midrange",
       "platform_fit": [
         "pc",
         "playstation"
@@ -3811,8 +3812,8 @@
     "brand": "Corsair",
     "category": "audio",
     "price_range_usd": [
-      140,
-      190
+      120,
+      120
     ],
     "product_url": "https://www.amazon.com/dp/B0CBQGSX7B?tag=gearmatch-20",
     "retailer_urls": {
@@ -3829,7 +3830,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 6.5,
@@ -3886,7 +3887,7 @@
     "brand": "Logitech",
     "category": "audio",
     "price_range_usd": [
-      100,
+      80,
       120
     ],
     "product_url": "https://www.amazon.com/dp/B08KY2WFGP?tag=gearmatch-20",
@@ -3907,7 +3908,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 6.1,
@@ -3918,7 +3919,7 @@
     },
     "core_attributes": {
       "category_subtype": "headset",
-      "price_tier": "budget",
+      "price_tier": "midrange",
       "platform_fit": [
         "pc",
         "playstation"
@@ -6118,8 +6119,8 @@
     "brand": "Sony",
     "category": "audio",
     "price_range_usd": [
-      356,
-      545
+      338,
+      350
     ],
     "product_url": "https://www.amazon.com/dp/B0F3PQHWTZ?tag=gearmatch-20",
     "recommendation_tags": [
@@ -6135,7 +6136,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 7.9,
@@ -6146,7 +6147,7 @@
     },
     "core_attributes": {
       "category_subtype": "headphone",
-      "price_tier": "premium",
+      "price_tier": "flagship",
       "platform_fit": [
         "mobile",
         "pc"
@@ -6274,8 +6275,8 @@
     "brand": "Bose",
     "category": "audio",
     "price_range_usd": [
-      249,
-      250
+      349,
+      449
     ],
     "product_url": "https://www.amazon.com/dp/B0FDKR293G?tag=gearmatch-20",
     "recommendation_tags": [
@@ -6290,7 +6291,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 8.6,
@@ -6348,8 +6349,8 @@
     "brand": "Bose",
     "category": "audio",
     "price_range_usd": [
-      150,
-      299
+      169,
+      359
     ],
     "product_url": "https://www.amazon.com/dp/B0CCZ26B5V?tag=gearmatch-20",
     "retailer_urls": {
@@ -6367,7 +6368,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 8.2,
@@ -6795,87 +6796,6 @@
     "image_url": "https://m.media-amazon.com/images/I/71-hmb+dXbL._AC_SX679_.jpg"
   },
   {
-    "id": "sony_ult_wear",
-    "name": "Sony ULT WEAR",
-    "brand": "Sony",
-    "category": "audio",
-    "price_range_usd": [
-      148,
-      249
-    ],
-    "product_url": "https://www.amazon.com/dp/B0CWVX1GNX?tag=gearmatch-20",
-    "retailer_urls": {
-      "bestbuy": "https://www.bestbuy.com/product/sony-ult-wear-wireless-noise-cancelling-headphones-with-wireless-audio-adapter-black/JJG2F38ZGX/sku/10210524",
-      "manufacturer": "https://electronics.sony.com/audio/headphones/all-headphones/p/whult900n-w",
-      "walmart": "https://www.walmart.com/ip/Sony-ULT-WEAR-Wireless-Noise-Cancelling-Headphones-Off-White/5212591695",
-      "bhphoto": "https://www.bhphotovideo.com/c/product/1824830-REG/sony_whult900n_b_ult_wear_wireless_noise.html",
-      "newegg": "https://www.newegg.com/p/0TH-000U-00K21"
-    },
-    "recommendation_tags": [
-      "bass_lovers",
-      "anc",
-      "travel",
-      "commute",
-      "casual_listening",
-      "ldac"
-    ],
-    "data_quality": {
-      "data_confidence": "high",
-      "primary_source_type": "lab_test",
-      "source_name": "RTINGS",
-      "last_verified": "2026-02"
-    },
-    "rtings_scores": {
-      "travel": 7.9,
-      "office": 7.9,
-      "sports_fitness": 7.4,
-      "wired_gaming": 7.4,
-      "wireless_gaming": 5.9
-    },
-    "core_attributes": {
-      "category_subtype": "headphone",
-      "price_tier": "midrange",
-      "platform_fit": [
-        "mobile",
-        "pc"
-      ],
-      "connection_type": [
-        "bluetooth",
-        "wired_3_5mm"
-      ],
-      "wireless": true,
-      "battery_life_hr": 44.1,
-      "latency_class": "high",
-      "software_support": "great",
-      "eq_support": true,
-      "availability_class": "easy",
-      "audio_type": "headphone",
-      "audio_open_back": false,
-      "audio_has_mic": true,
-      "audio_mic_type": "integrated",
-      "audio_mic_quality": "ok",
-      "audio_sound_signature": "bassy",
-      "audio_competitive_fps": "poor",
-      "audio_immersion": "good",
-      "audio_isolation": "high",
-      "audio_anc": true,
-      "audio_comfort": "good",
-      "audio_weight_g": 254,
-      "audio_needs_amp": "no",
-      "audio_sensitivity_db": 117,
-      "audio_driver_type": "dynamic",
-      "audio_wireless_codec_support": [
-        "sbc",
-        "aac",
-        "ldac"
-      ],
-      "audio_virtual_surround": [],
-      "audio_repairability": "ok",
-      "audio_value_pick": true
-    },
-    "image_url": "https://d1ncau8tqf99kp.cloudfront.net/converted/119302_original_local_1200x1050_v3_converted.webp"
-  },
-  {
     "id": "treblab_z7_pro_wireless",
     "name": "TREBLAB Z7 Pro Wireless",
     "brand": "TREBLAB",
@@ -6954,8 +6874,8 @@
     "brand": "Beats",
     "category": "audio",
     "price_range_usd": [
-      160,
-      350
+      140,
+      150
     ],
     "product_url": "https://www.amazon.com/dp/B0C8PR4W22?tag=gearmatch-20",
     "retailer_urls": {
@@ -6978,7 +6898,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 6.9,
@@ -6989,7 +6909,7 @@
     },
     "core_attributes": {
       "category_subtype": "headphone",
-      "price_tier": "premium",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "mobile",
         "pc",
@@ -7038,8 +6958,8 @@
     "brand": "Beats",
     "category": "audio",
     "price_range_usd": [
-      118,
-      200
+      90,
+      129
     ],
     "product_url": "https://www.amazon.com/dp/B0CZPLV566?tag=gearmatch-20",
     "retailer_urls": {
@@ -7060,7 +6980,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 6.9,
@@ -7353,8 +7273,8 @@
     "brand": "Apple",
     "category": "audio",
     "price_range_usd": [
-      250,
-      250
+      149,
+      249
     ],
     "product_url": "https://www.amazon.com/dp/B0FQFB8FMG?tag=gearmatch-20",
     "recommendation_tags": [
@@ -7370,7 +7290,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-01"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 8,
@@ -7426,8 +7346,8 @@
     "brand": "Apple",
     "category": "audio",
     "price_range_usd": [
-      179,
-      179
+      120,
+      120
     ],
     "product_url": "https://www.amazon.com/dp/B0DGJ7HYG1?tag=gearmatch-20",
     "recommendation_tags": [
@@ -7443,7 +7363,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-01"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 7.4,
@@ -7642,7 +7562,7 @@
     "brand": "Bose",
     "category": "audio",
     "price_range_usd": [
-      299,
+      229,
       299
     ],
     "product_url": "https://www.amazon.com/dp/B0F7M3HPBD?tag=gearmatch-20",
@@ -7659,7 +7579,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-01"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 8.4,
@@ -7670,7 +7590,7 @@
     },
     "core_attributes": {
       "category_subtype": "earbud",
-      "price_tier": "flagship",
+      "price_tier": "premium",
       "platform_fit": [
         "mobile",
         "pc"
@@ -11883,7 +11803,8 @@
       "truly_wireless",
       "dolby_atmos",
       "comfortable",
-      "sports"
+      "sports",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -11958,7 +11879,8 @@
       "anc",
       "truly_wireless",
       "water_resistant",
-      "travel"
+      "travel",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -12160,8 +12082,8 @@
     "brand": "Bose",
     "category": "audio",
     "price_range_usd": [
-      165,
-      550
+      249,
+      429
     ],
     "product_url": "https://www.amazon.com/dp/B0CCZ1L489?tag=gearmatch-20",
     "retailer_urls": {
@@ -12179,7 +12101,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 8.2,
@@ -12313,8 +12235,8 @@
     "brand": "Sony",
     "category": "audio",
     "price_range_usd": [
-      264,
-      300
+      220,
+      280
     ],
     "image_url": "https://d1ncau8tqf99kp.cloudfront.net/converted/103375_original_local_1200x1050_v3_converted.webp",
     "product_url": "https://www.amazon.com/dp/B09XS7JWHH?tag=gearmatch-20",
@@ -12335,7 +12257,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 8.2,
@@ -12534,8 +12456,8 @@
     "brand": "Sennheiser",
     "category": "audio",
     "price_range_usd": [
-      240,
-      300
+      173,
+      173
     ],
     "image_url": "http://us.sennheiser-hearing.com/cdn/shop/files/Sennheiser_MOMENTUM_4_Wireless_Denim_Headphones.jpg?v=1759796370",
     "product_url": "https://www.amazon.com/dp/B0B6GHW1SX?tag=gearmatch-20",
@@ -12556,7 +12478,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 8,
@@ -12567,7 +12489,7 @@
     },
     "core_attributes": {
       "category_subtype": "headphone",
-      "price_tier": "premium",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc",
         "mobile",
@@ -12691,8 +12613,8 @@
     "brand": "Sennheiser",
     "category": "audio",
     "price_range_usd": [
-      250,
-      250
+      130,
+      130
     ],
     "image_url": "https://i5.walmartimages.com/seo/Sennheiser-ACCENTUM-Plus-Wireless-Bluetooth-Headphones-Quick-Charge-Feature-50-Hr-Battery-Playtime-Adaptive-Hybrid-ANC-Sound-Personalization-Touch-Co_be7b1efa-3da3-49e2-a392-320e798efc28.df0ef1d2c21c688b5bf38518fee47b37.jpeg",
     "product_url": "https://www.amazon.com/dp/B0CT4SHWX4?tag=gearmatch-20",
@@ -12712,7 +12634,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 7.1,
@@ -12723,7 +12645,7 @@
     },
     "core_attributes": {
       "category_subtype": "headphone",
-      "price_tier": "upper_midrange",
+      "price_tier": "midrange",
       "platform_fit": [
         "pc",
         "mobile",
@@ -12780,7 +12702,8 @@
       "office_work",
       "travel",
       "long_battery",
-      "good_mic"
+      "good_mic",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -12851,7 +12774,8 @@
       "phone_calls",
       "commute",
       "sports",
-      "anc"
+      "anc",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -12920,7 +12844,8 @@
       "premium_anc",
       "dolby_atmos",
       "multi_device",
-      "ip57"
+      "ip57",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -12991,7 +12916,8 @@
       "true_wireless",
       "ip68",
       "multi_device",
-      "shakegrip"
+      "shakegrip",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -13062,7 +12988,8 @@
       "true_wireless",
       "ip57",
       "multi_device",
-      "shakegrip"
+      "shakegrip",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -13788,8 +13715,8 @@
     "brand": "Sonos",
     "category": "audio",
     "price_range_usd": [
-      185,
-      638
+      229,
+      349
     ],
     "image_url": "https://media.sonos.com/images/znqtjj88/production/6d1891b5f7a2236498c20a2fe895506dc0ba6ab9-2500x2500.png?q=75&amp;fit=clip&amp;auto=format",
     "product_url": "https://www.amazon.com/dp/B0CYHGTMNH?tag=gearmatch-20",
@@ -13812,7 +13739,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 8.4,
@@ -15007,7 +14934,8 @@
       "audio_virtual_surround": [],
       "audio_repairability": "ok",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://tanchjim.com/wp-content/uploads/2023/02/untitled3453.392.png"
   },
   {
     "id": "moondrop_blessing_3",
@@ -17440,132 +17368,6 @@
     }
   },
   {
-    "id": "hyperx_cloud_alpha_ii",
-    "name": "HyperX Cloud Alpha II",
-    "brand": "HyperX",
-    "category": "audio",
-    "price_range_usd": [
-      89,
-      99
-    ],
-    "product_url": "https://www.amazon.com/dp/B0D8T2Z5QR?tag=gearmatch-20",
-    "recommendation_tags": [
-      "wired_gaming",
-      "dual_chamber",
-      "durable",
-      "detachable_mic"
-    ],
-    "data_quality": {
-      "data_confidence": "high",
-      "primary_source_type": "lab_test",
-      "source_name": "RTINGS",
-      "last_verified": "2026-03"
-    },
-    "core_attributes": {
-      "category_subtype": "headset",
-      "price_tier": "midrange",
-      "platform_fit": [
-        "pc",
-        "playstation",
-        "xbox",
-        "switch",
-        "mobile"
-      ],
-      "connection_type": [
-        "wired_3_5mm"
-      ],
-      "wireless": false,
-      "latency_class": "very_low",
-      "software_support": "basic",
-      "eq_support": false,
-      "availability_class": "easy",
-      "audio_type": "headset",
-      "audio_open_back": false,
-      "audio_has_mic": true,
-      "audio_mic_type": "detachable_boom",
-      "audio_mic_quality": "good",
-      "audio_sound_signature": "v_shaped",
-      "audio_competitive_fps": "good",
-      "audio_immersion": "good",
-      "audio_isolation": "high",
-      "audio_anc": false,
-      "audio_comfort": "great",
-      "audio_weight_g": 285,
-      "audio_needs_amp": "no",
-      "audio_impedance_ohm": 65,
-      "audio_driver_type": "dynamic",
-      "audio_virtual_surround": [
-        "none"
-      ],
-      "audio_repairability": "good",
-      "audio_value_pick": true
-    }
-  },
-  {
-    "id": "corsair_hs65_wireless_v2",
-    "name": "Corsair HS65 Wireless V2",
-    "brand": "Corsair",
-    "category": "audio",
-    "price_range_usd": [
-      89,
-      109
-    ],
-    "product_url": "https://www.amazon.com/dp/B0CZXM8YKB?tag=gearmatch-20",
-    "recommendation_tags": [
-      "wireless_gaming",
-      "lightweight",
-      "multiplatform",
-      "flip_to_mute"
-    ],
-    "data_quality": {
-      "data_confidence": "high",
-      "primary_source_type": "lab_test",
-      "source_name": "RTINGS",
-      "last_verified": "2026-03"
-    },
-    "core_attributes": {
-      "category_subtype": "headset",
-      "price_tier": "midrange",
-      "platform_fit": [
-        "pc",
-        "playstation",
-        "xbox",
-        "switch",
-        "mobile"
-      ],
-      "connection_type": [
-        "wireless_2_4_dongle",
-        "bluetooth",
-        "wired_3_5mm"
-      ],
-      "wireless": true,
-      "battery_life_hr": 24,
-      "latency_class": "very_low",
-      "software_support": "good",
-      "eq_support": true,
-      "availability_class": "easy",
-      "audio_type": "headset",
-      "audio_open_back": false,
-      "audio_has_mic": true,
-      "audio_mic_type": "fixed_boom",
-      "audio_mic_quality": "good",
-      "audio_sound_signature": "neutral",
-      "audio_competitive_fps": "good",
-      "audio_immersion": "good",
-      "audio_isolation": "medium",
-      "audio_anc": false,
-      "audio_comfort": "good",
-      "audio_weight_g": 275,
-      "audio_needs_amp": "no",
-      "audio_driver_type": "dynamic",
-      "audio_virtual_surround": [
-        "dolby_atmos"
-      ],
-      "audio_repairability": "ok",
-      "audio_value_pick": true
-    }
-  },
-  {
     "id": "corsair_hs80_rgb_wireless_v2",
     "name": "Corsair HS80 RGB Wireless V2",
     "brand": "Corsair",
@@ -17688,7 +17490,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://medias-p1.phoenix.razer.com/sys-master-phoenix-images-container/h53/he5/9412836851742/barracuda-x-2022-2-500x500.png"
   },
   {
     "id": "razer_kraken_v4",
@@ -17696,8 +17499,8 @@
     "brand": "Razer",
     "category": "audio",
     "price_range_usd": [
-      99,
-      129
+      160,
+      160
     ],
     "product_url": "https://www.amazon.com/dp/B0DFHM7QWX?tag=gearmatch-20",
     "recommendation_tags": [
@@ -17710,11 +17513,11 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "headset",
-      "price_tier": "midrange",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc",
         "playstation",
@@ -17749,7 +17552,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://assets2.razerzone.com/images/pnx.assets/018f70f57ebbbad05ccd47c81695aa89/razer-kraken-v4-comparison-500x500.webp"
   },
   {
     "id": "razer_kraken_v4_pro",
@@ -17810,7 +17614,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://assets2.razerzone.com/images/pnx.assets/018f70f57ebbbad05ccd47c81695aa89/razer-kraken-v4-pro-comparison-500x500.webp"
   },
   {
     "id": "logitech_g_pro_x_2_lightspeed",
@@ -17818,8 +17623,8 @@
     "brand": "Logitech",
     "category": "audio",
     "price_range_usd": [
-      179,
-      199
+      190,
+      230
     ],
     "product_url": "https://www.amazon.com/dp/B0C9PD8G3V?tag=gearmatch-20",
     "recommendation_tags": [
@@ -17832,11 +17637,11 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "headset",
-      "price_tier": "upper_midrange",
+      "price_tier": "premium",
       "platform_fit": [
         "pc",
         "playstation",
@@ -17875,69 +17680,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": false
-    }
-  },
-  {
-    "id": "logitech_g309_lightspeed",
-    "name": "Logitech G309 Lightspeed Gaming Headset",
-    "brand": "Logitech",
-    "category": "audio",
-    "price_range_usd": [
-      129,
-      149
-    ],
-    "product_url": "https://www.amazon.com/dp/B0DK5JFZR7?tag=gearmatch-20",
-    "recommendation_tags": [
-      "wireless_gaming",
-      "lightspeed",
-      "comfortable",
-      "multi_device"
-    ],
-    "data_quality": {
-      "data_confidence": "medium",
-      "primary_source_type": "manufacturer",
-      "source_name": "manufacturer",
-      "last_verified": "2026-03"
     },
-    "core_attributes": {
-      "category_subtype": "headset",
-      "price_tier": "upper_midrange",
-      "platform_fit": [
-        "pc",
-        "playstation",
-        "switch",
-        "mobile"
-      ],
-      "connection_type": [
-        "wireless_2_4_dongle",
-        "bluetooth"
-      ],
-      "wireless": true,
-      "battery_life_hr": 36,
-      "latency_class": "very_low",
-      "software_support": "good",
-      "eq_support": true,
-      "availability_class": "easy",
-      "audio_type": "headset",
-      "audio_open_back": false,
-      "audio_has_mic": true,
-      "audio_mic_type": "detachable_boom",
-      "audio_mic_quality": "good",
-      "audio_sound_signature": "neutral",
-      "audio_competitive_fps": "good",
-      "audio_immersion": "good",
-      "audio_isolation": "medium",
-      "audio_anc": false,
-      "audio_comfort": "good",
-      "audio_weight_g": 280,
-      "audio_needs_amp": "no",
-      "audio_driver_type": "dynamic",
-      "audio_virtual_surround": [
-        "none"
-      ],
-      "audio_repairability": "ok",
-      "audio_value_pick": false
-    }
+    "image_url": "https://resource.logitechg.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/pro-x-2-lightspeed/gallery/gallery-1-pro-x-2-lightspeed-gaming-headset-black.png"
   },
   {
     "id": "epos_h6_pro_closed",
@@ -18067,8 +17811,8 @@
     "brand": "Turtle Beach",
     "category": "audio",
     "price_range_usd": [
-      119,
-      129
+      150,
+      150
     ],
     "product_url": "https://www.amazon.com/dp/B0DFNY6PTR?tag=gearmatch-20",
     "recommendation_tags": [
@@ -18081,11 +17825,11 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "headset",
-      "price_tier": "midrange",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc",
         "playstation",
@@ -18122,7 +17866,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0556/5795/5430/files/atlas-air.png?v=1712155906"
   },
   {
     "id": "turtle_beach_stealth_700_gen_3",
@@ -18185,7 +17930,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0556/5795/5430/files/TB_VariantImage_Stealth_700_XB_Cobalt_1106x840_c2dc8a3a-e4e5-431f-ab46-685248d6713d.png?v=1723479924"
   },
   {
     "id": "jbl_quantum_910x_wireless",
@@ -18249,7 +17995,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/JBL_Quantum910X_ProductImage_Anglecopy.jpg?v=1762464629"
   },
   {
     "id": "jbl_quantum_360p_wireless",
@@ -18311,7 +18058,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/JBL_Quantum_360P_Wireless_Over-Ear_Gaming_Headset_on_Sale.jpg?v=1762464602"
   },
   {
     "id": "beyerdynamic_mmx_330_pro",
@@ -18372,7 +18120,8 @@
       ],
       "audio_repairability": "great",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://api.beyerdynamic.de/media/catalog/product/m/m/mmx-330-pro-beyerdynamic-perspective_transparent_2.png?store=usa_en&image-type=image"
   },
   {
     "id": "beyerdynamic_mmx_200_wireless",
@@ -18436,7 +18185,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/beyerdynamic-mmx-200-wireless-black-perspective_transparent_1.png?v=1762467120"
   },
   {
     "id": "audio_technica_ath_gl3",
@@ -18497,7 +18247,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/products/ATH-GL3-BK-4.jpg?v=1762460123"
   },
   {
     "id": "audio_technica_ath_gdl3",
@@ -18558,7 +18309,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/products/ATH-GDL3BK-4.jpg?v=1759442814"
   },
   {
     "id": "asus_rog_delta_s_wireless",
@@ -18680,7 +18432,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://dlcdnwebimgs.asus.com/gain/0B6F7E0D-DE7D-48BC-BBB1-75F35E2D5CC9"
   },
   {
     "id": "fnatic_react_pro",
@@ -18867,7 +18620,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://img.creative.com/images/products/hero/others/hero-creative-zen-hybrid-sxfi.jpg?width=800&height=800?width=1200&height=600"
   },
   {
     "id": "msi_immerse_gh50_wireless",
@@ -18989,7 +18743,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://p1-ofp.static.pub/ShareResource/560x450/SSNP/New_Legion_Logo_Update/GXD1A03963/GXD1A03963-560x450-07.png"
   },
   {
     "id": "hp_omen_blast_wireless",
@@ -19230,7 +18985,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0561/8345/5901/files/hyperx_cloud_stinger_2_wireless_1_main.jpg?v=1763563199"
   },
   {
     "id": "razer_blackshark_v2_x_usb",
@@ -19288,7 +19044,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://medias-p1.phoenix.razer.com/sys-master-phoenix-images-container/h87/h82/9807445884958/240820-Razer-BlackShark-V2-X-500x500.png"
   },
   {
     "id": "corsair_virtuoso_pro",
@@ -19349,7 +19106,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Gaming-Headsets/virtuoso-pro/Gallery/carbon/VIRTUOSO_PRO_BLACK_15.webp"
   },
   {
     "id": "audeze_mm_500",
@@ -19408,7 +19166,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/3013/1908/products/MM-500_Gallery_2000x-3Q_2000x_4f7cdd1f-ca11-4a07-ad64-5eb840533bad.jpg?v=1654290698"
   },
   {
     "id": "hyperx_cloud_orbit_s",
@@ -19528,7 +19287,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0064/7557/9457/files/FIFINE-H9-headset-3.5mm-1.png?v=1772181350"
   },
   {
     "id": "pdp_airlite_pro_wireless",
@@ -19719,7 +19479,7 @@
     "category": "audio",
     "price_range_usd": [
       200,
-      250
+      300
     ],
     "product_url": "https://www.amazon.com/dp/B0DGM7QC16?tag=gearmatch-20",
     "recommendation_tags": [
@@ -19733,7 +19493,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "headphone",
@@ -19760,7 +19520,7 @@
       "audio_isolation": "medium",
       "audio_anc": false,
       "audio_comfort": "great",
-      "audio_weight_g": 255,
+      "audio_weight_g": 326,
       "audio_needs_amp": "no",
       "audio_impedance_ohm": 150,
       "audio_sensitivity_db": 110,
@@ -19770,7 +19530,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0781/7248/7963/files/Sennheiser_HD_620_S_Audiophile_Closed_Back_Headphones_Main_Image.jpg?v=1759793264"
   },
   {
     "id": "sennheiser_hd_660s2",
@@ -19829,7 +19590,8 @@
       ],
       "audio_repairability": "great",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0781/7248/7963/files/Sennheiser_HD_660_S_2_Open_Back_Audiophile_Headphones_Main_Image.jpg?v=1759793996"
   },
   {
     "id": "beyerdynamic_dt_900_pro_x",
@@ -19889,7 +19651,8 @@
       ],
       "audio_repairability": "great",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://api.beyerdynamic.de/media/catalog/product/b/e/beyerdynamic-dt-900-pro-x-perspective_transparent.png?store=usa_en&image-type=image"
   },
   {
     "id": "beyerdynamic_dt_700_pro_x",
@@ -19949,7 +19712,8 @@
       ],
       "audio_repairability": "great",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://api.beyerdynamic.de/media/catalog/product/d/t/dt-700-pro-x-beyerdynamic-perspective_transparent_2_1.png?store=usa_en&image-type=image"
   },
   {
     "id": "audio_technica_ath_r70x",
@@ -20008,7 +19772,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/products/ath_r70x.jpg?v=1762457211"
   },
   {
     "id": "audio_technica_ath_ad700x",
@@ -20068,7 +19833,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/products/71of1MU6zkL._SL1500.jpg?v=1762457430"
   },
   {
     "id": "hifiman_sundara",
@@ -20127,7 +19893,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://file.hifiman.com/products-com/7cd9d17e-b9f8-47b5-a588-70b1c4a48330.jpg"
   },
   {
     "id": "hifiman_edition_xs",
@@ -20186,7 +19953,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://file.hifiman.com/products-com/a7b6abc9-bcd9-4617-996f-c188c71dc2cf.jpg"
   },
   {
     "id": "hifiman_ananda",
@@ -20245,7 +20013,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://file.hifiman.com/products-com/04320888-4406-4e0b-953a-dacd66c447f6.jpg"
   },
   {
     "id": "hifiman_he400se",
@@ -20304,7 +20073,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://file.hifiman.com/products-com/af38ca0e-a511-4fbf-b7ce-84cfc557d39a.jpg"
   },
   {
     "id": "akg_k712_pro",
@@ -20363,7 +20133,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://www.akg.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0c8e62f6/AKG_k712Pro_6.png?sw=535&sh=535"
   },
   {
     "id": "akg_k371",
@@ -20423,7 +20194,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://www.akg.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw19da756a/AKG_K371-Hero-shot-02_1605x1605.png?sw=535&sh=535"
   },
   {
     "id": "philips_x2hr",
@@ -20483,7 +20255,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://images.philips.com/is/image/philipsconsumer/tpv_2979134?wid=1000&fmt=jpeg"
   },
   {
     "id": "philips_x3",
@@ -20603,7 +20376,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/products/Focal_Celestee_high-end_closed-back_headphones_for_precise_sound_and_immersive_listening..jpg?v=1762457907"
   },
   {
     "id": "focal_clear_mg",
@@ -20662,7 +20436,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/1791/0383/products/FocalClearMg11024x1024.jpg?v=1707787788"
   },
   {
     "id": "meze_109_pro",
@@ -20722,7 +20497,8 @@
       ],
       "audio_repairability": "great",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/1791/0383/products/Meze109Pro31024x1024.jpg?v=1707788851"
   },
   {
     "id": "meze_99_classics",
@@ -20782,7 +20558,8 @@
       ],
       "audio_repairability": "great",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/products/mezeneo99walnutsilver.jpg?v=1762457594"
   },
   {
     "id": "dan_clark_audio_aeon_2_noire",
@@ -20842,7 +20619,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/1791/0383/products/DanClarkAudioA2CNoire1024x1024.jpg?v=1707787731"
   },
   {
     "id": "grado_sr80x",
@@ -20902,7 +20680,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/products/GradoSR80X3q-153.jpg?v=1762458108"
   },
   {
     "id": "grado_sr325x",
@@ -20962,7 +20741,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/products/GradoSR325XSeries-155.jpg?v=1762458111"
   },
   {
     "id": "audeze_lcd_2_classic",
@@ -21021,7 +20801,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/3013/1908/products/LCD-2_Classic_Updated_2019_4471x4471.jpg?v=1570129685"
   },
   {
     "id": "drop_sennheiser_hd_6xx",
@@ -21080,7 +20861,8 @@
       ],
       "audio_repairability": "great",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0781/7248/7963/files/Render_6XX_01Midnight.jpg?v=1773957749"
   },
   {
     "id": "drop_hifiman_he_x4",
@@ -21199,7 +20981,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://storage.googleapis.com/samson-production/uploads/original_images/SR850-HERO.jpg"
   },
   {
     "id": "superlux_hd_668b",
@@ -21319,7 +21102,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/AKG_k240_studio.png?v=1787816074"
   },
   {
     "id": "koss_porta_pro",
@@ -21379,7 +21163,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0525/9608/0813/products/Koss-Porta-Pro-Classic-On-Ear-Headphones_6.jpg?v=1743544064"
   },
   {
     "id": "koss_kph40",
@@ -21439,7 +21224,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0525/9608/0813/files/Koss-KPH40-Utility_Rhythm_Beige_Heroscrews1.jpg?v=1777821209"
   },
   {
     "id": "beyerdynamic_dt_990_pro",
@@ -21498,7 +21284,8 @@
       ],
       "audio_repairability": "great",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://api.beyerdynamic.de/media/catalog/product/d/t/dt-990-pro-beyerdynamic-perspective_transparent.png?store=usa_en&image-type=image"
   },
   {
     "id": "beyerdynamic_dt_880_pro",
@@ -21557,7 +21344,8 @@
       ],
       "audio_repairability": "great",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://api.beyerdynamic.de/media/catalog/product/b/e/beyerdynamic-dt-880-pro-perspective_transparent-3.png?store=usa_en&image-type=image"
   },
   {
     "id": "kz_zsn_pro_x",
@@ -21618,7 +21406,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/products/fdfc1ef1123d3affc68920b1168d0f13.jpg?v=1610723970"
   },
   {
     "id": "kz_zex_pro",
@@ -21679,7 +21468,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0257/3333/3066/files/Concept-Kart-KZ-Acoustics-ZEX-Pro-Wired-IEM-Black-6_3e823dac-16e3-43cd-8826-156a169aff57.jpg?v=1697788942"
   },
   {
     "id": "kz_pr1_pro",
@@ -21739,7 +21529,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0257/3333/3066/products/Concept-Kart-KZ-PR1-Pro-Wired-IEM-Grey-6-_3.jpg?v=1671687717"
   },
   {
     "id": "cca_cra_plus",
@@ -21800,7 +21591,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0741/2180/5964/files/CCA_CRA_Dynamic_Driver_IEM_cable_2.png?v=1768356609"
   },
   {
     "id": "cca_rhino",
@@ -21922,7 +21714,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0257/3333/3066/products/Concept-kart-TRN-MT1-Pro-Wired-IEM-Black-1_4_3b7dc7d1-4312-487a-b89d-de43469d1c33.jpg?v=1669371827"
   },
   {
     "id": "trn_conch",
@@ -21983,7 +21776,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/files/sku_09decb81-2b34-498a-9b2c-7800e52facdc.jpg?v=1699251301"
   },
   {
     "id": "qkz_hbb",
@@ -22044,7 +21838,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0257/3333/3066/products/Concept-kart-QKZ-X-HBB-Wired-IEM-Black-3-_2.jpg?v=1669365081"
   },
   {
     "id": "tinhifi_t2_plus",
@@ -22104,7 +21899,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/products/Tinhifi-T2PLUS_1024x1024_18b7e8ea-8aff-4002-a2e5-1581abb48f81.jpg?v=1762460385"
   },
   {
     "id": "tinhifi_c2",
@@ -22164,7 +21960,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0013/3896/6076/files/3_12bc047b-8fb8-4d46-a2f5-7e94ad1ac1be.png?v=1686650272"
   },
   {
     "id": "moondrop_quarks_dsp",
@@ -22225,7 +22022,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0257/3333/3066/products/Concept-Kart-MOONDROP-Quarks-DSP-Wired-IEM-Transparent-2-_6.jpg?v=1671098715"
   },
   {
     "id": "moondrop_kato",
@@ -22285,7 +22083,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.prod.website-files.com/627128d862c9a44234848dda/64269fc323073d7833db6822_KATO.jpg"
   },
   {
     "id": "moondrop_dawn",
@@ -22406,7 +22205,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.prod.website-files.com/63bcdfa5158ffcd72a7a8d8e/66457fe9fb1a8c998607460f_SHIO.jpg"
   },
   {
     "id": "kiwi_ears_dolce",
@@ -22466,7 +22266,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0257/3333/3066/files/Concept-Kart-Kiwi-Ears_Dolce-IE-_1.jpg?v=1688193763"
   },
   {
     "id": "kiwi_ears_quintet",
@@ -22526,7 +22327,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0582/0317/7110/files/quintet.webp?v=1786765776"
   },
   {
     "id": "blon_bl_a8",
@@ -22586,7 +22388,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0013/3896/6076/files/1_3562d1f9-b87d-46ca-9c1c-3225b03cae59.jpg?v=1686047689"
   },
   {
     "id": "blon_z200",
@@ -22646,7 +22449,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0013/3896/6076/files/4_2a0db51e-536d-40e7-83f2-63cf8233650a.jpg?v=1686051232"
   },
   {
     "id": "tanchjim_tanya",
@@ -22707,7 +22511,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0013/3896/6076/products/cd1904f1d65c06bb51cae3beb64834b6.jpg?v=1685765880"
   },
   {
     "id": "tripowin_olina",
@@ -22947,7 +22752,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/7060136copy.jpg?v=1762464700"
   },
   {
     "id": "fiio_fd11",
@@ -23007,7 +22813,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0875/3864/files/Untitled-1_7fabe0ca-fc6b-497d-9138-c1b88d9ced3a.jpg?v=1686008656"
   },
   {
     "id": "fiio_jh3",
@@ -23127,7 +22934,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/1791/0383/products/DunuSA6MK281024x1024.jpg?v=1707789329"
   },
   {
     "id": "letshuoer_ej07m",
@@ -23187,7 +22995,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/products/EJ07M_Black-_copy.jpg?v=1762463901"
   },
   {
     "id": "thieaudio_elixir",
@@ -23247,7 +23056,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/products/THIEAUDIOElixir_2.png?v=1762462108"
   },
   {
     "id": "kinera_celest_phoenix_call",
@@ -23307,7 +23117,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0031/0453/8673/files/kinera-celest-phoenixcall-1dd2ba2-micro-planar-drivers-iems-hifigo-900871.jpg?v=1718557790"
   },
   {
     "id": "kinera_wyvern_pro",
@@ -23367,7 +23178,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/files/Kinera_Celest_Wyvern_Pro.jpg?v=1784617903"
   },
   {
     "id": "xenns_mangird_tea_2",
@@ -23427,7 +23239,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/products/TEA2-1-1000.png?v=1762461406"
   },
   {
     "id": "aful_magicone",
@@ -23487,7 +23300,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0257/3333/3066/files/Concept-Kart-Aful-magicOne-iem-grey-1_1.jpg?v=1698988579"
   },
   {
     "id": "penon_fan_2",
@@ -23727,7 +23541,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0411/4717/0966/files/U12t_Universal_In-Ear_Monitors_UIEM_64_Audio.jpg?v=1738949980"
   },
   {
     "id": "64_audio_nio",
@@ -23787,7 +23602,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0411/4717/0966/products/Nio-PLP_2022.jpg?v=1641843093"
   },
   {
     "id": "shure_se215",
@@ -23847,7 +23663,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/products/f2e186240829f551fe988ba2563d3d45.jpg?v=1762457451"
   },
   {
     "id": "shure_se535",
@@ -23907,7 +23724,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/629c617d84cfecd6a702a622145863cf.png?v=1793807552"
   },
   {
     "id": "shure_se846",
@@ -23967,7 +23785,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/products/cf4c7be1d596e9ab9b922b38822e0e0a_copy.jpg?v=1759441219"
   },
   {
     "id": "etymotic_er2xr",
@@ -24027,7 +23846,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0780/4144/8586/files/ER2SE-4_99dd0564-9b6d-4c23-b6b7-19c647433680.jpg?v=1783406486"
   },
   {
     "id": "etymotic_er4xr",
@@ -24087,7 +23907,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0780/4144/8586/files/er4xrearphones-1-scaled.png?v=1783406506"
   },
   {
     "id": "westone_pro_x50",
@@ -24147,7 +23968,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0802/0400/5603/files/ProX50-810074480239_A.jpg?v=1782985312"
   },
   {
     "id": "sennheiser_ie_900",
@@ -24207,7 +24029,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0781/7248/7963/files/Sennheiser_IE_900_In_Ear_Audiophile_Headphones.jpg?v=1759795917"
   },
   {
     "id": "sony_ier_m9",
@@ -24267,7 +24090,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/sony_ierm9_alt1.jpg?v=1718142679"
   },
   {
     "id": "sony_ier_z1r",
@@ -24327,7 +24151,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0257/3333/3066/files/Concept-Kart-Sony-IER-Z1R-IEM-Silver-2-_1.jpg?v=1696914716"
   },
   {
     "id": "cca_fla",
@@ -24388,7 +24213,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0741/2180/5964/files/CCA_FLA_10mm_Dynamic_Driver_IEM_cable.png?v=1768355480"
   },
   {
     "id": "trn_vx_pro",
@@ -24448,7 +24274,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0013/3896/6076/files/1-1_00291dba-8f71-4f76-b831-7c72620ef76a.jpg?v=1713001590"
   },
   {
     "id": "simgot_ea500",
@@ -24508,7 +24335,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/products/EA500_4.jpg?v=1676964106"
   },
   {
     "id": "penon_vortex",
@@ -24628,7 +24456,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/files/1_56e83424-1d8e-4a47-aca9-53f0019c6de1.jpg?v=1682581729"
   },
   {
     "id": "tinhifi_t4_plus",
@@ -24696,8 +24525,8 @@
     "brand": "Apple",
     "category": "audio",
     "price_range_usd": [
-      129,
-      129
+      84,
+      84
     ],
     "product_url": "https://www.amazon.com/dp/B0DGJ8HB5M?tag=gearmatch-20",
     "recommendation_tags": [
@@ -24709,7 +24538,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "earbud",
@@ -24749,7 +24578,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/121203-airpods-4.png"
   },
   {
     "id": "apple_airpods_max_2",
@@ -24757,7 +24587,7 @@
     "brand": "Apple",
     "category": "audio",
     "price_range_usd": [
-      549,
+      399,
       549
     ],
     "product_url": "https://www.amazon.com/dp/B0DGJ7Y4NQ?tag=gearmatch-20",
@@ -24770,7 +24600,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "earbud",
@@ -24810,7 +24640,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://www.apple.com/v/airpods-max/l/images/meta/airpods-max_overview__c2mz40a3bugm_og.png"
   },
   {
     "id": "sony_linkbuds_s",
@@ -24872,7 +24703,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/products/assets_Asset_Hierarchy_Consumer_Assets_Accessories_Headphones_Earbuds_2022_WF-LS900N_Product_Images_B_eComm_01_LinkBudsS_KV-for-web_black.jpg?v=1762461649"
   },
   {
     "id": "sony_linkbuds_open",
@@ -24934,7 +24766,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://sony.scene7.com/is/image/sonyglobalsolutions/Primary_image_1200_black-4?wid=800&fmt=png-alpha"
   },
   {
     "id": "samsung_galaxy_buds_fe",
@@ -24995,7 +24828,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://images.samsung.com/is/image/samsung/p6pim/uk/sm-r400nzaaeua/gallery/uk-galaxy-buds-fe-sm-r400nzaaeua-538543281"
   },
   {
     "id": "bose_qc_earbuds_ii",
@@ -25056,7 +24890,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://assets.bosecreative.com/m/2cef8b8e3f383537/webimage-COM-1750_QCEBII_RT_2000x2000_DynamicAngle_black_RGB-psd.png"
   },
   {
     "id": "jbl_tour_pro_3",
@@ -25118,7 +24953,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/01.LS_JBL_Tour_Pro_3_Product_Image_Case_Open_Latte.png?v=1732046717"
   },
   {
     "id": "jbl_tune_beam",
@@ -25179,7 +25015,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0002/6483/0990/files/JBLTuneBeam_Main_Black.png?v=1757250544"
   },
   {
     "id": "jbl_live_pro_2",
@@ -25240,7 +25077,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/1.JBL_LIVE_PRO_2_ProductImage_Hero_Black.webp?v=1762465020"
   },
   {
     "id": "sennheiser_accentum_true_wireless",
@@ -25302,7 +25140,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0781/7248/7963/files/Sennheiser_ACCENTUM_True_Wireless_Black_Main_Image.jpg?v=1759789716"
   },
   {
     "id": "bowers_wilkins_pi8",
@@ -25365,7 +25204,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/BW_Buy-Stack_Pi8_BLACK1.png?v=1762467378"
   },
   {
     "id": "bowers_wilkins_pi6",
@@ -25428,7 +25268,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/BW_Pi6_BLACK1.png?v=1762467378"
   },
   {
     "id": "anker_soundcore_sleep_a20",
@@ -25489,7 +25330,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/A6611Z21_TD01_V1.png?v=1749633632"
   },
   {
     "id": "onemore_aero",
@@ -25551,7 +25393,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0318/3493/1333/files/1MORE_Aero_Black_main.webp?v=1716291828"
   },
   {
     "id": "onemore_evo",
@@ -25738,7 +25581,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0918/0928/4400/files/W830NB-black-3.jpg?v=1764566193"
   },
   {
     "id": "oneplus_buds_3",
@@ -25800,7 +25644,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://oasis.opstatics.com/content/dam/oasis/page/2024/global/product/euler/share_euler.jpg"
   },
   {
     "id": "oneplus_buds_pro_3",
@@ -25924,7 +25769,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://i02.appmifile.com/240_operatorx_operatorx_opx/02/03/2025/535cc294bdd08b430b3fe9f0c52d3875.png"
   },
   {
     "id": "marshall_motif_ii_anc",
@@ -25986,7 +25832,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://images.ctfassets.net/javen7msabdh/3pPZO4r5ShdhOW6Nt7fm2i/4ad0c37d9a5278526d6633f340c3ce3e/Motif-II-front-desktop-1.jpeg"
   },
   {
     "id": "devialet_gemini_ii",
@@ -26049,7 +25896,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/7e9fa12c-0b00-490d-affe-d2b28e4ecb4a.jpg?v=1780934152"
   },
   {
     "id": "technics_eah_az60m2",
@@ -26111,7 +25959,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0640/9584/6635/files/22-0880_EAH-AZ60M2-A_Technics__NonTextCarousels_01_2000x2000_7fc6a0d5-c51a-4e4f-b46d-949568ae2a6f.jpg?v=1712785512"
   },
   {
     "id": "jbl_quantum_tws",
@@ -26176,7 +26025,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/Image_4aba1ac9-53ce-4bc1-beaa-cdc4e60d5969.jpg?v=1770392507"
   },
   {
     "id": "hyperx_cloud_mix_buds",
@@ -26432,7 +26282,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://api.myearfun.com/image/product/470vdeowrx3.png"
   },
   {
     "id": "moondrop_space_travel",
@@ -26493,7 +26344,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.prod.website-files.com/627128d862c9a44234848dda/64c1d6555e63a23d3f3b35da_SPACETRAVEL.jpg"
   },
   {
     "id": "qcy_t13",
@@ -26554,7 +26406,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0639/3492/2809/files/T13_-1_9fa983e0-67da-414e-84f3-36ae8d373764.png?v=1779672668"
   },
   {
     "id": "qcy_ht07_arcbuds",
@@ -26676,7 +26529,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0737/0578/3585/files/Black-01_477d3518-fdfb-472c-b06e-d203bed62c8b.webp?v=1689402133"
   },
   {
     "id": "tozo_t12",
@@ -26737,7 +26591,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://www.tozostore.com/cdn/shop/files/DarkBlack-01_600x.webp?v=1687955316"
   },
   {
     "id": "kz_az09_pro",
@@ -26799,7 +26654,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0266/1587/3582/files/06_49aea7aa-4bf4-4a81-bb5a-89b322a62b9a.jpg?v=1701229840"
   },
   {
     "id": "samsung_galaxy_buds3",
@@ -26807,8 +26663,8 @@
     "brand": "Samsung",
     "category": "audio",
     "price_range_usd": [
-      149,
-      179
+      95,
+      95
     ],
     "product_url": "https://www.amazon.com/dp/B0D64VGD6P?tag=gearmatch-20",
     "recommendation_tags": [
@@ -26820,11 +26676,11 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "earbud",
-      "price_tier": "upper_midrange",
+      "price_tier": "midrange",
       "platform_fit": [
         "mobile"
       ],
@@ -26860,7 +26716,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://images.samsung.com/is/image/samsung/p6pim/uk/2407/gallery/uk-galaxy-buds3-r530-sm-r530nzwaeua-542217422"
   },
   {
     "id": "jabra_elite_5",
@@ -26875,7 +26732,8 @@
     "recommendation_tags": [
       "calls",
       "anc",
-      "multipoint"
+      "multipoint",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -26922,72 +26780,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
-  },
-  {
-    "id": "bose_qc_headphones",
-    "name": "Bose QuietComfort Headphones (2024)",
-    "brand": "Bose",
-    "category": "audio",
-    "price_range_usd": [
-      249,
-      349
-    ],
-    "product_url": "https://www.amazon.com/dp/B0CCZ26B5V?tag=gearmatch-20",
-    "recommendation_tags": [
-      "top_anc",
-      "comfort_king",
-      "travel"
-    ],
-    "data_quality": {
-      "data_confidence": "high",
-      "primary_source_type": "lab_test",
-      "source_name": "RTINGS",
-      "last_verified": "2026-03"
     },
-    "core_attributes": {
-      "category_subtype": "headphone",
-      "price_tier": "premium",
-      "platform_fit": [
-        "pc",
-        "mobile",
-        "mac"
-      ],
-      "connection_type": [
-        "bluetooth",
-        "wired_3_5mm"
-      ],
-      "wireless": true,
-      "battery_life_hr": 24,
-      "latency_class": "medium",
-      "software_support": "great",
-      "eq_support": true,
-      "availability_class": "easy",
-      "audio_type": "headphone",
-      "audio_open_back": false,
-      "audio_has_mic": true,
-      "audio_mic_type": "integrated",
-      "audio_mic_quality": "good",
-      "audio_sound_signature": "neutral",
-      "audio_competitive_fps": "poor",
-      "audio_immersion": "great",
-      "audio_isolation": "high",
-      "audio_anc": true,
-      "audio_comfort": "great",
-      "audio_weight_g": 240,
-      "audio_needs_amp": "no",
-      "audio_driver_type": "dynamic",
-      "audio_wireless_codec_support": [
-        "sbc",
-        "aac",
-        "aptx_adaptive"
-      ],
-      "audio_virtual_surround": [
-        "none"
-      ],
-      "audio_repairability": "ok",
-      "audio_value_pick": false
-    }
+    "image_url": "https://assets2.jabra.com/d/e/4/c/de4c5e297f9db6cdda11d00cb141955084477930_elite_5_titanium_black_01.png"
   },
   {
     "id": "jbl_tour_one_m2",
@@ -27052,7 +26846,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/Shop_JBL_Tour_One_M2_Wireless_Noise_Cancelling_Headphones_on_sale_for_premium_sound_and_advanced_noise_cancellation.jpg?v=1762464657"
   },
   {
     "id": "jbl_live_770nc",
@@ -27116,72 +26911,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
-  },
-  {
-    "id": "beats_studio_pro",
-    "name": "Beats Studio Pro",
-    "brand": "Beats",
-    "category": "audio",
-    "price_range_usd": [
-      249,
-      349
-    ],
-    "product_url": "https://www.amazon.com/dp/B0C8PSRWFM?tag=gearmatch-20",
-    "recommendation_tags": [
-      "apple_android",
-      "anc",
-      "spatial_audio"
-    ],
-    "data_quality": {
-      "data_confidence": "high",
-      "primary_source_type": "lab_test",
-      "source_name": "RTINGS",
-      "last_verified": "2026-03"
     },
-    "core_attributes": {
-      "category_subtype": "headphone",
-      "price_tier": "premium",
-      "platform_fit": [
-        "pc",
-        "mobile",
-        "mac"
-      ],
-      "connection_type": [
-        "bluetooth",
-        "wired_3_5mm"
-      ],
-      "wireless": true,
-      "battery_life_hr": 40,
-      "latency_class": "medium",
-      "software_support": "good",
-      "eq_support": false,
-      "availability_class": "easy",
-      "audio_type": "headphone",
-      "audio_open_back": false,
-      "audio_has_mic": true,
-      "audio_mic_type": "integrated",
-      "audio_mic_quality": "good",
-      "audio_sound_signature": "neutral",
-      "audio_competitive_fps": "poor",
-      "audio_immersion": "good",
-      "audio_isolation": "high",
-      "audio_anc": true,
-      "audio_comfort": "good",
-      "audio_weight_g": 260,
-      "audio_needs_amp": "no",
-      "audio_driver_type": "dynamic",
-      "audio_wireless_codec_support": [
-        "sbc",
-        "aac",
-        "ldac"
-      ],
-      "audio_virtual_surround": [
-        "none"
-      ],
-      "audio_repairability": "ok",
-      "audio_value_pick": false
-    }
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/01.JBL_Live_770NC_Product_20Image_Hero_Black.png?v=1762466738"
   },
   {
     "id": "marshall_monitor_iii_anc",
@@ -27247,7 +26978,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://images.ctfassets.net/javen7msabdh/7wk3JYIkqXdsKqhlowM5DE/c69e44ec2475bab697a55ffe63312893/monitor-iii-anc-front-hybrid.jpeg"
   },
   {
     "id": "marshall_major_v",
@@ -27312,7 +27044,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://images.ctfassets.net/javen7msabdh/4mfBJMWEJHwPaYPvR3wh2w/1552b5ec82d9c91eb481918f068ba98f/major-v-black-front-desktop-1.jpeg"
   },
   {
     "id": "edifier_wh950nb",
@@ -27377,7 +27110,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0823/4151/files/edifier-wh950nb-black-1_769d424f-680d-490a-b1e3-dce0ce910340.png?v=1710135022"
   },
   {
     "id": "soundcore_space_one",
@@ -27442,7 +27176,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/63fa1776-8ad3-4ad3-a54f-f4c3484cfbe7_A3035Z11_Rich_image_TD01_US_V1.png?v=1749637691"
   },
   {
     "id": "skullcandy_crusher_evo",
@@ -27506,7 +27241,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/1_crusherevo_primer.png?v=1762210794"
   },
   {
     "id": "skullcandy_hesh_anc",
@@ -27634,7 +27370,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/products/ath-m20xbt_01.jpg?v=1762461310"
   },
   {
     "id": "audio_technica_ath_s220bt",
@@ -27698,7 +27435,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/products/ATH-S220BT_BK.jpg?v=1762460120"
   },
   {
     "id": "1more_sonoflow_hc905",
@@ -27828,7 +27566,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/px7s2e-black.png?v=1762465689"
   },
   {
     "id": "mark_levinson_no_5909",
@@ -27894,7 +27633,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/products/gallery-hero-3.jpg?v=1762463065"
   },
   {
     "id": "jlab_studio_anc",
@@ -27958,7 +27698,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0240/9337/files/Studio_ANC_1_72ba656f-754d-40c3-9af0-a2cef64f30fa.jpg?v=1762446321"
   },
   {
     "id": "jlab_go_work_pop",
@@ -28021,7 +27762,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0240/9337/files/GOWorkPopBlack1-min.jpg?v=1762446337"
   },
   {
     "id": "sennheiser_accentum_wireless",
@@ -28086,7 +27828,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0781/7248/7963/files/Sennheiser_ACCENTUM_Wireless_Black_Main_Image.jpg?v=1759789781"
   },
   {
     "id": "sony_ult_wear_wireless",
@@ -28151,7 +27894,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/ULTWEAR-ISO.png?v=1762466901"
   },
   {
     "id": "jbl_tune_520bt_v2",
@@ -28276,7 +28020,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111858_sp835_airpods_max.png"
   },
   {
     "id": "soundcore_space_one_pro",
@@ -28341,7 +28086,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/A3062Z11_DTC_listing_image_en_01_1600_1600_V3_3707d698-e24e-4e85-8786-302a61763c93.png?v=1770177254"
   },
   {
     "id": "status_audio_between_3anc",
@@ -28405,7 +28151,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0340/7305/files/between-3anc_prod-rend-onyx-01.jpg?v=1727287309"
   },
   {
     "id": "oneodio_a10",
@@ -28469,7 +28216,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/2317/1601/files/01_85f3b4c8-6137-4a23-93b9-68c1f6d97485.jpg?v=1779101625"
   },
   {
     "id": "technics_eah_a800",
@@ -28534,110 +28282,3433 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0640/9584/6635/files/EAH-A800_NonTextCarousels_01_2000x2000_aa2eef2b-7bd7-4800-936b-100d796ceb13.jpg?v=1745873069"
   },
   {
-    "id": "sennheiser_hd_620s_wireless",
-    "name": "Sennheiser HD 620S",
-    "brand": "Sennheiser",
+    "id": "moondrop_chu_3",
+    "name": "Moondrop Chu III",
+    "brand": "Moondrop",
     "category": "audio",
     "price_range_usd": [
-      199,
-      249
+      21,
+      25
     ],
-    "product_url": "https://www.amazon.com/dp/B0DK2P14MV?tag=gearmatch-20",
+    "product_url": "https://moondroplab.com/en/products/chu-iii",
     "recommendation_tags": [
-      "closed_back",
-      "audiophile",
-      "reference"
+      "iem",
+      "budget",
+      "beginner_friendly",
+      "single_dd",
+      "warm",
+      "detachable_cable"
     ],
     "data_quality": {
       "data_confidence": "medium",
-      "primary_source_type": "manufacturer",
-      "source_name": "manufacturer",
-      "last_verified": "2026-03"
+      "primary_source_type": "mixed",
+      "source_name": "Moondrop + SoundGuys",
+      "last_verified": "2026-12"
     },
     "core_attributes": {
-      "category_subtype": "headphone",
-      "price_tier": "premium",
+      "category_subtype": "iem",
+      "price_tier": "budget",
       "platform_fit": [
         "pc",
-        "mobile",
-        "mac"
+        "mobile"
       ],
       "connection_type": [
-        "bluetooth",
         "wired_3_5mm"
       ],
-      "wireless": true,
-      "battery_life_hr": 40,
-      "latency_class": "medium",
-      "software_support": "good",
-      "eq_support": true,
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
       "availability_class": "easy",
-      "audio_type": "headphone",
+      "audio_type": "iem",
       "audio_open_back": false,
-      "audio_has_mic": true,
-      "audio_mic_type": "integrated",
-      "audio_mic_quality": "good",
-      "audio_sound_signature": "neutral",
-      "audio_competitive_fps": "poor",
-      "audio_immersion": "good",
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "warm",
+      "audio_competitive_fps": "ok",
+      "audio_immersion": "ok",
       "audio_isolation": "medium",
       "audio_anc": false,
       "audio_comfort": "great",
-      "audio_weight_g": 280,
       "audio_needs_amp": "no",
+      "audio_impedance_ohm": 16,
+      "audio_sensitivity_db": 118,
       "audio_driver_type": "dynamic",
-      "audio_wireless_codec_support": [
-        "sbc",
-        "aac",
-        "aptx"
+      "audio_virtual_surround": [
+        "none"
       ],
+      "audio_repairability": "good",
+      "audio_value_pick": true
+    },
+    "image_url": "https://cdn.prod.website-files.com/627128d862c9a44234848dda/6b25021b1ccdd0a69b206771_chuiii.jpg"
+  },
+  {
+    "id": "moondrop_lan_2",
+    "name": "Moondrop LAN II",
+    "brand": "Moondrop",
+    "category": "audio",
+    "price_range_usd": [
+      51,
+      60
+    ],
+    "product_url": "https://moondroplab.com/en/products/lan-ii",
+    "recommendation_tags": [
+      "iem",
+      "single_dd",
+      "neutral",
+      "metal_build",
+      "detachable_cable",
+      "detail"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Moondrop + IEMRanking",
+      "last_verified": "2026-12",
+      "notes": "Sold in REF (neutral) and POP (warmer) tunings; signature given is for REF."
+    },
+    "core_attributes": {
+      "category_subtype": "iem",
+      "price_tier": "lower_midrange",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "iem",
+      "audio_open_back": false,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "ok",
+      "audio_isolation": "medium",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 30,
+      "audio_sensitivity_db": 118,
+      "audio_driver_type": "dynamic",
       "audio_virtual_surround": [
         "none"
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.prod.website-files.com/627128d862c9a44234848dda/6a2fad684695e50bce678b20_LANII.jpg"
   },
   {
-    "id": "focal_bathys",
-    "name": "Focal Bathys",
-    "brand": "Focal",
+    "id": "moondrop_rays",
+    "name": "Moondrop Rays",
+    "brand": "Moondrop",
     "category": "audio",
     "price_range_usd": [
-      599,
-      699
+      99,
+      100
     ],
-    "product_url": "https://www.amazon.com/dp/B0BG8QDJ4V?tag=gearmatch-20",
+    "product_url": "https://moondroplab.com/en/products/rays",
     "recommendation_tags": [
-      "audiophile",
-      "anc",
-      "dac_built_in"
+      "iem",
+      "gaming",
+      "wired_mic",
+      "usb_c",
+      "hybrid",
+      "dsp"
     ],
     "data_quality": {
-      "data_confidence": "high",
-      "primary_source_type": "lab_test",
-      "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Moondrop + Notebookcheck",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "iem",
+      "price_tier": "midrange",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_usb_c"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "iem",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "inline",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "low",
+      "audio_anc": false,
+      "audio_comfort": "good",
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 30,
+      "audio_sensitivity_db": 120,
+      "audio_driver_type": "hybrid",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    },
+    "image_url": "https://cdn.prod.website-files.com/627128d862c9a44234848dda/67f60c88e02e20b47ecd4f6a_rays.png"
+  },
+  {
+    "id": "simgot_supermix_5",
+    "name": "SIMGOT SuperMix 5",
+    "brand": "SIMGOT",
+    "category": "audio",
+    "price_range_usd": [
+      187,
+      220
+    ],
+    "product_url": "https://www.amazon.com/dp/B0G4M32C44?tag=gearmatch-20",
+    "recommendation_tags": [
+      "iem",
+      "hybrid",
+      "all_rounder",
+      "wide_soundstage",
+      "modular_cable"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Mobile Audiophile + IEMRanking",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "iem",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "iem",
+      "audio_open_back": false,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "great",
+      "audio_isolation": "medium",
+      "audio_anc": false,
+      "audio_comfort": "good",
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 19,
+      "audio_sensitivity_db": 120,
+      "audio_driver_type": "hybrid",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/files/SIMGOTSupermix5_2.jpg?v=1764665154"
+  },
+  {
+    "id": "kiwi_ears_stardust",
+    "name": "Kiwi Ears Stardust",
+    "brand": "Kiwi Ears",
+    "category": "audio",
+    "price_range_usd": [
+      65,
+      77
+    ],
+    "product_url": "https://www.amazon.com/dp/B0H8S3FFW1?tag=gearmatch-20",
+    "recommendation_tags": [
+      "iem",
+      "hybrid",
+      "warm",
+      "easy_to_drive",
+      "comfortable"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Mobile Audiophile + IEMRanking",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "iem",
+      "price_tier": "lower_midrange",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "iem",
+      "audio_open_back": false,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "warm",
+      "audio_competitive_fps": "ok",
+      "audio_immersion": "good",
+      "audio_isolation": "medium",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 13,
+      "audio_sensitivity_db": 107,
+      "audio_driver_type": "hybrid",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0582/0317/7110/files/2_4133ad9a-16e8-449c-9dc6-2a90cda9efcc.png?v=1787297372"
+  },
+  {
+    "id": "crinear_nightfall",
+    "name": "CrinEar Nightfall",
+    "brand": "CrinEar",
+    "category": "audio",
+    "price_range_usd": [
+      99,
+      100
+    ],
+    "product_url": "https://crinear.com/nightfall",
+    "recommendation_tags": [
+      "iem",
+      "dual_dd",
+      "neutral",
+      "comfortable",
+      "modular_cable"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "CrinEar + Headphones.com",
+      "last_verified": "2026-12",
+      "notes": "Low 9 ohm impedance; reviewers advise a source output impedance below 1 ohm."
+    },
+    "core_attributes": {
+      "category_subtype": "iem",
+      "price_tier": "midrange",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "iem",
+      "audio_open_back": false,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "medium",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 9,
+      "audio_sensitivity_db": 104,
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0578/7412/0752/files/Nightfall1.png?v=1788758683"
+  },
+  {
+    "id": "crinear_reference",
+    "name": "CrinEar Reference",
+    "brand": "CrinEar",
+    "category": "audio",
+    "price_range_usd": [
+      349,
+      350
+    ],
+    "product_url": "https://crinear.com/reference",
+    "recommendation_tags": [
+      "iem",
+      "hybrid",
+      "neutral",
+      "reference",
+      "critical_listening",
+      "modular_cable"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "CrinEar + IEMRanking",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "iem",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "iem",
+      "audio_open_back": false,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "great",
+      "audio_immersion": "great",
+      "audio_isolation": "medium",
+      "audio_anc": false,
+      "audio_comfort": "good",
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 16,
+      "audio_sensitivity_db": 104,
+      "audio_driver_type": "hybrid",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0578/7412/0752/files/CrinearReference1_153c0833-3704-4df2-b97e-ed4c282ece8d.png?v=1775481858&width=1000"
+  },
+  {
+    "id": "sony_ier_m500",
+    "name": "Sony IER-M500",
+    "brand": "Sony",
+    "category": "audio",
+    "price_range_usd": [
+      89,
+      120
+    ],
+    "product_url": "https://www.thomannmusic.com/sony_ier_m500_black.htm",
+    "recommendation_tags": [
+      "iem",
+      "stage_monitor",
+      "single_dd",
+      "bassy",
+      "detachable_cable"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "eCoustics + Thomann",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "iem",
+      "price_tier": "midrange",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "iem",
+      "audio_open_back": false,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "bassy",
+      "audio_competitive_fps": "ok",
+      "audio_immersion": "ok",
+      "audio_isolation": "high",
+      "audio_anc": false,
+      "audio_comfort": "ok",
+      "audio_weight_g": 6.9,
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 16,
+      "audio_sensitivity_db": 103,
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "ok",
+      "audio_value_pick": false
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/Image_19_626f7fed-a970-4998-878e-3289a8c72ede.png?v=1795114377"
+  },
+  {
+    "id": "7hz_crinacle_diablo",
+    "name": "7Hz x Crinacle Diablo",
+    "brand": "7Hz",
+    "category": "audio",
+    "price_range_usd": [
+      127,
+      159
+    ],
+    "product_url": "https://www.amazon.com/dp/B0FY6JG6Q8?tag=gearmatch-20",
+    "recommendation_tags": [
+      "iem",
+      "planar",
+      "bassy",
+      "wide_soundstage",
+      "metal_build"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "IEMRanking + Prime Audio",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "iem",
+      "price_tier": "upper_midrange",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "iem",
+      "audio_open_back": false,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "bassy",
+      "audio_competitive_fps": "ok",
+      "audio_immersion": "good",
+      "audio_isolation": "medium",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_needs_amp": "maybe",
+      "audio_impedance_ohm": 18,
+      "audio_sensitivity_db": 107,
+      "audio_driver_type": "planar",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0578/7412/0752/files/7HzDiablo1.png?v=1761808247"
+  },
+  {
+    "id": "7hz_crinacle_divine",
+    "name": "7Hz x Crinacle Divine",
+    "brand": "7Hz",
+    "category": "audio",
+    "price_range_usd": [
+      127,
+      159
+    ],
+    "product_url": "https://www.amazon.com/dp/B0FY6G2ZBQ?tag=gearmatch-20",
+    "recommendation_tags": [
+      "iem",
+      "planar",
+      "neutral",
+      "wide_soundstage",
+      "metal_build"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "IEMRanking",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "iem",
+      "price_tier": "upper_midrange",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "iem",
+      "audio_open_back": false,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "medium",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_needs_amp": "maybe",
+      "audio_impedance_ohm": 18,
+      "audio_sensitivity_db": 107,
+      "audio_driver_type": "planar",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0578/7412/0752/files/7HzDivine1.png?v=1761808208"
+  },
+  {
+    "id": "ziigaat_arcanis",
+    "name": "ZiiGaat Arcanis",
+    "brand": "ZiiGaat",
+    "category": "audio",
+    "price_range_usd": [
+      339,
+      399
+    ],
+    "product_url": "https://www.amazon.com/dp/B0F1XJ8JWD?tag=gearmatch-20",
+    "recommendation_tags": [
+      "iem",
+      "hybrid",
+      "neutral",
+      "wide_soundstage",
+      "competitive_fps"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Prime Audio + IEMRanking",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "iem",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "iem",
+      "audio_open_back": false,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "great",
+      "audio_immersion": "great",
+      "audio_isolation": "high",
+      "audio_anc": false,
+      "audio_comfort": "good",
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 12,
+      "audio_sensitivity_db": 106,
+      "audio_driver_type": "hybrid",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/files/IMG_1146.jpg?v=1742974336"
+  },
+  {
+    "id": "dunu_prs6",
+    "name": "DUNU PRS6",
+    "brand": "DUNU",
+    "category": "audio",
+    "price_range_usd": [
+      249,
+      285
+    ],
+    "product_url": "https://www.amazon.com/dp/B0HJ2S3SK6?tag=gearmatch-20",
+    "recommendation_tags": [
+      "iem",
+      "hybrid",
+      "tribrid",
+      "neutral",
+      "modular_cable",
+      "competitive_fps"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "eCoustics",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "iem",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "iem",
+      "audio_open_back": false,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "great",
+      "audio_immersion": "good",
+      "audio_isolation": "medium",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 9,
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 43,
+      "audio_sensitivity_db": 112,
+      "audio_driver_type": "hybrid",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0031/0453/8673/files/dunu-prs-6-prs6-1dd4ba1-mems-tribrid-iems-dunu-237676.jpg?v=1789023148"
+  },
+  {
+    "id": "aful_performer_8s",
+    "name": "AFUL Performer 8S",
+    "brand": "AFUL",
+    "category": "audio",
+    "price_range_usd": [
+      351,
+      400
+    ],
+    "product_url": "https://www.amazon.com/dp/B0GFD89TXW?tag=gearmatch-20",
+    "recommendation_tags": [
+      "iem",
+      "hybrid",
+      "tribrid",
+      "neutral",
+      "comfortable",
+      "audiophile"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "IEMRanking",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "iem",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "iem",
+      "audio_open_back": false,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "great",
+      "audio_immersion": "great",
+      "audio_isolation": "medium",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_needs_amp": "no",
+      "audio_sensitivity_db": 108,
+      "audio_driver_type": "hybrid",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0578/7412/0752/files/AfulPerformer8S1.png?v=1776426519"
+  },
+  {
+    "id": "thieaudio_hype_4_mk2",
+    "name": "ThieAudio Hype 4 MKII",
+    "brand": "ThieAudio",
+    "category": "audio",
+    "price_range_usd": [
+      399,
+      400
+    ],
+    "product_url": "https://www.amazon.com/dp/B0G1RYKBFW?tag=gearmatch-20",
+    "recommendation_tags": [
+      "iem",
+      "hybrid",
+      "neutral",
+      "comfortable",
+      "audiophile"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "IEMRanking",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "iem",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "iem",
+      "audio_open_back": false,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "great",
+      "audio_immersion": "great",
+      "audio_isolation": "medium",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 18,
+      "audio_driver_type": "hybrid",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0549/9243/7363/files/THIEAUDIO_HYPE4_MKII_8.jpg?v=1762407228"
+  },
+  {
+    "id": "kiwi_ears_orchestra_2",
+    "name": "Kiwi Ears Orchestra II",
+    "brand": "Kiwi Ears",
+    "category": "audio",
+    "price_range_usd": [
+      296,
+      349
+    ],
+    "product_url": "https://www.amazon.com/dp/B0G13GS5FJ?tag=gearmatch-20",
+    "recommendation_tags": [
+      "iem",
+      "neutral",
+      "warm",
+      "critical_listening",
+      "multi_ba"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "IEMRanking",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "iem",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "iem",
+      "audio_open_back": false,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "high",
+      "audio_anc": false,
+      "audio_comfort": "ok",
+      "audio_needs_amp": "no",
+      "audio_sensitivity_db": 109,
+      "audio_driver_type": "balanced_armature",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0582/0317/7110/files/KiwiEarsOrchestra_10.png?v=1767844134"
+  },
+  {
+    "id": "sennheiser_hd_480_pro",
+    "name": "Sennheiser HD 480 PRO",
+    "brand": "Sennheiser",
+    "category": "audio",
+    "price_range_usd": [
+      355,
+      399
+    ],
+    "product_url": "https://www.thomannmusic.com/sennheiser_hd_480_pro.htm",
+    "recommendation_tags": [
+      "closed_back",
+      "studio_monitoring",
+      "neutral",
+      "detachable_cable"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Thomann + SoundGuys",
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "headphone",
       "price_tier": "flagship",
       "platform_fit": [
         "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "headphone",
+      "audio_open_back": false,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "medium",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 272,
+      "audio_needs_amp": "maybe",
+      "audio_impedance_ohm": 130,
+      "audio_sensitivity_db": 107,
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "great",
+      "audio_value_pick": false
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/1019/4439/files/HD480Pro_1.jpg?v=1790585671"
+  },
+  {
+    "id": "audio_technica_ath_r30x",
+    "name": "Audio-Technica ATH-R30x",
+    "brand": "Audio-Technica",
+    "category": "audio",
+    "price_range_usd": [
+      89,
+      99
+    ],
+    "product_url": "https://www.thomannmusic.com/audio_technica_ath_r30x.htm",
+    "recommendation_tags": [
+      "open_back",
+      "studio_monitoring",
+      "neutral",
+      "lightweight",
+      "value_pick"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Thomann",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "headphone",
+      "price_tier": "midrange",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "headphone",
+      "audio_open_back": true,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "low",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 210,
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 36,
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "poor",
+      "audio_value_pick": true
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/Untitled-1_b8e06c31-0b67-443e-a4bb-64a4a27389a6.png?v=1762468262"
+  },
+  {
+    "id": "audio_technica_ath_r50x",
+    "name": "Audio-Technica ATH-R50x",
+    "brand": "Audio-Technica",
+    "category": "audio",
+    "price_range_usd": [
+      152,
+      159
+    ],
+    "product_url": "https://www.thomannmusic.com/audio_technica_ath_r50x.htm",
+    "recommendation_tags": [
+      "open_back",
+      "studio_monitoring",
+      "neutral",
+      "lightweight",
+      "detachable_cable"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Thomann",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "headphone",
+      "price_tier": "upper_midrange",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "headphone",
+      "audio_open_back": true,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "great",
+      "audio_immersion": "good",
+      "audio_isolation": "low",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 210,
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 50,
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/ath-r50x_01_1.png?v=1762468147"
+  },
+  {
+    "id": "audio_technica_ath_r70xa",
+    "name": "Audio-Technica ATH-R70xa",
+    "brand": "Audio-Technica",
+    "category": "audio",
+    "price_range_usd": [
+      311,
+      349
+    ],
+    "product_url": "https://www.thomannmusic.com/audio_technica_ath_r70xa.htm",
+    "recommendation_tags": [
+      "open_back",
+      "reference",
+      "neutral",
+      "lightweight",
+      "needs_amp"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Thomann",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "headphone",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "headphone",
+      "audio_open_back": true,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "great",
+      "audio_immersion": "great",
+      "audio_isolation": "low",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 199,
+      "audio_needs_amp": "yes",
+      "audio_impedance_ohm": 470,
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/ath-r70xa_01.png?v=1762468122"
+  },
+  {
+    "id": "sennheiser_hd_550",
+    "name": "Sennheiser HD 550",
+    "brand": "Sennheiser",
+    "category": "audio",
+    "price_range_usd": [
+      200,
+      350
+    ],
+    "product_url": "https://thomannmusic.com/sennheiser_hd_550.htm",
+    "recommendation_tags": [
+      "open_back",
+      "neutral",
+      "audiophile_entry",
+      "lightweight",
+      "great_for_gaming"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "SoundGuys + What Hi-Fi",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "headphone",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "headphone",
+      "audio_open_back": true,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "great",
+      "audio_immersion": "good",
+      "audio_isolation": "low",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 237,
+      "audio_needs_amp": "maybe",
+      "audio_impedance_ohm": 150,
+      "audio_sensitivity_db": 106.7,
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0781/7248/7963/files/Sennheiser_HD_550_Main_Image.jpg?v=1763065392"
+  },
+  {
+    "id": "beyerdynamic_dt_770_pro_x",
+    "name": "Beyerdynamic DT 770 PRO X",
+    "brand": "Beyerdynamic",
+    "category": "audio",
+    "price_range_usd": [
+      179,
+      230
+    ],
+    "product_url": "https://north-america.beyerdynamic.com/p/dt-770-pro-x",
+    "recommendation_tags": [
+      "closed_back",
+      "studio_monitoring",
+      "detachable_cable",
+      "v_shaped"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Beyerdynamic + Thomann",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "headphone",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "headphone",
+      "audio_open_back": false,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "v_shaped",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "high",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 305,
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 48,
+      "audio_sensitivity_db": 98,
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "great",
+      "audio_value_pick": false
+    },
+    "image_url": "https://api.beyerdynamic.de/media/catalog/product/d/t/dt-770-pro-x-beyerdynamic-perspective.png?store=usa_en&image-type=image"
+  },
+  {
+    "id": "beyerdynamic_dt_990_pro_x",
+    "name": "Beyerdynamic DT 990 PRO X",
+    "brand": "Beyerdynamic",
+    "category": "audio",
+    "price_range_usd": [
+      209,
+      230
+    ],
+    "product_url": "https://north-america.beyerdynamic.com/p/dt-990-pro-x",
+    "recommendation_tags": [
+      "open_back",
+      "studio_monitoring",
+      "detachable_cable",
+      "bright",
+      "great_for_gaming"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "Beyerdynamic",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "headphone",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "headphone",
+      "audio_open_back": true,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "bright",
+      "audio_competitive_fps": "great",
+      "audio_immersion": "great",
+      "audio_isolation": "low",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 292,
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 48,
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "great",
+      "audio_value_pick": false
+    },
+    "image_url": "https://api.beyerdynamic.de/media/catalog/product/d/t/dt-990-pro-x-beyerdynamic-perspective.png?store=usa_en&image-type=image"
+  },
+  {
+    "id": "beyerdynamic_dt_1990_pro_mk2",
+    "name": "Beyerdynamic DT 1990 PRO MKII",
+    "brand": "Beyerdynamic",
+    "category": "audio",
+    "price_range_usd": [
+      449,
+      700
+    ],
+    "product_url": "https://north-america.beyerdynamic.com/p/dt-1990-pro-mk-2",
+    "recommendation_tags": [
+      "open_back",
+      "reference",
+      "critical_listening",
+      "detachable_cable",
+      "premium_build"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "Beyerdynamic",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "headphone",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "headphone",
+      "audio_open_back": true,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "bright",
+      "audio_competitive_fps": "great",
+      "audio_immersion": "great",
+      "audio_isolation": "low",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 376,
+      "audio_needs_amp": "maybe",
+      "audio_impedance_ohm": 30,
+      "audio_sensitivity_db": 94,
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "great",
+      "audio_value_pick": false
+    },
+    "image_url": "https://api.beyerdynamic.de/media/catalog/product/b/e/beyerdynamic-dt-1990-pro-mk-2-perspective-transparent.png?store=usa_en&image-type=image"
+  },
+  {
+    "id": "beyerdynamic_dt_270_pro",
+    "name": "Beyerdynamic DT 270 PRO",
+    "brand": "Beyerdynamic",
+    "category": "audio",
+    "price_range_usd": [
+      129,
+      150
+    ],
+    "product_url": "https://north-america.beyerdynamic.com/p/dt-270-pro",
+    "recommendation_tags": [
+      "closed_back",
+      "studio_monitoring",
+      "lightweight",
+      "detachable_cable",
+      "neutral"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "Beyerdynamic",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "headphone",
+      "price_tier": "upper_midrange",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "headphone",
+      "audio_open_back": false,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "ok",
+      "audio_isolation": "medium",
+      "audio_anc": false,
+      "audio_comfort": "good",
+      "audio_weight_g": 194,
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 45,
+      "audio_sensitivity_db": 96,
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "great",
+      "audio_value_pick": false
+    },
+    "image_url": "https://api.beyerdynamic.de/media/catalog/product/d/t/dt-270-pro-beyerdynamic-perspective.png?store=usa_en&image-type=image"
+  },
+  {
+    "id": "fiio_ft1",
+    "name": "FiiO FT1",
+    "brand": "FiiO",
+    "category": "audio",
+    "price_range_usd": [
+      149,
+      165
+    ],
+    "product_url": "https://www.fiio.com/ft1",
+    "recommendation_tags": [
+      "closed_back",
+      "audiophile_entry",
+      "warm",
+      "easy_to_drive",
+      "value_pick"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "FiiO + SoundGuys",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "headphone",
+      "price_tier": "upper_midrange",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "headphone",
+      "audio_open_back": false,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "warm",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "great",
+      "audio_isolation": "medium",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 340,
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 32,
+      "audio_sensitivity_db": 98,
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": true
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/FT1-1.png?v=1762467499"
+  },
+  {
+    "id": "fiio_ft1_pro",
+    "name": "FiiO FT1 Pro",
+    "brand": "FiiO",
+    "category": "audio",
+    "price_range_usd": [
+      199,
+      219
+    ],
+    "product_url": "https://www.fiio.com/ft1pro",
+    "recommendation_tags": [
+      "open_back",
+      "planar",
+      "neutral",
+      "audiophile_entry"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "FiiO + Headphoneer",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "headphone",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "headphone",
+      "audio_open_back": true,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "low",
+      "audio_anc": false,
+      "audio_comfort": "good",
+      "audio_weight_g": 374,
+      "audio_needs_amp": "maybe",
+      "audio_impedance_ohm": 20,
+      "audio_sensitivity_db": 95,
+      "audio_driver_type": "planar",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/10063382.jpg?v=1762468377"
+  },
+  {
+    "id": "fiio_jt3",
+    "name": "FiiO Jade Audio JT3",
+    "brand": "FiiO",
+    "category": "audio",
+    "price_range_usd": [
+      69,
+      77
+    ],
+    "product_url": "https://www.fiio.com/jt3",
+    "recommendation_tags": [
+      "open_back",
+      "budget",
+      "warm",
+      "comfortable",
+      "value_pick"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "FiiO + Headphoneer",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "headphone",
+      "price_tier": "lower_midrange",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "headphone",
+      "audio_open_back": true,
+      "audio_has_mic": true,
+      "audio_mic_type": "inline",
+      "audio_sound_signature": "warm",
+      "audio_competitive_fps": "ok",
+      "audio_immersion": "good",
+      "audio_isolation": "low",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 330,
+      "audio_needs_amp": "maybe",
+      "audio_impedance_ohm": 80,
+      "audio_sensitivity_db": 97,
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": true
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0225/2721/3642/files/apos-audio-fiio-headphone-fiio-jadeaudio-jt3-50mm-dynamic-driver-headphones-1266705882.jpg?v=1796706310"
+  },
+  {
+    "id": "fiio_jt7",
+    "name": "FiiO Jade Audio JT7",
+    "brand": "FiiO",
+    "category": "audio",
+    "price_range_usd": [
+      119,
+      129
+    ],
+    "product_url": "https://www.fiio.com/jt7",
+    "recommendation_tags": [
+      "open_back",
+      "planar",
+      "neutral",
+      "audiophile_entry",
+      "value_pick"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "FiiO + Headphoneer",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "headphone",
+      "price_tier": "midrange",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "headphone",
+      "audio_open_back": true,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "low",
+      "audio_anc": false,
+      "audio_comfort": "good",
+      "audio_weight_g": 318,
+      "audio_needs_amp": "maybe",
+      "audio_impedance_ohm": 18,
+      "audio_sensitivity_db": 92,
+      "audio_driver_type": "planar",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": true
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/1_11572426.png?v=1770069444"
+  },
+  {
+    "id": "hifiman_edition_xv",
+    "name": "HiFiMAN Edition XV",
+    "brand": "HiFiMAN",
+    "category": "audio",
+    "price_range_usd": [
+      325,
+      399
+    ],
+    "product_url": "https://www.thomannmusic.com/hifiman_edition_xv.htm",
+    "recommendation_tags": [
+      "open_back",
+      "planar",
+      "warm",
+      "immersive_music",
+      "needs_amp"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Thomann + eCoustics",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "headphone",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "headphone",
+      "audio_open_back": true,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "warm",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "great",
+      "audio_isolation": "low",
+      "audio_anc": false,
+      "audio_comfort": "good",
+      "audio_weight_g": 452,
+      "audio_needs_amp": "maybe",
+      "audio_impedance_ohm": 12,
+      "audio_sensitivity_db": 92,
+      "audio_driver_type": "planar",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    },
+    "image_url": "https://file.hifiman.com/products-com/d2ab1c70-af17-4488-b7a5-172100b26e7b.jpg"
+  },
+  {
+    "id": "meze_strada",
+    "name": "Meze Audio Strada",
+    "brand": "Meze Audio",
+    "category": "audio",
+    "price_range_usd": [
+      799,
+      800
+    ],
+    "product_url": "https://mezeaudio.com/pages/strada",
+    "recommendation_tags": [
+      "closed_back",
+      "audiophile",
+      "premium_build",
+      "music_first",
+      "easy_to_drive"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Meze Audio + eCoustics",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "headphone",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc",
+        "mobile"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "headphone",
+      "audio_open_back": false,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "ok",
+      "audio_immersion": "great",
+      "audio_isolation": "medium",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 330,
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 40,
+      "audio_sensitivity_db": 111,
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "great",
+      "audio_value_pick": false
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/1503/1368/files/Meze-Audio-STRADA-headphone-01.webp?v=1766149039"
+  },
+  {
+    "id": "audeze_maxwell_2",
+    "name": "Audeze Maxwell 2",
+    "brand": "Audeze",
+    "category": "audio",
+    "price_range_usd": [
+      329,
+      349
+    ],
+    "image_url": "https://www.audeze.com/cdn/shop/files/ADZ_Maxwell2_GalleryPS_noicons_010826_600x.png?v=1767900817",
+    "product_url": "https://www.audeze.com/products/maxwell-2-wireless-gaming-headset",
+    "recommendation_tags": [
+      "audiophile_gaming",
+      "planar_magnetic",
+      "wireless_gaming",
+      "great_mic",
+      "long_battery",
+      "music_first"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Audeze + Tom's Hardware",
+      "last_verified": "2026-12",
+      "notes": "PlayStation and Xbox versions sold separately; Dolby Atmos on Xbox/PC. 2.4GHz and Bluetooth are not simultaneous."
+    },
+    "core_attributes": {
+      "category_subtype": "headset",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
         "mobile",
         "mac"
       ],
       "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_usb_c",
+        "wired_3_5mm"
+      ],
+      "wireless": true,
+      "battery_life_hr": 80,
+      "latency_class": "low",
+      "software_support": "good",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headset",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "detachable_boom",
+      "audio_mic_quality": "great",
+      "audio_sound_signature": "warm",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "great",
+      "audio_isolation": "medium",
+      "audio_anc": false,
+      "audio_comfort": "ok",
+      "audio_weight_g": 560,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "planar",
+      "audio_virtual_surround": [
+        "dolby_atmos"
+      ],
+      "audio_repairability": "ok",
+      "audio_value_pick": false
+    }
+  },
+  {
+    "id": "steelseries_arctis_nova_pro_omni",
+    "name": "SteelSeries Arctis Nova Pro Omni",
+    "brand": "SteelSeries",
+    "category": "audio",
+    "price_range_usd": [
+      370,
+      400
+    ],
+    "image_url": "https://images.ctfassets.net/hmm5mo4qf4mf/1VkqkV7Z3WN1ygbODUmPmH/173e839d023259f2b94b667288d5cf20/arctis_nova_pro_omni_black_pdp_img_buy_01.png?w=1200&h=600&fit=fill&fm=jpg&q=85",
+    "product_url": "https://steelseries.com/gaming-headsets/arctis-nova-pro-omni",
+    "recommendation_tags": [
+      "wireless_gaming",
+      "premium",
+      "anc",
+      "gamehub",
+      "hot_swap_battery",
+      "multi_platform"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "SteelSeries + SoundGuys",
+      "last_verified": "2026-12",
+      "notes": "Battery is SoundGuys' 2.4GHz ANC-off result per swappable battery."
+    },
+    "core_attributes": {
+      "category_subtype": "headset",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "mac"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_3_5mm"
+      ],
+      "wireless": true,
+      "battery_life_hr": 32.85,
+      "latency_class": "low",
+      "software_support": "great",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headset",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "fixed_boom",
+      "audio_mic_quality": "great",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "high",
+      "audio_anc": true,
+      "audio_comfort": "good",
+      "audio_weight_g": 339,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_wireless_codec_support": [
+        "sbc",
+        "lc3"
+      ],
+      "audio_virtual_surround": [
+        "steelseries_spatial"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    }
+  },
+  {
+    "id": "steelseries_arctis_nova_7_gen_2",
+    "name": "SteelSeries Arctis Nova 7 Wireless Gen 2",
+    "brand": "SteelSeries",
+    "category": "audio",
+    "price_range_usd": [
+      170,
+      200
+    ],
+    "image_url": "https://images.ctfassets.net/hmm5mo4qf4mf/2yt5bxGCEbi0Wym2AHqWAQ/c5603bd4ed02257fc86036e15271da62/arctis_nova_7_wl_gen_2_black_pdp_img_buy_01.png?w=1200&h=600&fit=fill&fm=jpg&q=85",
+    "product_url": "https://steelseries.com/gaming-headsets/arctis-nova-7-gen-2",
+    "recommendation_tags": [
+      "wireless_gaming",
+      "long_battery",
+      "multi_platform",
+      "comfortable",
+      "bluetooth"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "SteelSeries + SoundGuys",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "headset",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "switch",
+        "mobile",
+        "mac"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_3_5mm"
+      ],
+      "wireless": true,
+      "battery_life_hr": 50,
+      "latency_class": "low",
+      "software_support": "great",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headset",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "fixed_boom",
+      "audio_mic_quality": "good",
+      "audio_sound_signature": "warm",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "low",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 332,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_wireless_codec_support": [
+        "sbc"
+      ],
+      "audio_virtual_surround": [
+        "steelseries_spatial"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    }
+  },
+  {
+    "id": "sony_inzone_h9_ii",
+    "name": "Sony INZONE H9 II",
+    "brand": "Sony",
+    "category": "audio",
+    "price_range_usd": [
+      238,
+      350
+    ],
+    "image_url": "https://d1ncau8tqf99kp.cloudfront.net/converted/149009_original_local_1200x1050_v3_converted.webp",
+    "product_url": "https://www.sony.ca/en/gaming-gear/products/inzone-h9-ii",
+    "recommendation_tags": [
+      "wireless_gaming",
+      "anc",
+      "premium",
+      "lightweight",
+      "esports"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "SoundGuys + Sony",
+      "last_verified": "2026-12",
+      "notes": "Product link is Sony Canada (US page could not be read). Battery is ANC on; SoundGuys lists 48.5 h with ANC off."
+    },
+    "core_attributes": {
+      "category_subtype": "headset",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "switch",
+        "mobile"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
         "bluetooth",
         "wired_3_5mm"
       ],
       "wireless": true,
       "battery_life_hr": 30,
-      "latency_class": "medium",
+      "latency_class": "low",
+      "software_support": "great",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headset",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "detachable_boom",
+      "audio_mic_quality": "good",
+      "audio_sound_signature": "warm",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "high",
+      "audio_anc": true,
+      "audio_comfort": "great",
+      "audio_weight_g": 260,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_wireless_codec_support": [
+        "sbc",
+        "aac",
+        "lc3"
+      ],
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "ok",
+      "audio_value_pick": false
+    }
+  },
+  {
+    "id": "sony_inzone_h6_air",
+    "name": "Sony INZONE H6 Air",
+    "brand": "Sony",
+    "category": "audio",
+    "price_range_usd": [
+      168,
+      200
+    ],
+    "image_url": "https://d1ncau8tqf99kp.cloudfront.net/converted/153078_original_local_1200x1050_v3_converted.webp",
+    "product_url": "https://www.sony.ca/en/gaming-gear/products/inzone-h6-air",
+    "recommendation_tags": [
+      "open_back",
+      "wired_gaming",
+      "lightweight",
+      "wide_soundstage",
+      "comfortable",
+      "audiophile_gaming"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "SoundGuys + TechRadar",
+      "last_verified": "2026-12",
+      "notes": "Product link is Sony Canada (US page could not be read). Weight excludes the detachable mic."
+    },
+    "core_attributes": {
+      "category_subtype": "headset",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "mac"
+      ],
+      "connection_type": [
+        "wired_3_5mm",
+        "wired_usb_c"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "great",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headset",
+      "audio_open_back": true,
+      "audio_has_mic": true,
+      "audio_mic_type": "detachable_boom",
+      "audio_mic_quality": "good",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "great",
+      "audio_immersion": "great",
+      "audio_isolation": "low",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 199,
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 28,
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "ok",
+      "audio_value_pick": false
+    }
+  },
+  {
+    "id": "hyperx_cloud_iii_s_wireless",
+    "name": "HyperX Cloud III S Wireless",
+    "brand": "HyperX",
+    "category": "audio",
+    "price_range_usd": [
+      130,
+      180
+    ],
+    "image_url": "https://hp.widen.net/content/czkllbpkqt/webp/czkllbpkqt.png?w=573&dpi=72&color=ffffff00",
+    "product_url": "https://www.hp.com/us-en/shop/pdp/hyperx-cloud-iii-s-wireless-gaming-headset-%28black%29",
+    "recommendation_tags": [
+      "wireless_gaming",
+      "long_battery",
+      "comfortable",
+      "value_pick",
+      "bluetooth"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "HP/HyperX + Tom's Hardware",
+      "last_verified": "2026-12",
+      "notes": "Weight excludes the 12 g boom mic. Battery is the 2.4GHz rating (200 h over Bluetooth)."
+    },
+    "core_attributes": {
+      "category_subtype": "headset",
+      "price_tier": "upper_midrange",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "switch",
+        "mobile",
+        "mac"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth"
+      ],
+      "wireless": true,
+      "battery_life_hr": 120,
+      "latency_class": "low",
+      "software_support": "good",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headset",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "detachable_boom",
+      "audio_mic_quality": "good",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "medium",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 340,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "dts_headphone_x"
+      ],
+      "audio_repairability": "ok",
+      "audio_value_pick": true
+    }
+  },
+  {
+    "id": "hyperx_cloud_alpha_2_wireless",
+    "name": "HyperX Cloud Alpha 2 Wireless",
+    "brand": "HyperX",
+    "category": "audio",
+    "price_range_usd": [
+      229,
+      300
+    ],
+    "image_url": "https://hp.widen.net/content/g6qpqhoaol/webp/g6qpqhoaol.png?w=573&dpi=72&color=ffffff00",
+    "product_url": "https://www.hp.com/us-en/shop/pdp/hyperx-cloud-alpha-2-wireless-gaming-headset",
+    "recommendation_tags": [
+      "wireless_gaming",
+      "long_battery",
+      "dual_wireless",
+      "comfortable",
+      "rgb",
+      "premium"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "HP/HyperX + Tom's Hardware",
+      "last_verified": "2026-12",
+      "notes": "250 h on 2.4GHz, 125 h with simultaneous Bluetooth."
+    },
+    "core_attributes": {
+      "category_subtype": "headset",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "switch",
+        "mobile",
+        "mac"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_3_5mm",
+        "wired_usb"
+      ],
+      "wireless": true,
+      "battery_life_hr": 250,
+      "latency_class": "low",
+      "software_support": "good",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headset",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "detachable_boom",
+      "audio_mic_quality": "good",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "medium",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 345,
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 64,
+      "audio_driver_type": "dynamic",
+      "audio_wireless_codec_support": [
+        "sbc",
+        "aac"
+      ],
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "ok",
+      "audio_value_pick": false
+    }
+  },
+  {
+    "id": "hyperx_cloud_alpha_air",
+    "name": "HyperX Cloud Alpha Air",
+    "brand": "HyperX",
+    "category": "audio",
+    "price_range_usd": [
+      130,
+      150
+    ],
+    "image_url": "https://hp.widen.net/content/xwv91macaw/webp/xwv91macaw.png?w=573&h=430&dpi=72&color=ffffff00",
+    "product_url": "https://www.hp.com/us-en/shop/pdp/hyperx-cloud-alpha-air-open-back-gaming-headset",
+    "recommendation_tags": [
+      "open_back",
+      "wired_gaming",
+      "comfortable",
+      "detachable_mic"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Tom's Hardware + TechRadar",
+      "last_verified": "2026-12",
+      "notes": "Weight omitted: reviews disagree (283 g vs 390 g)."
+    },
+    "core_attributes": {
+      "category_subtype": "headset",
+      "price_tier": "upper_midrange",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "mac"
+      ],
+      "connection_type": [
+        "wired_3_5mm",
+        "wired_usb"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
       "software_support": "basic",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headset",
+      "audio_open_back": true,
+      "audio_has_mic": true,
+      "audio_mic_type": "detachable_boom",
+      "audio_mic_quality": "good",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "low",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "ok",
+      "audio_value_pick": false
+    }
+  },
+  {
+    "id": "razer_blackshark_v3",
+    "name": "Razer BlackShark V3",
+    "brand": "Razer",
+    "category": "audio",
+    "price_range_usd": [
+      119,
+      150
+    ],
+    "image_url": "https://assets2.razerzone.com/images/pnx.assets/4da304168de9904976b4b5cbe8a38ab6/razer-blackshark-v3-ogimage-1200x630.webp",
+    "product_url": "https://www.razer.com/gaming-headsets/razer-blackshark-v3",
+    "recommendation_tags": [
+      "competitive_fps",
+      "wireless_gaming",
+      "great_mic",
+      "lightweight",
+      "long_battery",
+      "value_pick"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Razer + GamesRadar",
+      "last_verified": "2026-12",
+      "notes": "Xbox needs the Xbox version."
+    },
+    "core_attributes": {
+      "category_subtype": "headset",
+      "price_tier": "midrange",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile",
+        "mac"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth"
+      ],
+      "wireless": true,
+      "battery_life_hr": 70,
+      "latency_class": "very_low",
+      "software_support": "great",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headset",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "detachable_boom",
+      "audio_mic_quality": "great",
+      "audio_sound_signature": "bassy",
+      "audio_competitive_fps": "great",
+      "audio_immersion": "good",
+      "audio_isolation": "medium",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 270,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "ok",
+      "audio_value_pick": true
+    }
+  },
+  {
+    "id": "logitech_g_pro_x3_lightspeed",
+    "name": "Logitech G PRO X3 LIGHTSPEED Headset",
+    "brand": "Logitech",
+    "category": "audio",
+    "price_range_usd": [
+      220,
+      250
+    ],
+    "image_url": "https://resource.logitechg.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/pro-x3-lightspeed-pdp/gallery/pro-x3-lightspeed-headset-3qtr-front-left-angle-black-gallery-1.png",
+    "product_url": "https://www.logitechg.com/en-us/shop/p/pro-x3-lightspeed",
+    "recommendation_tags": [
+      "esports",
+      "pro_wireless",
+      "wireless_gaming",
+      "graphene_drivers",
+      "great_mic",
+      "long_battery"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Logitech G + Notebookcheck",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "headset",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "switch",
+        "mobile",
+        "mac"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_3_5mm"
+      ],
+      "wireless": true,
+      "battery_life_hr": 70,
+      "latency_class": "very_low",
+      "software_support": "great",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headset",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "detachable_boom",
+      "audio_mic_quality": "great",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "great",
+      "audio_immersion": "good",
+      "audio_isolation": "high",
+      "audio_anc": false,
+      "audio_comfort": "good",
+      "audio_weight_g": 356,
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 38,
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "ok",
+      "audio_value_pick": false
+    }
+  },
+  {
+    "id": "logitech_g522_lightspeed",
+    "name": "Logitech G522 LIGHTSPEED",
+    "brand": "Logitech",
+    "category": "audio",
+    "price_range_usd": [
+      120,
+      160
+    ],
+    "image_url": "https://resource.logitechg.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g522-lightspeed-pdp/gallery-images/g522-midnight-black-3qtr-front-left-gallery-1.png",
+    "product_url": "https://www.logitechg.com/en-us/shop/p/g522-lightspeed",
+    "recommendation_tags": [
+      "wireless_gaming",
+      "lightweight",
+      "rgb",
+      "comfortable",
+      "value_pick"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Logitech G + TechRadar",
+      "last_verified": "2026-12",
+      "notes": "40 h with default lighting, 90 h with RGB off."
+    },
+    "core_attributes": {
+      "category_subtype": "headset",
+      "price_tier": "upper_midrange",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "switch",
+        "mobile"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 40,
+      "latency_class": "low",
+      "software_support": "great",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headset",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "detachable_boom",
+      "audio_mic_quality": "good",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "low",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 290,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "ok",
+      "audio_value_pick": true
+    }
+  },
+  {
+    "id": "astro_a20_x",
+    "name": "Logitech G Astro A20 X",
+    "brand": "Astro",
+    "category": "audio",
+    "price_range_usd": [
+      139,
+      180
+    ],
+    "image_url": "https://resource.logitechg.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/a20-x-pdp/gallery/a20x-3qtr-front-with-receiver-black-gallery-1-new.png",
+    "product_url": "https://www.logitechg.com/en-us/shop/p/astro-a20-x",
+    "recommendation_tags": [
+      "wireless_gaming",
+      "playsync",
+      "multi_platform",
+      "xbox",
+      "playstation",
+      "rgb"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Logitech G + TechRadar",
+      "last_verified": "2026-12",
+      "notes": "40 h with default lighting, 90 h with RGB off."
+    },
+    "core_attributes": {
+      "category_subtype": "headset",
+      "price_tier": "upper_midrange",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "xbox",
+        "switch",
+        "mobile"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 40,
+      "latency_class": "low",
+      "software_support": "great",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headset",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "detachable_boom",
+      "audio_mic_quality": "good",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "low",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 290,
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 36,
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "none"
+      ],
+      "audio_repairability": "ok",
+      "audio_value_pick": false
+    }
+  },
+  {
+    "id": "corsair_hs80_v2_max_wireless",
+    "name": "Corsair HS80 v2 MAX Wireless",
+    "brand": "Corsair",
+    "category": "audio",
+    "price_range_usd": [
+      150,
+      200
+    ],
+    "image_url": "https://assets.corsair.com/image/upload/v1789411961/products/Gaming-Headsets/base-hs80-v2-max-config/gallery/HS80_v2_MAX_Artboard01_AA_hqru2h.png",
+    "product_url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011414-ww/hs80-v2-max-wireless-gaming-headset-ca-9011414-ww",
+    "recommendation_tags": [
+      "wireless_gaming",
+      "great_mic",
+      "long_battery",
+      "dolby_atmos",
+      "comfortable"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Corsair + Wccftech",
+      "last_verified": "2026-12",
+      "notes": "110 h is 2.4GHz with RGB off (65 h with RGB on). Dolby Atmos on PC only."
+    },
+    "core_attributes": {
+      "category_subtype": "headset",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "switch",
+        "mobile",
+        "mac"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth"
+      ],
+      "wireless": true,
+      "battery_life_hr": 110,
+      "latency_class": "low",
+      "software_support": "great",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headset",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "fixed_boom",
+      "audio_mic_quality": "great",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "medium",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 370,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "dolby_atmos"
+      ],
+      "audio_repairability": "ok",
+      "audio_value_pick": false
+    }
+  },
+  {
+    "id": "turtle_beach_stealth_pro_ii",
+    "name": "Turtle Beach Stealth Pro II",
+    "brand": "Turtle Beach",
+    "category": "audio",
+    "price_range_usd": [
+      275,
+      350
+    ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0556/5795/5430/files/TB_VariantImage_XB_Stealth_PRO_II_BLK_1106x840_2_21156a41-eced-4730-a581-926976741cba.png?v=1775833813",
+    "product_url": "https://www.turtlebeach.com/products/stealth-pro-ii-headset",
+    "recommendation_tags": [
+      "premium_gaming",
+      "wireless_gaming",
+      "anc",
+      "dual_battery",
+      "xbox",
+      "playstation",
+      "multi_platform"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Turtle Beach + Tom's Hardware",
+      "last_verified": "2026-12",
+      "notes": "40 h per battery, two swappable batteries included. Dolby Atmos on Xbox and PC."
+    },
+    "core_attributes": {
+      "category_subtype": "headset",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "xbox",
+        "mobile"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 40,
+      "latency_class": "low",
+      "software_support": "great",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headset",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "detachable_boom",
+      "audio_mic_quality": "good",
+      "audio_sound_signature": "v_shaped",
+      "audio_competitive_fps": "great",
+      "audio_immersion": "good",
+      "audio_isolation": "high",
+      "audio_anc": true,
+      "audio_comfort": "good",
+      "audio_weight_g": 393,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "dolby_atmos"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    }
+  },
+  {
+    "id": "epomaker_gx1",
+    "name": "Epomaker GX1",
+    "brand": "Epomaker",
+    "category": "audio",
+    "price_range_usd": [
+      42,
+      50
+    ],
+    "image_url": "https://epomaker.com/cdn/shop/files/EPOMAKERGX1HEADSETblack_2_5efae31d-d849-4b4d-9ca2-8884009c15a4.webp?v=1785913824",
+    "product_url": "https://epomaker.com/products/epomaker-gx1",
+    "recommendation_tags": [
+      "budget",
+      "wireless_gaming",
+      "open_back",
+      "rgb",
+      "value_pick"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Epomaker + SoundGuys",
+      "last_verified": "2026-12",
+      "notes": "No EQ or companion software was documented on the pages read."
+    },
+    "core_attributes": {
+      "category_subtype": "headset",
+      "price_tier": "budget",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "switch",
+        "mobile",
+        "mac"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_3_5mm",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 30,
+      "latency_class": "low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "headset",
+      "audio_open_back": true,
+      "audio_has_mic": true,
+      "audio_mic_type": "detachable_boom",
+      "audio_mic_quality": "ok",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "ok",
+      "audio_immersion": "ok",
+      "audio_isolation": "low",
+      "audio_anc": false,
+      "audio_comfort": "good",
+      "audio_weight_g": 320,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "poor",
+      "audio_value_pick": true
+    }
+  },
+  {
+    "id": "sony_playstation_pulse_wireless",
+    "name": "PlayStation PULSE Wireless Headset",
+    "brand": "Sony",
+    "category": "audio",
+    "price_range_usd": [
+      100,
+      100
+    ],
+    "image_url": "https://gmedia.playstation.com/is/image/SIEPDC/PULSE-WHITE-MIDNIGHTBLACK-PRGROUP-01-5x4-01-09jul26-_en",
+    "product_url": "https://www.playstation.com/en-us/accessories/pulse-wireless-headset/",
+    "recommendation_tags": [
+      "wireless_gaming",
+      "planar_magnetic",
+      "playstation",
+      "tempest_3d",
+      "bluetooth",
+      "value"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "PlayStation + GamingTrend",
+      "last_verified": "2026-12",
+      "notes": "Weight omitted: not found. eq_support false because no headset or app EQ was documented."
+    },
+    "core_attributes": {
+      "category_subtype": "headset",
+      "price_tier": "midrange",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "switch",
+        "mobile",
+        "mac"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth"
+      ],
+      "wireless": true,
+      "battery_life_hr": 30,
+      "latency_class": "low",
+      "software_support": "basic",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "headset",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "fixed_boom",
+      "audio_mic_quality": "ok",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "low",
+      "audio_anc": false,
+      "audio_comfort": "good",
+      "audio_needs_amp": "no",
+      "audio_driver_type": "planar",
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "poor",
+      "audio_value_pick": true
+    }
+  },
+  {
+    "id": "sony_wf_1000xm6",
+    "name": "Sony WF-1000XM6",
+    "brand": "Sony",
+    "category": "audio",
+    "price_range_usd": [
+      248,
+      330
+    ],
+    "image_url": "https://d1ncau8tqf99kp.cloudfront.net/converted/151997_original_local_1200x1050_v3_converted.webp",
+    "product_url": "https://electronics.sony.com/audio/headphones/truly-wireless-earbuds/p/wf1000xm6-b",
+    "recommendation_tags": [
+      "premium_tws",
+      "anc",
+      "travel",
+      "ldac",
+      "sony",
+      "multipoint"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "SoundGuys + Sony",
+      "last_verified": "2026-12",
+      "notes": "Weight is per earbud."
+    },
+    "core_attributes": {
+      "category_subtype": "earbud",
+      "price_tier": "premium",
+      "platform_fit": [
+        "mobile",
+        "pc"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "wireless": true,
+      "battery_life_hr": 8,
+      "latency_class": "high",
+      "software_support": "great",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "earbud",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "integrated",
+      "audio_mic_quality": "good",
+      "audio_sound_signature": "warm",
+      "audio_competitive_fps": "poor",
+      "audio_immersion": "good",
+      "audio_isolation": "high",
+      "audio_anc": true,
+      "audio_comfort": "good",
+      "audio_weight_g": 6.5,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_wireless_codec_support": [
+        "sbc",
+        "aac",
+        "ldac",
+        "lc3"
+      ],
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "poor",
+      "audio_value_pick": false
+    }
+  },
+  {
+    "id": "samsung_galaxy_buds4_pro",
+    "name": "Samsung Galaxy Buds4 Pro",
+    "brand": "Samsung",
+    "category": "audio",
+    "price_range_usd": [
+      190,
+      249
+    ],
+    "product_url": "https://www.samsung.com/us/audio-sound/galaxy-buds4-pro/",
+    "recommendation_tags": [
+      "premium_tws",
+      "anc",
+      "travel",
+      "samsung",
+      "samsung_ecosystem"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "SoundGuys + Samsung",
+      "last_verified": "2026-12",
+      "notes": "Weight is per earbud."
+    },
+    "core_attributes": {
+      "category_subtype": "earbud",
+      "price_tier": "premium",
+      "platform_fit": [
+        "mobile",
+        "pc"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "wireless": true,
+      "battery_life_hr": 6,
+      "latency_class": "medium",
+      "software_support": "great",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "earbud",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "integrated",
+      "audio_mic_quality": "good",
+      "audio_sound_signature": "v_shaped",
+      "audio_competitive_fps": "poor",
+      "audio_immersion": "good",
+      "audio_isolation": "high",
+      "audio_anc": true,
+      "audio_comfort": "good",
+      "audio_weight_g": 5.1,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "hybrid",
+      "audio_wireless_codec_support": [
+        "sbc",
+        "aac"
+      ],
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "poor",
+      "audio_value_pick": false
+    },
+    "image_url": "https://images.samsung.com/is/image/samsung/p6pim/us/sm-r640nzkaxar/gallery/us-galaxy-buds4-r640-sm-r640nzkaxar-555180147"
+  },
+  {
+    "id": "samsung_galaxy_buds4",
+    "name": "Samsung Galaxy Buds4",
+    "brand": "Samsung",
+    "category": "audio",
+    "price_range_usd": [
+      130,
+      179
+    ],
+    "product_url": "https://www.samsung.com/us/audio-sound/galaxy-buds4/",
+    "recommendation_tags": [
+      "samsung_ecosystem",
+      "anc",
+      "open_design",
+      "truly_wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "SoundGuys + Samsung",
+      "last_verified": "2026-12",
+      "notes": "Weight is per earbud."
+    },
+    "core_attributes": {
+      "category_subtype": "earbud",
+      "price_tier": "upper_midrange",
+      "platform_fit": [
+        "mobile",
+        "pc"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "wireless": true,
+      "battery_life_hr": 5,
+      "latency_class": "medium",
+      "software_support": "great",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "earbud",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "integrated",
+      "audio_mic_quality": "good",
+      "audio_sound_signature": "v_shaped",
+      "audio_competitive_fps": "poor",
+      "audio_immersion": "good",
+      "audio_isolation": "low",
+      "audio_anc": true,
+      "audio_comfort": "good",
+      "audio_weight_g": 4.6,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_wireless_codec_support": [
+        "sbc",
+        "aac"
+      ],
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "poor",
+      "audio_value_pick": false
+    },
+    "image_url": "https://images.samsung.com/is/image/samsung/p6pim/us/sm-r540nzkaxar/gallery/us-galaxy-buds4-r540-sm-r540nzkaxar-555318007"
+  },
+  {
+    "id": "sennheiser_momentum_true_wireless_5",
+    "name": "Sennheiser MOMENTUM True Wireless 5",
+    "brand": "Sennheiser",
+    "category": "audio",
+    "price_range_usd": [
+      300,
+      300
+    ],
+    "image_url": "https://us.sennheiser-hearing.com/cdn/shop/files/pDyR93fJmbK54RReL3Wc.jpg?v=1785881543",
+    "product_url": "https://us.sennheiser-hearing.com/products/momentum-true-wireless-5",
+    "recommendation_tags": [
+      "premium_tws",
+      "anc",
+      "music_first",
+      "warm_signature",
+      "replaceable_battery"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "SoundGuys + Sennheiser",
+      "last_verified": "2026-12",
+      "notes": "Weight is per earbud. Battery is the SoundGuys ANC-on figure; advertised maximum is 12 h."
+    },
+    "core_attributes": {
+      "category_subtype": "earbud",
+      "price_tier": "premium",
+      "platform_fit": [
+        "mobile",
+        "pc"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "wireless": true,
+      "battery_life_hr": 6,
+      "latency_class": "medium",
+      "software_support": "great",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "earbud",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "integrated",
+      "audio_mic_quality": "ok",
+      "audio_sound_signature": "warm",
+      "audio_competitive_fps": "poor",
+      "audio_immersion": "great",
+      "audio_isolation": "high",
+      "audio_anc": true,
+      "audio_comfort": "good",
+      "audio_weight_g": 7,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_wireless_codec_support": [
+        "sbc",
+        "aac",
+        "aptx",
+        "aptx_adaptive"
+      ],
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    }
+  },
+  {
+    "id": "soundcore_liberty_5_pro",
+    "name": "Soundcore Liberty 5 Pro",
+    "brand": "Soundcore",
+    "category": "audio",
+    "price_range_usd": [
+      170,
+      170
+    ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/soundcore-liberty-5-pro-noise-cancelling-earbuds.png?v=1779506189",
+    "product_url": "https://www.soundcore.com/products/liberty-5-pro",
+    "recommendation_tags": [
+      "anc",
+      "truly_wireless",
+      "ldac",
+      "phone_calls",
+      "multipoint"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Soundcore + SoundGuys",
+      "last_verified": "2026-12",
+      "notes": "Weight is per earbud."
+    },
+    "core_attributes": {
+      "category_subtype": "earbud",
+      "price_tier": "upper_midrange",
+      "platform_fit": [
+        "mobile",
+        "pc"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "wireless": true,
+      "battery_life_hr": 6.5,
+      "latency_class": "medium",
+      "software_support": "great",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "earbud",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "integrated",
+      "audio_mic_quality": "great",
+      "audio_sound_signature": "warm",
+      "audio_competitive_fps": "poor",
+      "audio_immersion": "good",
+      "audio_isolation": "high",
+      "audio_anc": true,
+      "audio_comfort": "good",
+      "audio_weight_g": 5.5,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_wireless_codec_support": [
+        "sbc",
+        "aac",
+        "ldac"
+      ],
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "poor",
+      "audio_value_pick": false
+    }
+  },
+  {
+    "id": "razer_hammerhead_v3_hyperspeed",
+    "name": "Razer Hammerhead V3 HyperSpeed",
+    "brand": "Razer",
+    "category": "audio",
+    "price_range_usd": [
+      127,
+      130
+    ],
+    "image_url": "https://assets2.razerzone.com/images/pnx.assets/14d2bb513d9949fcec5ef62e5d53881f/razer-hammerhead-v3-hyperspeed-ogimage_1200x630.webp",
+    "product_url": "https://www.razer.com/mobile-earphones/razer-hammerhead-v3-hyperspeed",
+    "recommendation_tags": [
+      "tws_gaming",
+      "wireless_gaming",
+      "anc",
+      "balanced_sound",
+      "multi_device"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Razer + SoundGuys",
+      "last_verified": "2026-12",
+      "notes": "Weight is per earbud. 7 h with ANC on, 10 h with ANC off. TechRadar calls the ANC mediocre."
+    },
+    "core_attributes": {
+      "category_subtype": "earbud",
+      "price_tier": "midrange",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "switch",
+        "mobile",
+        "mac"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth"
+      ],
+      "wireless": true,
+      "battery_life_hr": 7,
+      "latency_class": "low",
+      "software_support": "good",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "earbud",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "integrated",
+      "audio_mic_quality": "ok",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "medium",
+      "audio_anc": true,
+      "audio_comfort": "good",
+      "audio_weight_g": 5.6,
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 32,
+      "audio_driver_type": "dynamic",
+      "audio_wireless_codec_support": [
+        "sbc",
+        "aac"
+      ],
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "poor",
+      "audio_value_pick": false
+    }
+  },
+  {
+    "id": "google_pixel_buds_2a",
+    "name": "Google Pixel Buds 2a",
+    "brand": "Google",
+    "category": "audio",
+    "price_range_usd": [
+      99,
+      129
+    ],
+    "image_url": "https://lh3.googleusercontent.com/QSgF4x43zcaoQDMPYYY1UZOi9KH-7fCqXBdRZGp8uXm29Rs7kSgIy1f5_58T7_aOJMC4lAZrZAjddAVDDRiDtotxCFPqohiyVQ=s2046-w2046-e365-rw-v0-nu-rj-sc0xffffffff",
+    "product_url": "https://store.google.com/product/pixel_buds_2a",
+    "recommendation_tags": [
+      "google_ecosystem",
+      "anc",
+      "truly_wireless",
+      "value_pick",
+      "lightweight"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "SoundGuys + Google",
+      "last_verified": "2026-12",
+      "notes": "Weight is per earbud."
+    },
+    "core_attributes": {
+      "category_subtype": "earbud",
+      "price_tier": "midrange",
+      "platform_fit": [
+        "mobile",
+        "pc"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "wireless": true,
+      "battery_life_hr": 6.8,
+      "latency_class": "medium",
+      "software_support": "good",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "earbud",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "integrated",
+      "audio_mic_quality": "good",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "poor",
+      "audio_immersion": "ok",
+      "audio_isolation": "medium",
+      "audio_anc": true,
+      "audio_comfort": "great",
+      "audio_weight_g": 4.7,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_wireless_codec_support": [
+        "sbc",
+        "aac"
+      ],
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "ok",
+      "audio_value_pick": true
+    }
+  },
+  {
+    "id": "technics_eah_a1000",
+    "name": "Technics EAH-A1000",
+    "brand": "Technics",
+    "category": "audio",
+    "price_range_usd": [
+      450,
+      450
+    ],
+    "image_url": "https://us.technics.com/cdn/shop/files/A1000_BLACK_c03copy.jpg?v=1790689722",
+    "product_url": "https://us.technics.com/products/noise-cancelling-headphones-a1000",
+    "recommendation_tags": [
+      "premium_anc",
+      "travel",
+      "ldac",
+      "long_battery",
+      "audiophile",
+      "multipoint"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Technics + TechRadar",
+      "last_verified": "2026-12",
+      "notes": "45 h is ANC on over AAC/SBC; shorter with LDAC."
+    },
+    "core_attributes": {
+      "category_subtype": "headphone",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "mobile",
+        "pc",
+        "mac"
+      ],
+      "connection_type": [
+        "bluetooth",
+        "wired_3_5mm",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 45,
+      "latency_class": "high",
+      "software_support": "great",
       "eq_support": true,
       "availability_class": "easy",
       "audio_type": "headphone",
@@ -28650,20 +31721,436 @@
       "audio_immersion": "great",
       "audio_isolation": "high",
       "audio_anc": true,
-      "audio_comfort": "good",
-      "audio_weight_g": 350,
+      "audio_comfort": "great",
+      "audio_weight_g": 306,
       "audio_needs_amp": "no",
       "audio_driver_type": "dynamic",
       "audio_wireless_codec_support": [
         "sbc",
         "aac",
         "ldac",
-        "aptx_adaptive"
+        "lc3"
+      ],
+      "audio_virtual_surround": [
+        "dolby_atmos"
+      ],
+      "audio_repairability": "ok",
+      "audio_value_pick": false
+    }
+  },
+  {
+    "id": "nothing_headphone_a",
+    "name": "Nothing Headphone (a)",
+    "brand": "Nothing",
+    "category": "audio",
+    "price_range_usd": [
+      199,
+      199
+    ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0579/8091/1768/files/headphone-a-white-3_4-view-thumbnail.webp?v=1788842815",
+    "product_url": "https://us.nothing.tech/products/headphone-a",
+    "recommendation_tags": [
+      "anc",
+      "long_battery",
+      "ldac",
+      "transparent_design",
+      "commute"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "SoundGuys + Nothing",
+      "last_verified": "2026-12",
+      "notes": "75 h ANC on, 135 h ANC off."
+    },
+    "core_attributes": {
+      "category_subtype": "headphone",
+      "price_tier": "premium",
+      "platform_fit": [
+        "mobile",
+        "pc",
+        "mac"
+      ],
+      "connection_type": [
+        "bluetooth",
+        "wired_3_5mm",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 75,
+      "latency_class": "high",
+      "software_support": "great",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headphone",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "integrated",
+      "audio_mic_quality": "ok",
+      "audio_sound_signature": "warm",
+      "audio_competitive_fps": "poor",
+      "audio_immersion": "good",
+      "audio_isolation": "high",
+      "audio_anc": true,
+      "audio_comfort": "good",
+      "audio_weight_g": 310,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_wireless_codec_support": [
+        "sbc",
+        "aac",
+        "ldac"
       ],
       "audio_virtual_surround": [
         "none"
       ],
       "audio_repairability": "ok",
+      "audio_value_pick": true
+    }
+  },
+  {
+    "id": "cmf_headphone_pro",
+    "name": "CMF Headphone Pro",
+    "brand": "CMF",
+    "category": "audio",
+    "price_range_usd": [
+      49,
+      99
+    ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0579/8091/1768/files/cmf-headphone-pro-light-green-3_4-view-thumbnail.webp?v=1788842816",
+    "product_url": "https://us.nothing.tech/products/cmf-headphone-pro",
+    "recommendation_tags": [
+      "budget_anc",
+      "long_battery",
+      "ldac",
+      "value_pick",
+      "wireless_under_100"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "TechRadar + SoundGuys",
+      "last_verified": "2026-12",
+      "notes": "50 h ANC on, 100 h ANC off (rated)."
+    },
+    "core_attributes": {
+      "category_subtype": "headphone",
+      "price_tier": "lower_midrange",
+      "platform_fit": [
+        "mobile",
+        "pc",
+        "mac"
+      ],
+      "connection_type": [
+        "bluetooth",
+        "wired_3_5mm"
+      ],
+      "wireless": true,
+      "battery_life_hr": 50,
+      "latency_class": "high",
+      "software_support": "great",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headphone",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "integrated",
+      "audio_mic_quality": "ok",
+      "audio_sound_signature": "bassy",
+      "audio_competitive_fps": "poor",
+      "audio_immersion": "good",
+      "audio_isolation": "medium",
+      "audio_anc": true,
+      "audio_comfort": "good",
+      "audio_weight_g": 283,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_wireless_codec_support": [
+        "sbc",
+        "aac",
+        "ldac"
+      ],
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "ok",
+      "audio_value_pick": true
+    }
+  },
+  {
+    "id": "beats_360",
+    "name": "Beats 360",
+    "brand": "Beats",
+    "category": "audio",
+    "price_range_usd": [
+      250,
+      350
+    ],
+    "image_url": "https://www.beatsbydre.com/content/dam/beats/web/product/headphones/beats-360/global/og/beats-360-global-ogimage.jpg",
+    "product_url": "https://www.beatsbydre.com/headphones/beats-360",
+    "recommendation_tags": [
+      "premium_anc",
+      "sports",
+      "apple_ecosystem",
+      "beats",
+      "sweat_resistant"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Beats + SoundGuys",
+      "last_verified": "2026-12",
+      "notes": "No 3.5mm input."
+    },
+    "core_attributes": {
+      "category_subtype": "headphone",
+      "price_tier": "premium",
+      "platform_fit": [
+        "mobile",
+        "pc",
+        "mac"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "wireless": true,
+      "battery_life_hr": 32,
+      "latency_class": "high",
+      "software_support": "good",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headphone",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "integrated",
+      "audio_mic_quality": "good",
+      "audio_sound_signature": "v_shaped",
+      "audio_competitive_fps": "poor",
+      "audio_immersion": "good",
+      "audio_isolation": "high",
+      "audio_anc": true,
+      "audio_comfort": "great",
+      "audio_weight_g": 295,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_wireless_codec_support": [
+        "sbc",
+        "aac"
+      ],
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "ok",
+      "audio_value_pick": false
+    }
+  },
+  {
+    "id": "sony_wh_1000xm4c",
+    "name": "Sony WH-1000XM4C",
+    "brand": "Sony",
+    "category": "audio",
+    "price_range_usd": [
+      178,
+      300
+    ],
+    "image_url": "https://d1ncau8tqf99kp.cloudfront.net/converted/157771_original_local_1200x1050_v3_converted.webp",
+    "product_url": "https://electronics.sony.com/audio/headphones/headband/p/wh1000xm4c-b",
+    "recommendation_tags": [
+      "anc",
+      "travel",
+      "ldac",
+      "multipoint",
+      "replaceable_battery",
+      "value_pick",
+      "sony"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Sony + SoundGuys",
+      "last_verified": "2026-12",
+      "notes": "27 h ANC on, 34 h ANC off (rated)."
+    },
+    "core_attributes": {
+      "category_subtype": "headphone",
+      "price_tier": "premium",
+      "platform_fit": [
+        "mobile",
+        "pc",
+        "mac"
+      ],
+      "connection_type": [
+        "bluetooth",
+        "wired_3_5mm"
+      ],
+      "wireless": true,
+      "battery_life_hr": 27,
+      "latency_class": "high",
+      "software_support": "great",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headphone",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "integrated",
+      "audio_mic_quality": "ok",
+      "audio_sound_signature": "warm",
+      "audio_competitive_fps": "poor",
+      "audio_immersion": "great",
+      "audio_isolation": "high",
+      "audio_anc": true,
+      "audio_comfort": "great",
+      "audio_weight_g": 253,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_wireless_codec_support": [
+        "sbc",
+        "aac",
+        "ldac"
+      ],
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "good",
+      "audio_value_pick": true
+    }
+  },
+  {
+    "id": "bose_quietcomfort_headphones_2nd_gen",
+    "name": "Bose QuietComfort Headphones (2nd Gen)",
+    "brand": "Bose",
+    "category": "audio",
+    "price_range_usd": [
+      219,
+      359
+    ],
+    "product_url": "https://www.bose.com/QC2G-HEADPHONEARN.html",
+    "recommendation_tags": [
+      "premium_anc",
+      "travel",
+      "office",
+      "commute",
+      "comfortable",
+      "lightweight"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Bose + SoundGuys",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "headphone",
+      "price_tier": "premium",
+      "platform_fit": [
+        "mobile",
+        "pc",
+        "mac"
+      ],
+      "connection_type": [
+        "bluetooth",
+        "wired_3_5mm",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 24,
+      "latency_class": "medium",
+      "software_support": "good",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headphone",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "integrated",
+      "audio_mic_quality": "good",
+      "audio_sound_signature": "v_shaped",
+      "audio_competitive_fps": "poor",
+      "audio_immersion": "good",
+      "audio_isolation": "high",
+      "audio_anc": true,
+      "audio_comfort": "great",
+      "audio_weight_g": 230,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_wireless_codec_support": [
+        "sbc",
+        "aac"
+      ],
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "ok",
+      "audio_value_pick": false
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/QCHII27-Blk_PDP_E-Comm_Gallery_1_1500x1120_d46efa4f-bca3-40a2-be28-392126e58b6b.avif?v=1786619198"
+  },
+  {
+    "id": "sennheiser_momentum_5_wireless",
+    "name": "Sennheiser MOMENTUM 5 Wireless",
+    "brand": "Sennheiser",
+    "category": "audio",
+    "price_range_usd": [
+      350,
+      400
+    ],
+    "image_url": "https://us.sennheiser-hearing.com/cdn/shop/files/B4zhQXMJpkDkDNxYeCFk.jpg?v=1787684660",
+    "product_url": "https://us.sennheiser-hearing.com/products/momentum-5-wireless",
+    "recommendation_tags": [
+      "premium_anc",
+      "travel",
+      "long_battery",
+      "audiophile",
+      "replaceable_battery"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Sennheiser + SoundGuys",
+      "last_verified": "2026-12"
+    },
+    "core_attributes": {
+      "category_subtype": "headphone",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "mobile",
+        "pc",
+        "mac"
+      ],
+      "connection_type": [
+        "bluetooth",
+        "wired_3_5mm",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 57,
+      "latency_class": "high",
+      "software_support": "great",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headphone",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "integrated",
+      "audio_mic_quality": "good",
+      "audio_sound_signature": "warm",
+      "audio_competitive_fps": "poor",
+      "audio_immersion": "great",
+      "audio_isolation": "high",
+      "audio_anc": true,
+      "audio_comfort": "great",
+      "audio_weight_g": 291,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_wireless_codec_support": [
+        "sbc",
+        "aac",
+        "aptx",
+        "aptx_adaptive"
+      ],
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "good",
       "audio_value_pick": false
     }
   }

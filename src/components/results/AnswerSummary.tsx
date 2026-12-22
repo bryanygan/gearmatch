@@ -1,9 +1,10 @@
 import { useState, useCallback } from "react";
 import type { MouseQuizAnswers, AudioQuizAnswers, KeyboardQuizAnswers, MonitorQuizAnswers } from "@/lib/scoring";
 import { cn } from "@/lib/utils";
-import { useSearchParams } from "react-router-dom";
-import { Pencil, Check } from "lucide-react";
+import { Link, useSearchParams } from "react-router-dom";
+import { ListChecks, Pencil, Check } from "lucide-react";
 import { toast } from "sonner";
+import { getEditPath, toggleMultiSelect } from "@/lib/quiz/answers";
 import {
   Popover,
   PopoverContent,
@@ -13,15 +14,15 @@ import {
 interface AnswerSummaryProps {
   answers: MouseQuizAnswers | AudioQuizAnswers | KeyboardQuizAnswers | MonitorQuizAnswers;
   category: "mouse" | "audio" | "keyboard" | "monitor";
-  quizPath?: string;
-  searchParams?: URLSearchParams;
 }
 
 // Each entry: { key, label, options: [{value, label}] }
 interface AnswerPill {
   key: string;
   label: string;
-  currentValue: string;
+  /** Selected option values; multi-select questions may have several */
+  selected: string[];
+  multiSelect: boolean;
   options: { value: string; label: string }[];
 }
 
@@ -245,7 +246,7 @@ const categoryDisplayKeys: Record<string, string[]> = {
 // ─── Component ──────────────────────────────────────────────────────────────
 
 const AnswerSummary = ({ answers, category }: AnswerSummaryProps) => {
-  const [, setSearchParams] = useSearchParams();
+  const [searchParams, setSearchParams] = useSearchParams();
   const [openKey, setOpenKey] = useState<string | null>(null);
   const [flashKey, setFlashKey] = useState<string | null>(null);
 
@@ -270,21 +271,32 @@ const AnswerSummary = ({ answers, category }: AnswerSummaryProps) => {
       return {
         key,
         label,
-        currentValue,
+        selected: Array.isArray(rawVal) ? rawVal : [currentValue],
+        multiSelect: Array.isArray(rawVal),
         options: def?.options || [],
       };
     });
 
-  const handleSelect = useCallback((key: string, newValue: string, newLabel: string) => {
-    setOpenKey(null);
-    setFlashKey(key);
+  const handleSelect = useCallback((pill: AnswerPill, value: string) => {
+    const selected = pill.multiSelect ? toggleMultiSelect(pill.selected, value) : [value];
+    // A question needs at least one answer
+    if (selected.length === 0) return;
+    // Multi-select stays open, so several options can be changed in a row
+    if (!pill.multiSelect) setOpenKey(null);
+    setFlashKey(pill.key);
     setTimeout(() => setFlashKey(null), 1200);
     setSearchParams((prev) => {
       const next = new URLSearchParams(prev);
-      next.set(key, newValue);
+      next.set(pill.key, selected.join(","));
       return next;
     });
-    toast.success(`Updated to "${newLabel}" — recalculated matches!`, { duration: 2500 });
+    const newLabel = selected
+      .map((v) => pill.options.find((o) => o.value === v)?.label ?? v)
+      .join(", ");
+    toast.success(`Updated to "${newLabel}" — recalculated matches!`, {
+      id: `answer-${pill.key}`,
+      duration: 2500,
+    });
   }, [setSearchParams]);
 
   return (
@@ -297,7 +309,7 @@ const AnswerSummary = ({ answers, category }: AnswerSummaryProps) => {
                 type="button"
                 title={`Click to change: ${pill.label}`}
                 className={cn(
-                  "group flex items-center rounded-full px-3 py-1 text-sm cursor-pointer hover:ring-1 hover:ring-current transition-all",
+                  "group flex min-h-11 items-center rounded-full px-3 py-1 text-left text-sm cursor-pointer sm:min-h-8 hover:ring-1 hover:ring-current transition-all",
                   accentColor === "primary" && "bg-primary/10 text-primary",
                   accentColor === "accent" && "bg-accent/10 text-accent",
                   accentColor === "secondary" && "bg-secondary text-foreground",
@@ -310,18 +322,19 @@ const AnswerSummary = ({ answers, category }: AnswerSummaryProps) => {
               </button>
             </PopoverTrigger>
             <PopoverContent
-              className="w-56 p-1.5"
+              className="v2-quiz w-56 p-1.5"
               style={{ background: "var(--v2-bg-card)", borderColor: "var(--v2-border-bright)" }}
             >
               {pill.options.map((opt) => {
-                const isActive = pill.currentValue === opt.value || pill.currentValue.split(",").includes(opt.value);
+                const isActive = pill.selected.includes(opt.value);
                 return (
                   <button
                     key={opt.value}
                     type="button"
-                    onClick={() => handleSelect(pill.key, opt.value, opt.label)}
+                    aria-pressed={isActive}
+                    onClick={() => handleSelect(pill, opt.value)}
                     className={cn(
-                      "flex w-full items-center justify-between rounded-md px-3 py-2 text-sm transition-colors",
+                      "flex min-h-11 w-full items-center justify-between rounded-md px-3 py-2 text-left text-sm transition-colors",
                       isActive
                         ? cn(
                             accentColor === "primary" && "bg-primary/15 text-primary",
@@ -340,10 +353,17 @@ const AnswerSummary = ({ answers, category }: AnswerSummaryProps) => {
             </PopoverContent>
           </Popover>
           {index < pills.length - 1 && (
-            <span className="text-muted-foreground">•</span>
+            <span aria-hidden="true" className="hidden text-muted-foreground sm:inline">•</span>
           )}
         </span>
       ))}
+      <Link
+        to={getEditPath(category, searchParams)}
+        className="flex min-h-11 items-center gap-1.5 rounded-full px-3 text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline sm:min-h-8"
+      >
+        <ListChecks aria-hidden="true" className="h-4 w-4" />
+        Edit all answers
+      </Link>
     </div>
   );
 };

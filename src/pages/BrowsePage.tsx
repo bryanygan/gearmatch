@@ -6,47 +6,15 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { getMouseProducts, getAudioProducts, getKeyboardProducts, getMonitorProducts } from "@/data/products";
 import ProductBrowseCard from "@/components/browse/ProductBrowseCard";
+import { priceInRange, sortProducts, type PriceFilter, type SortOption } from "@/lib/browse";
 import type { MouseProduct, AudioProduct, KeyboardProduct, MonitorProduct } from "@/types/products";
 
 type Category = "all" | "mouse" | "audio" | "keyboard" | "monitor";
 type WirelessFilter = "all" | "wireless" | "wired";
-type PriceFilter = "any" | "budget" | "mid-range" | "premium";
-type SortOption = "best" | "price-asc" | "price-desc" | "name";
 
 type AnyProduct = MouseProduct | AudioProduct | KeyboardProduct | MonitorProduct;
 
 const PAGE_SIZE = 24;
-
-function priceInRange(product: AnyProduct, priceFilter: PriceFilter): boolean {
-  if (priceFilter === "any") return true;
-  const cat = product.category;
-  const avg = (product.price_range_usd[0] + product.price_range_usd[1]) / 2;
-  const budgetMax = cat === "mouse" ? 50 : cat === "audio" ? 75 : cat === "keyboard" ? 100 : 300;
-  const midMax = cat === "mouse" ? 120 : cat === "audio" ? 200 : cat === "keyboard" ? 200 : 700;
-  if (priceFilter === "budget") return avg <= budgetMax;
-  if (priceFilter === "mid-range") return avg > budgetMax && avg <= midMax;
-  if (priceFilter === "premium") return avg > midMax;
-  return true;
-}
-
-function sortProducts(products: AnyProduct[], sort: SortOption): AnyProduct[] {
-  const sorted = [...products];
-  if (sort === "price-asc") {
-    sorted.sort((a, b) => a.price_range_usd[0] - b.price_range_usd[0]);
-  } else if (sort === "price-desc") {
-    sorted.sort((a, b) => b.price_range_usd[1] - a.price_range_usd[1]);
-  } else if (sort === "name") {
-    sorted.sort((a, b) => a.name.localeCompare(b.name));
-  } else {
-    // best match: high confidence + available products first
-    const confScore = (p: AnyProduct) => {
-      const c = p.data_quality.data_confidence;
-      return c === "high" ? 2 : c === "medium" ? 1 : 0;
-    };
-    sorted.sort((a, b) => confScore(b) - confScore(a));
-  }
-  return sorted;
-}
 
 const CATEGORY_LABELS: Record<Category, string> = {
   all: "All",

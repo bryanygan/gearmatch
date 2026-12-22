@@ -56,7 +56,9 @@ const PrivacyPage = () => {
                     <strong className="text-foreground">Quiz Answers:</strong> When you
                     take a quiz, your answers are encoded in the URL. This allows you to
                     bookmark and share your results. We do not store your quiz answers on
-                    our servers — they exist only in your browser's address bar.
+                    our servers. Until you finish, your answers are also kept in your
+                    browser's localStorage so you can resume; they are removed when you
+                    see your results or start over.
                   </p>
                   <p>
                     <strong className="text-foreground">Loadout Preferences:</strong> If

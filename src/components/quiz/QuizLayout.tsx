@@ -1,16 +1,19 @@
 import { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 import { Link } from "react-router-dom";
+import type { QuizAccentColor } from "@/lib/quiz/types";
 
 interface QuizLayoutProps {
   children: ReactNode;
-  accentColor?: "primary" | "accent" | "secondary" | "tertiary";
+  /** Action bar that stays in view below the scrolling content */
+  footer?: ReactNode;
+  accentColor?: QuizAccentColor;
 }
 
-const QuizLayout = ({ children, accentColor = "primary" }: QuizLayoutProps) => {
+const QuizLayout = ({ children, footer, accentColor = "primary" }: QuizLayoutProps) => {
   return (
     <div
-      className="h-dvh flex flex-col overflow-hidden"
+      className="v2-quiz h-dvh flex flex-col overflow-hidden"
       style={{ background: "var(--v2-bg)", color: "var(--v2-text)" }}
     >
       {/* Header — matches NavbarV2 style */}
@@ -22,7 +25,7 @@ const QuizLayout = ({ children, accentColor = "primary" }: QuizLayoutProps) => {
           borderBottom: "1px solid rgba(0, 255, 157, 0.12)",
         }}
       >
-        <div className="mx-auto flex h-16 max-w-4xl items-center justify-between px-6">
+        <div className="mx-auto flex h-16 max-w-4xl items-center justify-between px-4 sm:px-6">
           <Link to="/" className="flex items-center gap-3 group">
             <img
               src="/gearmatchlogo.svg"
@@ -43,20 +46,13 @@ const QuizLayout = ({ children, accentColor = "primary" }: QuizLayoutProps) => {
 
           <Link
             to="/"
-            className="transition-colors duration-200"
+            className="flex min-h-11 items-center text-muted-foreground transition-colors duration-200 hover:text-primary"
             style={{
               fontFamily: "var(--v2-font-ui)",
               fontSize: "13px",
               letterSpacing: "0.06em",
               textTransform: "uppercase",
-              color: "var(--v2-text-muted)",
             }}
-            onMouseEnter={(e) =>
-              (e.currentTarget.style.color = "var(--v2-primary)")
-            }
-            onMouseLeave={(e) =>
-              (e.currentTarget.style.color = "var(--v2-text-muted)")
-            }
           >
             Exit Quiz
           </Link>
@@ -64,7 +60,20 @@ const QuizLayout = ({ children, accentColor = "primary" }: QuizLayoutProps) => {
       </header>
 
       {/* Main content */}
-      <main className="mx-auto flex flex-1 flex-col min-h-0 overflow-y-auto w-full max-w-4xl px-6 pb-4 md:pb-6 pt-20">{children}</main>
+      <main className="relative z-10 min-h-0 w-full flex-1 overflow-y-auto overflow-x-hidden pt-16">
+        <div className="mx-auto flex min-h-full max-w-4xl flex-col px-4 py-4 sm:px-6 md:py-8">
+          {children}
+        </div>
+      </main>
+
+      {footer && (
+        <footer
+          className="relative z-10 shrink-0 border-t border-[var(--v2-border)] bg-[var(--v2-bg-surface)]"
+          style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
+        >
+          <div className="mx-auto flex max-w-4xl flex-col gap-2 px-4 py-3 sm:px-6">{footer}</div>
+        </footer>
+      )}
 
       {/* Decorative background elements */}
       <div className="pointer-events-none fixed inset-0 overflow-hidden">

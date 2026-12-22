@@ -51,7 +51,7 @@ const ResultsLayout = ({
   const categoryLabel = config.label;
 
   return (
-    <div className="min-h-screen" style={{ background: "var(--v2-bg)", color: "var(--v2-text)" }}>
+    <div className="v2-quiz min-h-screen" style={{ background: "var(--v2-bg)", color: "var(--v2-text)" }}>
       {/* Header */}
       <header
         className="fixed left-0 right-0 top-0 z-50"
@@ -61,7 +61,7 @@ const ResultsLayout = ({
           borderBottom: "1px solid rgba(0, 255, 157, 0.12)",
         }}
       >
-        <div className="mx-auto flex h-16 max-w-5xl items-center justify-between px-6">
+        <div className="mx-auto flex h-16 max-w-5xl items-center justify-between gap-2 px-4 sm:px-6">
           <div className="flex items-center gap-4">
             <Link to="/" className="flex items-center gap-3 group">
               <img
@@ -101,7 +101,7 @@ const ResultsLayout = ({
               variant="outline"
               size="sm"
               onClick={handleShare}
-              className="gap-2"
+              className="h-11 min-w-11 gap-2 sm:h-9"
               aria-label="Share results"
             >
               <Share2 className="h-4 w-4" />
@@ -111,11 +111,11 @@ const ResultsLayout = ({
               variant="outline"
               size="sm"
               onClick={onRetakeQuiz}
-              className="gap-2"
+              className="h-11 min-w-11 gap-2 sm:h-9"
+              aria-label="Retake Quiz"
             >
               <RotateCcw className="h-4 w-4" />
               <span className="hidden sm:inline">Retake Quiz</span>
-              <span className="sm:hidden">Retake</span>
             </Button>
           </div>
         </div>

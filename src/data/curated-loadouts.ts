@@ -12,7 +12,7 @@ export const CURATED_LOADOUTS: readonly Loadout[] = [
     id: "budget-fps-setup",
     name: "Budget FPS Setup",
     description:
-      "A punchy starter kit for competitive FPS gaming. Magnetic hall-effect keyboard with rapid trigger, a wireless ultralight mouse, gaming IEM with detachable mic, and a 280Hz monitor — all under $260.",
+      "A punchy starter kit for competitive FPS gaming. Magnetic hall-effect keyboard with rapid trigger, a wireless ultralight mouse, gaming IEM with detachable mic, and a 280Hz monitor.",
     items: [
       {
         productId: "mchose_l7_pro",
@@ -35,7 +35,7 @@ export const CURATED_LOADOUTS: readonly Loadout[] = [
         addedAt: 1700000000000,
       },
     ],
-    totalPriceRange: [290, 344],
+    totalPriceRange: [310, 388],
     createdAt: 1700000000000,
     updatedAt: 1743120000000,
     tags: ["budget", "fps", "hall-effect", "rapid-trigger"],
@@ -53,7 +53,7 @@ export const CURATED_LOADOUTS: readonly Loadout[] = [
         addedAt: 1700000000000,
       },
       {
-        productId: "audeze_maxwell",
+        productId: "audeze_maxwell_2",
         category: "audio",
         addedAt: 1700000000000,
       },
@@ -68,7 +68,7 @@ export const CURATED_LOADOUTS: readonly Loadout[] = [
         addedAt: 1700000000000,
       },
     ],
-    totalPriceRange: [990, 1180],
+    totalPriceRange: [1318, 1579],
     createdAt: 1700000000000,
     updatedAt: 1743120000000,
     tags: ["premium", "productivity", "ergonomic", "multi-device"],
@@ -101,7 +101,7 @@ export const CURATED_LOADOUTS: readonly Loadout[] = [
         addedAt: 1700000000000,
       },
     ],
-    totalPriceRange: [1030, 1285],
+    totalPriceRange: [1070, 1280],
     createdAt: 1700000000000,
     updatedAt: 1743120000000,
     tags: ["esports", "competitive", "low-latency", "performance"],
@@ -134,7 +134,7 @@ export const CURATED_LOADOUTS: readonly Loadout[] = [
         addedAt: 1700000000000,
       },
     ],
-    totalPriceRange: [870, 1120],
+    totalPriceRange: [1169, 1369],
     createdAt: 1700000000000,
     updatedAt: 1743120000000,
     tags: ["streaming", "content-creation", "oled", "mic-quality"],
