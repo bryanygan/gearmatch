@@ -3,6 +3,7 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { sanitizeUrl } from "@/utils/sanitize-url";
+import { KEYBOARD_FORM_FACTOR_LABELS } from "@/lib/keyboard-labels";
 import type { MouseProduct, AudioProduct, KeyboardProduct, MonitorProduct } from "@/types/products";
 
 type AnyProduct = MouseProduct | AudioProduct | KeyboardProduct | MonitorProduct;
@@ -30,12 +31,8 @@ function getSpecTags(product: AnyProduct): string[] {
   }
   if (product.category === "keyboard") {
     const k = (product as KeyboardProduct).core_attributes;
-    const ffMap: Record<string, string> = {
-      "60_percent": "60%", "65_percent": "65%", "75_percent": "75%",
-      "tkl_80_percent": "TKL", "full_size_100_percent": "Full-Size",
-    };
     return [
-      ffMap[k.keyboard_form_factor] ?? k.keyboard_form_factor,
+      KEYBOARD_FORM_FACTOR_LABELS[k.keyboard_form_factor],
       (k.keyboard_switch_feel ?? "").charAt(0).toUpperCase() + (k.keyboard_switch_feel ?? "").slice(1),
       k.wireless ? "Wireless" : "Wired",
     ].filter(Boolean);
@@ -79,7 +76,9 @@ const ProductBrowseCard = ({ product }: ProductBrowseCardProps) => {
           <span className={cn("rounded-full px-2 py-0.5 text-xs font-medium", categoryColors[product.category])}>
             {product.category.charAt(0).toUpperCase() + product.category.slice(1)}
           </span>
-          {product.data_quality.data_confidence === "high" && (
+          {product.recommendation_tags.includes("discontinued") ? (
+            <span className="text-[10px] text-muted-foreground">Discontinued</span>
+          ) : product.data_quality.data_confidence === "high" && (
             <span className="text-[10px] text-green-600">Verified</span>
           )}
         </div>

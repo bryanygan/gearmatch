@@ -78,7 +78,8 @@ function evaluateQuality<TAnswers>(
     tags.includes("budget_value") ||
     ca.mouse_value_pick === true ||
     ca.audio_value_pick === true ||
-    ca.keyboard_value_pick === true;
+    ca.keyboard_value_pick === true ||
+    ca.monitor_value_pick === true;
 
   if (isValuePick) {
     points += 2;

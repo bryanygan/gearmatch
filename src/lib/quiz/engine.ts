@@ -41,7 +41,7 @@ export class QuizEngine<TAnswers extends object> {
     this.state = {
       mode,
       currentQuestionIndex: 0,
-      answers: initialAnswers ?? ({} as Partial<TAnswers>),
+      answers: { ...initialAnswers } as Partial<TAnswers>,
       skippedQuestions: [],
     };
   }
@@ -57,21 +57,45 @@ export class QuizEngine<TAnswers extends object> {
    * 2. showWhen condition (if present)
    */
   getVisibleQuestions(): EnhancedQuizQuestion<TAnswers>[] {
+    return this.resolve().visible;
+  }
+
+  /**
+   * Answers to the visible questions only. An answer to a question that no
+   * longer applies stays in the state (so it comes back if the question does)
+   * but is left out here.
+   */
+  getActiveAnswers(): Partial<TAnswers> {
+    return this.resolve().active;
+  }
+
+  /**
+   * Walk the questions in order, so that a hidden question's leftover answer
+   * cannot decide whether a later question is shown. A showWhen condition may
+   * therefore only depend on questions that come before it.
+   */
+  private resolve() {
     const allowedCategories = QUIZ_MODE_CONFIG[this.state.mode].categories;
+    const visible: EnhancedQuizQuestion<TAnswers>[] = [];
+    const active: Partial<TAnswers> = {};
 
-    return this.questions.filter((q) => {
-      // Check category
-      if (!allowedCategories.includes(q.category)) {
-        return false;
+    for (const q of this.questions) {
+      if (!allowedCategories.includes(q.category)) continue;
+      if (q.showWhen && !q.showWhen(active)) continue;
+      visible.push(q);
+      if (this.hasAnswer(q.id)) {
+        const key = q.id as keyof TAnswers;
+        active[key] = this.state.answers[key];
       }
+    }
+    return { visible, active };
+  }
 
-      // Check conditional display
-      if (q.showWhen && !q.showWhen(this.state.answers)) {
-        return false;
-      }
-
-      return true;
-    });
+  /**
+   * First visible question without an answer, or null when all have one.
+   */
+  getFirstUnansweredQuestion(): EnhancedQuizQuestion<TAnswers> | null {
+    return this.getVisibleQuestions().find((q) => !this.hasAnswer(q.id)) ?? null;
   }
 
   /**
@@ -116,7 +140,7 @@ export class QuizEngine<TAnswers extends object> {
     for (const cat of allowedCategories) {
       const catQuestions = visible.filter((q) => q.category === cat);
       const answeredCount = catQuestions.filter(
-        (q) => q.id in this.state.answers || this.state.skippedQuestions.includes(q.id)
+        (q) => this.hasAnswer(q.id) || this.state.skippedQuestions.includes(q.id)
       ).length;
 
       categories.push({
@@ -143,7 +167,7 @@ export class QuizEngine<TAnswers extends object> {
     const coreQuestions = this.questions.filter((q) => q.category === "core");
     return coreQuestions.every(
       (q) =>
-        q.id in this.state.answers ||
+        this.hasAnswer(q.id) ||
         this.state.skippedQuestions.includes(q.id) ||
         (q.showWhen && !q.showWhen(this.state.answers))
     );
@@ -310,21 +334,31 @@ export class QuizEngine<TAnswers extends object> {
   // ===========================================================================
 
   /**
-   * Get all answers with defaults applied for unanswered/skipped questions.
-   * This is what should be passed to the scoring engine.
+   * Get the answers to pass to the scoring engine.
+   *
+   * Visible questions give their answer. Unanswered questions, and questions
+   * the chosen mode does not ask, give their default so quick mode still gets
+   * valid answers. A question whose showWhen condition is not met is left out:
+   * the scoring rules treat a missing answer as neutral, while a default would
+   * score products on something the user was never asked.
    */
   getFinalAnswers(): TAnswers {
-    const answers = { ...this.state.answers } as TAnswers;
+    const { visible, active } = this.resolve();
+    const answers: Partial<TAnswers> = {};
 
-    // Apply defaults for ALL questions with defaults (not just visible ones)
-    // This ensures quick mode still gets valid answers for scoring
     for (const q of this.questions) {
-      if (!(q.id in answers) && q.defaultValue !== undefined) {
-        (answers as Record<string, unknown>)[q.id] = q.defaultValue;
+      const key = q.id as keyof TAnswers;
+      if (key in active) {
+        answers[key] = active[key];
+        continue;
+      }
+      const applies = visible.includes(q) || !q.showWhen || q.showWhen(answers);
+      if (applies && q.defaultValue !== undefined) {
+        answers[key] = q.defaultValue as TAnswers[keyof TAnswers];
       }
     }
 
-    return answers;
+    return answers as TAnswers;
   }
 
   /**
@@ -342,7 +376,11 @@ export class QuizEngine<TAnswers extends object> {
    * Export the current state for persistence or URL serialization.
    */
   exportState(): QuizState<TAnswers> {
-    return { ...this.state };
+    return {
+      ...this.state,
+      answers: { ...this.state.answers },
+      skippedQuestions: [...this.state.skippedQuestions],
+    };
   }
 
   /**
@@ -359,6 +397,11 @@ export class QuizEngine<TAnswers extends object> {
     if (state.skippedQuestions) {
       this.state.skippedQuestions = [...state.skippedQuestions];
     }
+    const lastIndex = Math.max(0, this.getVisibleQuestions().length - 1);
+    this.state.currentQuestionIndex = Math.min(
+      Math.max(0, this.state.currentQuestionIndex),
+      lastIndex
+    );
   }
 
   /**

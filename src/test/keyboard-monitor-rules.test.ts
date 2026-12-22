@@ -209,11 +209,11 @@ describe("Keyboard formFactorRule", () => {
     expect(result.points).toBe(14);
   });
 
-  it("gives 5 for mismatched form factor", () => {
+  it("gives 2 for mismatched form factor", () => {
     const answers = { ...baseKbAnswers, "form-factor": ["60-65-percent"] as KeyboardQuizAnswers["form-factor"] };
     const product = createMockKeyboard({ keyboard_form_factor: "full_size_100_percent" });
     const result = kbFormFactorRule.evaluate(answers, product);
-    expect(result.points).toBe(5);
+    expect(result.points).toBe(2);
   });
 });
 

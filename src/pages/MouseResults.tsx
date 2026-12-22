@@ -178,7 +178,7 @@ const MouseResults = () => {
             Your Curated Mouse Matches
           </h1>
           <div className="mx-auto max-w-2xl">
-            <AnswerSummary answers={answers} category="mouse" quizPath="/quiz/mouse" searchParams={searchParams} />
+            <AnswerSummary answers={answers} category="mouse" />
           </div>
         </div>
 

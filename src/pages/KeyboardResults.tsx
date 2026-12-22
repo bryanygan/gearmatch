@@ -175,7 +175,7 @@ const KeyboardResults = () => {
             Your Curated Keyboard Matches
           </h1>
           <div className="mx-auto max-w-2xl">
-            <AnswerSummary answers={answers} category="keyboard" quizPath="/quiz/keyboard" searchParams={searchParams} />
+            <AnswerSummary answers={answers} category="keyboard" />
           </div>
         </div>
 

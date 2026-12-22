@@ -7,6 +7,7 @@
 
 import type { KeyboardProduct } from "@/types/products";
 import type { KeyboardQuizAnswers, ScoringRule, RuleResult } from "./types";
+import { KEYBOARD_FORM_FACTOR_LABELS } from "@/lib/keyboard-labels";
 import { makeQualityRule } from "./quality-rule";
 
 // =============================================================================
@@ -123,7 +124,7 @@ export const primaryUseRule: ScoringRule<KeyboardQuizAnswers, KeyboardProduct> =
 };
 
 // =============================================================================
-// Rule 2: Form Factor Match (weight: 0.20, max: 20 points)
+// Rule 2: Form Factor Match (weight: 0.25, max: 20 points)
 // =============================================================================
 
 /**
@@ -131,7 +132,7 @@ export const primaryUseRule: ScoringRule<KeyboardQuizAnswers, KeyboardProduct> =
  */
 export const formFactorRule: ScoringRule<KeyboardQuizAnswers, KeyboardProduct> = {
   name: "Form Factor",
-  weight: 0.17, // Reduced from 0.20 to accommodate new rules
+  weight: 0.25, // A layout the user did not ask for should rarely reach the top picks
   maxPoints: 20,
   evaluate: (answers, product): RuleResult => {
     const preferences = answers["form-factor"];
@@ -156,7 +157,7 @@ export const formFactorRule: ScoringRule<KeyboardQuizAnswers, KeyboardProduct> =
       if (matches[preference]?.includes(formFactor)) {
         return {
           points: 20,
-          reason: `Perfect ${formFactor.replace(/_/g, " ").replace("percent", "%")} layout match`,
+          reason: `Perfect ${KEYBOARD_FORM_FACTOR_LABELS[formFactor]} layout match`,
         };
       }
     }
@@ -166,15 +167,15 @@ export const formFactorRule: ScoringRule<KeyboardQuizAnswers, KeyboardProduct> =
       if (acceptable[preference]?.includes(formFactor)) {
         return {
           points: 14,
-          reason: `Close size match with ${formFactor.replace(/_/g, " ").replace("percent", "%")} layout`,
+          reason: `Close size match with ${KEYBOARD_FORM_FACTOR_LABELS[formFactor]} layout`,
           concern: "Slightly different layout than preferred",
         };
       }
     }
 
     return {
-      points: 5,
-      concern: `Layout (${formFactor.replace(/_/g, " ")}) differs from your preferences`,
+      points: 2,
+      concern: `Layout (${KEYBOARD_FORM_FACTOR_LABELS[formFactor]}) differs from your preferences`,
     };
   },
 };
@@ -546,15 +547,15 @@ export const priorityFeatureRule: ScoringRule<KeyboardQuizAnswers, KeyboardProdu
 };
 
 // =============================================================================
-// Rule 7: Budget Match (weight: 0.10, max: 10 points — bonus, no penalty)
+// Rule 7: Budget Match (weight: 0.15, max: 10 points)
 // =============================================================================
 
 /**
- * Provides bonus points for products within budget, no penalty for over-budget.
+ * Full points within budget; points fall the further a product is over it.
  */
 export const budgetMatchRule: ScoringRule<KeyboardQuizAnswers, KeyboardProduct> = {
   name: "Budget Match",
-  weight: 0.07, // Reduced from 0.10 to accommodate new rules
+  weight: 0.15,
   maxPoints: 10,
   evaluate: (answers, product): RuleResult => {
     const budgetPrefs = answers.budget;
@@ -595,7 +596,7 @@ export const budgetMatchRule: ScoringRule<KeyboardQuizAnswers, KeyboardProduct> 
       return { points: 7, reason: "Under budget — savings available" };
     }
 
-    // Over budget — still give some points, just note the concern
+    // Over budget — fewer points the further over it is
     const highestBudget = budgetPrefs.reduce((highest, pref) => {
       const [, max] = budgetRanges[pref];
       return Math.max(highest, max);
@@ -609,7 +610,7 @@ export const budgetMatchRule: ScoringRule<KeyboardQuizAnswers, KeyboardProduct> 
       };
     }
     return {
-      points: 3,
+      points: overAmount <= 100 ? 2 : 0,
       concern: `Over budget (~$${Math.round(overAmount)} more)`,
     };
   },
@@ -782,14 +783,14 @@ export const keycapMaterialRule: ScoringRule<KeyboardQuizAnswers, KeyboardProduc
 
 /**
  * All keyboard scoring rules in evaluation order.
- * Weights sum to 1.0:
+ * Weights are relative; the engine normalizes them by their sum:
  * - Primary Use: 0.20
- * - Form Factor: 0.17
+ * - Form Factor: 0.25
  * - Switch Type: 0.12
  * - Gaming Features: 0.12
  * - Connectivity: 0.12
  * - Priority Feature: 0.08
- * - Budget Match: 0.07
+ * - Budget Match: 0.15
  * - Switch Technology: 0.06 (NEW)
  * - Media Controls: 0.03 (NEW)
  * - Keycap Material: 0.03 (NEW)

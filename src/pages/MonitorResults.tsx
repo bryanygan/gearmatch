@@ -179,7 +179,7 @@ const MonitorResults = () => {
             Your Curated Monitor Matches
           </h1>
           <div className="mx-auto max-w-2xl">
-            <AnswerSummary answers={answers} category="monitor" quizPath="/quiz/monitor" searchParams={searchParams} />
+            <AnswerSummary answers={answers} category="monitor" />
           </div>
         </div>
 

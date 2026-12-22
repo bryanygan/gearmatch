@@ -1,4 +1,4 @@
-import { memo, type ReactNode } from "react";
+import { memo, useState } from "react";
 import { HelpCircle } from "lucide-react";
 import {
   Tooltip,
@@ -9,34 +9,40 @@ import {
 
 interface QuizHelpTooltipProps {
   content: string;
-  children?: ReactNode;
+  /** Accessible name of the trigger */
+  label?: string;
   side?: "top" | "right" | "bottom" | "left";
 }
 
 /**
- * Help tooltip component for quiz questions and options.
- * Displays an info icon that shows help text on hover/focus.
+ * Info icon that shows help text on hover, focus or tap.
  */
 const QuizHelpTooltip = memo(function QuizHelpTooltip({
   content,
-  children,
-  side = "top",
+  label = "More information",
+  side = "bottom",
 }: QuizHelpTooltipProps) {
+  const [open, setOpen] = useState(false);
+
   return (
     <TooltipProvider delayDuration={200}>
-      <Tooltip>
+      <Tooltip open={open} onOpenChange={setOpen}>
         <TooltipTrigger asChild>
-          {children ?? (
-            <button
-              type="button"
-              className="inline-flex items-center justify-center rounded-full p-1 text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2"
-              aria-label="More information"
-            >
-              <HelpCircle className="h-4 w-4" />
-            </button>
-          )}
+          <button
+            type="button"
+            // Radix closes a tooltip on press, so touch users would never see it
+            onPointerDown={(e) => e.preventDefault()}
+            onClick={(e) => {
+              e.preventDefault();
+              setOpen(true);
+            }}
+            className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            aria-label={label}
+          >
+            <HelpCircle className="h-4 w-4" />
+          </button>
         </TooltipTrigger>
-        <TooltipContent side={side} className="max-w-xs text-sm">
+        <TooltipContent side={side} collisionPadding={16} className="max-w-xs text-sm">
           <p>{content}</p>
         </TooltipContent>
       </Tooltip>

@@ -1,9 +1,11 @@
 import { describe, it, expect } from "vitest";
 import { render, screen, fireEvent } from "@testing-library/react";
-import { MemoryRouter } from "react-router-dom";
+import type { ComponentProps, ReactElement } from "react";
+import { MemoryRouter, useLocation } from "react-router-dom";
 import QuizProgress from "@/components/quiz/QuizProgress";
 import QuizOptionCard from "@/components/quiz/QuizOptionCard";
 import QuizSkipButton from "@/components/quiz/QuizSkipButton";
+import { RadioGroup } from "@/components/ui/radio-group";
 import { ErrorBoundary } from "@/components/ErrorBoundary";
 import AnswerSummary from "@/components/results/AnswerSummary";
 import NoResultsMessage from "@/components/results/NoResultsMessage";
@@ -27,17 +29,20 @@ describe("QuizProgress", () => {
     expect(screen.getByText("40%")).toBeDefined();
   });
 
-  it("renders back button when onBack provided and not first step", () => {
-    const onBack = vi.fn();
-    render(<QuizProgress currentStep={2} totalSteps={5} onBack={onBack} />);
-    const backButton = screen.getByRole("button");
-    fireEvent.click(backButton);
-    expect(onBack).toHaveBeenCalledOnce();
+  it("exposes the progress to assistive technology", () => {
+    render(<QuizProgress currentStep={3} totalSteps={5} />);
+    const bar = screen.getByRole("progressbar", { name: "Quiz progress" });
+    expect(bar).toHaveAttribute("aria-valuenow", "40");
+    expect(bar).toHaveAttribute("aria-valuetext", "Question 3 of 5");
   });
 
-  it("does not render back button on first step", () => {
-    render(<QuizProgress currentStep={1} totalSteps={5} onBack={() => {}} />);
-    expect(screen.queryByRole("button")).toBeNull();
+  it("hides categories that have no questions", () => {
+    const categories = [
+      { name: "core" as const, label: "Basics", completed: 1, total: 3 },
+      { name: "advanced" as const, label: "Advanced", completed: 0, total: 0 },
+    ];
+    render(<QuizProgress currentStep={2} totalSteps={3} categories={categories} />);
+    expect(screen.queryByText(/Advanced/)).toBeNull();
   });
 
   it("renders category pills when categories provided", () => {
@@ -70,93 +75,49 @@ describe("QuizProgress", () => {
 // =============================================================================
 
 describe("QuizOptionCard", () => {
-  it("renders title and description", () => {
-    render(
-      <QuizOptionCard
-        title="Test Option"
-        description="Test description"
-        selected={false}
-        onClick={() => {}}
-      />
+  const renderCard = (props: Partial<ComponentProps<typeof QuizOptionCard>> = {}) => {
+    const card = (
+      <QuizOptionCard value="a" title="Option A" selected={false} onSelect={() => {}} {...props} />
     );
-    expect(screen.getByText("Test Option")).toBeDefined();
-    expect(screen.getByText("Test description")).toBeDefined();
+    return render(
+      props.multiSelect ? card : <RadioGroup value={props.selected ? "a" : ""}>{card}</RadioGroup>
+    );
+  };
+
+  it("is a radio named by its title and described by its description", () => {
+    renderCard({ description: "Test description", icon: Mouse });
+    const option = screen.getByRole("radio", { name: "Option A" });
+    expect(option).toHaveAccessibleDescription("Test description");
+    expect(option).not.toBeChecked();
   });
 
-  it("calls onClick when clicked", () => {
-    const onClick = vi.fn();
-    render(
-      <QuizOptionCard
-        title="Clickable"
-        selected={false}
-        onClick={onClick}
-      />
-    );
-    fireEvent.click(screen.getByRole("button"));
-    expect(onClick).toHaveBeenCalledOnce();
+  it("is a checkbox for multi-select questions", () => {
+    renderCard({ multiSelect: true, selected: true });
+    expect(screen.getByRole("checkbox", { name: "Option A" })).toBeChecked();
   });
 
-  it("renders with selected state", () => {
-    const { container } = render(
-      <QuizOptionCard
-        title="Selected"
-        selected={true}
-        onClick={() => {}}
-        accentColor="primary"
-      />
-    );
-    const button = container.querySelector("button");
-    expect(button?.className).toContain("border-primary");
+  it("reports whether it was selected by pointer", () => {
+    const onSelect = vi.fn();
+    renderCard({ onSelect });
+    fireEvent.click(screen.getByRole("radio"), { detail: 1 });
+    expect(onSelect).toHaveBeenLastCalledWith("a", true);
+    fireEvent.click(screen.getByRole("radio"), { detail: 0 });
+    expect(onSelect).toHaveBeenLastCalledWith("a", false);
   });
 
-  it("renders with icon", () => {
-    render(
-      <QuizOptionCard
-        icon={Mouse}
-        title="With Icon"
-        selected={false}
-        onClick={() => {}}
-      />
-    );
-    expect(screen.getByText("With Icon")).toBeDefined();
+  it("shows the selected state in the accent color", () => {
+    renderCard({ selected: true });
+    expect(screen.getByRole("radio").className).toContain("border-primary");
   });
 
-  it("renders checkbox indicator for multiSelect", () => {
-    const { container } = render(
-      <QuizOptionCard
-        title="Multi"
-        selected={true}
-        onClick={() => {}}
-        multiSelect={true}
-      />
-    );
-    // Should have rounded-md (checkbox) instead of rounded-full (radio)
-    expect(container.querySelector(".rounded-md")).toBeDefined();
-  });
-
-  it("renders radio indicator for single select", () => {
-    const { container } = render(
-      <QuizOptionCard
-        title="Single"
-        selected={true}
-        onClick={() => {}}
-        multiSelect={false}
-      />
-    );
-    expect(container.querySelector(".rounded-full")).toBeDefined();
-  });
-
-  it("renders help tooltip when helpText provided", () => {
-    render(
-      <QuizOptionCard
-        title="With Help"
-        helpText="Some help text"
-        selected={false}
-        onClick={() => {}}
-      />
-    );
-    // The tooltip trigger should be in the DOM
-    expect(screen.getByText("With Help")).toBeDefined();
+  it("does not nest the help button inside the option", () => {
+    const onSelect = vi.fn();
+    renderCard({ helpText: "Some help text", onSelect });
+    const help = screen.getByRole("button", { name: "More about Option A" });
+    expect(screen.getByRole("radio")).not.toContainElement(help);
+    fireEvent.click(help);
+    expect(onSelect).not.toHaveBeenCalled();
+    expect(screen.getByRole("tooltip")).toHaveTextContent("Some help text");
   });
 });
 
@@ -165,14 +126,14 @@ describe("QuizOptionCard", () => {
 // =============================================================================
 
 describe("QuizSkipButton", () => {
-  it("renders skip button", () => {
-    render(<QuizSkipButton onSkip={() => {}} defaultValue="test" />);
-    expect(screen.getByText("Skip")).toBeDefined();
+  it("names the default answer it applies", () => {
+    render(<QuizSkipButton onSkip={() => {}} defaultLabel="Light, Medium" />);
+    expect(screen.getByRole("button", { name: "Skip, use Light, Medium" })).toBeInTheDocument();
   });
 
   it("calls onSkip when clicked", () => {
     const onSkip = vi.fn();
-    render(<QuizSkipButton onSkip={onSkip} defaultValue="test" />);
+    render(<QuizSkipButton onSkip={onSkip} defaultLabel="Light" />);
     fireEvent.click(screen.getByText("Skip"));
     expect(onSkip).toHaveBeenCalledOnce();
   });
@@ -233,6 +194,15 @@ describe("ErrorBoundary", () => {
 // =============================================================================
 
 describe("AnswerSummary", () => {
+  const Search = () => <output data-testid="search">{useLocation().search}</output>;
+  const renderWithRouter = (ui: ReactElement, url = "/") =>
+    render(
+      <MemoryRouter initialEntries={[url]}>
+        {ui}
+        <Search />
+      </MemoryRouter>
+    );
+
   it("renders mouse answer labels", () => {
     const answers: MouseQuizAnswers = {
       "hand-size": "medium",
@@ -241,7 +211,7 @@ describe("AnswerSummary", () => {
       wireless: "either",
       "primary-use": ["precision"],
     };
-    render(<AnswerSummary answers={answers} category="mouse" />);
+    renderWithRouter(<AnswerSummary answers={answers} category="mouse" />);
     expect(screen.getByText("Claw grip")).toBeDefined();
     expect(screen.getByText("Medium hands")).toBeDefined();
     expect(screen.getByText("Ultralight (<60g)")).toBeDefined();
@@ -255,7 +225,7 @@ describe("AnswerSummary", () => {
       "session-length": ["long"],
       budget: ["mid-range"],
     };
-    render(<AnswerSummary answers={answers} category="audio" />);
+    renderWithRouter(<AnswerSummary answers={answers} category="audio" />);
     expect(screen.getByText("Precision audio")).toBeDefined();
     expect(screen.getByText("Mic essential")).toBeDefined();
   });
@@ -270,7 +240,7 @@ describe("AnswerSummary", () => {
       "priority-feature": ["performance"],
       budget: ["mid-range"],
     };
-    render(<AnswerSummary answers={answers} category="keyboard" />);
+    renderWithRouter(<AnswerSummary answers={answers} category="keyboard" />);
     expect(screen.getByText("Competitive Gaming")).toBeDefined();
     expect(screen.getByText("Linear")).toBeDefined();
   });
@@ -281,7 +251,7 @@ describe("AnswerSummary", () => {
       "size-preference": "standard",
       resolution: "1440p",
     };
-    render(<AnswerSummary answers={answers} category="monitor" />);
+    renderWithRouter(<AnswerSummary answers={answers} category="monitor" />);
     expect(screen.getByText("Gaming")).toBeDefined();
     expect(screen.getByText("1440p")).toBeDefined();
   });
@@ -294,8 +264,36 @@ describe("AnswerSummary", () => {
       wireless: "either",
       "primary-use": ["precision"],
     };
-    render(<AnswerSummary answers={answers} category="mouse" />);
+    renderWithRouter(<AnswerSummary answers={answers} category="mouse" />);
     expect(screen.getByText("Palm grip, Claw grip")).toBeDefined();
+  });
+
+  it("adds to a multi-select answer instead of replacing it", () => {
+    const answers: MouseQuizAnswers = {
+      "hand-size": "medium",
+      "grip-style": ["palm", "claw"],
+      "weight-preference": ["ultralight"],
+      wireless: "either",
+      "primary-use": ["precision"],
+    };
+    renderWithRouter(<AnswerSummary answers={answers} category="mouse" />, "/?grip-style=palm,claw");
+    fireEvent.click(screen.getByText("Palm grip, Claw grip"));
+    fireEvent.click(screen.getByRole("button", { name: "Fingertip grip" }));
+    const params = new URLSearchParams(screen.getByTestId("search").textContent ?? "");
+    expect(params.get("grip-style")).toBe("palm,claw,fingertip");
+  });
+
+  it("links to the quiz with the current answers", () => {
+    const answers: MonitorQuizAnswers = {
+      "primary-use": ["gaming"],
+      "size-preference": "standard",
+      resolution: "1440p",
+    };
+    renderWithRouter(<AnswerSummary answers={answers} category="monitor" />, "/?resolution=1440p&mode=quick");
+    expect(screen.getByRole("link", { name: "Edit all answers" })).toHaveAttribute(
+      "href",
+      "/quiz/monitor?resolution=1440p&mode=quick&edit=1"
+    );
   });
 });
 

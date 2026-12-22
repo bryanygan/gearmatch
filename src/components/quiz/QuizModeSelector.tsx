@@ -1,12 +1,17 @@
-import { memo } from "react";
+import { forwardRef } from "react";
+import * as RadioGroupPrimitive from "@radix-ui/react-radio-group";
+import { Clock, ListChecks, Target, Wrench, Zap } from "lucide-react";
+import { RadioGroup } from "@/components/ui/radio-group";
 import { cn } from "@/lib/utils";
-import { Zap, Target, Wrench, Clock } from "lucide-react";
 import type { QuizMode, QuizAccentColor } from "@/lib/quiz/types";
 import { QUIZ_MODE_CONFIG } from "@/lib/quiz/types";
+import { quizAccent } from "./accent";
 
 interface QuizModeSelectorProps {
   selectedMode: QuizMode;
   onSelectMode: (mode: QuizMode) => void;
+  /** Number of questions per mode; a maximum when some are conditional */
+  questionCounts: Record<QuizMode, { count: number; isMaximum: boolean }>;
   accentColor?: QuizAccentColor;
 }
 
@@ -16,157 +21,115 @@ const modeIcons = {
   expert: Wrench,
 } as const;
 
-const QuizModeSelector = memo(function QuizModeSelector({
-  selectedMode,
-  onSelectMode,
-  accentColor = "primary",
-}: QuizModeSelectorProps) {
-  const accentClasses = {
-    primary: {
-      border: "border-primary",
-      bg: "bg-primary/10",
-      glow: "shadow-primary/20",
-      iconBg: "bg-primary/20",
-      iconText: "text-primary",
-      fill: "bg-primary",
-      badge: "bg-primary/10 text-primary",
-    },
-    accent: {
-      border: "border-accent",
-      bg: "bg-accent/10",
-      glow: "shadow-accent/20",
-      iconBg: "bg-accent/20",
-      iconText: "text-accent",
-      fill: "bg-accent",
-      badge: "bg-accent/10 text-accent",
-    },
-    secondary: {
-      border: "border-foreground",
-      bg: "bg-secondary",
-      glow: "shadow-foreground/10",
-      iconBg: "bg-secondary",
-      iconText: "text-foreground",
-      fill: "bg-foreground",
-      badge: "bg-secondary text-foreground",
-    },
-    tertiary: {
-      border: "border-violet-500",
-      bg: "bg-violet-500/10",
-      glow: "shadow-violet-500/20",
-      iconBg: "bg-violet-500/20",
-      iconText: "text-violet-600 dark:text-violet-400",
-      fill: "bg-violet-600",
-      badge: "bg-violet-500/10 text-violet-600 dark:text-violet-400",
-    },
-  };
+const modes = Object.keys(QUIZ_MODE_CONFIG) as QuizMode[];
 
-  const accent = accentClasses[accentColor];
+/** Quiz length choice. The ref points at the heading, for focus management. */
+const QuizModeSelector = forwardRef<HTMLHeadingElement, QuizModeSelectorProps>(
+  function QuizModeSelector(
+    { selectedMode, onSelectMode, questionCounts, accentColor = "primary" },
+    headingRef
+  ) {
+    const accent = quizAccent[accentColor];
 
-  const modes = Object.keys(QUIZ_MODE_CONFIG) as QuizMode[];
+    return (
+      <div className="flex flex-col gap-4 md:gap-6">
+        <div className="text-center">
+          <h1
+            ref={headingRef}
+            tabIndex={-1}
+            id="quiz-mode-heading"
+            className="text-xl outline-none md:text-3xl"
+          >
+            How detailed would you like to go?
+          </h1>
+          <p className="mt-2 text-sm text-muted-foreground md:text-base">
+            More questions = more personalized recommendations
+          </p>
+        </div>
 
-  return (
-    <div className="flex h-full flex-col gap-3 md:gap-4" role="radiogroup" aria-label="Quiz detail level">
-      <div className="text-center">
-        <h2 className="font-display text-xl font-bold md:text-2xl">
-          How detailed would you like to go?
-        </h2>
-        <p className="mt-2 text-sm text-muted-foreground">
-          More questions = more personalized recommendations
-        </p>
-      </div>
+        <RadioGroup
+          value={selectedMode}
+          onValueChange={(mode) => onSelectMode(mode as QuizMode)}
+          aria-labelledby="quiz-mode-heading"
+          className="gap-3 md:grid-cols-3 md:gap-4"
+        >
+          {modes.map((mode) => {
+            const config = QUIZ_MODE_CONFIG[mode];
+            const Icon = modeIcons[mode];
+            const isSelected = selectedMode === mode;
+            const { count, isMaximum } = questionCounts[mode];
 
-      <div className="grid flex-1 gap-3 md:gap-4 md:grid-cols-3">
-        {modes.map((mode) => {
-          const config = QUIZ_MODE_CONFIG[mode];
-          const Icon = modeIcons[mode];
-          const isSelected = selectedMode === mode;
-          const isRecommended = mode === "personalized";
-
-          return (
-            <button
-              key={mode}
-              type="button"
-              role="radio"
-              aria-checked={isSelected}
-              onClick={() => onSelectMode(mode)}
-              className={cn(
-                "group relative flex h-full flex-col items-center gap-2 md:gap-3 rounded-xl border p-3 md:p-5 text-center transition-all duration-300",
-                "hover:scale-[1.02] active:scale-[0.98]",
-                isSelected
-                  ? `border-2 ${accent.border} ${accent.bg} shadow-lg ${accent.glow}`
-                  : "border-[var(--v2-border)] hover:border-[var(--v2-border-bright)]"
-              )}
-              style={!isSelected ? { background: "var(--v2-bg-card)" } : undefined}
-            >
-              {/* Recommended badge */}
-              {isRecommended && (
-                <div
-                  className={cn(
-                    "absolute bottom-2 left-1/2 -translate-x-1/2 rounded-full px-3 py-1 text-xs font-medium",
-                    accent.badge
-                  )}
-                >
-                  Recommended
-                </div>
-              )}
-
-              {/* Selection indicator */}
-              <div
+            return (
+              <RadioGroupPrimitive.Item
+                key={mode}
+                value={mode}
                 className={cn(
-                  "absolute right-3 top-3 h-5 w-5 rounded-full border-2 transition-all duration-200",
+                  "relative flex items-center gap-4 rounded-xl border p-4 pr-11 text-left",
+                  "md:flex-col md:p-5 md:text-center",
+                  "transition-all duration-200 motion-safe:md:hover:scale-[1.02] motion-safe:active:scale-[0.98]",
+                  "outline-2 outline-offset-2 focus-visible:outline",
+                  accent.outline,
                   isSelected
-                    ? `${accent.border} ${accent.bg}`
-                    : "border-muted-foreground/30"
+                    ? accent.selected
+                    : "border-[var(--v2-border-bright)] bg-[var(--v2-bg-card)] hover:bg-[var(--v2-bg-card-hover)]"
                 )}
               >
-                {isSelected && (
-                  <div
-                    className={cn("absolute inset-1 rounded-full", accent.fill)}
-                  />
-                )}
-              </div>
-
-              {/* Icon */}
-              <div
-                className={cn(
-                  "flex h-10 w-10 md:h-14 md:w-14 items-center justify-center rounded-xl transition-colors duration-200",
-                  isSelected ? accent.iconBg : "bg-secondary"
-                )}
-              >
-                <Icon
+                <span
+                  aria-hidden="true"
                   className={cn(
-                    "h-5 w-5 md:h-7 md:w-7 transition-colors duration-200",
-                    isSelected ? accent.iconText : "text-muted-foreground"
-                  )}
-                />
-              </div>
-
-              {/* Content */}
-              <div className="space-y-1">
-                <h4
-                  className={cn(
-                    "font-display text-base font-semibold transition-colors duration-200",
-                    isSelected ? "text-foreground" : "text-foreground/90"
+                    "absolute right-3 top-3 flex h-5 w-5 items-center justify-center rounded-full border-2",
+                    isSelected ? cn("border-current", accent.text) : "border-muted-foreground/40"
                   )}
                 >
-                  {config.label}
-                </h4>
-                <p className="text-xs text-muted-foreground">
-                  {config.description}
-                </p>
-              </div>
+                  {isSelected && <span className={cn("h-2.5 w-2.5 rounded-full", accent.fill)} />}
+                </span>
 
-              {/* Time estimate */}
-              <div className={cn("flex items-center gap-1 text-xs text-muted-foreground", isRecommended && "mb-7")}>
-                <Clock className="h-3.5 w-3.5" />
-                <span>~{config.estimatedMinutes} min</span>
-              </div>
-            </button>
-          );
-        })}
+                <span
+                  className={cn(
+                    "flex h-11 w-11 shrink-0 items-center justify-center rounded-xl transition-colors duration-200 md:h-14 md:w-14",
+                    isSelected ? accent.iconBg : "bg-secondary"
+                  )}
+                >
+                  <Icon
+                    className={cn(
+                      "h-5 w-5 md:h-7 md:w-7",
+                      isSelected ? accent.text : "text-muted-foreground"
+                    )}
+                  />
+                </span>
+
+                <span className="min-w-0 space-y-1.5">
+                  <span className="flex flex-wrap items-center gap-x-2 gap-y-1 md:justify-center">
+                    <span className="font-display text-base font-semibold text-foreground">
+                      {config.label}
+                    </span>
+                    {mode === "personalized" && (
+                      <span className={cn("rounded-full px-2 py-0.5 text-xs font-medium", accent.badge)}>
+                        Recommended
+                      </span>
+                    )}
+                  </span>
+                  <span className="block text-sm leading-snug text-muted-foreground">
+                    {config.description}
+                  </span>
+                  <span className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-muted-foreground md:justify-center">
+                    <span className="inline-flex items-center gap-1">
+                      <ListChecks aria-hidden="true" className="h-3.5 w-3.5" />
+                      {isMaximum ? "Up to " : ""}
+                      {count} questions
+                    </span>
+                    <span className="inline-flex items-center gap-1">
+                      <Clock aria-hidden="true" className="h-3.5 w-3.5" />~{config.estimatedMinutes} min
+                    </span>
+                  </span>
+                </span>
+              </RadioGroupPrimitive.Item>
+            );
+          })}
+        </RadioGroup>
       </div>
-    </div>
-  );
-});
+    );
+  }
+);
 
 export default QuizModeSelector;
