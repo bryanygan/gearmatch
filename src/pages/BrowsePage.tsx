@@ -3,6 +3,8 @@ import { Link } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { Crosshair, ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import FooterV2 from "@/components/landing-v2/FooterV2";
+import { usePageTitle } from "@/hooks/usePageTitle";
 import { cn } from "@/lib/utils";
 import { getMouseProducts, getAudioProducts, getKeyboardProducts, getMonitorProducts } from "@/data/products";
 import ProductBrowseCard from "@/components/browse/ProductBrowseCard";
@@ -24,7 +26,15 @@ const CATEGORY_LABELS: Record<Category, string> = {
   monitor: "Monitors",
 };
 
+const CATEGORY_NOUNS: Record<Exclude<Category, "all">, string> = {
+  mouse: "mice",
+  audio: "audio products",
+  keyboard: "keyboards",
+  monitor: "monitors",
+};
+
 export default function BrowsePage() {
+  usePageTitle("Browse Gear");
   const [category, setCategory] = useState<Category>("all");
   const [wireless, setWireless] = useState<WirelessFilter>("all");
   const [price, setPrice] = useState<PriceFilter>("any");
@@ -73,7 +83,6 @@ export default function BrowsePage() {
     return sortProducts(result, sort);
   }, [allProducts, wireless, price, sort]);
 
-  const totalPages = Math.ceil(filtered.length / PAGE_SIZE);
   const visibleProducts = filtered.slice(0, page * PAGE_SIZE);
   const hasMore = page * PAGE_SIZE < filtered.length;
 
@@ -84,7 +93,7 @@ export default function BrowsePage() {
 
   const filterBtnClass = (active: boolean) =>
     cn(
-      "rounded-md px-3 py-1.5 text-sm font-medium transition-colors",
+      "min-h-11 rounded-md px-3 py-1.5 text-sm font-medium transition-colors",
       active
         ? "bg-primary/10 text-primary ring-1 ring-primary/30"
         : "bg-secondary text-secondary-foreground hover:bg-secondary/70"
@@ -113,7 +122,8 @@ export default function BrowsePage() {
         <div className="mb-6">
           <h1 className="font-display text-2xl font-bold">Browse Gear</h1>
           <p className="text-sm text-muted-foreground mt-1">
-            Explore {allProducts.length > 0 ? `${allProducts.length}+` : ""} products across all categories.{" "}
+            Explore {allProducts.length > 0 ? allProducts.length.toLocaleString() : ""}{" "}
+            {category === "all" ? "products across all categories" : CATEGORY_NOUNS[category]}.{" "}
             <span className="text-muted-foreground/70">Or </span>
             <Link to={`/quiz/${category === "all" ? "mouse" : category}`} className="text-primary hover:underline">
               take the quiz
@@ -166,7 +176,7 @@ export default function BrowsePage() {
               <select
                 value={sort}
                 onChange={e => { setSort(e.target.value as SortOption); setPage(1); }}
-                className="rounded-md border border-border bg-background px-2 py-1.5 text-sm text-foreground focus:outline-none focus:ring-1 focus:ring-primary"
+                className="min-h-11 rounded-md border border-border bg-background px-2 py-1.5 text-sm text-foreground focus:outline-none focus:ring-1 focus:ring-primary"
                 aria-label="Sort products"
               >
                 <option value="best">Best Match</option>
@@ -177,6 +187,14 @@ export default function BrowsePage() {
             </div>
           </div>
         </div>
+
+        <p className="mb-4 text-xs text-muted-foreground">
+          Prices are approximate and can change. Some links are{" "}
+          <Link to="/affiliate-disclosure" className="underline hover:text-foreground">
+            affiliate links
+          </Link>
+          , at no extra cost to you.
+        </p>
 
         {/* Results count */}
         <div className="mb-4 flex items-center justify-between">
@@ -229,6 +247,7 @@ export default function BrowsePage() {
           </div>
         )}
       </main>
+      <FooterV2 />
     </div>
   );
 }

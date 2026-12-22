@@ -31,6 +31,9 @@ const CATEGORY_SCHEMAS = {
   monitor: monitorAnswersSchema,
 } as const;
 
+/** Quiz answers are well under 2 KB; anything far larger is not a real request */
+const MAX_BODY_LENGTH = 10_000;
+
 type FilterCategory = keyof typeof CATEGORY_SCHEMAS;
 
 const CATEGORY_FILE_MAP: Record<FilterCategory, string> = {
@@ -226,7 +229,14 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
   // Parse request body
   let body: unknown;
   try {
-    body = await context.request.json();
+    const text = await context.request.text();
+    if (text.length > MAX_BODY_LENGTH) {
+      return new Response(
+        JSON.stringify({ error: "Request body too large" }),
+        { status: 413, headers: { "Content-Type": "application/json" } }
+      );
+    }
+    body = JSON.parse(text);
   } catch {
     return new Response(
       JSON.stringify({ error: "Invalid JSON body" }),

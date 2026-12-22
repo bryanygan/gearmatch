@@ -71,6 +71,9 @@ self.onmessage = async (event: MessageEvent<WorkerRequest>) => {
     }
     const allProducts = await config.load();
 
+    // Each category's data, filters and rules come from the same CONFIGS entry,
+    // which TypeScript cannot follow across the union.
+    /* eslint-disable @typescript-eslint/no-explicit-any */
     // Pre-filter
     const { filtered: products } = applyPreFilters(
       answers as any,
@@ -84,6 +87,8 @@ self.onmessage = async (event: MessageEvent<WorkerRequest>) => {
       products as any,
       config.rules as any
     );
+
+    /* eslint-enable @typescript-eslint/no-explicit-any */
 
     // Apply minimum score + split
     const { topPicks, alternates } = applyThresholdAndSplit(scoredProducts, minScore, topPickCount);

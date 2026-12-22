@@ -5,7 +5,6 @@ import {
   microphoneRule,
   comfortSessionRule,
   budgetRule,
-  audioBonusPointsRule,
   soundSignatureRule,
   wirelessPreferenceRule,
   noiseEnvironmentRule,

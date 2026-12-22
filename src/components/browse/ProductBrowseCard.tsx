@@ -108,10 +108,10 @@ const ProductBrowseCard = ({ product }: ProductBrowseCardProps) => {
             <a
               href={primaryUrl}
               target="_blank"
-              rel="noopener noreferrer" referrerPolicy="no-referrer"
+              rel="sponsored noopener"
               aria-label={`Buy ${product.name}`}
               className={cn(
-                "inline-flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-xs font-medium transition-colors",
+                "inline-flex min-h-11 items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-medium transition-colors",
                 isAmazon
                   ? "bg-[#FF9900] text-white hover:bg-[#E68A00]"
                   : "bg-secondary text-secondary-foreground hover:bg-secondary/80"

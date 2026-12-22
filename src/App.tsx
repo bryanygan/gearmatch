@@ -17,6 +17,7 @@ const SentryRoutes = Sentry.withSentryReactRouterV6Routing(Routes);
 import IndexV2 from "./pages/IndexV2";
 import NotFound from "./pages/NotFound";
 import { ErrorBoundary } from "./components/ErrorBoundary";
+import RouteMeta from "./components/RouteMeta";
 import { SearchBar } from "./components/search/SearchBar";
 
 // Lazy load quiz and results pages for code splitting
@@ -90,6 +91,7 @@ const App = () => {
         <TooltipProvider>
           <Sonner />
           <BrowserRouter>
+            <RouteMeta />
             <RouteChangeListener onRouteChange={handleRouteChange} />
             <SearchBar />
             <Suspense fallback={<PageLoader />}>

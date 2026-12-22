@@ -85,13 +85,18 @@ function avgPrice(p: Product): number {
   return (p.price_range_usd[0] + p.price_range_usd[1]) / 2;
 }
 
+/** Products without a known price ([0, 0]) go last in either direction */
+function unknownPriceLast(a: Product, b: Product): number {
+  return Number(avgPrice(a) === 0) - Number(avgPrice(b) === 0);
+}
+
 function sortProducts(products: Product[], key: SortKey): Product[] {
   const sorted = [...products];
   switch (key) {
     case "price-asc":
-      return sorted.sort((a, b) => avgPrice(a) - avgPrice(b));
+      return sorted.sort((a, b) => unknownPriceLast(a, b) || avgPrice(a) - avgPrice(b));
     case "price-desc":
-      return sorted.sort((a, b) => avgPrice(b) - avgPrice(a));
+      return sorted.sort((a, b) => unknownPriceLast(a, b) || avgPrice(b) - avgPrice(a));
     case "name-asc":
       return sorted.sort((a, b) => a.name.localeCompare(b.name));
     case "name-desc":

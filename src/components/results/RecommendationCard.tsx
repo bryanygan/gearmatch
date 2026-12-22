@@ -281,9 +281,9 @@ const RecommendationCard = memo(function RecommendationCard({
             <a
               href={primaryUrl}
               target="_blank"
-              rel="noopener noreferrer" referrerPolicy="no-referrer"
+              rel="sponsored noopener"
               aria-label={`Buy ${product.name}`}
-              className="shrink-0 inline-flex items-center gap-1 px-2 py-1 rounded-md text-xs font-medium bg-secondary text-secondary-foreground hover:bg-secondary/80 transition-colors"
+              className="shrink-0 inline-flex min-h-11 items-center gap-1 px-3 py-1 rounded-md text-xs font-medium bg-secondary text-secondary-foreground hover:bg-secondary/80 transition-colors"
             >
               <ExternalLink className="h-3 w-3" />
               Buy
@@ -293,7 +293,7 @@ const RecommendationCard = memo(function RecommendationCard({
             <button
               onClick={() => { onExclude(); toast.info("Product excluded from results"); }}
               aria-label="I own this product"
-              className="shrink-0 rounded p-1 text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors"
+              className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors"
             >
               <PackageX className="h-3.5 w-3.5" />
             </button>
@@ -484,7 +484,7 @@ const RecommendationCard = memo(function RecommendationCard({
         {/* Retailer buttons */}
         {(sanitizeUrl(product.product_url) || sanitizeUrl(product.manufacturer_url) || (product.retailer_urls && Object.keys(product.retailer_urls).length > 0)) && (
           <div className="flex flex-wrap items-center gap-2 pt-2">
-            <span className="w-full text-[10px] text-muted-foreground/50 -mb-1">affiliate links — same price for you</span>
+            <span className="w-full text-xs text-muted-foreground">Affiliate links — same price for you. Prices are approximate.</span>
             {/* Product URL button - Amazon-branded if amazon domain, neutral otherwise */}
             {sanitizeUrl(product.product_url) && (() => {
               const safeUrl = sanitizeUrl(product.product_url)!;
@@ -496,9 +496,9 @@ const RecommendationCard = memo(function RecommendationCard({
                 <a
                   href={safeUrl}
                   target="_blank"
-                  rel="noopener noreferrer" referrerPolicy="no-referrer"
+                  rel="sponsored noopener"
                   aria-label={`View ${product.name} on Amazon`}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-sm font-medium text-white bg-[#FF9900] hover:bg-[#E68A00] transition-colors"
+                  className="inline-flex min-h-11 items-center gap-1.5 px-3 py-1.5 rounded-md text-sm font-medium text-white bg-[#FF9900] hover:bg-[#E68A00] transition-colors"
                 >
                   <ShoppingBag className="w-3.5 h-3.5" />
                   Amazon
@@ -507,9 +507,9 @@ const RecommendationCard = memo(function RecommendationCard({
                 <a
                   href={safeUrl}
                   target="_blank"
-                  rel="noopener noreferrer" referrerPolicy="no-referrer"
+                  rel="sponsored noopener"
                   aria-label={`View ${product.name} product page`}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-sm font-medium bg-secondary text-secondary-foreground hover:bg-secondary/80 transition-colors"
+                  className="inline-flex min-h-11 items-center gap-1.5 px-3 py-1.5 rounded-md text-sm font-medium bg-secondary text-secondary-foreground hover:bg-secondary/80 transition-colors"
                 >
                   <ExternalLink className="w-3.5 h-3.5" />
                   View product
@@ -522,8 +522,8 @@ const RecommendationCard = memo(function RecommendationCard({
               <a
                 href={sanitizeUrl(product.manufacturer_url)!}
                 target="_blank"
-                rel="noopener noreferrer" referrerPolicy="no-referrer"
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-sm font-medium bg-secondary text-secondary-foreground hover:bg-secondary/80 transition-colors"
+                rel="sponsored noopener"
+                className="inline-flex min-h-11 items-center gap-1.5 px-3 py-1.5 rounded-md text-sm font-medium bg-secondary text-secondary-foreground hover:bg-secondary/80 transition-colors"
               >
                 <Building2 className="w-3.5 h-3.5" />
                 {product.brand}
@@ -546,8 +546,8 @@ const RecommendationCard = memo(function RecommendationCard({
                   key={retailer}
                   href={safeRetailerUrl}
                   target="_blank"
-                  rel="noopener noreferrer" referrerPolicy="no-referrer"
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-sm font-medium bg-muted text-muted-foreground hover:bg-muted/80 transition-colors"
+                  rel="sponsored noopener"
+                  className="inline-flex min-h-11 items-center gap-1.5 px-3 py-1.5 rounded-md text-sm font-medium bg-muted text-muted-foreground hover:bg-muted/80 transition-colors"
                 >
                   <ExternalLink className="w-3.5 h-3.5" />
                   {retailerName}
@@ -564,7 +564,7 @@ const RecommendationCard = memo(function RecommendationCard({
               <button
                 onClick={() => { onExclude(); toast.info("Product excluded from results"); }}
                 aria-label="I own this product"
-                className="inline-flex items-center gap-1.5 rounded-md px-2 py-1 text-xs text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors"
+                className="inline-flex min-h-11 items-center gap-1.5 rounded-md px-3 py-1 text-xs text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors"
               >
                 <PackageX className="h-3.5 w-3.5" />
                 Own it
@@ -574,7 +574,7 @@ const RecommendationCard = memo(function RecommendationCard({
               <button
                 onClick={handleFindSimilar}
                 aria-label="Find similar products"
-                className="inline-flex items-center gap-1.5 rounded-md px-2 py-1 text-xs text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors"
+                className="inline-flex min-h-11 items-center gap-1.5 rounded-md px-3 py-1 text-xs text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors"
               >
                 <Sliders className="h-3.5 w-3.5" />
                 Find Similar
@@ -586,7 +586,7 @@ const RecommendationCard = memo(function RecommendationCard({
                 disabled={compareDisabled}
                 aria-label={isCompareSelected ? "Remove from comparison" : "Add to comparison"}
                 className={cn(
-                  "inline-flex items-center gap-1.5 rounded-md px-2 py-1 text-xs transition-colors",
+                  "inline-flex min-h-11 items-center gap-1.5 rounded-md px-3 py-1 text-xs transition-colors",
                   isCompareSelected
                     ? "bg-primary/10 text-primary"
                     : compareDisabled

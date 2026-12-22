@@ -141,14 +141,14 @@ export const formFactorRule: ScoringRule<KeyboardQuizAnswers, KeyboardProduct> =
     const matches: Record<string, string[]> = {
       "full-size": ["full_size_100_percent"],
       "tkl": ["tkl_80_percent"],
-      "75-percent": ["75_percent", "96_percent"],
+      "75-percent": ["75_percent"],
       "60-65-percent": ["60_percent", "65_percent"],
     };
 
     const acceptable: Record<string, string[]> = {
       "full-size": ["96_percent"],
       "tkl": ["75_percent", "96_percent"],
-      "75-percent": ["tkl_80_percent", "65_percent"],
+      "75-percent": ["tkl_80_percent", "65_percent", "96_percent"],
       "60-65-percent": ["75_percent"],
     };
 
@@ -560,6 +560,10 @@ export const budgetMatchRule: ScoringRule<KeyboardQuizAnswers, KeyboardProduct> 
   evaluate: (answers, product): RuleResult => {
     const budgetPrefs = answers.budget;
     const [minPrice, maxPrice] = product.price_range_usd;
+    // Unknown prices are stored as [0, 0]; do not treat them as cheap
+    if (maxPrice === 0) {
+      return { points: 5, concern: "Price not available — check the retailer" };
+    }
     const avgPrice = (minPrice + maxPrice) / 2;
     const isValuePick = product.core_attributes.keyboard_value_pick;
 

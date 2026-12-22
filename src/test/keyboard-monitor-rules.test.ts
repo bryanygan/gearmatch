@@ -5,7 +5,6 @@ import {
   switchTypeRule,
   gamingFeaturesRule,
   connectivityRule,
-  budgetMatchRule as kbBudgetMatchRule,
   switchTechnologyRule,
   mediaControlsRule,
   keycapMaterialRule,
@@ -17,7 +16,6 @@ import {
   resolutionMatchRule,
   refreshRateMatchRule,
   panelTypeMatchRule,
-  budgetMatchRule as monBudgetMatchRule,
   curvedPreferenceRule,
   monitorRules,
 } from "@/lib/scoring/monitor-rules";
@@ -53,7 +51,6 @@ const createMockKeyboard = (
     keyboard_switch_type: "mechanical",
     keyboard_switch_feel: "linear",
     keyboard_switch_name: "Cherry MX Red",
-    keyboard_switch_model: "MX Red",
     keyboard_hot_swappable: true,
     keyboard_supports_rapid_trigger: false,
     keyboard_supports_socd: false,
@@ -74,7 +71,7 @@ const createMockKeyboard = (
     keyboard_value_pick: false,
     ...overrides,
   },
-});
+} as unknown as KeyboardProduct);
 
 const baseKbAnswers: KeyboardQuizAnswers = {
   "primary-use": ["competitive-gaming"],
@@ -145,7 +142,7 @@ const createMockMonitor = (
     monitor_value_pick: false,
     ...overrides,
   },
-});
+} as unknown as MonitorProduct);
 
 const baseMonitorAnswers: MonitorQuizAnswers = {
   "primary-use": ["gaming"],

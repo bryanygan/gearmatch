@@ -119,6 +119,10 @@ export default function LoadoutSummary({
     }
   };
 
+  const hasUnpricedItems = Array.from(loadoutItems.keys()).some(
+    (id) => productMap.get(id)?.price_range_usd[1] === 0,
+  );
+
   // Check for discontinued items
   const discontinuedItems = Array.from(loadoutItems.values()).filter((item) => {
     const product = productMap.get(item.productId);
@@ -241,6 +245,12 @@ export default function LoadoutSummary({
           )}
         </div>
 
+        {itemCount > 0 && (
+          <p className="mb-3 text-[11px] text-slate-400">
+            Prices are approximate{hasUnpricedItems && ", and the total leaves out items without a price"}.
+          </p>
+        )}
+
         {/* Action buttons */}
         <div className="flex items-center gap-2">
           {/* Clear loadout */}
@@ -330,7 +340,7 @@ function RetailerLinks({ product }: { product: Product }) {
       <a
         href={safePrimaryUrl}
         target="_blank"
-        rel="noopener noreferrer" referrerPolicy="no-referrer"
+        rel="sponsored noopener"
         className="shrink-0 rounded p-1 text-slate-500 hover:bg-slate-700 hover:text-slate-300 transition-colors"
         aria-label={`View ${product.name}`}
       >
@@ -359,14 +369,14 @@ function RetailerLinks({ product }: { product: Product }) {
         <p className="px-2 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-slate-500">
           Buy from
         </p>
-        <p className="px-2 pb-1 text-[9px] text-slate-600">
+        <p className="px-2 pb-1 text-[11px] text-slate-400">
           affiliate links — same price for you
         </p>
         {safePrimaryUrl && (
           <a
             href={safePrimaryUrl}
             target="_blank"
-            rel="noopener noreferrer" referrerPolicy="no-referrer"
+            rel="sponsored noopener"
             className="flex items-center gap-2 rounded-md px-2 py-1.5 text-xs text-slate-200 hover:bg-slate-800 transition-colors"
           >
             <ExternalLink size={11} className="shrink-0 text-slate-500" />
@@ -382,7 +392,7 @@ function RetailerLinks({ product }: { product: Product }) {
                 key={key}
                 href={safeUrl}
                 target="_blank"
-                rel="noopener noreferrer" referrerPolicy="no-referrer"
+                rel="sponsored noopener"
                 className="flex items-center gap-2 rounded-md px-2 py-1.5 text-xs text-slate-200 hover:bg-slate-800 transition-colors"
               >
                 <ExternalLink size={11} className="shrink-0 text-slate-500" />

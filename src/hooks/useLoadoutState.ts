@@ -141,7 +141,9 @@ function useAllProducts() {
     return map;
   }, [mice.data, audio.data, keyboards.data, monitors.data]);
 
-  return productMap;
+  const allLoaded = Boolean(mice.data && audio.data && keyboards.data && monitors.data);
+
+  return { productMap, allLoaded };
 }
 
 // ─── Initialiser (runs once) ─────────────────────────────────────────────────
@@ -215,11 +217,11 @@ export function useLoadoutState(urlProductIds?: string[]): LoadoutState {
   >(() => initialState.activeCuratedLoadout);
   const [isModified, setIsModified] = useState(false);
 
-  const productMap = useAllProducts();
+  const { productMap, allLoaded } = useAllProducts();
 
   // ── Fix up categories for URL-hydrated items as products load ─────────
   // Runs on every productMap change so items from late-loading categories
-  // still get corrected. Items whose products haven't loaded yet are kept.
+  // still get corrected. Items are kept until all categories have loaded.
   useEffect(() => {
     if (productMap.size === 0) return;
     setLoadoutItems((prev) => {
@@ -227,8 +229,15 @@ export function useLoadoutState(urlProductIds?: string[]): LoadoutState {
       const next = new Map(prev);
       for (const [id, item] of next) {
         const product = productMap.get(id);
-        // Skip items whose product data hasn't loaded yet
-        if (!product) continue;
+        if (!product) {
+          // Saved or shared items can outlive their product. Only drop them once
+          // every category has loaded; until then the data may just be pending.
+          if (allLoaded) {
+            next.delete(id);
+            changed = true;
+          }
+          continue;
+        }
         if (
           VALID_CATEGORIES.includes(product.category as LoadoutCategory) &&
           product.category !== item.category
@@ -243,7 +252,7 @@ export function useLoadoutState(urlProductIds?: string[]): LoadoutState {
       if (!changed) return prev;
       return next;
     });
-  }, [productMap]);
+  }, [productMap, allLoaded]);
 
   // ── Persist to localStorage on every change ────────────────────────────
   useEffect(() => {
