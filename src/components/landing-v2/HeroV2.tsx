@@ -320,7 +320,7 @@ const HeroV2 = () => {
                   background: "var(--v2-border-bright)",
                 }}
               />
-              <StatItem value="2,200+" label="products" />
+              <StatItem value="2,300+" label="products" />
               <div
                 style={{
                   width: "1px",
@@ -461,7 +461,7 @@ const PRODUCT_NAMES: Record<string, string> = {
   mchose_ace_60_pro: "MCHOSE Ace 60 Pro",
   asus_tuf_vg259qm: "ASUS TUF VG259QM",
   logitech_mx_master_4: "Logitech MX Master 4",
-  audeze_maxwell: "Audeze Maxwell",
+  audeze_maxwell_2: "Audeze Maxwell 2",
   keychron_q5_max: "Keychron Q5 Max",
   dell_u2725qe: "Dell U2725QE",
   logitech_g_pro_x_superlight_2_dex: "Logitech G Pro X Superlight 2 DEX",

@@ -2,7 +2,7 @@
 
 **Personalized peripheral recommendations for gaming mice, audio gear, keyboards, and monitors.**
 
-GearMatch replaces generic "top 10" lists with a short quiz and a transparent scoring engine. Tell it how you play and work, and it ranks over 2,200 products against your answers, explaining why each one made the cut.
+GearMatch replaces generic "top 10" lists with a short quiz and a transparent scoring engine. Tell it how you play and work, and it ranks over 2,300 products against your answers, explaining why each one made the cut.
 
 **Live site:** [gearmatch.app](https://gearmatch.app)
 
@@ -62,10 +62,10 @@ Each category has a quiz with three depth modes:
 
   | Loadout | Approx. total |
   |---------|---------------|
-  | Budget FPS Setup | $290–$344 |
-  | Premium Productivity Pack | $990–$1,180 |
-  | Competitive Esports Kit | $1,030–$1,285 |
-  | Streaming Pro Loadout | $870–$1,120 |
+  | Budget FPS Setup | $310–$388 |
+  | Premium Productivity Pack | $1,318–$1,579 |
+  | Competitive Esports Kit | $1,070–$1,280 |
+  | Streaming Pro Loadout | $1,169–$1,369 |
 
 - **Sharing and persistence.** Loadouts are encoded in the URL and auto-saved to `localStorage` (URL takes priority over saved state).
 - **Retailer links** for each item (Amazon, Best Buy, B&H Photo, Micro Center, and others).
@@ -269,12 +269,12 @@ Every category also includes a shared **Quality & Availability** rule (weight 0.
 | Rule | Weight | What it measures |
 |------|:------:|------------------|
 | Primary Use | 0.20 | Competitive gaming, casual gaming, productivity, programming |
-| Form Factor | 0.17 | Full-size, TKL, 75%, 60–65% |
+| Form Factor | 0.25 | Full-size, TKL, 75%, 60–65% |
 | Switch Type | 0.12 | Linear, tactile, or clicky |
 | Gaming Features | 0.12 | Rapid Trigger, adjustable actuation, latency |
 | Connectivity | 0.12 | 2.4 GHz, Bluetooth, or wired |
 | Priority Feature | 0.08 | Performance, typing feel, customization, or quiet |
-| Budget Match | 0.07 | Price-tier fit |
+| Budget Match | 0.15 | Price-tier fit |
 | Switch Technology | 0.06 | Mechanical, magnetic Hall effect, or optical |
 | Media Controls | 0.03 | Volume knob and media keys |
 | Keycap Material | 0.03 | PBT vs. ABS |
@@ -306,11 +306,11 @@ All product data lives in `src/data/products/` as Zod-validated JSON, with specs
 
 | Category | Products | Highlights |
 |----------|---------:|------------|
-| Gaming mice | 1,124 | Budget to premium esports; weight, dimensions, shape, sensor, and grip data |
-| Audio | 432 | 125 headsets, 108 headphones, 132 IEMs, 67 earbuds |
-| Keyboards | 278 | Mechanical, magnetic Hall effect, and optical; full-size to 60% |
-| Monitors | 379 | RTINGS lab data; IPS, VA, OLED, and QD-OLED; 1080p to 8K; 60–540 Hz |
-| **Total** | **2,213** | |
+| Gaming mice | 1,154 | Budget to premium esports; weight, dimensions, shape, sensor, and grip data |
+| Audio | 484 | 139 headsets, 124 headphones, 147 IEMs, 74 earbuds |
+| Keyboards | 312 | Mechanical, magnetic Hall effect, and optical; full-size to 60% |
+| Monitors | 432 | RTINGS lab data and manufacturer specs; IPS, VA, OLED, and QD-OLED; 1080p to 8K; up to 1,000 Hz |
+| **Total** | **2,382** | |
 
 ## API
 
