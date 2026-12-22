@@ -178,21 +178,22 @@ function ProductThumbnail({
   accentColor: string;
   PlaceholderIcon: LucideIcon;
 }) {
-  if (product.image_url) {
+  // Images live on other sites, so any of them can disappear: try each link,
+  // then fall back to the category icon.
+  const sources = [product.image_url, product.image_url_fallback].filter(Boolean);
+  const [failed, setFailed] = useState(0);
+  const source = sources[failed];
+
+  if (source) {
     return (
       <img
-        src={product.image_url}
+        src={source}
         alt={product.name}
         width={48}
         height={48}
         loading="lazy"
         className="h-12 w-12 rounded-md object-cover"
-        onError={(e) => {
-          const img = e.currentTarget;
-          if (product.image_url_fallback && img.src !== product.image_url_fallback) {
-            img.src = product.image_url_fallback;
-          }
-        }}
+        onError={() => setFailed((n) => n + 1)}
       />
     );
   }

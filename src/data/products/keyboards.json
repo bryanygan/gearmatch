@@ -116,7 +116,7 @@
     "brand": "Wooting",
     "category": "keyboard",
     "price_range_usd": [
-      175,
+      250,
       250
     ],
     "product_url": "https://www.amazon.com/dp/B0DY6CZLRM?tag=gearmatch-20",
@@ -433,8 +433,8 @@
     "brand": "Keychron",
     "category": "keyboard",
     "price_range_usd": [
-      180,
-      240
+      212,
+      212
     ],
     "product_url": "https://www.amazon.com/dp/B0CR7HN22S?tag=gearmatch-20",
     "retailer_urls": {
@@ -551,7 +551,8 @@
     "product_url": "https://www.amazon.com/dp/B07ZZK7FKB?tag=gearmatch-20",
     "manufacturer_url": "https://www.brydge.com/10-2-maxplus",
     "recommendation_tags": [
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -877,8 +878,8 @@
     "brand": "Aesco",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      170,
+      170
     ],
     "image_url": "https://i.ebayimg.com/images/g/ng0AAeSwAiNpkrbC/s-l500.jpg",
     "product_url": "https://www.amazon.com/s?k=Aesco+A67%2FA83&tag=gearmatch-20",
@@ -972,7 +973,7 @@
       152,
       152
     ],
-    "image_url": "http://drunkdeer.com/cdn/shop/files/a75_-_black_HE_Keyboard.jpg?v=1765162231&width=1024",
+    "image_url": "https://drunkdeer.com/cdn/shop/files/a75_-_black_HE_Keyboard.jpg?v=1765162231&width=1024",
     "product_url": "https://www.amazon.com/dp/B0C6MVY34F?tag=gearmatch-20",
     "manufacturer_url": "https://drunkdeer.com/products/adjustable-keyboard-magnetic-switch-a75",
     "retailer_urls": {
@@ -1065,7 +1066,7 @@
       40,
       44
     ],
-    "image_url": "http://www.mchose.store/cdn/shop/files/Mchose_logo_6a0b71d4-d3a3-4605-9026-e7599f4a2e2d.png?v=1753951665&width=2048",
+    "image_url": "https://www.mchose.store/cdn/shop/files/Mchose_logo_6a0b71d4-d3a3-4605-9026-e7599f4a2e2d.png?v=1753951665&width=2048",
     "product_url": "https://www.amazon.com/dp/B0DPQNJBLV?tag=gearmatch-20",
     "manufacturer_url": "https://www.mchose.store/",
     "recommendation_tags": [
@@ -1154,8 +1155,8 @@
     "brand": "NuPhy",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      102,
+      120
     ],
     "product_url": "https://www.amazon.com/dp/B0DHKN1QHT?tag=gearmatch-20",
     "recommendation_tags": [
@@ -1243,7 +1244,7 @@
     "brand": "NuPhy",
     "category": "keyboard",
     "price_range_usd": [
-      80,
+      110,
       130
     ],
     "image_url": "https://cdn.shopify.com/s/files/1/0268/7297/1373/files/Main01v4_67066690-d367-45de-89b2-010c1a7702f8.jpg",
@@ -1335,7 +1336,7 @@
       100,
       184
     ],
-    "image_url": "http://nuphy.com/cdn/shop/files/Main011800x_5c01ae31-d02f-499f-ba06-788f697ee03b.jpg?v=1768815778",
+    "image_url": "https://nuphy.com/cdn/shop/files/Main011800x_5c01ae31-d02f-499f-ba06-788f697ee03b.jpg?v=1768815778",
     "product_url": "https://www.amazon.com/dp/B0CMYYQDST?tag=gearmatch-20",
     "retailer_urls": {
       "manufacturer": "https://nuphy.com/products/air96-v2?variant=40735415337069",
@@ -1430,7 +1431,7 @@
       140,
       140
     ],
-    "image_url": "http://nuphy.com/cdn/shop/files/2.4_Air75_v3.jpg?v=1770183820",
+    "image_url": "https://nuphy.com/cdn/shop/files/2.4_Air75_v3.jpg?v=1770183820",
     "product_url": "https://www.amazon.com/dp/B0FFGSRLR2?tag=gearmatch-20",
     "retailer_urls": {
       "manufacturer": "https://nuphy.com/products/nuphy-air75-v3?variant=42368130744429"
@@ -1527,7 +1528,7 @@
       90,
       184
     ],
-    "image_url": "http://nuphy.com/cdn/shop/files/Main043000x_230811.jpg?v=1768815721",
+    "image_url": "https://nuphy.com/cdn/shop/files/Main043000x_230811.jpg?v=1768815721",
     "product_url": "https://www.amazon.com/dp/B09KG6MSVH?tag=gearmatch-20",
     "retailer_urls": {
       "manufacturer": "https://nuphy.com/products/air75-v2?variant=40635218165869",
@@ -1620,7 +1621,7 @@
       37,
       52
     ],
-    "image_url": "http://hyperx.com/cdn/shop/files/hyperx_alloy_core_rgb_us_1_main.jpg?v=1763563216",
+    "image_url": "https://hyperx.com/cdn/shop/files/hyperx_alloy_core_rgb_us_1_main.jpg?v=1763563216",
     "product_url": "https://www.amazon.com/dp/B07HRNKTCM?tag=gearmatch-20",
     "retailer_urls": {
       "bestbuy": "https://www.bestbuy.com/product/hyperx-alloy-core-full-size-wired-gaming-membrane-keyboard-with-rgb-lighting-black/JJG2RHYWJL/sku/6283508",
@@ -1703,7 +1704,6 @@
       130,
       130
     ],
-    "image_url": "https://cdn.shopify.com/s/files/1/0564/3612/9997/products/hyperx_alloy_elite_2_us_1_top_down_renamed_4.jpg",
     "product_url": "https://www.amazon.com/dp/B088KRFVBK?tag=gearmatch-20",
     "recommendation_tags": [
       "gaming"
@@ -1784,9 +1784,10 @@
       30,
       60
     ],
-    "image_url": "https://cdn.shopify.com/s/files/1/0564/3612/9997/products/hyperx_pulsefire_fps_pro_1_top_down.jpg",
     "product_url": "https://www.amazon.com/dp/B074F5L8GQ?tag=gearmatch-20",
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "high",
       "primary_source_type": "lab_test",
@@ -1862,7 +1863,8 @@
     "image_url": "https://cdn.shopify.com/s/files/1/0564/3612/9997/files/hyperx_alloy_core_rgb_ru_1_main.jpg",
     "product_url": "https://www.amazon.com/dp/B07G2PY7KH?tag=gearmatch-20",
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -2100,7 +2102,6 @@
       100,
       100
     ],
-    "image_url": "http://hyperx.com/cdn/shop/files/hyperx_alloy_origins_us_1_top_down_2058d253-5db0-49e5-86df-3b7fc69e1f3f.jpg?v=1763563199",
     "product_url": "https://www.amazon.com/dp/B07W86N3JV?tag=gearmatch-20",
     "retailer_urls": {
       "bestbuy": "https://www.bestbuy.com/product/hyperx-alloy-origins-full-size-wired-mechanical-red-switch-gaming-keyboard-with-rgb-back-lighting-black/JJG2RHYWSX/sku/6371052",
@@ -2268,8 +2269,8 @@
     "brand": "Drop",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      0,
+      0
     ],
     "product_url": "https://www.amazon.com/dp/B089LHKRNC?tag=gearmatch-20",
     "recommendation_tags": [],
@@ -2436,8 +2437,8 @@
     "brand": "Obinslab",
     "category": "keyboard",
     "price_range_usd": [
-      150,
-      220
+      54,
+      94
     ],
     "image_url": "https://i.ebayimg.com/images/g/1ZAAAOSw2mViqiPf/s-l500.jpg",
     "product_url": "https://www.amazon.com/dp/B07M66R9DG?tag=gearmatch-20",
@@ -3550,7 +3551,8 @@
     "recommendation_tags": [
       "rapid_trigger",
       "gaming",
-      "hot_swappable"
+      "hot_swappable",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -3636,7 +3638,8 @@
     "image_url": "https://assets2.razerzone.com/images/pnx.assets/87d90f50111c7ce9806aad3b13cfb909/blackwidow-line-1200x630-og.jpg",
     "product_url": "https://www.amazon.com/dp/B07FFCN3DJ?tag=gearmatch-20",
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -3719,7 +3722,8 @@
     "image_url": "https://assets2.razerzone.com/images/pnx.assets/87d90f50111c7ce9806aad3b13cfb909/blackwidow-line-1200x630-og.jpg",
     "product_url": "https://www.amazon.com/dp/B07R4MYTF6?tag=gearmatch-20",
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -3796,7 +3800,8 @@
     "image_url": "https://i.ebayimg.com/images/g/-EYAAeSwPMtpQ-07/s-l500.jpg",
     "product_url": "https://www.amazon.com/dp/B0744NVPJ8?tag=gearmatch-20",
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -4404,7 +4409,8 @@
     "image_url": "https://assets2.razerzone.com/images/og-image/razer-blackwidow-v3-OG.jpg",
     "product_url": "https://www.amazon.com/dp/B07NZX84HB?tag=gearmatch-20",
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -4866,8 +4872,8 @@
     "brand": "Drop",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      0,
+      0
     ],
     "product_url": "https://www.amazon.com/dp/B07W4SNVXD?tag=gearmatch-20",
     "recommendation_tags": [
@@ -4953,7 +4959,9 @@
     ],
     "image_url": "https://assets2.razerzone.com/images/pnx.assets/e51a94d925f2bde08665ad2869fb0dab/keyboard-og.webp",
     "product_url": "https://www.amazon.com/dp/B075KMZ4MX?tag=gearmatch-20",
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "high",
       "primary_source_type": "lab_test",
@@ -5196,7 +5204,7 @@
       43,
       45
     ],
-    "image_url": "http://redragonshop.com/cdn/shop/products/redragon60keyboard.png?v=1762457801",
+    "image_url": "https://redragonshop.com/cdn/shop/products/redragon60keyboard.png?v=1762457801",
     "product_url": "https://www.amazon.com/dp/B08Y8RSC1Q?tag=gearmatch-20",
     "retailer_urls": {
       "manufacturer": "https://redragonshop.com/products/dragonborn-k630?variant=47862996861150",
@@ -5277,8 +5285,8 @@
     "brand": "Dream",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      0,
+      0
     ],
     "image_url": "https://tech-legend.com/wp-content/uploads/2022/04/1090438.jpg",
     "product_url": "https://www.amazon.com/s?k=Dream+Machines+DreamKey&tag=gearmatch-20",
@@ -5607,7 +5615,8 @@
     "image_url": "https://i.ebayimg.com/images/g/e8cAAeSwxRhpn4t2/s-l500.jpg",
     "product_url": "https://www.amazon.com/dp/B098ZPS84Y?tag=gearmatch-20",
     "recommendation_tags": [
-      "hot_swappable"
+      "hot_swappable",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -5686,8 +5695,8 @@
     "brand": "ErgoDox",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      355,
+      355
     ],
     "product_url": "https://www.amazon.com/s?k=ErgoDox+EZ&tag=gearmatch-20",
     "recommendation_tags": [
@@ -5757,7 +5766,8 @@
         "typing"
       ],
       "keyboard_value_pick": false
-    }
+    },
+    "image_url": "https://assets.zsa.io/cdn-cgi/image/width=800,quality=80,format=auto/images/@ergodox/nav/ergodox.png"
   },
   {
     "id": "iqunix_ez60_ez63",
@@ -5943,8 +5953,8 @@
     "brand": "IQUNIX",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      0,
+      0
     ],
     "image_url": "https://i.ebayimg.com/images/g/-c8AAOSwYLhnfVE6/s-l500.jpg",
     "product_url": "https://www.amazon.com/dp/B09QX1BNT8?tag=gearmatch-20",
@@ -6206,7 +6216,8 @@
     "recommendation_tags": [
       "wireless",
       "gaming",
-      "hot_swappable"
+      "hot_swappable",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -7484,7 +7495,8 @@
     "image_url": "https://i.ebayimg.com/images/g/XoUAAeSwAIBo~TNM/s-l500.jpg",
     "product_url": "https://www.amazon.com/dp/B06XR5MWGM?tag=gearmatch-20",
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -7560,7 +7572,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B07PJP1FXD?tag=gearmatch-20",
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -8173,7 +8186,8 @@
     "image_url": "https://i.ebayimg.com/images/g/dUAAAeSw9S9plc-x/s-l500.jpg",
     "product_url": "https://www.amazon.com/dp/B00N3OELPU?tag=gearmatch-20",
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -9301,7 +9315,8 @@
     "product_url": "https://www.amazon.com/dp/B0BZ4JVMZT?tag=gearmatch-20",
     "recommendation_tags": [
       "wireless",
-      "hot_swappable"
+      "hot_swappable",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -9569,7 +9584,8 @@
     "image_url": "https://assets2.razerzone.com/images/og-image/razer-huntsman-family-ogimage.jpg",
     "product_url": "https://www.amazon.com/dp/B07DHNX18W?tag=gearmatch-20",
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -9652,7 +9668,8 @@
     "image_url": "https://assets2.razerzone.com/images/og-image/razer-huntsman-family-ogimage.jpg",
     "product_url": "https://www.amazon.com/dp/B09RG9LWYY?tag=gearmatch-20",
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -9994,7 +10011,8 @@
     "image_url": "https://assets2.razerzone.com/images/og-image/razer-huntsman-family-ogimage.jpg",
     "product_url": "https://www.amazon.com/dp/B09C12L49Z?tag=gearmatch-20",
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -10253,7 +10271,8 @@
     "image_url": "https://i.ebayimg.com/images/g/EnkAAeSwWWporKQ7/s-l500.jpg",
     "product_url": "https://www.amazon.com/dp/B07DHNZ676?tag=gearmatch-20",
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -10330,8 +10349,8 @@
     "brand": "Sony",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      280,
+      300
     ],
     "image_url": "https://i.ebayimg.com/images/g/yRcAAeSwOito15ZK/s-l500.jpg",
     "product_url": "https://www.amazon.com/dp/B0FJ2X9S8B?tag=gearmatch-20",
@@ -10511,7 +10530,7 @@
       90,
       110
     ],
-    "image_url": "http://www.keychron.com/cdn/shop/files/K1-Max-Iconic-Features.jpg?crop=center&height=1200&v=1760175342&width=1200",
+    "image_url": "https://www.keychron.com/cdn/shop/files/K1-Max-Iconic-Features.jpg?crop=center&height=1200&v=1760175342&width=1200",
     "product_url": "https://www.amazon.com/dp/B0DM8LMTRN?tag=gearmatch-20",
     "retailer_urls": {
       "manufacturer": "https://www.keychron.com/products/keychron-k1-max-qmk-via-wireless-custom-mechanical-keyboard?variant=40779458805849"
@@ -10592,7 +10611,7 @@
       105,
       168
     ],
-    "image_url": "http://www.keychron.com/cdn/shop/files/K10X-Iconic-Features.jpg?crop=center&height=1200&v=1768815642&width=1200",
+    "image_url": "https://www.keychron.com/cdn/shop/files/K10X-Iconic-Features.jpg?crop=center&height=1200&v=1768815642&width=1200",
     "product_url": "https://www.amazon.com/dp/B08MKSNYJD?tag=gearmatch-20",
     "retailer_urls": {
       "manufacturer": "https://www.keychron.com/products/keychron-k10-qmk-via-wireless-mechanical-keyboard-version-2?variant=42058442801241"
@@ -11181,8 +11200,8 @@
     "brand": "NPET",
     "category": "keyboard",
     "price_range_usd": [
-      30,
-      60
+      0,
+      0
     ],
     "image_url": "https://i.ebayimg.com/images/g/uyoAAeSwcPJoreiY/s-l500.jpg",
     "product_url": "https://www.amazon.com/dp/B08MJBYZPW?tag=gearmatch-20",
@@ -11346,7 +11365,7 @@
       90,
       96
     ],
-    "image_url": "http://www.keychron.com/cdn/shop/files/K3-Max-Iconic-Features.jpg?crop=center&height=1200&v=1760344477&width=1200",
+    "image_url": "https://www.keychron.com/cdn/shop/files/K3-Max-Iconic-Features.jpg?crop=center&height=1200&v=1760344477&width=1200",
     "product_url": "https://www.amazon.com/dp/B08LSJ4RHH?tag=gearmatch-20",
     "retailer_urls": {
       "manufacturer": "https://www.keychron.com/products/keychron-k3-max-qmk-via-wireless-custom-mechanical-keyboard?variant=40685196804185",
@@ -11429,7 +11448,8 @@
     "image_url": "https://i.ebayimg.com/images/g/SBAAAeSwtLRoOJRS/s-l500.jpg",
     "product_url": "https://www.amazon.com/dp/B002MMY4WY?tag=gearmatch-20",
     "recommendation_tags": [
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -11506,7 +11526,8 @@
     "image_url": "https://i.ebayimg.com/images/g/mPsAAeSw76xoksyg/s-l500.jpg",
     "product_url": "https://www.amazon.com/dp/B007PJ4PN2?tag=gearmatch-20",
     "recommendation_tags": [
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -11576,8 +11597,8 @@
     "brand": "Logitech",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      40,
+      40
     ],
     "image_url": "https://c1.neweggimages.com/productimage/nb640/23-126-430-Z01.jpg",
     "product_url": "https://www.amazon.com/dp/B0148NPH9I?tag=gearmatch-20",
@@ -11824,8 +11845,8 @@
     "brand": "Logitech",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      30,
+      39
     ],
     "image_url": "https://i.ebayimg.com/images/g/8GoAAeSwO6ZpcUwB/s-l500.jpg",
     "product_url": "https://www.amazon.com/dp/B00MUTWLW4?tag=gearmatch-20",
@@ -11898,8 +11919,8 @@
     "brand": "AmazonBasics",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      0,
+      0
     ],
     "image_url": "https://i.ebayimg.com/images/g/95EAAeSwIHFppPSZ/s-l500.jpg",
     "product_url": "https://www.amazon.com/s?k=AmazonBasics+K4R&tag=gearmatch-20",
@@ -12477,7 +12498,7 @@
       40,
       40
     ],
-    "image_url": "http://redragonshop.com/cdn/shop/products/redragon_k582_keyboard_with_red_switches.png?v=1762457074",
+    "image_url": "https://redragonshop.com/cdn/shop/products/redragon_k582_keyboard_with_red_switches.png?v=1762457074",
     "product_url": "https://www.amazon.com/dp/B07KCRTN9Q?tag=gearmatch-20",
     "retailer_urls": {
       "manufacturer": "https://redragonshop.com/products/surara-k582?variant=32564200996913"
@@ -14336,7 +14357,7 @@
       60,
       80
     ],
-    "image_url": "http://www.keychron.com/cdn/shop/files/K8-Max-Iconic-Features.jpg?crop=center&height=1200&v=1760934296&width=1200",
+    "image_url": "https://www.keychron.com/cdn/shop/files/K8-Max-Iconic-Features.jpg?crop=center&height=1200&v=1760934296&width=1200",
     "product_url": "https://www.amazon.com/dp/B08B5WHYTT?tag=gearmatch-20",
     "retailer_urls": {
       "manufacturer": "https://www.keychron.com/products/keychron-k8-max-qmk-wireless-mechanical-keyboard?variant=41765642928217"
@@ -14419,7 +14440,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B007NWWB3M?tag=gearmatch-20",
     "recommendation_tags": [
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -14579,7 +14601,9 @@
       130
     ],
     "product_url": "https://www.amazon.com/dp/B071VHYZ62?tag=gearmatch-20",
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "high",
       "primary_source_type": "lab_test",
@@ -14896,8 +14920,8 @@
     "brand": "Dell",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      15,
+      17
     ],
     "product_url": "https://www.amazon.com/dp/B00ZYLMQH0?tag=gearmatch-20",
     "recommendation_tags": [],
@@ -15234,8 +15258,8 @@
     "brand": "AUKEY",
     "category": "keyboard",
     "price_range_usd": [
-      30,
-      60
+      0,
+      0
     ],
     "product_url": "https://www.amazon.com/dp/B06XKV8R9Z?tag=gearmatch-20",
     "recommendation_tags": [],
@@ -15376,7 +15400,8 @@
         "typing"
       ],
       "keyboard_value_pick": false
-    }
+    },
+    "image_url": "https://cdn11.bigcommerce.com/s-pywjnxrcr2/images/stencil/1280x1280/products/1338/1674/product-launchb-keyboardRR-min__56185.1762895813.jpg"
   },
   {
     "id": "keychron_lemokey_l3",
@@ -15964,7 +15989,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B07CHBG9MQ?tag=gearmatch-20",
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -16122,7 +16148,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B07N4D7S6F?tag=gearmatch-20",
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -16195,8 +16222,8 @@
     "brand": "Akko",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      0,
+      0
     ],
     "product_url": "https://www.amazon.com/dp/B0CP7BX9C4?tag=gearmatch-20",
     "recommendation_tags": [
@@ -16287,9 +16314,10 @@
       80,
       130
     ],
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/IBM_Model_M.png/1200px-IBM_Model_M.png",
     "product_url": "https://www.amazon.com/dp/B00F4FHY64?tag=gearmatch-20",
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "high",
       "primary_source_type": "lab_test",
@@ -16512,7 +16540,8 @@
         "typing"
       ],
       "keyboard_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0311/0849/7545/products/moonlander-white_f88205dc-9042-4836-8773-731c6c36704a.png?v=1587572888&width=1200"
   },
   {
     "id": "logitech_mx_keys_mini",
@@ -16784,7 +16813,7 @@
       110,
       130
     ],
-    "image_url": "http://nuphy.com/cdn/shop/files/Kick75_Main01_v3.jpg?v=1766711868",
+    "image_url": "https://nuphy.com/cdn/shop/files/Kick75_Main01_v3.jpg?v=1766711868",
     "product_url": "https://www.amazon.com/s?k=NuPhy+Nos75&tag=gearmatch-20",
     "retailer_urls": {
       "manufacturer": "https://nuphy.com/products/nuphy-kick75?variant=43805710385261"
@@ -16869,8 +16898,8 @@
     "brand": "Ducky",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      0,
+      0
     ],
     "image_url": "https://mechanicalkeyboards.com/cdn/shop/files/13821-4J8X5-Ducky-One-2-Mini-Pro-Classic.jpg?v=1708713521",
     "product_url": "https://www.amazon.com/dp/B07S1GQRQS?tag=gearmatch-20",
@@ -17448,7 +17477,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B07771GCBS?tag=gearmatch-20",
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -17526,7 +17556,9 @@
       130
     ],
     "product_url": "https://www.amazon.com/dp/B01LVTI3TO?tag=gearmatch-20",
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "high",
       "primary_source_type": "lab_test",
@@ -17936,8 +17968,8 @@
     "brand": "Logitech",
     "category": "keyboard",
     "price_range_usd": [
-      30,
-      60
+      40,
+      41
     ],
     "image_url": "https://c1.neweggimages.com/productimage/nb640/23-126-724-13.jpg",
     "product_url": "https://www.amazon.com/dp/B0BT4DP7SC?tag=gearmatch-20",
@@ -18101,8 +18133,8 @@
     "brand": "Kensington",
     "category": "keyboard",
     "price_range_usd": [
-      150,
-      220
+      71,
+      71
     ],
     "product_url": "https://www.amazon.com/dp/B07X7GL76R?tag=gearmatch-20",
     "recommendation_tags": [
@@ -18181,8 +18213,8 @@
     "brand": "ZAGG",
     "category": "keyboard",
     "price_range_usd": [
-      150,
-      220
+      110,
+      173
     ],
     "product_url": "https://www.amazon.com/dp/B0DBX3MF6N?tag=gearmatch-20",
     "recommendation_tags": [
@@ -18261,8 +18293,8 @@
     "brand": "ZAGG",
     "category": "keyboard",
     "price_range_usd": [
-      150,
-      220
+      113,
+      113
     ],
     "product_url": "https://www.amazon.com/dp/B08M6GMT6T?tag=gearmatch-20",
     "recommendation_tags": [
@@ -19768,8 +19800,8 @@
     "brand": "Dygma",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      0,
+      0
     ],
     "image_url": "https://cdn.shopify.com/s/files/1/0374/9448/9228/files/raise-2-black-ansi-us_007174e0-9a30-4655-ba8d-42245162296e.png",
     "product_url": "https://www.amazon.com/s?k=Dygma+Raise&tag=gearmatch-20",
@@ -20222,8 +20254,8 @@
     "brand": "ASUS",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      0,
+      0
     ],
     "product_url": "https://www.amazon.com/dp/B097274VKF?tag=gearmatch-20",
     "recommendation_tags": [
@@ -20487,8 +20519,8 @@
     "brand": "ASUS",
     "category": "keyboard",
     "price_range_usd": [
-      30,
-      60
+      0,
+      0
     ],
     "product_url": "https://www.amazon.com/dp/B09Y1857K2?tag=gearmatch-20",
     "recommendation_tags": [
@@ -20904,8 +20936,8 @@
     "brand": "Drop",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      0,
+      0
     ],
     "image_url": "https://massdrop-s3.imgix.net/product-images/drop-shift-mechanical-keyboard/FP/dDpXVALBTzCKAo2NppTZ_PC.png",
     "product_url": "https://www.amazon.com/dp/B08L8K7SYZ?tag=gearmatch-20",
@@ -21318,8 +21350,8 @@
     "brand": "Fintie",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      0,
+      0
     ],
     "product_url": "https://www.amazon.com/dp/B07Y9G18V7?tag=gearmatch-20",
     "recommendation_tags": [
@@ -21566,7 +21598,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B01MFCTRZM?tag=gearmatch-20",
     "recommendation_tags": [
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -21647,7 +21680,8 @@
     "image_url": "https://c1.neweggimages.com/productimage/nb640/34-735-319-08.jpg",
     "product_url": "https://www.amazon.com/dp/B01MQ0SB7Z?tag=gearmatch-20",
     "recommendation_tags": [
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -21793,8 +21827,8 @@
     "brand": "Epomaker",
     "category": "keyboard",
     "price_range_usd": [
-      150,
-      220
+      0,
+      0
     ],
     "image_url": "https://cdn.shopify.com/s/files/1/0280/3931/5529/files/RC-1200x1200_cb8b8269-6652-4e7a-b2e0-a5b7fb6a7fa2.png",
     "product_url": "https://www.amazon.com/dp/B0BML2S3PQ?tag=gearmatch-20",
@@ -21883,8 +21917,8 @@
     "brand": "Lenovo",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      122,
+      128
     ],
     "product_url": "https://www.amazon.com/dp/B08BWQXZYL?tag=gearmatch-20",
     "recommendation_tags": [
@@ -22043,8 +22077,8 @@
     "brand": "Adesso",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      75,
+      75
     ],
     "product_url": "https://www.amazon.com/dp/B00N99LPC6?tag=gearmatch-20",
     "recommendation_tags": [],
@@ -22194,7 +22228,8 @@
         "typing"
       ],
       "keyboard_value_pick": false
-    }
+    },
+    "image_url": "https://wooting-website.ams3.cdn.digitaloceanspaces.com/products/keyboards/W2HE/W2HE-main.webp"
   },
   {
     "id": "keychron_v_series",
@@ -22449,8 +22484,8 @@
     "brand": "Geonworks",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      0,
+      0
     ],
     "product_url": "https://www.amazon.com/s?k=Geonworks+Venom+60+HE&tag=gearmatch-20",
     "recommendation_tags": [
@@ -22526,7 +22561,8 @@
         "typing"
       ],
       "keyboard_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0477/8210/1155/files/VENOM60HE_6.25U.jpg?v=1730698622&width=1200"
   },
   {
     "id": "roccat_vulcan_120_aimo",
@@ -22540,7 +22576,8 @@
     "image_url": "https://c1.neweggimages.com/productimage/nb640/AKVH_1_20191108374322365.jpg",
     "product_url": "https://www.amazon.com/dp/B07FKTQM2C?tag=gearmatch-20",
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -23035,8 +23072,8 @@
     "brand": "Dierya",
     "category": "keyboard",
     "price_range_usd": [
-      150,
-      220
+      0,
+      0
     ],
     "product_url": "https://www.amazon.com/dp/B07ZSD5QW4?tag=gearmatch-20",
     "recommendation_tags": [
@@ -23116,8 +23153,8 @@
     "brand": "Das",
     "category": "keyboard",
     "price_range_usd": [
-      80,
-      130
+      0,
+      0
     ],
     "image_url": "https://c1.neweggimages.com/productimage/nb640/23-830-027-V05.jpg",
     "product_url": "https://www.amazon.com/dp/B073JG5266?tag=gearmatch-20",
@@ -23199,7 +23236,9 @@
       60
     ],
     "product_url": "https://www.amazon.com/dp/B09C2DLCPG?tag=gearmatch-20",
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "high",
       "primary_source_type": "lab_test",
@@ -23281,7 +23320,8 @@
     "product_url": "https://www.amazon.com/dp/B08VNT29L1?tag=gearmatch-20",
     "recommendation_tags": [
       "gaming",
-      "hot_swappable"
+      "hot_swappable",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -23363,7 +23403,8 @@
     "image_url": "https://tpucdn.com/review/evga-z20-keyboard/images/small@1x.png",
     "product_url": "https://www.amazon.com/dp/B08VNY88RT?tag=gearmatch-20",
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -23684,7 +23725,8 @@
         "casual_gaming"
       ],
       "keyboard_value_pick": false
-    }
+    },
+    "image_url": "https://cherryxtrfy.com/wp/wp-content/uploads/2026/01/01_CHERRY-XTRFY-MX82_herogallery_B.jpg"
   },
   {
     "id": "corsair_vanguard_air_99_wireless",
@@ -23856,7 +23898,8 @@
         "casual_gaming"
       ],
       "keyboard_value_pick": false
-    }
+    },
+    "image_url": "https://www.cherry.de/fileadmin/assets/da6c537d73e668bd803191db20ce402e.jpg"
   },
   {
     "id": "corsair_vanguard_pro_96",
@@ -24707,7 +24750,8 @@
         "typing"
       ],
       "keyboard_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0549/2681/files/GLO-GMMK-ETERNAL-96-BLK-US_Web_Gallery_1.webp?v=1788363072&width=1200"
   },
   {
     "id": "hyperx_origins_2_65",
@@ -24781,7 +24825,8 @@
         "typing"
       ],
       "keyboard_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0561/8345/5901/files/hyperx_origins_2_65_us_b4qs3aa_main_1.jpg?v=1787066255&width=1200"
   },
   {
     "id": "epomaker_he75_v2_tmr",
@@ -24864,7 +24909,8 @@
         "casual_gaming"
       ],
       "keyboard_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0280/3931/5529/files/EPOMAKERHE75V2_TMR_1.webp?v=1795688182&width=1200"
   },
   {
     "id": "epomaker_split65",
@@ -24947,7 +24993,8 @@
         "typing"
       ],
       "keyboard_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0280/3931/5529/files/IMG_4409.png?v=1746609558&width=1200"
   },
   {
     "id": "epomaker_rt100_pro",
@@ -25029,7 +25076,8 @@
         "typing"
       ],
       "keyboard_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0280/3931/5529/files/EPOMAKERRT100PRO_13.webp?v=1777429324&width=1200"
   },
   {
     "id": "iqunix_mq80",
@@ -25115,7 +25163,8 @@
         "typing"
       ],
       "keyboard_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0676/7853/5986/files/iqunix-mq80-shadow-black-keyboard-front-view.jpg?v=1794474578&width=1200"
   },
   {
     "id": "iqunix_magi75",
@@ -25199,7 +25248,8 @@
         "typing"
       ],
       "keyboard_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0676/7853/5986/files/iqunix-magi75-shadow-black-iso-de-front-view.jpg?v=1794565170&width=1200"
   },
   {
     "id": "wobkey_rainy_75_pro",
@@ -25280,7 +25330,8 @@
         "typing"
       ],
       "keyboard_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0665/1484/5931/files/Rainy-75-Pro-BlackSilent-SHHH-Switch-Edition.jpg?v=1779787073&width=1200"
   },
   {
     "id": "wobkey_zen_65",
@@ -25361,7 +25412,8 @@
         "typing"
       ],
       "keyboard_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0665/1484/5931/files/1_f97c461c-267c-4021-92cb-43fc617dc70e.jpg?v=1760178090&width=1200"
   },
   {
     "id": "nuphy_node75",
@@ -25439,7 +25491,8 @@
         "typing"
       ],
       "keyboard_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/nuphy_node75_lowprofile_wireless_mechanical_keyboard_ink_gray_brown_nano_switch_ac95863_7686.jpg?v=1787797926"
   },
   {
     "id": "keychron_v5_ultra_8k",
@@ -25528,7 +25581,8 @@
         "typing"
       ],
       "keyboard_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron_V5_Ultra_8K_Wireless_Custom_Mechanical_Keyboard_-_Red.jpg?v=1769589545&width=1200"
   },
   {
     "id": "keychron_k8_ultra_8k",
@@ -25613,7 +25667,8 @@
         "typing"
       ],
       "keyboard_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron-K8-Ultra-8K-Wireless-Custom-Mechanical-Keyboard-1_9c24b513-8105-4a91-8bdf-7ef7fb4c65e2.jpg?v=1780624074&width=1200"
   },
   {
     "id": "keychron_k2_ultra_8k",
@@ -25694,7 +25749,8 @@
         "typing"
       ],
       "keyboard_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron-K2-Ultra-Features-1.jpg?v=1781071795&width=1200"
   },
   {
     "id": "keychron_v1_8k",
@@ -25774,7 +25830,8 @@
         "typing"
       ],
       "keyboard_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron-V1-8K-QMK-Wired-Custom-Mechanical-Keyboard-1.jpg?v=1767776853&width=1200"
   },
   {
     "id": "monsgeek_m1_v5_tmr",
@@ -26200,6 +26257,7 @@
         "typing"
       ],
       "keyboard_value_pick": false
-    }
+    },
+    "image_url": "https://www.bequiet.com/cdn/shop/files/ImageServer_f3d78e81-e1ce-4559-86bd-a7219c1b776a.webp?v=1795683530&width=1200"
   }
 ]

@@ -62,10 +62,10 @@ Each category has a quiz with three depth modes:
 
   | Loadout | Approx. total |
   |---------|---------------|
-  | Budget FPS Setup | $310–$388 |
-  | Premium Productivity Pack | $1,318–$1,579 |
-  | Competitive Esports Kit | $1,070–$1,280 |
-  | Streaming Pro Loadout | $1,169–$1,369 |
+  | Budget FPS Setup | $272–$293 |
+  | Premium Productivity Pack | $1,511–$1,531 |
+  | Competitive Esports Kit | $1,188–$1,278 |
+  | Streaming Pro Loadout | $770–$900 |
 
 - **Sharing and persistence.** Loadouts are encoded in the URL and auto-saved to `localStorage` (URL takes priority over saved state).
 - **Retailer links** for each item (Amazon, Best Buy, B&H Photo, Micro Center, and others).
@@ -306,11 +306,11 @@ All product data lives in `src/data/products/` as Zod-validated JSON, with specs
 
 | Category | Products | Highlights |
 |----------|---------:|------------|
-| Gaming mice | 1,154 | Budget to premium esports; weight, dimensions, shape, sensor, and grip data |
-| Audio | 484 | 139 headsets, 124 headphones, 147 IEMs, 74 earbuds |
+| Gaming mice | 1,153 | Budget to premium esports; weight, dimensions, shape, sensor, and grip data |
+| Audio | 475 | 132 headsets, 124 headphones, 146 IEMs, 73 earbuds |
 | Keyboards | 312 | Mechanical, magnetic Hall effect, and optical; full-size to 60% |
 | Monitors | 432 | RTINGS lab data and manufacturer specs; IPS, VA, OLED, and QD-OLED; 1080p to 8K; up to 1,000 Hz |
-| **Total** | **2,382** | |
+| **Total** | **2,372** | |
 
 ## API
 

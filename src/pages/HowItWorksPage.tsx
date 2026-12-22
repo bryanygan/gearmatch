@@ -262,8 +262,8 @@ const HowItWorksPage = () => {
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-4xl mx-auto mb-12">
             {[
-              { icon: MousePointer2, count: "1,154", label: "Mice", color: "text-primary" },
-              { icon: Headphones, count: "484", label: "Audio", color: "text-accent" },
+              { icon: MousePointer2, count: "1,153", label: "Mice", color: "text-primary" },
+              { icon: Headphones, count: "475", label: "Audio", color: "text-accent" },
               { icon: Keyboard, count: "312", label: "Keyboards", color: "text-white" },
               { icon: Monitor, count: "432", label: "Monitors", color: "text-violet-500" },
             ].map((cat) => (
