@@ -46677,7 +46677,8 @@
       "wired",
       "gaming",
       "classic",
-      "hero"
+      "hero",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -63903,7 +63904,8 @@
     },
     "recommendation_tags": [
       "small_hands_friendly",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -66321,7 +66323,8 @@
       "ergonomic",
       "mmo_specialist",
       "premium_build",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -69556,7 +69559,9 @@
     "retailer_urls": {
       "amazon": "https://www.amazon.com/dp/B093Q24631?tag=gearmatch-20"
     },
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
@@ -69979,7 +69984,8 @@
     },
     "recommendation_tags": [
       "large_hands_friendly",
-      "mmo_specialist"
+      "mmo_specialist",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -71853,7 +71859,9 @@
     ],
     "image_url": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6087/6087801_sd.jpg",
     "product_url": "https://www.amazon.com/dp/B075LD4YY6?tag=gearmatch-20",
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
@@ -72207,7 +72215,8 @@
       "newegg": "https://www.newegg.com/steelseries-62433-rival-310-wired/p/N82E16826249223"
     },
     "recommendation_tags": [
-      "large_hands_friendly"
+      "large_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -72566,7 +72575,9 @@
     "retailer_urls": {
       "newegg": "https://www.newegg.com/p/N82E16826249229"
     },
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
