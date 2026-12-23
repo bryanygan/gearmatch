@@ -16,7 +16,7 @@ import {
 } from "lucide-react";
 import { toast } from "sonner";
 import { formatRetailerName } from "@/lib/retailers";
-import { sanitizeUrl } from "@/utils/sanitize-url";
+import { isAmazonUrl, sanitizeUrl } from "@/utils/sanitize-url";
 import { Button } from "@/components/ui/button";
 import {
   Popover,
@@ -356,7 +356,7 @@ function RetailerLinks({ product }: { product: Product }) {
             className="flex items-center gap-2 rounded-md px-2 py-1.5 text-xs text-slate-200 hover:bg-slate-800 transition-colors"
           >
             <ExternalLink size={11} className="shrink-0 text-slate-500" />
-            {safePrimaryUrl.includes("amazon.com") ? "Amazon" : "Search"}
+            {isAmazonUrl(safePrimaryUrl) ? "Amazon" : "Search"}
           </a>
         )}
         {retailers &&

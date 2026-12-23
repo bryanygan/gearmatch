@@ -7,6 +7,7 @@
  */
 
 import { z } from "zod";
+import { jsonResponse, loadCategoryProducts } from "../_products";
 import {
   mouseAnswersSchema,
   audioAnswersSchema,
@@ -256,28 +257,22 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
   try {
     const text = await readBody(context.request);
     if (text === null) {
-      return new Response(
-        JSON.stringify({ error: "Request body too large" }),
-        { status: 413, headers: { "Content-Type": "application/json" } }
-      );
+      return jsonResponse({ error: "Request body too large" }, { status: 413 });
     }
     body = JSON.parse(text);
   } catch {
-    return new Response(
-      JSON.stringify({ error: "Invalid JSON body" }),
-      { status: 400, headers: { "Content-Type": "application/json" } }
-    );
+    return jsonResponse({ error: "Invalid JSON body" }, { status: 400 });
   }
 
   // Validate outer structure
   const outerResult = filterRequestSchema.safeParse(body);
   if (!outerResult.success) {
-    return new Response(
-      JSON.stringify({
+    return jsonResponse(
+      {
         error: "Invalid request",
         details: outerResult.error.issues,
-      }),
-      { status: 400, headers: { "Content-Type": "application/json" } }
+      },
+      { status: 400 }
     );
   }
 
@@ -287,47 +282,29 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
   const schema = CATEGORY_SCHEMAS[category];
   const answersResult = schema.safeParse(answers);
   if (!answersResult.success) {
-    return new Response(
-      JSON.stringify({
+    return jsonResponse(
+      {
         error: "Invalid answers for category",
         category,
         details: answersResult.error.issues,
-      }),
-      { status: 400, headers: { "Content-Type": "application/json" } }
+      },
+      { status: 400 }
     );
   }
 
-  // Fetch product data
+  // Fetch product data (cached per isolate)
   const file = CATEGORY_FILE_MAP[category];
-  const assetResponse = await context.env.ASSETS.fetch(
-    new URL(`/data/products/${file}`, context.request.url)
+  const loaded = await loadCategoryProducts(
+    context.env.ASSETS,
+    context.request.url,
+    file
   );
 
-  if (!assetResponse.ok) {
-    return new Response(
-      JSON.stringify({ error: "Product data not found" }),
-      { status: 404, headers: { "Content-Type": "application/json" } }
-    );
+  if (!loaded.ok) {
+    return jsonResponse({ error: loaded.error }, { status: loaded.status });
   }
 
-  let parsed: unknown;
-  try {
-    parsed = await assetResponse.json();
-  } catch {
-    return new Response(
-      JSON.stringify({ error: "Failed to parse product data" }),
-      { status: 500, headers: { "Content-Type": "application/json" } }
-    );
-  }
-
-  if (!Array.isArray(parsed)) {
-    return new Response(
-      JSON.stringify({ error: "Product data is not an array" }),
-      { status: 500, headers: { "Content-Type": "application/json" } }
-    );
-  }
-
-  const allProducts = parsed as ProductRecord[];
+  const allProducts = loaded.products as ProductRecord[];
   const totalProducts = allProducts.length;
 
   // Apply hard filters
@@ -337,14 +314,11 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
   // Cap at maxCandidates
   const cappedCandidates = candidates.slice(0, maxCandidates);
 
-  return new Response(
-    JSON.stringify({
-      candidateIds: cappedCandidates.map((p) => p.id),
-      totalProducts,
-      totalCandidates: candidates.length,
-      returnedCandidates: cappedCandidates.length,
-      category,
-    }),
-    { headers: { "Content-Type": "application/json" } }
-  );
+  return jsonResponse({
+    candidateIds: cappedCandidates.map((p) => p.id),
+    totalProducts,
+    totalCandidates: candidates.length,
+    returnedCandidates: cappedCandidates.length,
+    category,
+  });
 };

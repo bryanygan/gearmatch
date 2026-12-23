@@ -12,7 +12,7 @@ import { Badge } from "@/components/ui/badge";
 import ScoreBreakdown from "./ScoreBreakdown";
 import { cn } from "@/lib/utils";
 import { formatRetailerName } from "@/lib/retailers";
-import { sanitizeUrl } from "@/utils/sanitize-url";
+import { isAmazonUrl, sanitizeUrl } from "@/utils/sanitize-url";
 
 interface RecommendationCardProps {
   scoredProduct: ScoredProduct<MouseProduct | AudioProduct | KeyboardProduct | MonitorProduct>;
@@ -489,10 +489,7 @@ const RecommendationCard = memo(function RecommendationCard({
             {/* Product URL button - Amazon-branded if amazon domain, neutral otherwise */}
             {sanitizeUrl(product.product_url) && (() => {
               const safeUrl = sanitizeUrl(product.product_url)!;
-              const isAmazon = (() => {
-                try { return new URL(safeUrl).hostname.includes("amazon."); }
-                catch { return false; }
-              })();
+              const isAmazon = isAmazonUrl(safeUrl);
               return isAmazon ? (
                 <a
                   href={safeUrl}
