@@ -9378,10 +9378,11 @@
       "value_pick"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "community_poll",
-      "source_name": "Linsoul",
-      "last_verified": "2026-01"
+      "source_name": "LETSHUOER, Linsoul",
+      "last_verified": "2026-12",
+      "notes": "Specs (13mm planar driver, 26 ohm, 105 dB sensitivity) and MSRP ($99) checked against LETSHUOER and Linsoul."
     },
     "core_attributes": {
       "category_subtype": "iem",
