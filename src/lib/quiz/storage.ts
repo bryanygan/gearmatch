@@ -18,7 +18,7 @@ const savedQuizSchema = z.object({
   mode: z.enum(["quick", "personalized", "expert"]),
   /** Question the user was on, or null for the review step */
   questionId: z.string().nullable(),
-  answers: z.record(z.unknown()),
+  answers: z.record(z.string(), z.unknown()),
   skippedQuestions: z.array(z.string()),
 });
 

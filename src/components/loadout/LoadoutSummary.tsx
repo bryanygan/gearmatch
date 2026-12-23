@@ -1,3 +1,4 @@
+import { priceLabel } from "@/lib/price";
 import { useState } from "react";
 import {
   Mouse,
@@ -72,7 +73,7 @@ function formatRetailerName(key: string): string {
 export interface LoadoutSummaryProps {
   itemsByCategory: Record<LoadoutCategory, LoadoutItem[]>;
   productMap: Map<string, Product>;
-  totalPriceRange: [number, number];
+  totalPriceLabel: string;
   itemCount: number;
   onRemoveItem: (productId: string) => void;
   onClearAll: () => void;
@@ -84,7 +85,7 @@ export interface LoadoutSummaryProps {
 export default function LoadoutSummary({
   itemsByCategory,
   productMap,
-  totalPriceRange,
+  totalPriceLabel,
   itemCount,
   onRemoveItem,
   onClearAll,
@@ -187,12 +188,7 @@ export default function LoadoutSummary({
                     const product = productMap.get(item.productId);
                     if (!product) return null;
                     const [min, max] = product.price_range_usd;
-                    const price =
-                      min === 0 && max === 0
-                        ? "Price N/A"
-                        : min === max
-                          ? `$${min}`
-                          : `$${min}–$${max}`;
+                    const price = priceLabel(min, max);
                     return (
                       <div
                         key={item.productId}
@@ -240,14 +236,14 @@ export default function LoadoutSummary({
           </span>
           {itemCount > 0 && (
             <span className="text-sm font-mono font-bold text-emerald-400">
-              ${totalPriceRange[0].toLocaleString()}–${totalPriceRange[1].toLocaleString()}
+              {totalPriceLabel}
             </span>
           )}
         </div>
 
         {itemCount > 0 && (
           <p className="mb-3 text-[11px] text-slate-400">
-            Prices are approximate{hasUnpricedItems && ", and the total leaves out items without a price"}.
+            Prices are approximate{hasUnpricedItems && ", and items without prices are excluded"}.
           </p>
         )}
 

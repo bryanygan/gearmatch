@@ -33,13 +33,13 @@ GearMatch replaces generic "top 10" lists with a short quiz and a transparent sc
 
 ### Recommendation Quizzes
 
-Each category has a quiz with three depth modes:
+Question counts are maximums. Some questions depend on earlier answers.
 
 | Category | Quick | Personalized | Expert |
 |----------|:-----:|:------------:|:------:|
 | Mouse    | 3 | 6 | 9  |
 | Audio    | 3 | 7 | 8  |
-| Keyboard | 3 | 9 | 11 |
+| Keyboard | 3 | 8 | 10 |
 | Monitor  | 3 | 7 | 10 |
 
 - **Shareable results.** Quiz answers are stored in the URL, so results can be bookmarked and shared.
@@ -83,7 +83,7 @@ Each category has a quiz with three depth modes:
 - **Pre-filtering** removes clear mismatches (connectivity, handedness, mic, resolution, size) before scoring
 - **Lazy loading** of routes and of product data per category
 - **Build-time validation** of all product JSON against Zod schemas via a custom Vite plugin
-- **Error monitoring** with Sentry (`sendDefaultPii: false`, masked session replay) and sanitized error messages
+- **Error monitoring** with Sentry (`sendDefaultPii: false`, no session replay, query strings removed) and sanitized error messages
 - **Security headers** (CSP, HSTS, Referrer-Policy, Permissions-Policy, and more) on all pages and API responses
 
 ## Tech Stack
@@ -103,7 +103,7 @@ Each category has a quiz with three depth modes:
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) (LTS recommended)
+- [Node.js](https://nodejs.org/) 24 LTS
 - npm
 
 ### Installation
@@ -139,6 +139,7 @@ Copy `.env.example` to `.env` and fill in only what you need. None are required 
 | `npm run preview` | Preview the production build locally |
 | `npm test` | Run the test suite once |
 | `npm run test:watch` | Run tests in watch mode |
+| `npm run typecheck` | Check the app, build tools and Cloudflare Functions |
 | `npm run lint` | Run ESLint |
 | `npm run copy:products` | Copy product JSON into `public/data/products/` |
 | `npm run convert:products` | Validate and reformat product JSON files |
@@ -165,7 +166,7 @@ gearmatch/
 ├── functions/api/            # Cloudflare Pages Functions
 │   ├── _middleware.ts        # CORS, rate limiting, security headers
 │   └── products/             # [category].ts, search.ts, filter.ts
-├── public/                   # Static assets, _headers, _redirects, sitemap, robots.txt
+├── public/                   # Static assets, _headers, sitemap, robots.txt
 ├── scripts/                  # Data maintenance (pricing, images, imports)
 ├── vite-plugins/             # Build-time product validation
 └── src/
@@ -314,7 +315,7 @@ All product data lives in `src/data/products/` as Zod-validated JSON, with specs
 
 ## API
 
-The API runs as Cloudflare Pages Functions under `/api/products`. All endpoints use per-IP rate limiting, CORS, and security headers.
+The API runs as Cloudflare Pages Functions under `/api/products`. All endpoints use per-IP rate limiting, CORS, and security headers. The filter endpoint accepts up to 10,000 bytes of UTF-8 JSON.
 
 | Endpoint | Purpose | Rate limit |
 |----------|---------|-----------:|
@@ -332,7 +333,9 @@ GearMatch is deployed on Cloudflare Pages.
 | Output directory | `dist` |
 | Functions directory | `functions/` (auto-detected) |
 
-- `public/_redirects` handles SPA routing (`/* /index.html 200`).
+- [Cloudflare Pages SPA fallback](https://developers.cloudflare.com/pages/configuration/serving-pages/) serves the app on direct visits to nested routes. Keep the build free of a root-level `404.html`.
+- Use Node 24 for builds. CI runs a clean install, dependency audit, TypeScript, lint, tests, the production build and a Pages Functions build.
+- To upload hidden source maps during a trusted build, set `SENTRY_ORG`, `SENTRY_PROJECT` and `SENTRY_AUTH_TOKEN`. The plugin deletes the maps after upload. Builds without these settings omit source maps.
 - `public/_headers` applies security headers to static pages.
 - `ALLOWED_ORIGIN` in `wrangler.toml` sets the CORS origin: `*` for development and preview, `https://gearmatch.app` in production.
 
@@ -349,7 +352,7 @@ npm test             # Run all tests once
 npm run test:watch   # Watch mode
 ```
 
-The suite (500+ tests) covers the scoring engine and per-category rules, recommendation scenarios, quiz engine, pre-filtering, search, Zod validation, and UI components.
+The suite (600+ tests) covers the scoring engine and per-category rules, recommendation scenarios, quiz engine, pre-filtering, search, Zod validation, and UI components.
 
 ## Roadmap
 

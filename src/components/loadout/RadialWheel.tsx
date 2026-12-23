@@ -26,7 +26,7 @@ const WEDGE_LAYOUT: LoadoutCategory[] = [
 export interface RadialWheelProps {
   selectedCategory: LoadoutCategory | null;
   itemsByCategory: Record<LoadoutCategory, LoadoutItem[]>;
-  totalPriceRange: [number, number];
+  totalPriceLabel: string;
   loadoutName: string | null;
   isModified: boolean;
   onSelectCategory: (category: LoadoutCategory) => void;
@@ -38,7 +38,7 @@ export interface RadialWheelProps {
 export default function RadialWheel({
   selectedCategory,
   itemsByCategory,
-  totalPriceRange,
+  totalPriceLabel,
   loadoutName,
   isModified,
   onSelectCategory,
@@ -87,7 +87,7 @@ export default function RadialWheel({
           loadoutName={loadoutName}
           isModified={isModified}
           itemsByCategory={itemsByCategory}
-          totalPriceRange={totalPriceRange}
+          totalPriceLabel={totalPriceLabel}
           onDeselect={onDeselectCategory}
         />
       </svg>

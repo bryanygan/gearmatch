@@ -34,7 +34,7 @@ export interface RadialCenterProps {
   loadoutName: string | null;
   isModified: boolean;
   itemsByCategory: Record<LoadoutCategory, LoadoutItem[]>;
-  totalPriceRange: [number, number];
+  totalPriceLabel: string;
   onDeselect: () => void;
 }
 
@@ -47,7 +47,7 @@ const RadialCenter = React.memo(function RadialCenter({
   loadoutName,
   isModified,
   itemsByCategory,
-  totalPriceRange,
+  totalPriceLabel,
   onDeselect,
 }: RadialCenterProps) {
   const handleKeyDown = (e: React.KeyboardEvent) => {
@@ -68,18 +68,18 @@ const RadialCenter = React.memo(function RadialCenter({
 
   // ── Price change animation ──────────────────────────────────────────────
   const [priceFlash, setPriceFlash] = useState(false);
-  const prevPriceRef = useRef(totalPriceRange[0] + totalPriceRange[1]);
+  const prevPriceRef = useRef(totalPriceLabel);
 
   useEffect(() => {
-    const current = totalPriceRange[0] + totalPriceRange[1];
-    if (current !== prevPriceRef.current && prevPriceRef.current !== 0) {
+    const current = totalPriceLabel;
+    if (current !== prevPriceRef.current && prevPriceRef.current !== "Loading prices…") {
       setPriceFlash(true);
       const id = setTimeout(() => setPriceFlash(false), 200);
       prevPriceRef.current = current;
       return () => clearTimeout(id);
     }
     prevPriceRef.current = current;
-  }, [totalPriceRange]);
+  }, [totalPriceLabel]);
 
   // ── Item count border pulse ─────────────────────────────────────────────
   const [borderPulse, setBorderPulse] = useState(false);
@@ -164,7 +164,7 @@ const RadialCenter = React.memo(function RadialCenter({
                 priceFlash ? "loadout-price-flash" : ""
               }`}
             >
-              ${totalPriceRange[0].toLocaleString()}–${totalPriceRange[1].toLocaleString()}
+              {totalPriceLabel}
             </span>
           )}
         </div>

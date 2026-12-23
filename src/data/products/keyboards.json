@@ -2102,6 +2102,7 @@
       100,
       100
     ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0561/8345/5901/files/hyperx_alloy_origins_us_1_top_down_ee99a353-2d7b-43a1-9bd6-11f736d1b510.jpg?v=1783095510&width=200",
     "product_url": "https://www.amazon.com/dp/B07W86N3JV?tag=gearmatch-20",
     "retailer_urls": {
       "bestbuy": "https://www.bestbuy.com/product/hyperx-alloy-origins-full-size-wired-mechanical-red-switch-gaming-keyboard-with-rgb-back-lighting-black/JJG2RHYWSX/sku/6371052",
@@ -11200,11 +11201,14 @@
     "brand": "NPET",
     "category": "keyboard",
     "price_range_usd": [
-      0,
-      0
+      41,
+      41
     ],
     "image_url": "https://i.ebayimg.com/images/g/uyoAAeSwcPJoreiY/s-l500.jpg",
     "product_url": "https://www.amazon.com/dp/B08MJBYZPW?tag=gearmatch-20",
+    "retailer_urls": {
+      "ergoguys": "https://www.ergoguys.com/npk20megakew.html"
+    },
     "recommendation_tags": [],
     "data_quality": {
       "data_confidence": "high",
@@ -11219,7 +11223,7 @@
     },
     "core_attributes": {
       "category_subtype": "keyboard",
-      "price_tier": "lower_midrange",
+      "price_tier": "budget",
       "platform_fit": [
         "pc",
         "mac"

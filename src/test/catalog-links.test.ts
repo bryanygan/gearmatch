@@ -23,6 +23,14 @@ describe("catalog links and counts", () => {
     }
   });
 
+  it("keeps a unique ID and a valid price range for each product", () => {
+    expect(new Set(all.map((p) => p.id)).size).toBe(all.length);
+    for (const p of all) {
+      const [low, high] = p.price_range_usd;
+      expect((low === 0 && high === 0) || (low > 0 && high >= low), p.id).toBe(true);
+    }
+  });
+
   it("does not use the image bucket that was deleted", () => {
     expect(all.filter((p) => p.image_url?.includes("supabase.co")).map((p) => p.id)).toEqual([]);
   });

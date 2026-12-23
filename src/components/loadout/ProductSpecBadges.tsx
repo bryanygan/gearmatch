@@ -1,3 +1,4 @@
+import { formatTag } from "@/lib/format-tag";
 import { Wifi } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import type { Product } from "@/types/products";
@@ -18,14 +19,6 @@ const FORM_FACTOR_MAP: Record<string, string> = {
 
 function formatFormFactor(raw: string): string {
   return FORM_FACTOR_MAP[raw] ?? raw.replace(/_percent/g, "%").replace(/_/g, " ");
-}
-
-/** Format snake_case tag → Title Case */
-export function formatTag(tag: string): string {
-  return tag
-    .split("_")
-    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
-    .join(" ");
 }
 
 // ─── Spec extraction per category ────────────────────────────────────────────

@@ -1,5 +1,5 @@
 import { Component, ErrorInfo, ReactNode } from "react";
-import * as Sentry from "@sentry/react";
+import { reportError } from "@/instrument";
 import { Button } from "@/components/ui/button";
 import { AlertTriangle, RefreshCw, Home } from "lucide-react";
 
@@ -55,9 +55,7 @@ export class ErrorBoundary extends Component<Props, State> {
       console.error("Component stack:", errorInfo.componentStack);
     }
 
-    Sentry.captureException(error, {
-      extra: { componentStack: errorInfo.componentStack },
-    });
+    reportError(error);
   }
 
   handleRefresh = () => {
@@ -88,8 +86,7 @@ export class ErrorBoundary extends Component<Props, State> {
                 Something went wrong
               </h1>
               <p className="text-muted-foreground">
-                We encountered an unexpected error. This has been logged and
-                we'll look into it.
+                We encountered an unexpected error. Try refreshing the page.
               </p>
             </div>
 

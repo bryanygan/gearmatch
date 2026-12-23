@@ -571,7 +571,7 @@ export const budgetMatchRule: ScoringRule<KeyboardQuizAnswers, KeyboardProduct> 
       budget: [0, 100],
       "mid-range": [100, 175],
       premium: [175, 250],
-      enthusiast: [250, 1000],
+      enthusiast: [250, Infinity],
     };
 
     // Check if product fits any selected budget range
@@ -606,6 +606,9 @@ export const budgetMatchRule: ScoringRule<KeyboardQuizAnswers, KeyboardProduct> 
       return Math.max(highest, max);
     }, 0);
 
+    if (avgPrice < highestBudget) {
+      return { points: 5, concern: "Price falls between your selected budget ranges" };
+    }
     const overAmount = avgPrice - highestBudget;
     if (overAmount <= 50) {
       return {

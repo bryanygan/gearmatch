@@ -5,10 +5,10 @@ import { componentTagger } from "lovable-tagger";
 import { sentryVitePlugin } from "@sentry/vite-plugin";
 import { validateProducts } from "./vite-plugins/validate-products";
 
-// https://vitejs.dev/config/
+const uploadMaps = Boolean(process.env.SENTRY_AUTH_TOKEN && process.env.SENTRY_ORG && process.env.SENTRY_PROJECT);
 export default defineConfig(({ mode }) => ({
   build: {
-    sourcemap: "hidden",
+    sourcemap: uploadMaps ? "hidden" : false,
   },
   server: {
     host: "localhost",
@@ -21,7 +21,9 @@ export default defineConfig(({ mode }) => ({
     react(),
     validateProducts(),
     mode === "development" && componentTagger(),
-    sentryVitePlugin({
+    uploadMaps && sentryVitePlugin({
+      telemetry: false,
+      sourcemaps: { filesToDeleteAfterUpload: ["dist/**/*.map"] },
       org: process.env.SENTRY_ORG,
       project: process.env.SENTRY_PROJECT,
       authToken: process.env.SENTRY_AUTH_TOKEN,

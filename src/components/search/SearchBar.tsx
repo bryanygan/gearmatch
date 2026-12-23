@@ -1,3 +1,4 @@
+import { priceLabel } from "@/lib/price";
 import { useEffect, useState, useCallback } from "react";
 import { useNavigate } from "react-router-dom";
 import {
@@ -104,10 +105,7 @@ export function SearchBar() {
                     <div className="flex flex-col min-w-0 flex-1">
                       <span className="truncate">{item.product.name}</span>
                       <span className="text-xs text-muted-foreground truncate">
-                        {item.product.brand} &middot; $
-                        {item.product.priceLow}
-                        {item.product.priceHigh !== item.product.priceLow &&
-                          `-$${item.product.priceHigh}`}
+                        {item.product.brand} &middot; {priceLabel(item.product.priceLow, item.product.priceHigh)}
                       </span>
                     </div>
                     <Badge

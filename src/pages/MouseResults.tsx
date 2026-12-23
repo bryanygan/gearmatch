@@ -1,3 +1,4 @@
+import { cleanResultParams } from "@/lib/quiz/results";
 import { usePageTitle } from "@/hooks/usePageTitle";
 import { useEffect, useMemo, useState, useRef } from "react";
 import { useNavigate, useLocation, useSearchParams, Link } from "react-router-dom";
@@ -51,7 +52,7 @@ const MouseResults = () => {
   // Get and validate answers from URL params first, then fall back to navigation state
   const answers = useMemo(() => {
     // Try to get answers from URL params
-    const urlAnswers = searchParamsToObject(searchParams);
+    const urlAnswers = searchParamsToObject(cleanResultParams("mouse", searchParams));
 
     // If URL has answers, validate them
     if (Object.keys(urlAnswers).length > 0) {

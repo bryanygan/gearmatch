@@ -36,7 +36,7 @@ export default function RadialBuyMenu({ state }: RadialBuyMenuProps) {
           <RadialWheel
             selectedCategory={state.selectedCategory}
             itemsByCategory={state.itemsByCategory}
-            totalPriceRange={state.totalPriceRange}
+            totalPriceLabel={state.totalPriceLabel}
             loadoutName={loadoutName}
             isModified={state.isModified}
             onSelectCategory={state.selectCategory}
@@ -63,7 +63,7 @@ export default function RadialBuyMenu({ state }: RadialBuyMenuProps) {
       <LoadoutSummary
         itemsByCategory={state.itemsByCategory}
         productMap={state.productMap}
-        totalPriceRange={state.totalPriceRange}
+        totalPriceLabel={state.totalPriceLabel}
         itemCount={state.itemCount}
         onRemoveItem={state.removeItem}
         onClearAll={state.clearAll}
