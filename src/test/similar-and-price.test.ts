@@ -1,3 +1,4 @@
+import { sizeFilter } from "@/lib/filtering/keyboard-filters";
 import { describe, expect, it } from "vitest";
 import mice from "@/data/products/mice.json";
 import audio from "@/data/products/audio.json";
@@ -119,4 +120,20 @@ it.each([
   };
   const answers = { budget: ["budget"] } as unknown as KeyboardQuizAnswers;
   expect(budgetMatchRule.evaluate(answers, keyboard).points).toBe(points);
+});
+
+it.each([
+  ["full_size_100_percent", true],
+  ["96_percent", true],
+  ["60_percent", false],
+  ["split", true],
+])("filters a %s keyboard for a full-size answer: kept %s", (layout, kept) => {
+  const base = keyboards[0] as unknown as KeyboardProduct;
+  const keyboard = {
+    ...base,
+    core_attributes: { ...base.core_attributes, keyboard_form_factor: layout },
+  } as KeyboardProduct;
+  const answers = { "form-factor": ["full-size"] } as unknown as KeyboardQuizAnswers;
+  expect(sizeFilter(answers, keyboard)).toBe(kept);
+  expect(sizeFilter({} as KeyboardQuizAnswers, keyboard)).toBe(true);
 });

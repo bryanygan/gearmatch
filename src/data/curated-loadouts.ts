@@ -68,7 +68,7 @@ export const CURATED_LOADOUTS: readonly Loadout[] = [
         addedAt: 1700000000000,
       },
     ],
-    totalPriceRange: [1511,1531],
+    totalPriceRange: [1495,1531],
     createdAt: 1700000000000,
     updatedAt: 1797897600000,
     tags: ["premium", "productivity", "ergonomic", "multi-device"],

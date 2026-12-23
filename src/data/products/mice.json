@@ -142,7 +142,7 @@
       ],
       "mouse_value_pick": false
     },
-    "image_url": "https://www.8bitdo.com/images/2025/r8-mouse-n/01-l.jpg"
+    "image_url": "https://cdn.shopify.com/s/files/1/0621/8894/5585/files/7_322a36b1-be03-428a-8032-4086a74d266e.jpg?v=1773122714"
   },
   {
     "id": "a4tech_bloody_v7",
@@ -4554,11 +4554,6 @@
       267
     ],
     "product_url": "https://www.amazon.com/dp/B0859F3S39?tag=gearmatch-20",
-    "retailer_urls": {
-      "microcenter": "https://www.microcenter.com/product/666991/ROG_Chakram_X_Origin_Gaming_Mouse",
-      "manufacturer": "https://shop.asus.com/us/90mp02n1-bmaa00-rog-chakram-x-origin.html",
-      "newegg": "https://www.newegg.com/asus-90mp02n0-bmaa00-rog-chakram-x-usb-2-0-wireless-wired/p/N82E16826785240"
-    },
     "recommendation_tags": [
       "large_hands_friendly",
       "wireless"
@@ -5041,11 +5036,7 @@
     ],
     "product_url": "https://www.amazon.com/dp/B096XKJK1V?tag=gearmatch-20",
     "retailer_urls": {
-      "manufacturer": "https://shop.asus.com/us/90mp02y0-bmaa11-rog-gladius-iii-wireless-aimpoint.html",
-      "microcenter": "https://www.microcenter.com/product/668824/ROG_Gladius_III_Wireless_AimPoint_Gaming_Mouse",
-      "bestbuy": "https://www.bestbuy.com/product/asus-rog-gladius-iii-wireless-mouse-36k-dpi-6-buttons-2-4ghz-bluetooth-wired-wireless-black/JJG7VTQ9GQ/sku/11145903",
-      "bhphoto": "https://www.bhphotovideo.com/c/product/1742996-REG/asus_p711_rog_giii_wl_aimpoint_wht_rog_gladius_iii_wireless.html",
-      "newegg": "https://www.newegg.com/asus-p711-rog-giii-wl-aimpoint-blk-rog-gladius-iii-wireless-aimpoint-usb-2-0-bluetooth-5-1-rf-2-4ghz/p/N82E16826785258"
+      "bhphoto": "https://www.bhphotovideo.com/c/product/1742996-REG/asus_p711_rog_giii_wl_aimpoint_wht_rog_gladius_iii_wireless.html"
     },
     "recommendation_tags": [],
     "data_quality": {
@@ -5823,9 +5814,6 @@
       322
     ],
     "product_url": "https://www.amazon.com/dp/B01EMP3XDY?tag=gearmatch-20",
-    "retailer_urls": {
-      "manufacturer": "https://shop.asus.com/us/90mp0220-bmua00-rog-spatha-x.html"
-    },
     "recommendation_tags": [
       "large_hands_friendly",
       "mmo_specialist"
@@ -6490,9 +6478,6 @@
       70
     ],
     "product_url": "https://www.amazon.com/dp/B0C1T2HL7L?tag=gearmatch-20",
-    "retailer_urls": {
-      "bhphoto": "https://www.bhphotovideo.com/c/product/1765460-REG/asus_90mp0320_bmaa00_tuf_gaming_m3_mouse.html"
-    },
     "recommendation_tags": [],
     "data_quality": {
       "data_confidence": "low",
@@ -6764,9 +6749,6 @@
     ],
     "image_url": "https://cdn.shopify.com/s/files/1/0631/9590/6271/files/atk-dragonfly-a9-series-lightweight-wireless-mouse-mechkeysshop-a9-plus-white-551406.jpg?v=1774708446&width=200",
     "product_url": "https://www.amazon.com/dp/B0FNC9H56K?tag=gearmatch-20",
-    "retailer_urls": {
-      "manufacturer": "https://www.atk.store/products/atk-dragonfly-a9-series-lightweight-wireless-mouse?variant=46320046080218"
-    },
     "recommendation_tags": [
       "budget_value",
       "large_hands_friendly",
@@ -12793,9 +12775,6 @@
       48
     ],
     "product_url": "https://www.amazon.com/dp/B07D9B2DTL?tag=gearmatch-20",
-    "retailer_urls": {
-      "bestbuy": "https://www.bestbuy.com/product/cooler-master-mm310-gaming-mouse-12000-dpi-usb-type-a-6-buttons-rgb-scroll-wheel-ambidextrous-design-wired-black/J3K4GJLKPR/sku/12053313"
-    },
     "recommendation_tags": [
       "large_hands_friendly",
       "mmo_specialist"
@@ -21568,7 +21547,8 @@
       "premium_build",
       "safe_shape",
       "top_tier_competitive_fps",
-      "ultralight"
+      "ultralight",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -21634,7 +21614,7 @@
     "brand": "Endgame Gear",
     "category": "mouse",
     "price_range_usd": [
-      70,
+      90,
       90
     ],
     "product_url": "https://www.amazon.com/dp/B0FB8VWW8Y?tag=gearmatch-20",
@@ -21651,7 +21631,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-01"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 6.4,
@@ -21703,7 +21683,8 @@
         "small_hands_friendly"
       ],
       "mouse_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0698/4538/5436/files/OP1_Black_top_down.jpg?v=1736944464"
   },
   {
     "id": "endgame_gear_op1we",
@@ -21793,7 +21774,8 @@
     "image_url": "https://c1.neweggimages.com/productimage/nb300/AF2ZS210203ROr2L.jpg",
     "product_url": "https://www.amazon.com/dp/B08PL6X447?tag=gearmatch-20",
     "recommendation_tags": [
-      "premium_build"
+      "premium_build",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -23982,8 +23964,8 @@
     "brand": "Fantech",
     "category": "mouse",
     "price_range_usd": [
-      55,
-      75
+      34,
+      49
     ],
     "product_url": "https://www.amazon.com/dp/B0B7D57LR8?tag=gearmatch-20",
     "recommendation_tags": [
@@ -23995,7 +23977,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-01"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.3,
@@ -29912,9 +29894,7 @@
     ],
     "product_url": "https://www.amazon.com/dp/B0FQDXXGM2?tag=gearmatch-20",
     "retailer_urls": {
-      "microcenter": "https://www.microcenter.com/product/702307/glorious-model-d3-wired-blk",
-      "bestbuy": "https://www.bestbuy.com/product/glorious-model-d3-lightweight-wireless-optical-gaming-mouse-with-infiniteplay-swappable-battery-system-charging-base-station-wireless-black/J39TGZ8SHP/sku/6636038",
-      "manufacturer": "https://www.gloriousgaming.com/products/model-d-3-wireless-mouse?variant=45844503036079"
+      "bestbuy": "https://www.bestbuy.com/product/glorious-model-d3-lightweight-wireless-optical-gaming-mouse-with-infiniteplay-swappable-battery-system-charging-base-station-wireless-black/J39TGZ8SHP/sku/6636038"
     },
     "recommendation_tags": [
       "8k_polling",
@@ -29983,9 +29963,7 @@
     ],
     "product_url": "https://www.amazon.com/dp/B0FQDP9FMQ?tag=gearmatch-20",
     "retailer_urls": {
-      "microcenter": "https://www.microcenter.com/product/702307/glorious-model-d3-wired-blk",
-      "bestbuy": "https://www.bestbuy.com/product/glorious-model-d3-lightweight-wireless-optical-gaming-mouse-with-infiniteplay-swappable-battery-system-charging-base-station-wireless-black/J39TGZ8SHP/sku/6636038",
-      "manufacturer": "https://www.gloriousgaming.com/products/model-d-3-wireless-mouse?variant=45844503036079"
+      "microcenter": "https://www.microcenter.com/product/702307/glorious-model-d3-wired-blk"
     },
     "recommendation_tags": [
       "8k_polling"
@@ -30129,9 +30107,6 @@
     ],
     "image_url": "https://c1.neweggimages.com/productimage/nb300/BT8WS2402280DTES529.jpg",
     "product_url": "https://www.amazon.com/dp/B07LDH3TWM?tag=gearmatch-20",
-    "retailer_urls": {
-      "manufacturer": "https://www.newegg.com/glorious-model-o/p/173-01RW-00001"
-    },
     "recommendation_tags": [
       "8k_polling",
       "large_hands_friendly",
@@ -30204,9 +30179,6 @@
       59
     ],
     "product_url": "https://www.amazon.com/dp/B0BLF6CB6N?tag=gearmatch-20",
-    "retailer_urls": {
-      "manufacturer": "https://www.newegg.com/glorious-model-o/p/173-01RW-00001"
-    },
     "recommendation_tags": [
       "8k_polling",
       "large_hands_friendly",
@@ -30352,9 +30324,6 @@
       59
     ],
     "product_url": "https://www.amazon.com/dp/B0B2XVRVNW?tag=gearmatch-20",
-    "retailer_urls": {
-      "manufacturer": "https://www.newegg.com/glorious-model-o/p/173-01RW-00001"
-    },
     "recommendation_tags": [
       "large_hands_friendly",
       "safe_shape",
@@ -30433,9 +30402,6 @@
     ],
     "image_url": "https://c1.neweggimages.com/productimage/nb300/BT8WS2402280DTES529.jpg",
     "product_url": "https://www.amazon.com/dp/B098RDFP3J?tag=gearmatch-20",
-    "retailer_urls": {
-      "manufacturer": "https://www.newegg.com/glorious-model-o/p/173-01RW-00001"
-    },
     "recommendation_tags": [
       "premium_build",
       "safe_shape",
@@ -31932,9 +31898,6 @@
       60
     ],
     "product_url": "https://www.amazon.com/dp/B0CXT5QQHX?tag=gearmatch-20",
-    "retailer_urls": {
-      "manufacturer": "https://www.walmart.com/ip/HUO-JI-E-Yooso-Z-88-RGB-Mechanical-Gaming-Keyboard-Programmable-Backlit-Blue-Switches-Clicky-Wired-104-Keys-Hot-Swappable-Mac-PC-Silver-White/2371106488"
-    },
     "recommendation_tags": [
       "ultralight",
       "wireless"
@@ -34784,9 +34747,6 @@
       7
     ],
     "product_url": "https://www.amazon.com/s?k=IROK+HE3&tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/HeatnBond-0-75-White-Super-Weight-Hem-Tape-8-Yards-1-pack/15879766014"
-    },
     "recommendation_tags": [
       "budget_value",
       "ultralight",
@@ -35009,9 +34969,6 @@
       7
     ],
     "product_url": "https://www.amazon.com/s?k=IROK+HE6&tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/HeatnBond-0-75-White-Super-Weight-Hem-Tape-8-Yards-1-pack/15879766014"
-    },
     "recommendation_tags": [
       "8k_polling",
       "budget_value",
@@ -36323,10 +36280,6 @@
       25
     ],
     "product_url": "https://www.amazon.com/dp/B0FRRRW9D1?tag=gearmatch-20",
-    "retailer_urls": {
-      "manufacturer": "https://www.keychron.com/products/keychron-bm24-wireless-mouse?variant=42488435736665",
-      "microcenter": "https://www.microcenter.com/product/698592/keychron-bm24-wireless-mouse-all-silent-micro-switch-metal-gray"
-    },
     "recommendation_tags": [
       "budget_value",
       "small_hands_friendly",
@@ -36947,9 +36900,6 @@
       70
     ],
     "product_url": "https://www.keychron.com/products/keychron-m2-wireless-mouse",
-    "retailer_urls": {
-      "manufacturer": "https://www.keychron.com/products/keychron-m7-wireless-mouse?variant=41218470903897"
-    },
     "recommendation_tags": [
       "4k_polling",
       "ultralight",
@@ -40813,9 +40763,6 @@
     ],
     "image_url": "https://m.media-amazon.com/images/I/51gnOZjDyFL._AC_SL1500_.jpg",
     "product_url": "https://www.amazon.com/dp/B07M6RVW79?tag=gearmatch-20",
-    "retailer_urls": {
-      "newegg": "https://www.newegg.com/p/N82E16826197296"
-    },
     "recommendation_tags": [
       "wired",
       "gaming",
@@ -41105,10 +41052,7 @@
     "image_url": "https://c1.neweggimages.com/productimage/nb300/26-197-629-12.jpg",
     "product_url": "https://www.amazon.com/dp/B087LXCTFJ?tag=gearmatch-20",
     "retailer_urls": {
-      "bestbuy": "https://www.bestbuy.com/product/logitech-pro-x-superlight-lightweight-wireless-optical-gaming-mouse-with-hero-25k-sensor-wireless-black/J7H7ZY3CZT/sku/12130162",
-      "walmart": "https://www.walmart.com/ip/Logitech-G-Pro-X-Superlight-Wireless-Gaming-Mouse-Ultra-Lightweight-HERO-25K-Sensor-Black/403548050",
-      "bhphoto": "https://www.bhphotovideo.com/c/product/1609024-REG/logitech_g_910_005878_pro_x_superilght_wireless.html",
-      "newegg": "https://www.newegg.com/logitech-910-005878-pro-x-rf-lightspeed-wireless/p/N82E16826197421"
+      "walmart": "https://www.walmart.com/ip/Logitech-G-Pro-X-Superlight-Wireless-Gaming-Mouse-Ultra-Lightweight-HERO-25K-Sensor-Black/403548050"
     },
     "recommendation_tags": [
       "large_hands_friendly",
@@ -41190,11 +41134,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/2c6850d1-4e6e-4a66-9f9d-cb004c9f764c.a1a44046e879391996561c8da3e2db26.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B09NBWQDKX?tag=gearmatch-20",
-    "retailer_urls": {
-      "bestbuy": "https://www.bestbuy.com/product/logitech-pro-x-superlight-lightweight-wireless-optical-gaming-mouse-with-hero-25k-sensor-wireless-black/J7H7ZY3CZT/sku/12130162",
-      "walmart": "https://www.walmart.com/ip/12941360400",
-      "newegg": "https://www.newegg.com/logitech-910-005878-pro-x-rf-lightspeed-wireless/p/N82E16826197421"
-    },
     "recommendation_tags": [
       "8k_polling",
       "esports_grade_latency",
@@ -41282,8 +41221,7 @@
       "microcenter": "https://www.microcenter.com/product/685305/logitech-pro-x-superlight-dex-2-wireless-gaming-mouse-magenta",
       "target": "https://www.target.com/p/logitech-g-pro-x-superlight-2-dex-lightspeed-wireless-gaming-mouse-60g-pro-grade-lightweight-mouse-with-5-programmable-buttons-32k-dpi-sensor-us/-/A-1001323965",
       "bhphoto": "https://www.bhphotovideo.com/c/product/1851731-REG/logitech_g_910_007371_pro_x_superlight_2.html",
-      "newegg": "https://www.newegg.com/p/N82E16826197658",
-      "walmart": "https://www.walmart.com/ip/12941360400"
+      "newegg": "https://www.newegg.com/p/N82E16826197658"
     },
     "recommendation_tags": [
       "8k_polling",
@@ -41446,10 +41384,7 @@
     "image_url": "https://i5.walmartimages.com/asr/5ae38bc9-a4a5-4202-9e1f-fb23553d7259.38f4d7421e0d9f681ebc7b5360c0a09c.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0FFM4WLD5?tag=gearmatch-20",
     "retailer_urls": {
-      "bestbuy": "https://www.bestbuy.com/product/logitech-pro-x-superlight-lightweight-wireless-optical-gaming-mouse-with-hero-25k-sensor-wireless-black/J7H7ZY3CZT/sku/12130162",
-      "walmart": "https://www.walmart.com/ip/18099007554",
-      "bhphoto": "https://www.bhphotovideo.com/c/product/1609024-REG/logitech_g_910_005878_pro_x_superilght_wireless.html",
-      "newegg": "https://www.newegg.com/logitech-910-005878-pro-x-rf-lightspeed-wireless/p/N82E16826197421"
+      "walmart": "https://www.walmart.com/ip/18099007554"
     },
     "recommendation_tags": [
       "8k_polling",
@@ -42751,11 +42686,7 @@
     "image_url": "https://i5.walmartimages.com/asr/5fe2b14f-b76f-41f4-9d0d-a4c8bc941d96_1.856d5c6f901287bd15645296916d6819.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B01KUAMCV4?tag=gearmatch-20",
     "retailer_urls": {
-      "manufacturer": "https://www.logitechg.com/en-us/shop/p/g403-hero-gaming-mouse.910-005630",
-      "microcenter": "https://www.microcenter.com/product/608589/G403_HERO_Wired_Optical_Gaming_Mouse_-_Black",
-      "bestbuy": "https://www.bestbuy.com/product/logitech-g403-hero-wired-optical-gaming-mouse-wired-black/J7H7ZYXSYZ/sku/11066370",
-      "newegg": "https://www.newegg.com/logitech-910-005630-g403-usb-wired/p/N82E16826197343",
-      "walmart": "https://www.walmart.com/ip/546490468"
+      "newegg": "https://www.newegg.com/logitech-910-005630-g403-usb-wired/p/N82E16826197343"
     },
     "recommendation_tags": [],
     "data_quality": {
@@ -42824,9 +42755,7 @@
     "retailer_urls": {
       "manufacturer": "https://www.logitechg.com/en-us/shop/p/g403-hero-gaming-mouse.910-005630",
       "microcenter": "https://www.microcenter.com/product/608589/G403_HERO_Wired_Optical_Gaming_Mouse_-_Black",
-      "bestbuy": "https://www.bestbuy.com/product/logitech-g403-hero-wired-optical-gaming-mouse-wired-black/J7H7ZYXSYZ/sku/11066370",
-      "newegg": "https://www.newegg.com/logitech-910-005630-g403-usb-wired/p/N82E16826197343",
-      "walmart": "https://www.walmart.com/ip/546490468"
+      "bestbuy": "https://www.bestbuy.com/product/logitech-g403-hero-wired-optical-gaming-mouse-wired-black/J7H7ZYXSYZ/sku/11066370"
     },
     "recommendation_tags": [],
     "data_quality": {
@@ -44956,8 +44885,7 @@
     "image_url": "https://i5.walmartimages.com/asr/1801134c-aaf4-421e-8f25-179e985ffc25.a585cdf2aa35f0e8758edc3f9ac6fc20.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B071RL8MKK?tag=gearmatch-20",
     "retailer_urls": {
-      "newegg": "https://www.newegg.com/p/0TP-000C-00HS3",
-      "walmart": "https://www.walmart.com/ip/2369349348"
+      "newegg": "https://www.newegg.com/p/0TP-000C-00HS3"
     },
     "recommendation_tags": [
       "budget_value",
@@ -45028,8 +44956,7 @@
     "image_url": "https://i5.walmartimages.com/asr/1801134c-aaf4-421e-8f25-179e985ffc25.a585cdf2aa35f0e8758edc3f9ac6fc20.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0BXNR9DB6?tag=gearmatch-20",
     "retailer_urls": {
-      "manufacturer": "https://www.logitech.com/en-us/shop/p/m240-silent-bluetooth-mouse.910-007113",
-      "walmart": "https://www.walmart.com/ip/2369349348"
+      "manufacturer": "https://www.logitech.com/en-us/shop/p/m240-silent-bluetooth-mouse.910-007113"
     },
     "recommendation_tags": [
       "small_hands_friendly",
@@ -45520,9 +45447,7 @@
       "bestbuy": "https://www.bestbuy.com/product/logitech-signature-m650-wireless-optical-mouse-with-silent-clicks-wireless-rose/J7H7ZY3W3K/sku/10840202",
       "manufacturer": "https://www.logitech.com/en-us/shop/p/m650-signature-wireless-mouse.910-006251",
       "bhphoto": "https://www.bhphotovideo.com/c/product/1679949-REG/logitech_910_006251_signature_m650_wireless_mouse.html",
-      "microcenter": "https://www.microcenter.com/product/646528/M650_Signature_Wireless_Mouse_Rose",
-      "newegg": "https://www.newegg.com/p/0TP-000C-01H79",
-      "walmart": "https://www.walmart.com/ip/137677556"
+      "microcenter": "https://www.microcenter.com/product/646528/M650_Signature_Wireless_Mouse_Rose"
     },
     "recommendation_tags": [
       "budget_value",
@@ -45591,12 +45516,7 @@
     "product_url": "https://www.amazon.com/dp/B09KX9P829?tag=gearmatch-20",
     "retailer_urls": {
       "bestbuy": "https://www.bestbuy.com/product/logitech-signature-m650-wireless-optical-mouse-with-silent-clicks-wireless-off-white/J7H7ZY3W8J/sku/6491141",
-      "target": "https://www.target.com/p/logitech-southpaw-signature-black-m650-wireless-computer-laptop-mouse-for-left-handed-people-only/-/A-89398516",
-      "manufacturer": "https://www.logitech.com/en-us/shop/p/m650-signature-wireless-mouse.910-006251",
-      "microcenter": "https://www.microcenter.com/product/646531/logitech-m650-signature-wireless-mouse-off-white",
-      "walmart": "https://www.walmart.com/ip/137677556",
-      "bhphoto": "https://www.bhphotovideo.com/c/product/1745750-REG/logitech_910006346_signature_m650l_for_business.html",
-      "newegg": "https://www.newegg.com/p/0TP-000C-01H79"
+      "target": "https://www.target.com/p/logitech-southpaw-signature-black-m650-wireless-computer-laptop-mouse-for-left-handed-people-only/-/A-89398516"
     },
     "recommendation_tags": [
       "budget_value",
@@ -45663,11 +45583,7 @@
     "product_url": "https://www.amazon.com/dp/B09KXFTCLP?tag=gearmatch-20",
     "retailer_urls": {
       "bestbuy": "https://www.bestbuy.com/product/logitech-signature-m650-for-business-wireless-optical-mouse-for-small-to-medium-sized-hands-wireless-graphite/J7H7ZY3WWQ/sku/6562018",
-      "walmart": "https://www.walmart.com/ip/493112839",
-      "manufacturer": "https://www.logitech.com/en-us/shop/p/m650-signature-wireless-mouse.910-006251",
-      "microcenter": "https://www.microcenter.com/product/646531/logitech-m650-signature-wireless-mouse-off-white",
-      "bhphoto": "https://www.bhphotovideo.com/c/product/1745750-REG/logitech_910006346_signature_m650l_for_business.html",
-      "newegg": "https://www.newegg.com/p/0TP-000C-01H79"
+      "walmart": "https://www.walmart.com/ip/493112839"
     },
     "recommendation_tags": [
       "budget_value",
@@ -46334,11 +46250,7 @@
     "image_url": "https://i5.walmartimages.com/asr/1f76a352-8fd4-4a1a-b265-25071149a11f.80c7e2dc4419a54a210792dd3aa56b89.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B071KZS3MF?tag=gearmatch-20",
     "retailer_urls": {
-      "bestbuy": "https://www.bestbuy.com/product/logitech-mx-master-3s-bluetooth-edition-performance-wireless-optical-mouse-with-ultra-fast-scrolling-and-quiet-clicks-wireless-black/J7H7ZYG559/sku/6633199",
-      "manufacturer": "https://www.logitech.com/en-us/shop/p/mx-master-3s.910-007499",
-      "target": "https://www.target.com/p/logitech-mx-master-3s-wireless-mouse-black-910007500/-/A-1008322068",
       "bhphoto": "https://www.bhphotovideo.com/c/product/1703320-REG/logitech_910_006556_mx_master_3s_black.html",
-      "newegg": "https://www.newegg.com/p/0TP-000C-01K99",
       "walmart": "https://www.walmart.com/ip/657792567"
     },
     "recommendation_tags": [
@@ -46513,7 +46425,6 @@
       "manufacturer": "https://www.logitech.com/en-us/shop/p/mx-master-3s.910-007499",
       "target": "https://www.target.com/p/logitech-mx-master-3s-wireless-mouse-black-910007500/-/A-1008322068",
       "walmart": "https://www.walmart.com/ip/1306332055",
-      "newegg": "https://www.newegg.com/p/0TP-000C-01K99",
       "bhphoto": "https://www.bhphotovideo.com/c/product/803311527-USE/logitech_910_006569_mx_master_3s_for.html/qa"
     },
     "recommendation_tags": [
@@ -46765,9 +46676,6 @@
     ],
     "image_url": "https://m.media-amazon.com/images/I/51gnOZjDyFL._AC_SL1500_.jpg",
     "product_url": "https://www.amazon.com/dp/B07M6RVW79?tag=gearmatch-20",
-    "retailer_urls": {
-      "newegg": "https://www.newegg.com/p/N82E16826197296"
-    },
     "recommendation_tags": [
       "wired",
       "gaming",
@@ -48712,9 +48620,6 @@
       129
     ],
     "product_url": "https://www.amazon.com/s?k=MCHOSE+A7&tag=gearmatch-20",
-    "retailer_urls": {
-      "newegg": "https://www.newegg.com/p/32K-01FY-00001"
-    },
     "recommendation_tags": [
       "8k_polling",
       "large_hands_friendly",
@@ -48898,7 +48803,6 @@
     "image_url": "https://i5.walmartimages.com/asr/19532d32-6d7c-4eab-ac82-aa9e365780db.6500e7813569130e42937672ded79e1d.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0FBRD26L4?tag=gearmatch-20",
     "retailer_urls": {
-      "newegg": "https://www.newegg.com/p/32K-01FY-00001",
       "walmart": "https://www.walmart.com/ip/19590512949"
     },
     "recommendation_tags": [
@@ -50731,9 +50635,6 @@
       129
     ],
     "product_url": "https://www.amazon.com/dp/B0DRCVV68L?tag=gearmatch-20",
-    "retailer_urls": {
-      "newegg": "https://www.newegg.com/p/32K-01FY-00001"
-    },
     "recommendation_tags": [
       "8k_polling",
       "ultralight",
@@ -50869,9 +50770,6 @@
       129
     ],
     "product_url": "https://www.amazon.com/dp/B0DRD4VD32?tag=gearmatch-20",
-    "retailer_urls": {
-      "newegg": "https://www.newegg.com/p/32K-01FY-00001"
-    },
     "recommendation_tags": [
       "8k_polling",
       "esports_grade_latency",
@@ -51072,11 +50970,7 @@
     },
     "image_url": "https://mechkeys.com/cdn/shop/files/metaphyuni-metapanda01-paw3395-p1-series-wireless-mouse-mechkeysshop-white-p11k-378110_grande.jpg?v=1761740508",
     "mouse_stock_status": "in_stock",
-    "mouse_weight_class": "light",
-    "retailer_urls": {
-      "mechkeys": "https://mechkeys.com/products/metaphyuni-metapanda01",
-      "minixpc": "https://minixpc.com/products/metaphyuni-metapanda-p1-mouse-p1-pro-max-tri-mode-bluetooth-wireless-paw3395-mouse"
-    }
+    "mouse_weight_class": "light"
   },
   {
     "id": "metaphyuni_metapanda_p1_pro",
@@ -51146,8 +51040,6 @@
     "mouse_stock_status": "in_stock",
     "mouse_weight_class": "light",
     "retailer_urls": {
-      "mechkeys": "https://mechkeys.com/products/metaphyuni-metapanda01",
-      "minixpc": "https://minixpc.com/products/metaphyuni-metapanda-p1-mouse-p1-pro-max-tri-mode-bluetooth-wireless-paw3395-mouse",
       "theblisstronics": "https://theblisstronics.com/metapanda-p1-pro/"
     }
   },
@@ -51219,7 +51111,6 @@
     "mouse_stock_status": "in_stock",
     "mouse_weight_class": "light",
     "retailer_urls": {
-      "mechkeys": "https://mechkeys.com/products/metaphyuni-metapanda01",
       "minixpc": "https://minixpc.com/products/metaphyuni-metapanda-p1-mouse-p1-pro-max-tri-mode-bluetooth-wireless-paw3395-mouse"
     }
   },
@@ -52681,7 +52572,6 @@
     "mouse_stock_status": "in_stock",
     "mouse_weight_class": "light",
     "retailer_urls": {
-      "mechkeys": "https://mechkeys.com/products/monka-m1",
       "theblisstronics": "https://theblisstronics.com/monka-m1-pro-wireless/"
     }
   },
@@ -52753,7 +52643,6 @@
     "mouse_stock_status": "in_stock",
     "mouse_weight_class": "light",
     "retailer_urls": {
-      "mechkeys": "https://mechkeys.com/products/monka-m1",
       "theblisstronics": "https://theblisstronics.com/monka-m1-pro-max-wireless/"
     }
   },
@@ -52895,12 +52784,7 @@
     },
     "image_url": "https://mechkeys.com/cdn/shop/files/monka-m3-paw3395-wireless-4khz-gaming-mouse-mechkeysshop-m3-white-193492.jpg?v=1766926551",
     "mouse_stock_status": "in_stock",
-    "mouse_weight_class": "light",
-    "retailer_urls": {
-      "mechkeys": "https://mechkeys.com/products/monka-m3",
-      "minixpc": "https://minixpc.com/products/monka-m3-wireless-mouse-bluetooth-three-mode-ergonomics-paw3395-long-endurance-lightweight",
-      "theblisstronics": "https://theblisstronics.com/monka-m3-paw3395-wireless/"
-    }
+    "mouse_weight_class": "light"
   },
   {
     "id": "motospeed_x1",
@@ -60605,8 +60489,7 @@
     },
     "manufacturer_url": "https://rakk.ph/product/rakk-talan-air-wireless-black-and-white-usb-gaming-mouse-and-top-cover/",
     "retailer_urls": {
-      "easypc": "https://easypc.com.ph/products/rakk-talan-air-wireless-black-and-white-usb-gaming-mouse",
-      "shopee": "https://shopee.ph/RAKK-TANAW-Trimode-TANAW-4K-Polling-Trimode-PMW3395-Huano-80M-OLED-Gaming-Mouse-Black-or-White-i.758589854.28602386513"
+      "easypc": "https://easypc.com.ph/products/rakk-talan-air-wireless-black-and-white-usb-gaming-mouse"
     }
   },
   {
@@ -61256,7 +61139,6 @@
     "manufacturer_url": "https://shop.rapoo.com/products/rapoo-vt0-max-gen-2-wireless-gaming-mouse-ultra-lightweight",
     "retailer_urls": {
       "official_store": "https://shop.rapoo.com/products/rapoo-vt0-max-gen-2-wireless-gaming-mouse-ultra-lightweight",
-      "minixpc": "https://minixpc.com/products/rapoo-vt0-series-wireless-gaming-mouse",
       "kibushop": "https://kibushop.com/en-us/products/rapoo-vt0-max"
     }
   },
@@ -61496,10 +61378,6 @@
     ],
     "image_url": "https://cdn.shopify.com/s/files/1/0585/2875/9937/files/1.VT2_MAX-RD.png?v=1775719650&width=200",
     "product_url": "https://www.amazon.com/dp/B0FQJCT3G6?tag=gearmatch-20",
-    "retailer_urls": {
-      "manufacturer": "https://shop.rapoo.com/products/rapoo-vt9-pro-wireless-gaming-mouse?variant=40248761254017",
-      "newegg": "https://www.newegg.com/p/32K-007C-00039"
-    },
     "recommendation_tags": [
       "8k_polling",
       "large_hands_friendly",
@@ -62403,8 +62281,7 @@
     "image_url": "https://cdn.shopify.com/s/files/1/0585/2875/9937/files/VT9PRP-1K-BK.png?v=1776742544&width=200",
     "product_url": "https://www.amazon.com/dp/B0CDFTKJT9?tag=gearmatch-20",
     "retailer_urls": {
-      "manufacturer": "https://shop.rapoo.com/products/rapoo-vt9-pro-wireless-gaming-mouse?variant=40248761254017",
-      "newegg": "https://www.newegg.com/p/32K-007C-00039"
+      "manufacturer": "https://shop.rapoo.com/products/rapoo-vt9-pro-wireless-gaming-mouse?variant=40248761254017"
     },
     "recommendation_tags": [
       "mmo_specialist",
@@ -62890,8 +62767,7 @@
     "image_url": "https://www.rawmshop.com/cdn/shop/files/rawm-er21pro-hyperspeed-wireless-gaming-mouse-right-handed-ergonomics-49g-fast-ttc-optical-switches-4340424.png?v=1762420441",
     "manufacturer_url": "https://www.rawmshop.com/collections/er21-series",
     "retailer_urls": {
-      "amazon": "https://www.amazon.com/s?k=Rawm+ER21&tag=gearmatch-20",
-      "maxgaming": "https://us.maxgaming.com/us/wireless-mouses/er21-pro-8k-wireless-gaming-mouse-black"
+      "amazon": "https://www.amazon.com/s?k=Rawm+ER21&tag=gearmatch-20"
     }
   },
   {
@@ -63200,10 +63076,7 @@
       "mouse_dpi_max": 30000
     },
     "image_url": "https://m.media-amazon.com/images/I/518BmJwWTtL._AC_SL1500_.jpg",
-    "manufacturer_url": "https://www.rawmshop.com/products/es21pro",
-    "retailer_urls": {
-      "mechkeysshop": "https://mechkeys.com/products/rawm-es21"
-    }
+    "manufacturer_url": "https://www.rawmshop.com/products/es21pro"
   },
   {
     "id": "rawm_leviathan_v4",
@@ -63581,10 +63454,7 @@
       "mouse_sensor_type": "PixArt PAW3395",
       "mouse_dpi_max": 26000
     },
-    "manufacturer_url": "https://www.rawmshop.com/products/ml01",
-    "retailer_urls": {
-      "official_store": "https://www.rawmshop.com/products/ml01"
-    }
+    "manufacturer_url": "https://www.rawmshop.com/products/ml01"
   },
   {
     "id": "rawm_sh01",
@@ -64032,7 +63902,6 @@
     "image_url": "https://i5.walmartimages.com/asr/318e8fbf-fb2c-4abe-938e-e880a048da19.04fb37fa416bdd014d7178ea776c7054.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B07DKHFB6K?tag=gearmatch-20",
     "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/991934229",
       "amazon": "https://www.amazon.com/dp/B0744KT1TZ?tag=gearmatch-20"
     },
     "recommendation_tags": [
@@ -64103,7 +63972,6 @@
     "image_url": "https://i5.walmartimages.com/asr/94fa28a6-cd59-4e1c-97e9-1f636f7954e0.f2ecc609f278d01c52ac6ffd4600baec.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0793CFYRU?tag=gearmatch-20",
     "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/565068772",
       "amazon": "https://www.amazon.com/dp/B07MHMYRBY?tag=gearmatch-20"
     },
     "recommendation_tags": [
@@ -64178,9 +64046,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/0f632c3e-aa6d-4eb0-8d52-28674cc337c8.d66c24e951779c85b59cd71b4b66d1b5.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0F85WRNZG?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/5063980692"
-    },
     "recommendation_tags": [
       "mmo_specialist",
       "small_hands_friendly",
@@ -64335,9 +64200,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/94fa28a6-cd59-4e1c-97e9-1f636f7954e0.f2ecc609f278d01c52ac6ffd4600baec.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B085BWWBL1?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/565068772"
-    },
     "recommendation_tags": [
       "large_hands_friendly",
       "mmo_specialist"
@@ -64407,9 +64269,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/94fa28a6-cd59-4e1c-97e9-1f636f7954e0.f2ecc609f278d01c52ac6ffd4600baec.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B09C13PZX7?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/565068772"
-    },
     "recommendation_tags": [
       "ergonomic",
       "mmo_specialist",
@@ -64491,10 +64350,7 @@
     "retailer_urls": {
       "bestbuy": "https://www.bestbuy.com/product/razer-basilisk-v3-pro-optical-gaming-mouse-with-hyperscroll-tilt-wheel-wireless-black/J39HWFQKK8",
       "manufacturer": "https://www.razer.com/gaming-mice/razer-basilisk-v3-pro/RZ01-04620200-R3U1",
-      "walmart": "https://www.walmart.com/ip/10521653819",
-      "bhphoto": "https://www.bhphotovideo.com/c/product/1872841-REG/razer_basilisk_v3_pro_wireless.html",
-      "newegg": "https://www.newegg.com/p/N82E16826153335",
-      "microcenter": "https://www.microcenter.com/product/686320/Basilisk_V3_35K_Wireless_Ergonomic_RGB_Lighting_Gaming_Mouse_-_Black;_HyperScroll_Tilt_Wheel"
+      "bhphoto": "https://www.bhphotovideo.com/c/product/1872841-REG/razer_basilisk_v3_pro_wireless.html"
     },
     "recommendation_tags": [
       "large_hands_friendly",
@@ -64582,14 +64438,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/658e8ecc-c007-477f-b9ad-fef231b8555d.e76527538ce19cd4ea20f295ee29306e.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0DDC9PPH6?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/10521653819",
-      "manufacturer": "https://www.razer.com/gaming-mice/razer-basilisk-v3-pro/RZ01-04620200-R3U1",
-      "bestbuy": "https://www.bestbuy.com/product/razer-basilisk-v3-pro-optical-gaming-mouse-with-hyperscroll-tilt-wheel-wireless-black/J39HWFQKK8",
-      "microcenter": "https://www.microcenter.com/product/686320/Basilisk_V3_35K_Wireless_Ergonomic_RGB_Lighting_Gaming_Mouse_-_Black;_HyperScroll_Tilt_Wheel",
-      "bhphoto": "https://www.bhphotovideo.com/c/product/1872841-REG/razer_basilisk_v3_pro_wireless.html",
-      "newegg": "https://www.newegg.com/p/N82E16826153335"
-    },
     "recommendation_tags": [
       "8k_polling",
       "esports_grade_latency",
@@ -64678,9 +64526,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/0f632c3e-aa6d-4eb0-8d52-28674cc337c8.d66c24e951779c85b59cd71b4b66d1b5.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0BXBC26X8?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/5063980692"
-    },
     "recommendation_tags": [
       "large_hands_friendly",
       "mmo_specialist",
@@ -65007,7 +64852,6 @@
     "image_url": "https://i5.walmartimages.com/asr/d00c5c3d-f3fc-48a6-b1d8-49b223778807.c72c5b3a425efcf1940f833032f8b274.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0C61F4R8Q?tag=gearmatch-20",
     "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/3342475737",
       "manufacturer": "https://www.razer.com/gaming-mice/razer-cobra-pro/RZ01-04660100-R3U1",
       "bestbuy": "https://www.bestbuy.com/product/razer-cobra-pro-optical-gaming-mouse-with-chroma-rgb-lighting-wireless-white/J39HWFH975",
       "microcenter": "https://www.microcenter.com/product/666954/Cobra_Pro_Lightweight_ChromaRGB_Wireless_Gaming_Mouse_-_Black",
@@ -65159,9 +65003,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/ecca8721-3982-4b29-b5aa-580cb594ac2b.7523fc3032f40a70ae9786ad628f3eff.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B00MYTSN18?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/17058674113"
-    },
     "recommendation_tags": [
       "large_hands_friendly"
     ],
@@ -65227,9 +65068,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/318e8fbf-fb2c-4abe-938e-e880a048da19.04fb37fa416bdd014d7178ea776c7054.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B01LXC1QL0?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/991934229"
-    },
     "recommendation_tags": [
       "large_hands_friendly",
       "mmo_specialist"
@@ -65301,9 +65139,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/318e8fbf-fb2c-4abe-938e-e880a048da19.04fb37fa416bdd014d7178ea776c7054.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B094PS5RZQ?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/991934229"
-    },
     "recommendation_tags": [
       "large_hands_friendly"
     ],
@@ -65369,9 +65204,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/318e8fbf-fb2c-4abe-938e-e880a048da19.04fb37fa416bdd014d7178ea776c7054.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B00MYKZYPG?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/991934229"
-    },
     "recommendation_tags": [
       "large_hands_friendly",
       "discontinued"
@@ -65601,13 +65433,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/0306cf73-0ae7-4753-a0f0-f54016e183bd.095a4c801ae706d5f20c04d8f95dc2e2.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0B6XTRDJS?tag=gearmatch-20",
-    "retailer_urls": {
-      "manufacturer": "https://www.razer.com/gaming-mice/razer-deathadder-v3-pro/RZ01-04630300-R3WL",
-      "bestbuy": "https://www.bestbuy.com/product/razer-deathadder-v3-pro-lightweight-optical-gaming-mouse-with-90-hour-battery-wireless-white/J39HWFQ47Y",
-      "walmart": "https://www.walmart.com/ip/Razer-DeathAdder-V3-Pro-Wireless-Esports-Gaming-Mouse-64g-5-Buttons-2-4GHz-Bluetooth-White/1632496311",
-      "bhphoto": "https://www.bhphotovideo.com/c/product/1851352-REG/razer_rz01_04630100_r3u1_deathadder_v3_pro_ergonomic.html",
-      "newegg": "https://www.newegg.com/p/N82E16826153334"
-    },
     "recommendation_tags": [
       "8k_polling",
       "esports_grade_latency",
@@ -65768,7 +65593,6 @@
     "product_url": "https://www.amazon.com/dp/B0B6XZL9IH?tag=gearmatch-20",
     "retailer_urls": {
       "bhphoto": "https://www.bhphotovideo.com/c/product/1851352-REG/razer_rz01_04630100_r3u1_deathadder_v3_pro_ergonomic.html",
-      "newegg": "https://www.newegg.com/p/N82E16826153334",
       "bestbuy": "https://www.bestbuy.com/product/razer-deathadder-v3-pro-lightweight-optical-gaming-mouse-with-90-hour-battery-wireless-white/J39HWFQ47Y",
       "manufacturer": "https://www.razer.com/gaming-mice/razer-deathadder-v3-pro/RZ01-04630300-R3WL",
       "walmart": "https://www.walmart.com/ip/Razer-DeathAdder-V3-Pro-Wireless-Esports-Gaming-Mouse-64g-5-Buttons-2-4GHz-Bluetooth-White/1632496311"
@@ -65858,10 +65682,7 @@
     "product_url": "https://www.amazon.com/dp/B0F3QCXL82?tag=gearmatch-20",
     "retailer_urls": {
       "manufacturer": "https://www.razer.com/gaming-mice/razer-deathadder-v3-pro/RZ01-04630100-R3U1",
-      "bestbuy": "https://www.bestbuy.com/site/razer-deathadder-v3-pro-lightweight-wireless-optical-gaming-mouse-with-90-hour-battery-black/6514425.p",
-      "walmart": "https://www.walmart.com/ip/17058674113",
-      "bhphoto": "https://www.bhphotovideo.com/c/product/1851352-REG/razer_rz01_04630100_r3u1_deathadder_v3_pro_ergonomic.html",
-      "newegg": "https://www.newegg.com/p/N82E16826153334"
+      "bestbuy": "https://www.bestbuy.com/site/razer-deathadder-v3-pro-lightweight-wireless-optical-gaming-mouse-with-90-hour-battery-black/6514425.p"
     },
     "recommendation_tags": [
       "8k_polling",
@@ -66009,9 +65830,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/d8dca55a-87ae-4efe-a0bb-2a4f27b06a3d.40328e25ac5d8b66bd50275ec3117163.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0054JGGFK?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/5735873666"
-    },
     "recommendation_tags": [
       "mmo_specialist",
       "discontinued"
@@ -66363,9 +66181,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/d00c5c3d-f3fc-48a6-b1d8-49b223778807.c72c5b3a425efcf1940f833032f8b274.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B07GBYYSMF?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/3342475737"
-    },
     "recommendation_tags": [
       "large_hands_friendly",
       "mmo_specialist",
@@ -66435,9 +66250,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/78d00769-8898-4419-965f-53dca292fd7a.6a0518fe9093c408f0f8d570cde282f4.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B09WZ7YRZZ?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/1119297591"
-    },
     "recommendation_tags": [
       "mmo_specialist"
     ],
@@ -66508,11 +66320,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/78d00769-8898-4419-965f-53dca292fd7a.6a0518fe9093c408f0f8d570cde282f4.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B08D27XXRY?tag=gearmatch-20",
-    "retailer_urls": {
-      "manufacturer": "https://www.razer.com/gaming-mice/razer-naga-v2-pro/RZ01-04400100-R3U1",
-      "newegg": "https://www.newegg.com/p/N82E16826153336",
-      "walmart": "https://www.walmart.com/ip/1119297591"
-    },
     "recommendation_tags": [
       "ergonomic",
       "mmo_specialist",
@@ -66759,9 +66566,7 @@
     "image_url": "https://i5.walmartimages.com/asr/78d00769-8898-4419-965f-53dca292fd7a.6a0518fe9093c408f0f8d570cde282f4.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0BGJTLFN5?tag=gearmatch-20",
     "retailer_urls": {
-      "manufacturer": "https://www.razer.com/gaming-mice/razer-naga-v2-pro/RZ01-04400100-R3U1",
-      "newegg": "https://www.newegg.com/p/N82E16826153336",
-      "walmart": "https://www.walmart.com/ip/1119297591"
+      "manufacturer": "https://www.razer.com/gaming-mice/razer-naga-v2-pro/RZ01-04400100-R3U1"
     },
     "recommendation_tags": [
       "ergonomic",
@@ -66914,9 +66719,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/b99cf8b0-fdcb-4805-8b0a-f7159f65a922.be4b99910168244be58839b6b26b913c.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B002JTWODG?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/735296861"
-    },
     "recommendation_tags": [
       "small_hands_friendly",
       "wireless",
@@ -67055,9 +66857,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/b99cf8b0-fdcb-4805-8b0a-f7159f65a922.be4b99910168244be58839b6b26b913c.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B014W1ZUQG?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/735296861"
-    },
     "recommendation_tags": [
       "small_hands_friendly",
       "wireless",
@@ -67213,9 +67012,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/b99cf8b0-fdcb-4805-8b0a-f7159f65a922.be4b99910168244be58839b6b26b913c.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B008U5ZM7I?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/735296861"
-    },
     "recommendation_tags": [
       "mmo_specialist",
       "safe_shape",
@@ -67375,9 +67171,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/78d00769-8898-4419-965f-53dca292fd7a.6a0518fe9093c408f0f8d570cde282f4.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0F72VH42N?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/1119297591"
-    },
     "recommendation_tags": [
       "8k_polling",
       "esports_grade_latency",
@@ -67465,9 +67258,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/78d00769-8898-4419-965f-53dca292fd7a.6a0518fe9093c408f0f8d570cde282f4.png?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0DVD5RTZ5?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/1119297591"
-    },
     "recommendation_tags": [
       "8k_polling",
       "esports_grade_latency",
@@ -68058,8 +67848,7 @@
       "manufacturer": "https://www.razer.com/gaming-mice/razer-viper-v3-pro/RZ01-05120200-R3U1",
       "bestbuy": "https://www.bestbuy.com/product/razer-viper-v3-pro-ultra-lightweight-optical-gaming-mouse-with-95-hour-battery-life-8k-polling-rate-wireless-white/J39HWFH93Z",
       "microcenter": "https://www.microcenter.com/product/695768/razer-viper-v3-pro-wireless-gaming-mouse-faker-edition",
-      "newegg": "https://www.newegg.com/p/26J-05FW-00003",
-      "walmart": "https://www.walmart.com/ip/5735873666"
+      "newegg": "https://www.newegg.com/p/26J-05FW-00003"
     },
     "recommendation_tags": [
       "8k_polling",
@@ -68431,8 +68220,7 @@
     "retailer_urls": {
       "manufacturer": "https://redragonshop.com/products/cobra-m711?variant=14743886987313",
       "target": "https://www.target.com/p/redragon-cobra-m711-wired-optical-gaming-mouse-with-rgb-backlighting/-/A-91279164",
-      "newegg": "https://www.newegg.com/p/32K-005K-000F0",
-      "walmart": "https://www.walmart.com/ip/975451699"
+      "newegg": "https://www.newegg.com/p/32K-005K-000F0"
     },
     "recommendation_tags": [
       "large_hands_friendly",
@@ -68502,9 +68290,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/03362604-3d49-4696-8cb3-ffee41767a43.243632b7ef33d404c69ad6396e1bf7e3.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0D41SDLTB?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/975451699"
-    },
     "recommendation_tags": [
       "ultralight"
     ],
@@ -68571,9 +68356,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/7b3228a9-61e8-49ea-b5ff-d6479a1120d4.fb811ce1deed59610020389c0647a978.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0FFB53VL7?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/19054955199"
-    },
     "recommendation_tags": [
       "small_hands_friendly",
       "ultralight"
@@ -68642,9 +68424,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/7b3228a9-61e8-49ea-b5ff-d6479a1120d4.fb811ce1deed59610020389c0647a978.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0FGPCHPYT?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/19054955199"
-    },
     "recommendation_tags": [
       "small_hands_friendly",
       "ultralight",
@@ -68865,8 +68644,7 @@
     "image_url": "https://i5.walmartimages.com/asr/05302e31-f8f9-4a23-9758-4fce0699b26e.5a34f4382f0bad77dbc4b01df9194c39.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0CPXZHF8F?tag=gearmatch-20",
     "retailer_urls": {
-      "manufacturer": "https://redragonshop.com/products/k1ng-m916-pro-1k?variant=44604331196638",
-      "walmart": "https://www.walmart.com/ip/11738217459"
+      "manufacturer": "https://redragonshop.com/products/k1ng-m916-pro-1k?variant=44604331196638"
     },
     "recommendation_tags": [
       "ultralight",
@@ -68936,7 +68714,6 @@
     "image_url": "https://i5.walmartimages.com/asr/05302e31-f8f9-4a23-9758-4fce0699b26e.5a34f4382f0bad77dbc4b01df9194c39.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0CQXKP1XD?tag=gearmatch-20",
     "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/11738217459",
       "amazon": "https://www.amazon.com/dp/B0CQXKMFHY?tag=gearmatch-20"
     },
     "recommendation_tags": [
@@ -69010,8 +68787,7 @@
     "image_url": "https://i5.walmartimages.com/asr/05302e31-f8f9-4a23-9758-4fce0699b26e.5a34f4382f0bad77dbc4b01df9194c39.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0DXFH5KGG?tag=gearmatch-20",
     "retailer_urls": {
-      "manufacturer": "https://redragonshop.com/products/k1ng-m916-lit-1k-hz?variant=46327956635870",
-      "walmart": "https://www.walmart.com/ip/11738217459"
+      "manufacturer": "https://redragonshop.com/products/k1ng-m916-lit-1k-hz?variant=46327956635870"
     },
     "recommendation_tags": [
       "8k_polling",
@@ -69307,7 +69083,6 @@
     "image_url": "https://i5.walmartimages.com/asr/30f7f05d-d5ea-4157-89a2-6ae52d4624ed.110ad7824623968ff27aba01c0900085.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0D944M4SZ?tag=gearmatch-20",
     "retailer_urls": {
-      "manufacturer": "https://redragonshop.com/products/k1ng-m916-pro-1k?variant=44604331196638",
       "walmart": "https://www.walmart.com/ip/11726873972"
     },
     "recommendation_tags": [
@@ -69782,7 +69557,6 @@
     "image_url": "https://i5.walmartimages.com/asr/220f0a5b-5247-4271-8e3e-d58acd9a24ca.ac576265740cc3511d7f625e75ae2da4.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B07STKXL6G?tag=gearmatch-20",
     "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/297582228",
       "amazon": "https://www.amazon.com/dp/B093Q24631?tag=gearmatch-20"
     },
     "recommendation_tags": [],
@@ -69851,8 +69625,7 @@
     "image_url": "https://i5.walmartimages.com/asr/e18a4e74-f1d6-496b-b8ad-a09aa4017dcc.83d4b912ffc75e2fd61a8d70f5636e01.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B07SVNX78P?tag=gearmatch-20",
     "retailer_urls": {
-      "newegg": "https://www.newegg.com/p/1B4-00CH-00124",
-      "walmart": "https://www.walmart.com/ip/602085349"
+      "newegg": "https://www.newegg.com/p/1B4-00CH-00124"
     },
     "recommendation_tags": [],
     "data_quality": {
@@ -69921,8 +69694,7 @@
     "image_url": "https://i5.walmartimages.com/asr/feae7d39-9089-4c79-a22d-39c7aa5fb7b9.651361f0e0077d747419504a30a0d0a0.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B07YCDVFS6?tag=gearmatch-20",
     "retailer_urls": {
-      "newegg": "https://www.newegg.com/p/0GA-0993-003J4",
-      "walmart": "https://www.walmart.com/ip/843477339"
+      "newegg": "https://www.newegg.com/p/0GA-0993-003J4"
     },
     "recommendation_tags": [
       "wireless"
@@ -70066,9 +69838,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/220f0a5b-5247-4271-8e3e-d58acd9a24ca.ac576265740cc3511d7f625e75ae2da4.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B091BLFTT2?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/297582228"
-    },
     "recommendation_tags": [
       "budget_value",
       "large_hands_friendly",
@@ -70139,9 +69908,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/feae7d39-9089-4c79-a22d-39c7aa5fb7b9.651361f0e0077d747419504a30a0d0a0.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B07Z33RNW4?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/843477339"
-    },
     "recommendation_tags": [
       "budget_value",
       "mmo_specialist"
@@ -70212,8 +69978,7 @@
     "image_url": "https://i5.walmartimages.com/asr/feae7d39-9089-4c79-a22d-39c7aa5fb7b9.651361f0e0077d747419504a30a0d0a0.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B09SMVG4ZW?tag=gearmatch-20",
     "retailer_urls": {
-      "newegg": "https://www.newegg.com/p/2VS-003X-000J8",
-      "walmart": "https://www.walmart.com/ip/843477339"
+      "newegg": "https://www.newegg.com/p/2VS-003X-000J8"
     },
     "recommendation_tags": [
       "large_hands_friendly",
@@ -70285,7 +70050,6 @@
     "image_url": "https://i5.walmartimages.com/asr/220f0a5b-5247-4271-8e3e-d58acd9a24ca.ac576265740cc3511d7f625e75ae2da4.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0B9M8YDPY?tag=gearmatch-20",
     "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/297582228",
       "amazon": "https://www.amazon.com/dp/B0B69XSSXF?tag=gearmatch-20"
     },
     "recommendation_tags": [
@@ -70362,9 +70126,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/e18a4e74-f1d6-496b-b8ad-a09aa4017dcc.83d4b912ffc75e2fd61a8d70f5636e01.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B00NCMWT7U?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/602085349"
-    },
     "recommendation_tags": [
       "discontinued"
     ],
@@ -70432,9 +70193,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/feae7d39-9089-4c79-a22d-39c7aa5fb7b9.651361f0e0077d747419504a30a0d0a0.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/s?k=ROCCAT+Pure+Air&tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/843477339"
-    },
     "recommendation_tags": [
       "ultralight",
       "wireless"
@@ -70503,9 +70261,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/feae7d39-9089-4c79-a22d-39c7aa5fb7b9.651361f0e0077d747419504a30a0d0a0.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B00MSOIUOO?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/843477339"
-    },
     "recommendation_tags": [
       "large_hands_friendly",
       "mmo_specialist",
@@ -71520,10 +71275,7 @@
     "product_url": "https://www.amazon.com/dp/B0966V1GPG?tag=gearmatch-20",
     "retailer_urls": {
       "bestbuy": "https://www.bestbuy.com/product/steelseries-aerox-3-super-light-honeycomb-wireless-rgb-optical-gaming-mouse-wireless-snow/J3R8HS2H35/sku/12161168",
-      "walmart": "https://www.walmart.com/ip/19399269270",
-      "manufacturer": "https://steelseries.com/gaming-mice/aerox-3-2022",
-      "microcenter": "https://www.microcenter.com/product/643169/Aerox_3_Wired_Ultra-Lightweight_Gaming_Mouse_-_Onyx",
-      "newegg": "https://www.newegg.com/steelseries-62603-aerox-3-2022-usb-c-wired/p/N82E16826249254"
+      "walmart": "https://www.walmart.com/ip/19399269270"
     },
     "recommendation_tags": [
       "wireless"
@@ -72104,9 +71856,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/48d320d3-e01c-4123-b254-fcb078c5726d.0b4e6a8cfa3d9138c1dc2a3248a05b38.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B075LD4YY6?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/610542745"
-    },
     "recommendation_tags": [],
     "data_quality": {
       "data_confidence": "low",
@@ -72321,7 +72070,6 @@
     "image_url": "https://i5.walmartimages.com/asr/48d320d3-e01c-4123-b254-fcb078c5726d.0b4e6a8cfa3d9138c1dc2a3248a05b38.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0160USMW6?tag=gearmatch-20",
     "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/610542745",
       "newegg": "https://www.newegg.com/p/32K-000W-00052"
     },
     "recommendation_tags": [
@@ -72389,9 +72137,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/854dbcc3-73e6-4978-8205-317d77f30f80.06fbfaa0eae6f6fa6b924fb4b4f10e24.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/s?k=SteelSeries%20Rival%20300S&tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/737122625"
-    },
     "recommendation_tags": [
       "large_hands_friendly",
       "discontinued"
@@ -72462,8 +72207,7 @@
     "image_url": "https://i5.walmartimages.com/asr/48d320d3-e01c-4123-b254-fcb078c5726d.0b4e6a8cfa3d9138c1dc2a3248a05b38.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B073WGFLQY?tag=gearmatch-20",
     "retailer_urls": {
-      "newegg": "https://www.newegg.com/steelseries-62433-rival-310-wired/p/N82E16826249223",
-      "walmart": "https://www.walmart.com/ip/610542745"
+      "newegg": "https://www.newegg.com/steelseries-62433-rival-310-wired/p/N82E16826249223"
     },
     "recommendation_tags": [
       "large_hands_friendly"
@@ -72535,8 +72279,7 @@
       "bestbuy": "https://www.bestbuy.com/site/steelseries-rival-5-wired-optical-gaming-mouse-with-rgb-lighting-black/6459644.p",
       "microcenter": "https://www.microcenter.com/product/636983/Rival_5_Wired_Optical_Ergonomic_Gaming_Mouse_with_RGB_Lighting_-_Black",
       "manufacturer": "https://steelseries.com/gaming-mice/rival-5",
-      "newegg": "https://www.newegg.com/p/0TP-000A-001G4",
-      "walmart": "https://www.walmart.com/ip/737122625"
+      "newegg": "https://www.newegg.com/p/0TP-000A-001G4"
     },
     "recommendation_tags": [
       "large_hands_friendly",
@@ -72607,9 +72350,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/asr/854dbcc3-73e6-4978-8205-317d77f30f80.06fbfaa0eae6f6fa6b924fb4b4f10e24.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B01K3DM0WY?tag=gearmatch-20",
-    "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/737122625"
-    },
     "recommendation_tags": [
       "mmo_specialist",
       "discontinued"
@@ -72684,8 +72424,7 @@
     "image_url": "https://i5.walmartimages.com/asr/854dbcc3-73e6-4978-8205-317d77f30f80.06fbfaa0eae6f6fa6b924fb4b4f10e24.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B078LJ6RPK?tag=gearmatch-20",
     "retailer_urls": {
-      "newegg": "https://www.newegg.com/p/0TP-000A-001R9",
-      "walmart": "https://www.walmart.com/ip/737122625"
+      "newegg": "https://www.newegg.com/p/0TP-000A-001R9"
     },
     "recommendation_tags": [
       "large_hands_friendly",
@@ -72756,8 +72495,7 @@
     "image_url": "https://i5.walmartimages.com/asr/48d320d3-e01c-4123-b254-fcb078c5726d.0b4e6a8cfa3d9138c1dc2a3248a05b38.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B07HBDTXJ3?tag=gearmatch-20",
     "retailer_urls": {
-      "newegg": "https://www.newegg.com/p/0TP-000A-001T1",
-      "walmart": "https://www.walmart.com/ip/610542745"
+      "newegg": "https://www.newegg.com/p/0TP-000A-001T1"
     },
     "recommendation_tags": [
       "large_hands_friendly",
@@ -72829,8 +72567,7 @@
     "image_url": "https://i5.walmartimages.com/asr/854dbcc3-73e6-4978-8205-317d77f30f80.06fbfaa0eae6f6fa6b924fb4b4f10e24.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B07G1WSLYR?tag=gearmatch-20",
     "retailer_urls": {
-      "newegg": "https://www.newegg.com/p/N82E16826249229",
-      "walmart": "https://www.walmart.com/ip/737122625"
+      "newegg": "https://www.newegg.com/p/N82E16826249229"
     },
     "recommendation_tags": [],
     "data_quality": {
@@ -74108,8 +73845,7 @@
     "mouse_stock_status": "in_stock",
     "mouse_weight_class": "light",
     "retailer_urls": {
-      "aliexpress": "https://www.aliexpress.com/item/1005008820470313.html",
-      "mechkeys": "https://mechkeys.com/products/thunderobot-ml602-mouse"
+      "aliexpress": "https://www.aliexpress.com/item/1005008820470313.html"
     }
   },
   {
@@ -77293,9 +77029,6 @@
       50
     ],
     "product_url": "https://www.amazon.com/s?k=VGN+Dragonfly+F2+Pro+Max&tag=gearmatch-20",
-    "retailer_urls": {
-      "newegg": "https://www.newegg.com/atk-r1-series/p/32K-01E5-00026"
-    },
     "recommendation_tags": [
       "8k_polling",
       "wireless"
@@ -77508,9 +77241,6 @@
       50
     ],
     "product_url": "https://www.amazon.com/s?k=VGN+R1&tag=gearmatch-20",
-    "retailer_urls": {
-      "newegg": "https://www.newegg.com/p/2SK-00F1-00304"
-    },
     "recommendation_tags": [
       "ultralight",
       "wireless"
@@ -77642,9 +77372,6 @@
       50
     ],
     "product_url": "https://www.amazon.com/dp/B0FN7K3XCR?tag=gearmatch-20",
-    "retailer_urls": {
-      "newegg": "https://www.newegg.com/atk-r1-series/p/32K-01E5-00026"
-    },
     "recommendation_tags": [
       "4k_polling",
       "ultralight",
@@ -77712,9 +77439,6 @@
       50
     ],
     "product_url": "https://www.amazon.com/dp/B0FN7JW2YH?tag=gearmatch-20",
-    "retailer_urls": {
-      "newegg": "https://www.newegg.com/p/2SK-00F1-00304"
-    },
     "recommendation_tags": [
       "4k_polling",
       "ultralight",
@@ -78288,7 +78012,6 @@
     ],
     "product_url": "https://www.amazon.com/dp/B0FN7H1M99?tag=gearmatch-20",
     "retailer_urls": {
-      "newegg": "https://www.newegg.com/p/2SK-00F1-00304",
       "manufacturer": "https://vxe.com/products/vxe-dragonfly-r1-series-wireless-mouse?variant=47700096909526"
     },
     "recommendation_tags": [
@@ -79534,7 +79257,6 @@
     ],
     "product_url": "https://www.amazon.com/dp/B0815ZPLXV?tag=gearmatch-20",
     "retailer_urls": {
-      "newegg": "https://www.newegg.com/p/0TP-02SH-00005",
       "manufacturer": "https://cherryxtrfy.com/mice/m4-miami-blue/"
     },
     "recommendation_tags": [],
@@ -79600,10 +79322,6 @@
       127
     ],
     "product_url": "https://www.amazon.com/dp/B09MDFZH29?tag=gearmatch-20",
-    "retailer_urls": {
-      "newegg": "https://www.newegg.com/p/0TP-02SH-00005",
-      "manufacturer": "https://cherryxtrfy.com/mice/m4-miami-blue/"
-    },
     "recommendation_tags": [
       "wireless"
     ],
@@ -80705,9 +80423,6 @@
     },
     "mouse_stock_status": "in_stock",
     "mouse_weight_class": "light",
-    "retailer_urls": {
-      "mechkeys": "https://mechkeys.com/products/zaopin-z2-mini"
-    },
     "image_url": "https://cdn.shopify.com/s/files/1/0631/9590/6271/files/zaopin-z2-mini-swappable-switch-paw3950-wireless-mouse-mechkeysshop-391369.jpg?v=1774707012"
   },
   {
@@ -80782,10 +80497,7 @@
       "mouse_value_pick": false
     },
     "mouse_stock_status": "in_stock",
-    "mouse_weight_class": "light",
-    "retailer_urls": {
-      "mechkeys": "https://mechkeys.com/products/zaopin-z2-mini"
-    }
+    "mouse_weight_class": "light"
   },
   {
     "id": "zaopin_zpw",
@@ -80934,10 +80646,7 @@
       "mouse_value_pick": false
     },
     "mouse_stock_status": "in_stock",
-    "mouse_weight_class": "light",
-    "retailer_urls": {
-      "mechkeys": "https://mechkeys.com/products/zaopin-zpw"
-    }
+    "mouse_weight_class": "light"
   },
   {
     "id": "zaunkoenig_m2k",

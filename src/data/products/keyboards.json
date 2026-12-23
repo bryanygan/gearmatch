@@ -5,8 +5,8 @@
     "brand": "MonsGeek",
     "category": "keyboard",
     "price_range_usd": [
-      114,
-      114
+      70,
+      90
     ],
     "product_url": "https://www.amazon.com/dp/B0DQX95GZ3?tag=gearmatch-20",
     "manufacturer_url": "https://www.monsgeek.com/product/fun60-ultra/",
@@ -23,7 +23,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "gaming": 9,
@@ -215,7 +215,7 @@
     "retailer_urls": {
       "manufacturer": "https://wooting.io/wooting-80he"
     },
-    "image_url": "https://m.media-amazon.com/images/I/618ldB2HRcL._AC_SS345_.jpg"
+    "image_url": "https://wooting-website.ams3.cdn.digitaloceanspaces.com/products/keyboards/80HE/80HE_OG.webp"
   },
   {
     "id": "nuphy_field75_he",
@@ -335,8 +335,7 @@
       "microcenter": "https://www.microcenter.com/product/681692/logitech-mx-keys-s-for-mac-wireless-keyboard-space-gray",
       "walmart": "https://www.walmart.com/ip/Logitech-MX-Keys-S-Wireless-Keyboard-Low-Profile-Fluid-Precise-Quiet-Typing-Bluetooth-Black/2278555791",
       "target": "https://www.target.com/p/logitech-mx-keys-s-wireless-keyboard-low-profile-rechargable-black-920-011406/-/A-1006793893",
-      "bhphoto": "https://www.bhphotovideo.com/c/product/1923305-REG/logitech_mx_keys_s_wireless.html",
-      "newegg": "https://www.newegg.com/p/1B4-001P-008U4"
+      "bhphoto": "https://www.bhphotovideo.com/c/product/1923305-REG/logitech_mx_keys_s_wireless.html"
     },
     "recommendation_tags": [
       "productivity",
@@ -433,7 +432,7 @@
     "brand": "Keychron",
     "category": "keyboard",
     "price_range_usd": [
-      212,
+      196,
       212
     ],
     "product_url": "https://www.amazon.com/dp/B0CR7HN22S?tag=gearmatch-20",
@@ -453,7 +452,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "gaming": 8.4,
@@ -704,7 +703,7 @@
       180,
       240
     ],
-    "image_url": "https://wooting-web-files.ams3.cdn.digitaloceanspaces.com/public/Wooting-60HE.jpg",
+    "image_url": "https://wooting-website.ams3.cdn.digitaloceanspaces.com/products/keyboards/60HEv2/60he-v2-prebuilt-ANSI-regular-plastic-black.webp",
     "product_url": "https://www.amazon.com/s?k=Wooting+60HE+v2&tag=gearmatch-20",
     "manufacturer_url": "https://wooting.io/wooting-60he",
     "recommendation_tags": [
@@ -776,9 +775,6 @@
         "office"
       ],
       "keyboard_value_pick": false
-    },
-    "retailer_urls": {
-      "manufacturer": "https://wooting.io/wooting-60he"
     }
   },
   {
@@ -970,8 +966,8 @@
     "brand": "DrunkDeer",
     "category": "keyboard",
     "price_range_usd": [
-      152,
-      152
+      90,
+      160
     ],
     "image_url": "https://drunkdeer.com/cdn/shop/files/a75_-_black_HE_Keyboard.jpg?v=1765162231&width=1024",
     "product_url": "https://www.amazon.com/dp/B0C6MVY34F?tag=gearmatch-20",
@@ -988,7 +984,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "gaming": 8.6,
@@ -1066,7 +1062,7 @@
       40,
       44
     ],
-    "image_url": "https://www.mchose.store/cdn/shop/files/Mchose_logo_6a0b71d4-d3a3-4605-9026-e7599f4a2e2d.png?v=1753951665&width=2048",
+    "image_url": "https://cdn.shopify.com/s/files/1/0846/5727/5175/files/mchose-official-keyboard-mchose-ace-60-hall-effect-magnetic-switch-gaming-keyboard-1166639723.jpg?v=1754474316",
     "product_url": "https://www.amazon.com/dp/B0DPQNJBLV?tag=gearmatch-20",
     "manufacturer_url": "https://www.mchose.store/",
     "recommendation_tags": [
@@ -1336,7 +1332,7 @@
       100,
       184
     ],
-    "image_url": "https://nuphy.com/cdn/shop/files/Main011800x_5c01ae31-d02f-499f-ba06-788f697ee03b.jpg?v=1768815778",
+    "image_url": "https://cdn.shopify.com/s/files/1/0268/7297/1373/files/Main011800x_5c01ae31-d02f-499f-ba06-788f697ee03b.jpg",
     "product_url": "https://www.amazon.com/dp/B0CMYYQDST?tag=gearmatch-20",
     "retailer_urls": {
       "manufacturer": "https://nuphy.com/products/air96-v2?variant=40735415337069",
@@ -1431,7 +1427,7 @@
       140,
       140
     ],
-    "image_url": "https://nuphy.com/cdn/shop/files/2.4_Air75_v3.jpg?v=1770183820",
+    "image_url": "https://cdn.shopify.com/s/files/1/0268/7297/1373/files/2.4_Air75_v3.jpg",
     "product_url": "https://www.amazon.com/dp/B0FFGSRLR2?tag=gearmatch-20",
     "retailer_urls": {
       "manufacturer": "https://nuphy.com/products/nuphy-air75-v3?variant=42368130744429"
@@ -1528,7 +1524,7 @@
       90,
       184
     ],
-    "image_url": "https://nuphy.com/cdn/shop/files/Main043000x_230811.jpg?v=1768815721",
+    "image_url": "https://cdn.shopify.com/s/files/1/0268/7297/1373/files/Main043000x_230811.jpg",
     "product_url": "https://www.amazon.com/dp/B09KG6MSVH?tag=gearmatch-20",
     "retailer_urls": {
       "manufacturer": "https://nuphy.com/products/air75-v2?variant=40635218165869",
@@ -2192,7 +2188,8 @@
     "image_url": "https://cdn.shopify.com/s/files/1/0564/3612/9997/files/hyperx_alloy_rise_75_wireless_th_91y91aa_23akl_main_1.jpg",
     "product_url": "https://www.amazon.com/dp/B0CYNZN63J?tag=gearmatch-20",
     "recommendation_tags": [
-      "hot_swappable"
+      "hot_swappable",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -2531,7 +2528,6 @@
     "image_url": "https://images.ctfassets.net/hmm5mo4qf4mf/3fr1xIH3Us0yH8PqVQzcdP/e520e3085a4af78c5a94b604436da014/buyimg_apex3_tkl_001.jpg__1920x1080_q100_crop-fit_optimize_subsampling-2-2831.jpg?fm=webp&q=90&fit=scale&w=1920",
     "product_url": "https://www.amazon.com/dp/B09FTNMT84?tag=gearmatch-20",
     "retailer_urls": {
-      "manufacturer": "https://steelseries.com/gaming-keyboards/apex-3",
       "newegg": "https://www.newegg.com/p/0GA-0008-000Y9",
       "bestbuy": "https://www.bestbuy.com/product/steelseries-apex-3-full-size-wired-membrane-whisper-quiet-switch-gaming-keyboard-with-10-zone-rgb-backlighting-black/J3LG47VT9S/sku/12009671"
     },
@@ -4140,10 +4136,7 @@
     "product_url": "https://www.amazon.com/dp/B0CCFY349S?tag=gearmatch-20",
     "retailer_urls": {
       "manufacturer": "https://www.razer.com/gaming-keyboards/razer-blackwidow-v4-75/RZ03-05004000-R3U1",
-      "bestbuy": "https://www.bestbuy.com/product/razer-blackwidow-v4-full-size-wired-mechanical-green-clicky-switch-gaming-keyboard-with-chroma-rgb-backlighting-black/J39HWFQZY2",
-      "microcenter": "https://www.microcenter.com/product/668822/BlackWidow_V4_75_Hot-swappable_Mechanical_Gaming_Keyboard_-_Black;_Orange_Tactile_Razer_Switches",
-      "newegg": "https://www.newegg.com/razer-blackwidow-v4-rz03-04691900-r3u1-linear-mechanical-keyboard/p/N82E16823114130",
-      "bhphoto": "https://www.bhphotovideo.com/c/product/1851676-REG/razer_rz03_04690200_r3u1_blackwidow_v4_mechanical_gaming.html"
+      "microcenter": "https://www.microcenter.com/product/668822/BlackWidow_V4_75_Hot-swappable_Mechanical_Gaming_Keyboard_-_Black;_Orange_Tactile_Razer_Switches"
     },
     "recommendation_tags": [
       "gaming",
@@ -4320,9 +4313,7 @@
     ],
     "product_url": "https://www.amazon.com/dp/B0C6RK64Z2?tag=gearmatch-20",
     "retailer_urls": {
-      "manufacturer": "https://www.razer.com/gaming-keyboards/razer-blackwidow-v4-75/RZ03-05004000-R3U1",
       "bestbuy": "https://www.bestbuy.com/product/razer-blackwidow-v4-full-size-wired-mechanical-green-clicky-switch-gaming-keyboard-with-chroma-rgb-backlighting-black/J39HWFQZY2",
-      "microcenter": "https://www.microcenter.com/product/668822/BlackWidow_V4_75_Hot-swappable_Mechanical_Gaming_Keyboard_-_Black;_Orange_Tactile_Razer_Switches",
       "newegg": "https://www.newegg.com/razer-blackwidow-v4-rz03-04691900-r3u1-linear-mechanical-keyboard/p/N82E16823114130",
       "bhphoto": "https://www.bhphotovideo.com/c/product/1851676-REG/razer_rz03_04690200_r3u1_blackwidow_v4_mechanical_gaming.html"
     },
@@ -5120,7 +5111,8 @@
     "recommendation_tags": [
       "wireless",
       "gaming",
-      "hot_swappable"
+      "hot_swappable",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -7736,13 +7728,11 @@
     "image_url": "https://i5.walmartimages.com/seo/Logitech-G515-TKL-Wired-Low-Profile-Gaming-Keyboard-Fully-Customizable-RGB-Tactile-Brown-Switches-White_08931a95-d73a-4286-bccc-b0727a3e81a1.67e72bc3e30ce4201a770b7046d17357.jpeg",
     "product_url": "https://www.amazon.com/dp/B0D1DSW8TF?tag=gearmatch-20",
     "retailer_urls": {
-      "manufacturer": "https://www.logitechg.com/en-us/shop/p/g515-tkl-gaming-keyboard.920-012869",
       "walmart": "https://www.walmart.com/ip/G515-Gaming-Keyboard-White/8798473390",
       "bestbuy": "https://www.bestbuy.com/product/logitech-g515-lightspeed-tkl-wireless-mechanical-linear-red-switch-gaming-keyboard-with-lightsync-rgb-white/J7H7ZYGYWG/sku/6586067",
       "microcenter": "https://www.microcenter.com/product/681763/G515_Lightspeed_TKL_Wireless_RGB_Mechanical_Keyboard_-_White;_English_Tactile_Switches",
       "target": "https://www.target.com/p/logitech-g515-lightspeed-tkl-low-profile-wireless-gaming-keyboard-lightsync-rgb-thin-tenkeyless-design-pbt-keycaps-tactile-brown-mechanical-s/-/A-1001262995",
-      "bhphoto": "https://www.bhphotovideo.com/c/product/1835413-REG/logitech_920_012535_g515_lightspeed_tkl_tactile.html",
-      "newegg": "https://www.newegg.com/p/N82E16823126745"
+      "bhphoto": "https://www.bhphotovideo.com/c/product/1835413-REG/logitech_920_012535_g515_lightspeed_tkl_tactile.html"
     },
     "recommendation_tags": [
       "wireless",
@@ -7833,14 +7823,6 @@
     ],
     "image_url": "https://resource.logitechg.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g515-rapid-tkl-pdp/gallery/g515-rapid-tkl-midnight-black-top-angle-gallery-1-us.png",
     "product_url": "https://www.amazon.com/dp/B0FFM3QSDH?tag=gearmatch-20",
-    "retailer_urls": {
-      "manufacturer": "https://www.logitechg.com/en-us/shop/p/g515-tkl-gaming-keyboard.920-012869",
-      "bestbuy": "https://www.bestbuy.com/product/logitech-g515-lightspeed-tkl-wireless-mechanical-linear-red-switch-gaming-keyboard-with-lightsync-rgb-white/J7H7ZYGYWG/sku/6586067",
-      "microcenter": "https://www.microcenter.com/product/681763/G515_Lightspeed_TKL_Wireless_RGB_Mechanical_Keyboard_-_White;_English_Tactile_Switches",
-      "target": "https://www.target.com/p/logitech-g515-lightspeed-tkl-low-profile-wireless-gaming-keyboard-lightsync-rgb-thin-tenkeyless-design-pbt-keycaps-tactile-brown-mechanical-s/-/A-1001262995",
-      "bhphoto": "https://www.bhphotovideo.com/c/product/1835413-REG/logitech_920_012535_g515_lightspeed_tkl_tactile.html",
-      "newegg": "https://www.newegg.com/p/N82E16823126745"
-    },
     "recommendation_tags": [
       "gaming"
     ],
@@ -11028,7 +11010,7 @@
     "category": "keyboard",
     "price_range_usd": [
       104,
-      130
+      140
     ],
     "image_url": "https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron-K2-HE-Resin-Eidtion-Features.jpg",
     "product_url": "https://www.amazon.com/dp/B0DCVSBSQG?tag=gearmatch-20",
@@ -13504,7 +13486,8 @@
     },
     "recommendation_tags": [
       "gaming",
-      "hot_swappable"
+      "hot_swappable",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -15174,7 +15157,7 @@
       120,
       120
     ],
-    "image_url": "https://cdn.shopify.com/s/files/1/0268/7297/1373/files/Kick75_Main08_1800x_4af7823b-d000-4746-96f2-045e2593ba8b.jpg",
+    "image_url": "https://cdn.shopify.com/s/files/1/0268/7297/1373/files/Kick75_Main01_v3.jpg",
     "product_url": "https://www.amazon.com/dp/B0DZMYT6CM?tag=gearmatch-20",
     "recommendation_tags": [
       "wireless",
@@ -15416,7 +15399,7 @@
       136,
       150
     ],
-    "image_url": "https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Big-Kitty-Paw-Key-Iconic-Features.jpg",
+    "image_url": "https://cdn.shopify.com/s/files/1/0680/1778/3083/files/Lemokey-L3-QMK_VIA-Wireless-Custom-Mechanical-Keyboard-Gateron-Jupiter-Red-Switch-Carbon-Black.jpg?v=1690542092",
     "product_url": "https://www.amazon.com/dp/B0CVZZ9KCB?tag=gearmatch-20",
     "recommendation_tags": [
       "wireless",
@@ -16641,14 +16624,6 @@
     ],
     "image_url": "https://i5.walmartimages.com/seo/Logitech-MX-Keys-S-Wireless-Keyboard-Low-Profile-Fluid-Precise-Quiet-Typing-Bluetooth-Black_3bf2660c-ee7d-4824-b536-0b478aea1c65.fda960502560a4a2d9e38dec50bd0e12.jpeg",
     "product_url": "https://www.amazon.com/dp/B07S92QBCJ?tag=gearmatch-20",
-    "retailer_urls": {
-      "bestbuy": "https://www.bestbuy.com/product/logitech-mx-keys-s-universal-full-size-wireless-scissor-keyboard-for-pc-and-mac-with-backlit-keys-black/J7H7ZYG7HW/sku/6539505",
-      "manufacturer": "https://www.logitech.com/en-us/shop/p/mx-keys-s.920-011559",
-      "microcenter": "https://www.microcenter.com/product/681692/logitech-mx-keys-s-for-mac-wireless-keyboard-space-gray",
-      "walmart": "https://www.walmart.com/ip/Logitech-MX-Keys-S-Wireless-Keyboard-Low-Profile-Fluid-Precise-Quiet-Typing-Bluetooth-Black/2278555791",
-      "target": "https://www.target.com/p/logitech-mx-keys-s-wireless-keyboard-low-profile-rechargable-black-920-011406/-/A-1006793893",
-      "newegg": "https://www.newegg.com/p/1B4-001P-008U4"
-    },
     "recommendation_tags": [
       "wireless"
     ],
@@ -16817,7 +16792,6 @@
       110,
       130
     ],
-    "image_url": "https://nuphy.com/cdn/shop/files/Kick75_Main01_v3.jpg?v=1766711868",
     "product_url": "https://www.amazon.com/s?k=NuPhy+Nos75&tag=gearmatch-20",
     "retailer_urls": {
       "manufacturer": "https://nuphy.com/products/nuphy-kick75?variant=43805710385261"
@@ -18475,10 +18449,6 @@
       160
     ],
     "product_url": "https://www.amazon.com/dp/B08BR78KG6?tag=gearmatch-20",
-    "retailer_urls": {
-      "manufacturer": "https://www.razer.com/gaming-keyboards/razer-pro-type-ultra/RZ03-04110200-R3U1",
-      "microcenter": "https://www.microcenter.com/product/641595/Pro_Type_Ultra_Wireless_Mechanical_Keyboard_-_White"
-    },
     "recommendation_tags": [
       "wireless",
       "gaming"
@@ -19238,9 +19208,6 @@
       240
     ],
     "product_url": "https://www.amazon.com/dp/B09MMXLYSR?tag=gearmatch-20",
-    "retailer_urls": {
-      "manufacturer": "https://www.keychron.com/products/keychron-q5-max-qmk-via-wireless-custom-mechanical-keyboard?variant=40758088859737"
-    },
     "recommendation_tags": [
       "gaming"
     ],
@@ -22658,10 +22625,6 @@
       120
     ],
     "product_url": "https://www.amazon.com/dp/B0BDB26VF3?tag=gearmatch-20",
-    "retailer_urls": {
-      "bestbuy": "https://www.bestbuy.com/product/turtle-beach-vulcan-ii-mini-65-optical-mechanical-gaming-keyboard-black/JXK5HVYW78/sku/10919634",
-      "target": "https://www.target.com/p/turtle-beach-vulcan-ii-mini-black-65-mini-form-factor-gaming-keyboard/-/A-1004802013"
-    },
     "recommendation_tags": [
       "gaming"
     ],
@@ -22744,10 +22707,6 @@
       120
     ],
     "product_url": "https://www.amazon.com/dp/B0C8M29MH4?tag=gearmatch-20",
-    "retailer_urls": {
-      "bestbuy": "https://www.bestbuy.com/product/turtle-beach-vulcan-ii-mini-65-optical-mechanical-gaming-keyboard-black/JXK5HVYW78/sku/10919634",
-      "target": "https://www.target.com/p/turtle-beach-vulcan-ii-mini-black-65-mini-form-factor-gaming-keyboard/-/A-1004802013"
-    },
     "recommendation_tags": [
       "wireless"
     ],
@@ -24838,7 +24797,7 @@
     "brand": "Epomaker",
     "category": "keyboard",
     "price_range_usd": [
-      116,
+      110,
       129
     ],
     "product_url": "https://www.amazon.com/dp/B0H3TYQGH6?tag=gearmatch-20",

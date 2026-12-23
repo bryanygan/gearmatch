@@ -557,12 +557,6 @@
     ],
     "image_url": "https://c1.neweggimages.com/ProductImage/A7ABS24052416D1RQA9.jpg",
     "product_url": "https://www.amazon.com/dp/B07CPCHSV5?tag=gearmatch-20",
-    "retailer_urls": {
-      "bestbuy": "https://www.bestbuy.com/product/hp-527sw-27-class-full-hd-led-monitor-169-27-viewable-in-plane-switching-ips-technology-edge-led-white/JJGLF5GPHH/sku/10748399",
-      "manufacturer": "https://www.hp.com/us-en/shop/pdp/hp-series-5-27-inch-fhd-white-monitor-527sw",
-      "target": "https://www.target.com/p/hewlett-packard-527sw-series-5-27-fhd-1080p-100hz-16-9-ips-monitor-94f46aa/-/A-1005912549",
-      "newegg": "https://www.newegg.com/hp-series-5-527sw-27-fhd/p/0JC-0019-02H59"
-    },
     "recommendation_tags": [
       "freesync"
     ],
@@ -653,8 +647,8 @@
     "brand": "LG",
     "category": "monitor",
     "price_range_usd": [
-      496,
-      496
+      900,
+      900
     ],
     "image_url": "https://c1.neweggimages.com/productimage/nb300/24-026-474-10.jpg",
     "product_url": "https://www.amazon.com/dp/B0DSTPTMNS?tag=gearmatch-20",
@@ -670,7 +664,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "pc_gaming": 7.6,
@@ -2208,7 +2202,8 @@
       "hdr",
       "gsync",
       "freesync",
-      "low_input_lag"
+      "low_input_lag",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -2324,8 +2319,8 @@
     "brand": "LG",
     "category": "monitor",
     "price_range_usd": [
-      225,
-      888
+      600,
+      600
     ],
     "image_url": "https://m.media-amazon.com/images/I/91KCKmfgCoL._AC_SL1500_.jpg",
     "product_url": "https://www.amazon.com/dp/B0C63B9CZX?tag=gearmatch-20",
@@ -2341,7 +2336,8 @@
     "data_quality": {
       "data_confidence": "high",
       "primary_source_type": "lab_test",
-      "source_name": "RTINGS"
+      "source_name": "RTINGS",
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "pc_gaming": 7.5,
@@ -2472,7 +2468,8 @@
       "hdr",
       "gsync",
       "freesync",
-      "low_input_lag"
+      "low_input_lag",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -2593,16 +2590,8 @@
       450,
       450
     ],
-    "image_url": "https://i5.walmartimages.com/seo/LG-UltraGear-27-480-Hz-OLED-QHD-Gaming-Monitor-0-03ms-FreeSync-Premium-G-Sync-Compatible-2560-x-1440-2K-DCI-P3-98-5_28844a2a-b066-48ca-96ef-be0d1e6b3855.f30a160a86d34db41e9207896bef7208.jpeg",
+    "image_url": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/ca9a5e3e-813a-46c8-8a48-e508d48bb1c7/Monitor-27GX700A-B-OLED-Gallery_3000x3000?io=transform:fill,width:1536",
     "product_url": "https://www.amazon.com/dp/B0FLLNVXFG?tag=gearmatch-20",
-    "retailer_urls": {
-      "bestbuy": "https://www.bestbuy.com/product/lg-ultragear-27-oled-qhd-480hz-0-03ms-nvidia-g-sync-amd-freesync-premium-pro-gaming-monitor-hdmi-x2-displayport-usb-black/JJ8VPZTF8C/sku/10904887",
-      "microcenter": "https://www.microcenter.com/product/690108/UltraGear_27GX790A-BAUS_265%22_2K_WQHD_(2560_x_1440)_480Hz_Gaming_Monitor;_AMD_FreeSync_Premium_Pro_-_Nvidia_G-Sync_Compatible;_HDR;_DisplayPort_HDMI;_R",
-      "target": "https://www.target.com/p/lg-27-ultragear-oled-qhd-gaming-monitor-480hz-0-03ms-g-sync/-/A-1005913428",
-      "bhphoto": "https://www.bhphotovideo.com/c/product/1869420-REG/lg_ultragear_oled_27gx790a_b_26_5.html",
-      "manufacturer": "https://www.walmart.com/ip/LG-UltraGear-27-480-Hz-OLED-QHD-Gaming-Monitor-0-03ms-FreeSync-Premium-G-Sync-Compatible-2560-x-1440-2K-DCI-P3-98-5/15027211854",
-      "newegg": "https://www.newegg.com/lg-27gx790a-b-aus-27-qhd-480-hz-ultragear-oled-black/p/N82E16824026450"
-    },
     "recommendation_tags": [
       "oled",
       "high_refresh",
@@ -2734,14 +2723,10 @@
       700,
       700
     ],
-    "image_url": "https://i5.walmartimages.com/seo/LG-UltraGear-27-480-Hz-OLED-QHD-Gaming-Monitor-0-03ms-FreeSync-Premium-G-Sync-Compatible-2560-x-1440-2K-DCI-P3-98-5_28844a2a-b066-48ca-96ef-be0d1e6b3855.f30a160a86d34db41e9207896bef7208.jpeg",
+    "image_url": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/dec730d4-ce69-449b-b1c8-327105eebab6/Monitor-27GX790A-OLED-Gallery_3000x3000?io=transform:fill,width:1536",
     "product_url": "https://www.amazon.com/dp/B0DMPTN8DG?tag=gearmatch-20",
     "retailer_urls": {
-      "bestbuy": "https://www.bestbuy.com/product/lg-ultragear-27-oled-qhd-480hz-0-03ms-nvidia-g-sync-amd-freesync-premium-pro-gaming-monitor-hdmi-x2-displayport-usb-black/JJ8VPZTF8C/sku/10904887",
-      "microcenter": "https://www.microcenter.com/product/690108/UltraGear_27GX790A-BAUS_265%22_2K_WQHD_(2560_x_1440)_480Hz_Gaming_Monitor;_AMD_FreeSync_Premium_Pro_-_Nvidia_G-Sync_Compatible;_HDR;_DisplayPort_HDMI;_R",
-      "target": "https://www.target.com/p/lg-27-ultragear-oled-qhd-gaming-monitor-480hz-0-03ms-g-sync/-/A-1005913428",
       "bhphoto": "https://www.bhphotovideo.com/c/product/1869420-REG/lg_ultragear_oled_27gx790a_b_26_5.html",
-      "manufacturer": "https://www.walmart.com/ip/LG-UltraGear-27-480-Hz-OLED-QHD-Gaming-Monitor-0-03ms-FreeSync-Premium-G-Sync-Compatible-2560-x-1440-2K-DCI-P3-98-5/15027211854",
       "newegg": "https://www.newegg.com/lg-27gx790a-b-aus-27-qhd-480-hz-ultragear-oled-black/p/N82E16824026450"
     },
     "recommendation_tags": [
@@ -4539,7 +4524,8 @@
       "speakers",
       "gsync",
       "freesync",
-      "low_input_lag"
+      "low_input_lag",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -5656,10 +5642,8 @@
     "image_url": "https://i5.walmartimages.com/seo/LG-45-UltraGear-OLED-Curved-Gaming-Monitor-45GS95QE-B-WQHD-240Hz-0-03ms-G-SYNC-Compatible-800R-Tilt-Height-Swivel-Adjust_a8f10941-78d5-49ce-8020-bc87e6f397a6.3cb6a55c7416d512ce42faf816b7cc46.jpeg",
     "product_url": "https://www.amazon.com/dp/B0CV27X9K7?tag=gearmatch-20",
     "retailer_urls": {
-      "bestbuy": "https://www.bestbuy.com/product/lg-45gs95qe-ultragear-oled-curved-gaming-monitor-45-inch-wqhd-800r-240hz-black/BGTKK3ZWYP/sku/10225403",
       "target": "https://www.target.com/p/lg-34-ultragear-oled-curved-gaming-monitor-wqhd-with-240hz-refresh-rate/-/A-1005913643",
       "bhphoto": "https://www.bhphotovideo.com/c/product/1817547-REG/lg_34gs95qe_b_34_ultragear_wqhd_oled.html",
-      "manufacturer": "https://www.walmart.com/ip/LG-UltraGear-45GS95QE-B-45-Class-UW-QHD-Curved-Screen-Gaming-OLED-Monitor-21-9-True-Black/5555727202",
       "newegg": "https://www.newegg.com/lg-34gs95qe-b-34-wqhd-240-hz-ultragear-oled/p/3D4-0003-00080"
     },
     "recommendation_tags": [
@@ -5675,7 +5659,8 @@
       "ultrawide",
       "gsync",
       "freesync",
-      "low_input_lag"
+      "low_input_lag",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -6464,9 +6449,6 @@
     ],
     "image_url": "https://m.media-amazon.com/images/I/81pXwnifBcL._AC_SL1500_.jpg",
     "product_url": "https://www.amazon.com/dp/B09P1VLCQ4?tag=gearmatch-20",
-    "retailer_urls": {
-      "bhphoto": "https://www.bhphotovideo.com/c/product/803292027-USE/lg_40bp95c_w_bp95c_w_39_7_2160p_hdr.html/"
-    },
     "recommendation_tags": [
       "color_accurate",
       "hdr",
@@ -8196,8 +8178,8 @@
     "brand": "AOC",
     "category": "monitor",
     "price_range_usd": [
-      499,
-      499
+      400,
+      475
     ],
     "image_url": "https://c1.neweggimages.com/productimage/nb300/24-160-526-11.jpg",
     "product_url": "https://www.amazon.com/dp/B0D682HF6R?tag=gearmatch-20",
@@ -8219,7 +8201,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "pc_gaming": 8.9,
@@ -8677,7 +8659,8 @@
       "high_refresh",
       "hdr",
       "gsync",
-      "low_input_lag"
+      "low_input_lag",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -10124,7 +10107,8 @@
       "curved",
       "ultrawide",
       "gsync",
-      "low_input_lag"
+      "low_input_lag",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -10255,7 +10239,8 @@
       "ultrawide",
       "gsync",
       "freesync",
-      "low_input_lag"
+      "low_input_lag",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -18166,7 +18151,8 @@
       "kvm",
       "gsync",
       "freesync",
-      "low_input_lag"
+      "low_input_lag",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -18823,8 +18809,8 @@
     "brand": "MSI",
     "category": "monitor",
     "price_range_usd": [
-      1000,
-      1182
+      900,
+      1000
     ],
     "image_url": "https://c1.neweggimages.com/productimage/nb300/24-475-467-02.jpg",
     "product_url": "https://www.amazon.com/dp/B0DWYC5S8X?tag=gearmatch-20",
@@ -18847,7 +18833,8 @@
     "data_quality": {
       "data_confidence": "high",
       "primary_source_type": "lab_test",
-      "source_name": "RTINGS"
+      "source_name": "RTINGS",
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "pc_gaming": 9.1,
@@ -19398,8 +19385,8 @@
     "brand": "MSI",
     "category": "monitor",
     "price_range_usd": [
-      630,
-      1654
+      720,
+      900
     ],
     "image_url": "https://c1.neweggimages.com/productimage/nb300/24-475-392-01.jpg",
     "product_url": "https://www.amazon.com/dp/B0D685SYKN?tag=gearmatch-20",
@@ -19424,7 +19411,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "pc_gaming": 9.1,
@@ -24430,7 +24417,8 @@
       "speakers",
       "gsync",
       "freesync",
-      "low_input_lag"
+      "low_input_lag",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -31559,10 +31547,6 @@
     ],
     "image_url": "https://m.media-amazon.com/images/I/81h+bGseNZL._AC_SL1500_.jpg",
     "product_url": "https://www.amazon.com/dp/B0BHK7LLZD?tag=gearmatch-20",
-    "retailer_urls": {
-      "bestbuy": "https://www.bestbuy.com/product/asus-pg27aqn-27-led-qhd-monitor-black/JJG7VTXX77/sku/11526581",
-      "newegg": "https://www.newegg.com/asus-pg27aqn-27-wqhd-360-hz-ips/p/N82E16824281235"
-    },
     "recommendation_tags": [
       "high_refresh",
       "hdr",
@@ -32378,8 +32362,8 @@
     "brand": "ASUS",
     "category": "monitor",
     "price_range_usd": [
-      863,
-      1417
+      899,
+      899
     ],
     "image_url": "https://m.media-amazon.com/images/I/916yy+zOYOL._AC_SL1500_.jpg",
     "product_url": "https://www.amazon.com/dp/B0CTS32KZH?tag=gearmatch-20",
@@ -32403,7 +32387,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "pc_gaming": 9,
@@ -32966,10 +32950,6 @@
     ],
     "image_url": "https://m.media-amazon.com/images/I/81i0W9k+K8L._AC_SL1500_.jpg",
     "product_url": "https://www.amazon.com/dp/B0BQPMM6Q5?tag=gearmatch-20",
-    "retailer_urls": {
-      "bestbuy": "https://www.bestbuy.com/product/asus-pg27aqn-27-led-qhd-monitor-black/JJG7VTXX77/sku/11526581",
-      "newegg": "https://www.newegg.com/asus-pg27aqn-27-wqhd-360-hz-ips/p/N82E16824281235"
-    },
     "recommendation_tags": [
       "4k",
       "high_refresh",
@@ -34566,11 +34546,6 @@
     ],
     "image_url": "https://c1.neweggimages.com/productimage/nb300/C0T2S25061114Y8WYEB.jpg",
     "product_url": "https://www.amazon.com/dp/B0F1GFD44G?tag=gearmatch-20",
-    "retailer_urls": {
-      "manufacturer": "https://www.dell.com/en-us/shop/dell-27-plus-4k-monitor-s2725qs/apd/210-brnd/monitors-monitor-accessories",
-      "microcenter": "https://www.microcenter.com/product/693763/27_Plus_S2725QS_27%22_4K_UHD_(3840_x_2160)_120Hz_LED_Monitor;_AMD_FreeSync_Premium_Compatible;_HDR;_DisplayPort_HDMI;_Narrow_Bezel;_Eye_Comfort_Technolo",
-      "walmart": "https://www.walmart.com/ip/Dell-27-Plus-4K-Monitor-S2725QS-27-inch-3840-x-2160-120Hz-16-9-Display-IPS-Panel-AMD-FreeSync-Premium-sRGB-99-Integrated-Speakers-1500-1-Contrast-Rat/15667851157"
-    },
     "recommendation_tags": [
       "4k",
       "color_accurate",
@@ -35255,9 +35230,6 @@
     "image_url": "https://c1.neweggimages.com/ProductImage/A8X5S25100911GLL346.jpg",
     "product_url": "https://www.amazon.com/dp/B0FB46P6F6?tag=gearmatch-20",
     "retailer_urls": {
-      "bestbuy": "https://www.bestbuy.com/product/dell-s3225qs-31-5-va-led-4k-uhd-120hz-freesync-premium-monitor-with-hdr-hdmi-displayport-ash-white/J3K4L63J38/sku/6619489",
-      "manufacturer": "https://www.dell.com/en-us/shop/dell-32-plus-4k-monitor-s3225qs/apd/210-brmt/monitors-monitor-accessories",
-      "microcenter": "https://www.microcenter.com/product/693762/dell-32-plus-s3225qs-315-4k-uhd-(3840-x-2160)-120hz-led-monitor",
       "newegg": "https://www.newegg.com/p/0JC-0004-00WD9"
     },
     "recommendation_tags": [
@@ -40304,7 +40276,6 @@
     "product_url": "https://www.amazon.com/dp/B087792CQT?tag=gearmatch-20",
     "retailer_urls": {
       "bestbuy": "https://www.bestbuy.com/product/viewsonic-vg1655-15-6-lcd-fhd-monitor-displayport-usb-hdmi-silver/J37H88FSLH/sku/6428014",
-      "manufacturer": "https://www.walmart.com/ip/ViewSonic-15-6-Inch-1080p-Portable-Monitor-with-2-Way-Powered-60W-USB-C-IPS-Eye-Care-Dual-Speakers-Built-in-Stand-with-Cover-VG1655/650601269",
       "bhphoto": "https://www.bhphotovideo.com/c/product/803258725-USE/viewsonic_vg1655_15_6_16_9_portable.html/"
     },
     "recommendation_tags": [
@@ -41347,7 +41318,8 @@
       "kvm",
       "gsync",
       "freesync",
-      "low_input_lag"
+      "low_input_lag",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -42257,8 +42229,7 @@
       "bestbuy": "https://www.bestbuy.com/product/asus-zenscreen-go-15-6-fhd-ips-portable-monitor-with-foldable-smart-case-usb-c-micro-hdmi-black/JJ8Q76YXZG/sku/10953937",
       "walmart": "https://www.walmart.com/ip/ASUS-ZenScreen-GO-MB16AHP-15-6-Full-HD-1920x1080-USB-Type-C-Micro-HDMI-Flicker-Free-Blue-Light-Filter-Built-in-Battery-Portable-IPS-Monitor/743167407",
       "bhphoto": "https://www.bhphotovideo.com/c/product/1495791-REG/asus_zenscreen_go_mb16ahp_15_6.html",
-      "newegg": "https://www.newegg.com/asus-90lm04t0-b011b0-15-6-full-hd/p/N82E16824236979",
-      "manufacturer": "https://www.walmart.com/ip/ASUS-ZenScreen-GO-MB16AHP-15-6-Full-HD-1920x1080-USB-Type-C-Micro-HDMI-Flicker-Free-Blue-Light-Filter-Built-in-Battery-Portable-IPS-Monitor/743167407"
+      "newegg": "https://www.newegg.com/asus-90lm04t0-b011b0-15-6-full-hd/p/N82E16824236979"
     },
     "recommendation_tags": [
       "speakers",
