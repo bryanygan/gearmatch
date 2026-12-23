@@ -11,6 +11,7 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import ScoreBreakdown from "./ScoreBreakdown";
 import { cn } from "@/lib/utils";
+import { formatRetailerName } from "@/lib/retailers";
 import { sanitizeUrl } from "@/utils/sanitize-url";
 
 interface RecommendationCardProps {
@@ -534,13 +535,7 @@ const RecommendationCard = memo(function RecommendationCard({
             {product.retailer_urls && Object.entries(product.retailer_urls).slice(0, 2).map(([retailer, url]) => {
               const safeRetailerUrl = sanitizeUrl(url);
               if (!safeRetailerUrl) return null;
-              const RETAILER_DISPLAY_NAMES: Record<string, string> = {
-                hifigo: "HiFiGo",
-                linsoul: "Linsoul",
-              };
-              const retailerName = RETAILER_DISPLAY_NAMES[retailer] ?? retailer
-                .replace(/([a-z])([A-Z])/g, '$1 $2')
-                .replace(/^./, str => str.toUpperCase());
+              const retailerName = formatRetailerName(retailer);
               return (
                 <a
                   key={retailer}

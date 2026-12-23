@@ -15,6 +15,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { toast } from "sonner";
+import { formatRetailerName } from "@/lib/retailers";
 import { sanitizeUrl } from "@/utils/sanitize-url";
 import { Button } from "@/components/ui/button";
 import {
@@ -46,27 +47,6 @@ const CATEGORY_ICONS: Record<LoadoutCategory, LucideIcon> = {
   keyboard: Keyboard,
   monitor: Monitor,
 };
-
-// ─── Retailer display names ──────────────────────────────────────────────────
-
-const RETAILER_NAMES: Record<string, string> = {
-  bestbuy: "Best Buy",
-  bhphoto: "B&H Photo",
-  microcenter: "Micro Center",
-  newegg: "Newegg",
-  walmart: "Walmart",
-  target: "Target",
-  linsoul: "Linsoul",
-  hifigo: "HiFiGo",
-  manufacturer: "Manufacturer",
-};
-
-function formatRetailerName(key: string): string {
-  return (
-    RETAILER_NAMES[key] ??
-    key.replace(/([a-z])([A-Z])/g, "$1 $2").replace(/^./, (s) => s.toUpperCase())
-  );
-}
 
 // ─── Props ───────────────────────────────────────────────────────────────────
 

@@ -1702,7 +1702,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B088KRFVBK?tag=gearmatch-20",
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -1940,7 +1941,9 @@
     ],
     "image_url": "https://cdn.shopify.com/s/files/1/0564/3612/9997/files/hyperx_alloy_origins_60_ar_main_1.jpg",
     "product_url": "https://www.amazon.com/dp/B08XBQ79MN?tag=gearmatch-20",
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "high",
       "primary_source_type": "lab_test",
@@ -2022,7 +2025,8 @@
     "image_url": "https://cdn.shopify.com/s/files/1/0564/3612/9997/files/hyperx_alloy_origins_65_english_us_aqua_1_top_down.jpg",
     "product_url": "https://www.amazon.com/dp/B09RB7XB8Q?tag=gearmatch-20",
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -2108,7 +2112,8 @@
       "newegg": "https://www.newegg.com/mechanical-gaming-keyboard-hyperx-red-black/p/32N-0066-000B3"
     },
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -15820,7 +15825,9 @@
       "walmart": "https://www.walmart.com/ip/ROCCAT-Magma-Silent-Membrane-Switch-PC-Gaming-Keyboard-with-5-Zone-10-LED-AIMO-RGB-Top-Plate-and-Detachable-Palm-Rest-Black/602085349",
       "newegg": "https://www.newegg.com/p/173-001X-000G4"
     },
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "high",
       "primary_source_type": "lab_test",
@@ -18530,7 +18537,9 @@
     ],
     "image_url": "https://c1.neweggimages.com/productimage/nb640/23-436-035-S01.jpg",
     "product_url": "https://www.amazon.com/dp/B093LV13XH?tag=gearmatch-20",
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "high",
       "primary_source_type": "lab_test",
@@ -19763,7 +19772,8 @@
         "typing"
       ],
       "keyboard_value_pick": false
-    }
+    },
+    "manufacturer_url": "https://dygma.com/products/dygma-raise-2"
   },
   {
     "id": "dygma_raise",
@@ -21326,7 +21336,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B07Y9G18V7?tag=gearmatch-20",
     "recommendation_tags": [
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -22200,7 +22211,10 @@
       ],
       "keyboard_value_pick": false
     },
-    "image_url": "https://wooting-website.ams3.cdn.digitaloceanspaces.com/products/keyboards/W2HE/W2HE-main.webp"
+    "image_url": "https://wooting-website.ams3.cdn.digitaloceanspaces.com/products/keyboards/W2HE/W2HE-main.webp",
+    "retailer_urls": {
+      "mechanicalKeyboards": "https://mechanicalkeyboards.com/products/wooting-two-he"
+    }
   },
   {
     "id": "keychron_v_series",
@@ -22626,7 +22640,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B0BDB26VF3?tag=gearmatch-20",
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -22799,7 +22814,8 @@
       "newegg": "https://www.newegg.com/p/0GA-005E-000V9"
     },
     "recommendation_tags": [
-      "gaming"
+      "gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",

@@ -1872,8 +1872,8 @@
     "brand": "SteelSeries",
     "category": "audio",
     "price_range_usd": [
-      350,
-      400
+      600,
+      600
     ],
     "product_url": "https://www.amazon.com/dp/B0FQXB7JHT?tag=gearmatch-20",
     "recommendation_tags": [
@@ -1888,7 +1888,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 8,
@@ -2953,7 +2953,8 @@
       "gaming",
       "wireless",
       "planar_magnetic",
-      "audiophile_gaming"
+      "audiophile_gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -4134,7 +4135,8 @@
       "wireless",
       "anc",
       "playstation",
-      "charging_dock"
+      "charging_dock",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -5016,7 +5018,8 @@
       "wireless_gaming",
       "budget",
       "long_battery",
-      "console"
+      "console",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -8227,7 +8230,8 @@
       "bass",
       "workout",
       "android",
-      "value_pick"
+      "value_pick",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -9651,7 +9655,7 @@
       "audio_repairability": "good",
       "audio_value_pick": false
     },
-    "image_url": "https://www.linsoul.com/cdn/shop/files/IMG_5216.jpg?v=1715847035"
+    "image_url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/files/SIMGOT_SuperMix_4.jpg?v=1794821601"
   },
   {
     "id": "kiwi_ears_aether",
@@ -10291,7 +10295,8 @@
       "pc_gaming",
       "playstation_compatible",
       "comfortable",
-      "rgb"
+      "rgb",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -10724,7 +10729,8 @@
       "wireless_gaming",
       "bluetooth",
       "long_battery",
-      "multi_device"
+      "multi_device",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -10930,7 +10936,8 @@
       "audio_repairability": "ok",
       "audio_value_pick": false
     },
-    "image_url": "https://headphones.com/cdn/shop/files/NobleAudioFokusApollo41024x1024.jpg?v=1723092323"
+    "image_url": "https://headphones.com/cdn/shop/files/NobleAudioFokusApollo41024x1024.jpg?v=1723092323",
+    "manufacturer_url": "https://nobleaudio.com/products/fokus-apollo"
   },
   {
     "id": "bose_qc35_ii_gaming_headset",
@@ -11413,7 +11420,8 @@
       "pc_gaming",
       "wireless_gaming",
       "long_battery",
-      "good_mic"
+      "good_mic",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -11934,7 +11942,8 @@
       "tv_listening",
       "wireless",
       "long_battery",
-      "comfortable"
+      "comfortable",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -12528,7 +12537,8 @@
       "travel",
       "multi_device",
       "audiophile",
-      "retro_style"
+      "retro_style",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -15101,7 +15111,8 @@
       "audio_virtual_surround": [],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0031/0453/8673/files/dunu-x-gizaudio-davinci-2dd4ba-hybrid-in-ear-earphones-hifigo-davinci-260997.jpg?v=1715734717"
   },
   {
     "id": "penon_serial",
@@ -15697,7 +15708,8 @@
       "anc",
       "truly_wireless",
       "gaming",
-      "value_pick"
+      "value_pick",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -17788,7 +17800,8 @@
       "audio_repairability": "ok",
       "audio_value_pick": true
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0556/5795/5430/files/atlas-air.png?v=1712155906"
+    "image_url": "https://cdn.shopify.com/s/files/1/0556/5795/5430/files/atlas-air.png?v=1712155906",
+    "manufacturer_url": "https://turtlebeach.com/products/atlas-air-headset"
   },
   {
     "id": "turtle_beach_stealth_700_gen_3",
@@ -17852,7 +17865,8 @@
       "audio_repairability": "ok",
       "audio_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0556/5795/5430/files/TB_VariantImage_Stealth_700_XB_Cobalt_1106x840_c2dc8a3a-e4e5-431f-ab46-685248d6713d.png?v=1723479924"
+    "image_url": "https://cdn.shopify.com/s/files/1/0556/5795/5430/files/TB_VariantImage_Stealth_700_XB_Cobalt_1106x840_c2dc8a3a-e4e5-431f-ab46-685248d6713d.png?v=1723479924",
+    "manufacturer_url": "https://turtlebeach.com/products/stealth-700-gen-3-headset"
   },
   {
     "id": "jbl_quantum_910x_wireless",
@@ -17980,7 +17994,10 @@
       "audio_repairability": "poor",
       "audio_value_pick": true
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/JBL_Quantum_360P_Wireless_Over-Ear_Gaming_Headset_on_Sale.jpg?v=1762464602"
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/JBL_Quantum_360P_Wireless_Over-Ear_Gaming_Headset_on_Sale.jpg?v=1762464602",
+    "retailer_urls": {
+      "audio46": "https://audio46.com/products/jbl-quantum-360p-console-wireless-over-ear-gaming-headset"
+    }
   },
   {
     "id": "beyerdynamic_mmx_330_pro",
@@ -18927,7 +18944,8 @@
       "planar_magnetic",
       "head_tracking",
       "3d_audio",
-      "hi_fi_gaming"
+      "hi_fi_gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -18981,8 +18999,8 @@
     "brand": "FIFINE",
     "category": "audio",
     "price_range_usd": [
-      29,
-      39
+      75,
+      77
     ],
     "product_url": "https://www.amazon.com/s?k=FIFINE%20H9%20Gaming%20Headset&tag=gearmatch-20",
     "recommendation_tags": [
@@ -18995,11 +19013,11 @@
       "data_confidence": "medium",
       "primary_source_type": "community_poll",
       "source_name": "Head-Fi",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "headset",
-      "price_tier": "budget",
+      "price_tier": "lower_midrange",
       "platform_fit": [
         "pc",
         "playstation"
@@ -19033,7 +19051,8 @@
       "audio_repairability": "poor",
       "audio_value_pick": true
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0064/7557/9457/files/FIFINE-H9-headset-3.5mm-1.png?v=1772181350"
+    "image_url": "https://cdn.shopify.com/s/files/1/0064/7557/9457/files/FIFINE-H9-headset-3.5mm-1.png?v=1772181350",
+    "manufacturer_url": "https://fifinemicrophone.com/products/fifine-h9-headset-official"
   },
   {
     "id": "pdp_airlite_pro_wireless",
@@ -19154,7 +19173,10 @@
       "audio_repairability": "good",
       "audio_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0781/7248/7963/files/Sennheiser_HD_620_S_Audiophile_Closed_Back_Headphones_Main_Image.jpg?v=1759793264"
+    "image_url": "https://cdn.shopify.com/s/files/1/0781/7248/7963/files/Sennheiser_HD_620_S_Audiophile_Closed_Back_Headphones_Main_Image.jpg?v=1759793264",
+    "retailer_urls": {
+      "headphones": "https://headphones.com/products/sennheiser-hd-620s-headphones"
+    }
   },
   {
     "id": "sennheiser_hd_660s2",
@@ -19214,7 +19236,10 @@
       "audio_repairability": "great",
       "audio_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0781/7248/7963/files/Sennheiser_HD_660_S_2_Open_Back_Audiophile_Headphones_Main_Image.jpg?v=1759793996"
+    "image_url": "https://cdn.shopify.com/s/files/1/0781/7248/7963/files/Sennheiser_HD_660_S_2_Open_Back_Audiophile_Headphones_Main_Image.jpg?v=1759793996",
+    "retailer_urls": {
+      "headphones": "https://headphones.com/products/sennheiser-hd660s2-headphones"
+    }
   },
   {
     "id": "beyerdynamic_dt_900_pro_x",
@@ -19353,7 +19378,8 @@
       "lightweight_comfort",
       "studio_mixing",
       "natural_sound",
-      "needs_amp"
+      "needs_amp",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -19525,8 +19551,8 @@
     "brand": "HiFiMAN",
     "category": "audio",
     "price_range_usd": [
-      350,
-      450
+      189,
+      229
     ],
     "product_url": "https://www.amazon.com/s?k=HiFiMAN%20Edition%20XS&tag=gearmatch-20",
     "recommendation_tags": [
@@ -19540,11 +19566,11 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "headphone",
-      "price_tier": "flagship",
+      "price_tier": "premium",
       "platform_fit": [
         "pc"
       ],
@@ -19577,7 +19603,10 @@
       "audio_repairability": "ok",
       "audio_value_pick": true
     },
-    "image_url": "https://file.hifiman.com/products-com/a7b6abc9-bcd9-4617-996f-c188c71dc2cf.jpg"
+    "image_url": "https://file.hifiman.com/products-com/a7b6abc9-bcd9-4617-996f-c188c71dc2cf.jpg",
+    "retailer_urls": {
+      "bloomAudio": "https://bloomaudio.com/products/hifiman-edition-xs"
+    }
   },
   {
     "id": "hifiman_ananda",
@@ -19957,7 +19986,8 @@
       "premium_materials",
       "warm_musical",
       "portable_flagship",
-      "french_craftsmanship"
+      "french_craftsmanship",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -20009,8 +20039,8 @@
     "brand": "Focal",
     "category": "audio",
     "price_range_usd": [
-      900,
-      1200
+      1599,
+      1599
     ],
     "product_url": "https://www.amazon.com/s?k=Focal%20Clear%20Mg&tag=gearmatch-20",
     "recommendation_tags": [
@@ -20024,7 +20054,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "headphone",
@@ -20061,7 +20091,10 @@
       "audio_repairability": "good",
       "audio_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/1791/0383/products/FocalClearMg11024x1024.jpg?v=1707787788"
+    "image_url": "https://cdn.shopify.com/s/files/1/1791/0383/products/FocalClearMg11024x1024.jpg?v=1707787788",
+    "retailer_urls": {
+      "headphones": "https://headphones.com/products/focal-clear-mg-headphones"
+    }
   },
   {
     "id": "meze_109_pro",
@@ -20122,7 +20155,10 @@
       "audio_repairability": "great",
       "audio_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/1791/0383/products/Meze109Pro31024x1024.jpg?v=1707788851"
+    "image_url": "https://cdn.shopify.com/s/files/1/1791/0383/products/Meze109Pro31024x1024.jpg?v=1707788851",
+    "retailer_urls": {
+      "headphones": "https://headphones.com/products/meze-audio-109-pro-headphones"
+    }
   },
   {
     "id": "meze_99_classics",
@@ -20139,7 +20175,8 @@
       "beautiful_walnut_wood",
       "portable_audiophile",
       "easy_to_drive",
-      "great_for_music"
+      "great_for_music",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -20244,7 +20281,10 @@
       "audio_repairability": "good",
       "audio_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/1791/0383/products/DanClarkAudioA2CNoire1024x1024.jpg?v=1707787731"
+    "image_url": "https://cdn.shopify.com/s/files/1/1791/0383/products/DanClarkAudioA2CNoire1024x1024.jpg?v=1707787731",
+    "retailer_urls": {
+      "headphones": "https://headphones.com/products/dan-clark-audio-aeon-2-noire-headphones"
+    }
   },
   {
     "id": "grado_sr80x",
@@ -20261,7 +20301,8 @@
       "bright_energetic",
       "great_for_rock",
       "handmade_brooklyn",
-      "on_ear_open"
+      "on_ear_open",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -20322,7 +20363,8 @@
       "metal_housing",
       "rock_jazz",
       "classic_audiophile",
-      "handmade_brooklyn"
+      "handmade_brooklyn",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "medium",
@@ -20426,7 +20468,8 @@
       "audio_repairability": "good",
       "audio_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/3013/1908/products/LCD-2_Classic_Updated_2019_4471x4471.jpg?v=1570129685"
+    "image_url": "https://cdn.shopify.com/s/files/1/3013/1908/products/LCD-2_Classic_Updated_2019_4471x4471.jpg?v=1570129685",
+    "manufacturer_url": "https://www.audeze.com/products/lcd-2-classic"
   },
   {
     "id": "drop_sennheiser_hd_6xx",
@@ -20486,7 +20529,8 @@
       "audio_repairability": "great",
       "audio_value_pick": true
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0781/7248/7963/files/Render_6XX_01Midnight.jpg?v=1773957749"
+    "image_url": "https://cdn.shopify.com/s/files/1/0781/7248/7963/files/Render_6XX_01Midnight.jpg?v=1773957749",
+    "manufacturer_url": "https://us.sennheiser-hearing.com/products/hd-6xx"
   },
   {
     "id": "drop_hifiman_he_x4",
@@ -20736,7 +20780,7 @@
     "brand": "Koss",
     "category": "audio",
     "price_range_usd": [
-      35,
+      50,
       50
     ],
     "product_url": "https://www.amazon.com/s?k=Koss%20Porta%20Pro&tag=gearmatch-20",
@@ -20751,7 +20795,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "headphone",
@@ -20789,7 +20833,8 @@
       "audio_repairability": "good",
       "audio_value_pick": true
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0525/9608/0813/products/Koss-Porta-Pro-Classic-On-Ear-Headphones_6.jpg?v=1743544064"
+    "image_url": "https://cdn.shopify.com/s/files/1/0525/9608/0813/products/Koss-Porta-Pro-Classic-On-Ear-Headphones_6.jpg?v=1743544064",
+    "manufacturer_url": "https://koss.com/products/porta-pro"
   },
   {
     "id": "koss_kph40",
@@ -20850,7 +20895,8 @@
       "audio_repairability": "good",
       "audio_value_pick": true
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0525/9608/0813/files/Koss-KPH40-Utility_Rhythm_Beige_Heroscrews1.jpg?v=1777821209"
+    "image_url": "https://cdn.shopify.com/s/files/1/0525/9608/0813/files/Koss-KPH40-Utility_Rhythm_Beige_Heroscrews1.jpg?v=1777821209",
+    "manufacturer_url": "https://koss.com/products/kph40-utility"
   },
   {
     "id": "beyerdynamic_dt_990_pro",
@@ -21032,7 +21078,10 @@
       "audio_repairability": "good",
       "audio_value_pick": true
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/products/fdfc1ef1123d3affc68920b1168d0f13.jpg?v=1610723970"
+    "image_url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/products/fdfc1ef1123d3affc68920b1168d0f13.jpg?v=1610723970",
+    "retailer_urls": {
+      "linsoul": "https://www.linsoul.com/products/kz-zsn-pro-x"
+    }
   },
   {
     "id": "kz_zex_pro",
@@ -21287,8 +21336,8 @@
     "brand": "TRN",
     "category": "audio",
     "price_range_usd": [
-      10,
-      15
+      24,
+      26
     ],
     "product_url": "https://www.amazon.com/s?k=TRN%20Conch&tag=gearmatch-20",
     "recommendation_tags": [
@@ -21301,7 +21350,7 @@
       "data_confidence": "medium",
       "primary_source_type": "community_poll",
       "source_name": "Head-Fi",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "iem",
@@ -21341,7 +21390,10 @@
       "audio_repairability": "ok",
       "audio_value_pick": true
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/files/sku_09decb81-2b34-498a-9b2c-7800e52facdc.jpg?v=1699251301"
+    "image_url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/files/sku_09decb81-2b34-498a-9b2c-7800e52facdc.jpg?v=1699251301",
+    "retailer_urls": {
+      "linsoul": "https://www.linsoul.com/products/trn-conch"
+    }
   },
   {
     "id": "qkz_hbb",
@@ -21664,7 +21716,8 @@
       "built_in_dac",
       "usb_c",
       "balanced_output",
-      "portable_hifi"
+      "portable_hifi",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "medium",
@@ -21840,8 +21893,8 @@
     "brand": "Kiwi Ears",
     "category": "audio",
     "price_range_usd": [
-      99,
-      129
+      186,
+      186
     ],
     "product_url": "https://www.amazon.com/s?k=Kiwi%20Ears%20Quintet&tag=gearmatch-20",
     "recommendation_tags": [
@@ -21854,11 +21907,11 @@
       "data_confidence": "medium",
       "primary_source_type": "community_poll",
       "source_name": "Head-Fi",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "iem",
-      "price_tier": "midrange",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc",
         "mobile"
@@ -21893,7 +21946,8 @@
       "audio_repairability": "good",
       "audio_value_pick": true
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0582/0317/7110/files/quintet.webp?v=1786765776"
+    "image_url": "https://cdn.shopify.com/s/files/1/0582/0317/7110/files/quintet.webp?v=1786765776",
+    "manufacturer_url": "https://kiwiears.com/products/kiwi-ears-quintet"
   },
   {
     "id": "blon_bl_a8",
@@ -22276,7 +22330,8 @@
       "hybrid_4_driver",
       "swappable_tuning",
       "premium_cable",
-      "detailed_warm"
+      "detailed_warm",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -22451,8 +22506,8 @@
     "brand": "Dunu",
     "category": "audio",
     "price_range_usd": [
-      289,
-      329
+      579,
+      579
     ],
     "product_url": "https://www.amazon.com/s?k=Dunu%20SA6%20MK2&tag=gearmatch-20",
     "recommendation_tags": [
@@ -22465,11 +22520,11 @@
       "data_confidence": "high",
       "primary_source_type": "community_poll",
       "source_name": "Crinacle",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "iem",
-      "price_tier": "premium",
+      "price_tier": "flagship",
       "platform_fit": [
         "pc",
         "mobile"
@@ -22504,7 +22559,10 @@
       "audio_repairability": "good",
       "audio_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/1791/0383/products/DunuSA6MK281024x1024.jpg?v=1707789329"
+    "image_url": "https://cdn.shopify.com/s/files/1/1791/0383/products/DunuSA6MK281024x1024.jpg?v=1707789329",
+    "retailer_urls": {
+      "shenzhenAudio": "https://shenzhenaudio.com/products/dunu-sa6-mkii-mk2-earphone-6ba-in-ear-monitors-iems"
+    }
   },
   {
     "id": "letshuoer_ej07m",
@@ -22520,7 +22578,8 @@
       "tribrid_driver",
       "electrostatic_treble",
       "wide_soundstage",
-      "premium_iem"
+      "premium_iem",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -22748,7 +22807,10 @@
       "audio_repairability": "good",
       "audio_value_pick": true
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/files/Kinera_Celest_Wyvern_Pro.jpg?v=1784617903"
+    "image_url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/files/Kinera_Celest_Wyvern_Pro.jpg?v=1784617903",
+    "retailer_urls": {
+      "linsoul": "https://www.linsoul.com/products/kinera-celest-wyvern-pro"
+    }
   },
   {
     "id": "xenns_mangird_tea_2",
@@ -22946,7 +23008,8 @@
       "bass_cannon",
       "single_dd",
       "fun_signature",
-      "premium_build"
+      "premium_build",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -23007,7 +23070,8 @@
       "flagship_ba",
       "legendary_iem",
       "sparkling_treble",
-      "endgame"
+      "endgame",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -23060,7 +23124,7 @@
     "brand": "64 Audio",
     "category": "audio",
     "price_range_usd": [
-      1799,
+      1999,
       1999
     ],
     "product_url": "https://www.amazon.com/s?k=64%20Audio%20U12t&tag=gearmatch-20",
@@ -23074,7 +23138,7 @@
       "data_confidence": "high",
       "primary_source_type": "community_poll",
       "source_name": "Crinacle",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "iem",
@@ -23113,7 +23177,8 @@
       "audio_repairability": "good",
       "audio_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0411/4717/0966/files/U12t_Universal_In-Ear_Monitors_UIEM_64_Audio.jpg?v=1738949980"
+    "image_url": "https://cdn.shopify.com/s/files/1/0411/4717/0966/files/U12t_Universal_In-Ear_Monitors_UIEM_64_Audio.jpg?v=1738949980",
+    "manufacturer_url": "https://64audio.com/products/u12t"
   },
   {
     "id": "64_audio_nio",
@@ -23121,8 +23186,8 @@
     "brand": "64 Audio",
     "category": "audio",
     "price_range_usd": [
-      1299,
-      1399
+      1699,
+      1699
     ],
     "product_url": "https://www.amazon.com/s?k=64%20Audio%20Nio&tag=gearmatch-20",
     "recommendation_tags": [
@@ -23135,7 +23200,7 @@
       "data_confidence": "high",
       "primary_source_type": "community_poll",
       "source_name": "Head-Fi",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "iem",
@@ -23174,7 +23239,8 @@
       "audio_repairability": "good",
       "audio_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0411/4717/0966/products/Nio-PLP_2022.jpg?v=1641843093"
+    "image_url": "https://cdn.shopify.com/s/files/1/0411/4717/0966/products/Nio-PLP_2022.jpg?v=1641843093",
+    "manufacturer_url": "https://64audio.com/products/nio"
   },
   {
     "id": "shure_se215",
@@ -23365,8 +23431,8 @@
     "brand": "Etymotic",
     "category": "audio",
     "price_range_usd": [
-      99,
-      129
+      180,
+      180
     ],
     "product_url": "https://www.amazon.com/s?k=Etymotic%20ER2XR&tag=gearmatch-20",
     "recommendation_tags": [
@@ -23379,11 +23445,11 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "Crinacle",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "iem",
-      "price_tier": "midrange",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc",
         "mobile"
@@ -23426,8 +23492,8 @@
     "brand": "Etymotic",
     "category": "audio",
     "price_range_usd": [
-      279,
-      349
+      380,
+      380
     ],
     "product_url": "https://www.amazon.com/s?k=Etymotic%20ER4XR&tag=gearmatch-20",
     "recommendation_tags": [
@@ -23440,11 +23506,11 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "Crinacle",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "iem",
-      "price_tier": "premium",
+      "price_tier": "flagship",
       "platform_fit": [
         "pc",
         "mobile"
@@ -23479,7 +23545,8 @@
       "audio_repairability": "ok",
       "audio_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0780/4144/8586/files/er4xrearphones-1-scaled.png?v=1783406506"
+    "image_url": "https://cdn.shopify.com/s/files/1/0780/4144/8586/files/er4xrearphones-1-scaled.png?v=1783406506",
+    "manufacturer_url": "https://etymotic.com/products/er4xr-earphones"
   },
   {
     "id": "westone_pro_x50",
@@ -23487,8 +23554,8 @@
     "brand": "Westone",
     "category": "audio",
     "price_range_usd": [
-      499,
-      599
+      700,
+      700
     ],
     "product_url": "https://www.amazon.com/s?k=Westone%20Pro%20X50&tag=gearmatch-20",
     "recommendation_tags": [
@@ -23501,7 +23568,7 @@
       "data_confidence": "high",
       "primary_source_type": "manufacturer",
       "source_name": "Westone",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "iem",
@@ -23540,7 +23607,8 @@
       "audio_repairability": "good",
       "audio_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0802/0400/5603/files/ProX50-810074480239_A.jpg?v=1782985312"
+    "image_url": "https://cdn.shopify.com/s/files/1/0802/0400/5603/files/ProX50-810074480239_A.jpg?v=1782985312",
+    "manufacturer_url": "https://westoneaudio.com/products/pro-x50"
   },
   {
     "id": "sennheiser_ie_900",
@@ -23601,7 +23669,8 @@
       "audio_repairability": "good",
       "audio_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0781/7248/7963/files/Sennheiser_IE_900_In_Ear_Audiophile_Headphones.jpg?v=1759795917"
+    "image_url": "https://cdn.shopify.com/s/files/1/0781/7248/7963/files/Sennheiser_IE_900_In_Ear_Audiophile_Headphones.jpg?v=1759795917",
+    "manufacturer_url": "https://us.sennheiser-hearing.com/products/ie-900"
   },
   {
     "id": "sony_ier_m9",
@@ -23854,8 +23923,8 @@
     "brand": "Simgot",
     "category": "audio",
     "price_range_usd": [
-      59,
-      79
+      92,
+      92
     ],
     "product_url": "https://www.amazon.com/s?k=Simgot%20EA500&tag=gearmatch-20",
     "recommendation_tags": [
@@ -23868,11 +23937,11 @@
       "data_confidence": "high",
       "primary_source_type": "community_poll",
       "source_name": "Crinacle",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "iem",
-      "price_tier": "lower_midrange",
+      "price_tier": "midrange",
       "platform_fit": [
         "pc",
         "mobile"
@@ -23907,7 +23976,10 @@
       "audio_repairability": "good",
       "audio_value_pick": true
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/products/EA500_4.jpg?v=1676964106"
+    "image_url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/products/EA500_4.jpg?v=1676964106",
+    "retailer_urls": {
+      "linsoul": "https://www.linsoul.com/products/simgot-ea500-draft"
+    }
   },
   {
     "id": "penon_vortex",
@@ -23975,8 +24047,8 @@
     "brand": "KZ",
     "category": "audio",
     "price_range_usd": [
-      20,
-      28
+      45,
+      47
     ],
     "product_url": "https://www.amazon.com/s?k=KZ%20PR2&tag=gearmatch-20",
     "recommendation_tags": [
@@ -23989,7 +24061,7 @@
       "data_confidence": "medium",
       "primary_source_type": "community_poll",
       "source_name": "Head-Fi",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "iem",
@@ -24028,7 +24100,10 @@
       "audio_repairability": "good",
       "audio_value_pick": true
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/files/1_56e83424-1d8e-4a47-aca9-53f0019c6de1.jpg?v=1682581729"
+    "image_url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/files/1_56e83424-1d8e-4a47-aca9-53f0019c6de1.jpg?v=1682581729",
+    "retailer_urls": {
+      "linsoul": "https://www.linsoul.com/products/kz-pr2"
+    }
   },
   {
     "id": "tinhifi_t4_plus",
@@ -24228,7 +24303,8 @@
     "recommendation_tags": [
       "lightweight",
       "anc",
-      "sony_ecosystem"
+      "sony_ecosystem",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -24841,7 +24917,10 @@
       "audio_repairability": "poor",
       "audio_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/BW_Pi6_BLACK1.png?v=1762467378"
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/BW_Pi6_BLACK1.png?v=1762467378",
+    "retailer_urls": {
+      "audio46": "https://audio46.com/products/bowers-wilkins-pi6-true-wireless-in-ear-headphones-with-adaptive-active-noise-cancellation"
+    }
   },
   {
     "id": "anker_soundcore_sleep_a20",
@@ -25600,7 +25679,10 @@
       "audio_repairability": "poor",
       "audio_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/Image_4aba1ac9-53ce-4bc1-beaa-cdc4e60d5969.jpg?v=1770392507"
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/Image_4aba1ac9-53ce-4bc1-beaa-cdc4e60d5969.jpg?v=1770392507",
+    "retailer_urls": {
+      "audio46": "https://audio46.com/products/jbl-quantum-tws"
+    }
   },
   {
     "id": "hyperx_cloud_mix_buds",
@@ -25615,7 +25697,8 @@
     "recommendation_tags": [
       "gaming",
       "low_latency",
-      "dongle"
+      "dongle",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -25988,8 +26071,8 @@
     "brand": "TOZO",
     "category": "audio",
     "price_range_usd": [
-      39,
-      49
+      44,
+      44
     ],
     "product_url": "https://www.amazon.com/s?k=TOZO%20NC9&tag=gearmatch-20",
     "recommendation_tags": [
@@ -26001,7 +26084,7 @@
       "data_confidence": "medium",
       "primary_source_type": "community_poll",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "earbud",
@@ -26042,7 +26125,8 @@
       "audio_repairability": "poor",
       "audio_value_pick": true
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0737/0578/3585/files/Black-01_477d3518-fdfb-472c-b06e-d203bed62c8b.webp?v=1689402133"
+    "image_url": "https://cdn.shopify.com/s/files/1/0737/0578/3585/files/Black-01_477d3518-fdfb-472c-b06e-d203bed62c8b.webp?v=1689402133",
+    "manufacturer_url": "https://tozostore.com/products/nc9"
   },
   {
     "id": "tozo_t12",
@@ -26755,7 +26839,8 @@
       "audio_repairability": "poor",
       "audio_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/1_crusherevo_primer.png?v=1762210794"
+    "image_url": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/1_crusherevo_primer.png?v=1762210794",
+    "manufacturer_url": "https://skullcandy.com/products/crusher-evo-sensory-bass-headphones-with-personal-sound"
   },
   {
     "id": "skullcandy_hesh_anc",
@@ -26885,7 +26970,10 @@
       "audio_repairability": "good",
       "audio_value_pick": true
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/products/ath-m20xbt_01.jpg?v=1762461310"
+    "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/products/ath-m20xbt_01.jpg?v=1762461310",
+    "retailer_urls": {
+      "audio46": "https://audio46.com/products/audio-technica-ath-m20xbt-wireless-over-ear-headphones"
+    }
   },
   {
     "id": "audio_technica_ath_s220bt",
@@ -27031,7 +27119,8 @@
     "recommendation_tags": [
       "audiophile",
       "anc",
-      "premium_build"
+      "premium_build",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -27222,8 +27311,8 @@
     "brand": "JLab",
     "category": "audio",
     "price_range_usd": [
-      29,
-      39
+      40,
+      40
     ],
     "product_url": "https://www.amazon.com/s?k=JLab%20Go%20Work%20Pop&tag=gearmatch-20",
     "recommendation_tags": [
@@ -27235,7 +27324,7 @@
       "data_confidence": "medium",
       "primary_source_type": "manufacturer",
       "source_name": "manufacturer",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "headphone",
@@ -27278,7 +27367,8 @@
       "audio_repairability": "poor",
       "audio_value_pick": true
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0240/9337/files/GOWorkPopBlack1-min.jpg?v=1762446337"
+    "image_url": "https://cdn.shopify.com/s/files/1/0240/9337/files/GOWorkPopBlack1-min.jpg?v=1762446337",
+    "manufacturer_url": "https://jlab.com/products/go-work-pop-wireless-on-ear-headset-teal"
   },
   {
     "id": "sennheiser_accentum_wireless",
@@ -27344,7 +27434,8 @@
       "audio_repairability": "ok",
       "audio_value_pick": true
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0781/7248/7963/files/Sennheiser_ACCENTUM_Wireless_Black_Main_Image.jpg?v=1759789781"
+    "image_url": "https://cdn.shopify.com/s/files/1/0781/7248/7963/files/Sennheiser_ACCENTUM_Wireless_Black_Main_Image.jpg?v=1759789781",
+    "manufacturer_url": "https://us.sennheiser-hearing.com/products/accentum-wireless"
   },
   {
     "id": "sony_ult_wear_wireless",
@@ -27547,8 +27638,8 @@
     "brand": "Status Audio",
     "category": "audio",
     "price_range_usd": [
-      59,
-      79
+      99,
+      99
     ],
     "product_url": "https://www.amazon.com/s?k=Status%20Audio%20Between%203ANC&tag=gearmatch-20",
     "recommendation_tags": [
@@ -27560,11 +27651,11 @@
       "data_confidence": "medium",
       "primary_source_type": "community_poll",
       "source_name": "RTINGS",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "headphone",
-      "price_tier": "lower_midrange",
+      "price_tier": "midrange",
       "platform_fit": [
         "pc",
         "mobile",
@@ -27604,7 +27695,8 @@
       "audio_repairability": "ok",
       "audio_value_pick": true
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0340/7305/files/between-3anc_prod-rend-onyx-01.jpg?v=1727287309"
+    "image_url": "https://cdn.shopify.com/s/files/1/0340/7305/files/between-3anc_prod-rend-onyx-01.jpg?v=1727287309",
+    "manufacturer_url": "https://www.status.co/products/between-3anc"
   },
   {
     "id": "oneodio_a10",
@@ -27612,8 +27704,8 @@
     "brand": "OneOdio",
     "category": "audio",
     "price_range_usd": [
-      39,
-      59
+      80,
+      80
     ],
     "product_url": "https://www.amazon.com/s?k=OneOdio%20A10&tag=gearmatch-20",
     "recommendation_tags": [
@@ -27625,11 +27717,11 @@
       "data_confidence": "medium",
       "primary_source_type": "community_poll",
       "source_name": "manufacturer",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "headphone",
-      "price_tier": "budget",
+      "price_tier": "lower_midrange",
       "platform_fit": [
         "pc",
         "mobile",
@@ -27669,7 +27761,8 @@
       "audio_repairability": "ok",
       "audio_value_pick": true
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/2317/1601/files/01_85f3b4c8-6137-4a23-93b9-68c1f6d97485.jpg?v=1779101625"
+    "image_url": "https://cdn.shopify.com/s/files/1/2317/1601/files/01_85f3b4c8-6137-4a23-93b9-68c1f6d97485.jpg?v=1779101625",
+    "manufacturer_url": "https://oneodio.com/products/a10-hybrid-anc-headphones"
   },
   {
     "id": "technics_eah_a800",

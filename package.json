@@ -12,6 +12,7 @@
     "preview": "vite preview",
     "copy:products": "node scripts/copy-products.mjs",
     "convert:products": "tsx --tsconfig tsconfig.app.json scripts/convert-ts-to-json.ts",
+    "check:images": "node scripts/check-images.mjs",
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc -p tsconfig.app.json && tsc -p tsconfig.node.json && tsc -p tsconfig.functions.json"

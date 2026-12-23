@@ -93,11 +93,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "8BitDo, PC Gamer",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight and polling rate checked against 8BitDo, PC Gamer. 8000 Hz is wired only; the wireless dongle reaches 4000 Hz."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -621,11 +621,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "MouseLog, EloShapes",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight and polling rate checked against MouseLog, EloShapes."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -750,11 +750,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "Ajazz store, EloShapes",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight and polling rate checked against Ajazz store, EloShapes."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -1750,11 +1750,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "TechPowerUp, EloShapes",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight and polling rate checked against TechPowerUp, EloShapes."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -1957,11 +1957,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "MechKeys, EloShapes",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight and polling rate checked against MechKeys, EloShapes."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -2610,11 +2610,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "Akko, EloShapes",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight and polling rate checked against Akko, EloShapes. Weight is EloShapes' measurement; Akko lists 69 g (plus or minus 5 g)."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -3210,7 +3210,11 @@
         "portable"
       ],
       "mouse_value_pick": false
-    }
+    },
+    "retailer_urls": {
+      "mechkeys": "https://mechkeys.com/products/antgamer-agm535r"
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0631/9590/6271/files/antgamer-agm535r-three-mode-8k-paw3950-mouse-mechkeysshop-511310.jpg?v=1769525723"
   },
   {
     "id": "apple_magic_mouse_2",
@@ -3431,7 +3435,9 @@
         "portable"
       ],
       "mouse_value_pick": false
-    }
+    },
+    "manufacturer_url": "https://arbiterstudio.com/products/tenko-akitsu-medium-40g-carbon-fiber-8k-wireless-gaming-mouse",
+    "image_url": "https://cdn.shopify.com/s/files/1/0791/0955/4459/files/Arbiter_Studio_AKITSU_Carbon_Fiber_8K_Wireless_Gaming_Mouse_topbig_5ddc326b-4dc1-45e4-bc37-3e9d39fdee78.webp?v=1758678908"
   },
   {
     "id": "ardor_gaming_fury",
@@ -5037,11 +5043,11 @@
     },
     "recommendation_tags": [],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "ASUS ROG",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight and polling rate checked against ASUS ROG."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -6413,11 +6419,11 @@
       "mmo_specialist"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "ASUS",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight and polling rate checked against ASUS."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -7307,8 +7313,8 @@
     "brand": "ATK",
     "category": "mouse",
     "price_range_usd": [
-      100,
-      130
+      80,
+      80
     ],
     "image_url": "https://cdn.shopify.com/s/files/1/0691/4942/5882/files/3b7fec1e156030a5aa8bb136b4b3c475.jpg?v=1753871955&width=200",
     "product_url": "https://www.amazon.com/s?k=ATK%20Duckbill&tag=gearmatch-20",
@@ -7323,7 +7329,7 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
@@ -7371,7 +7377,8 @@
         "portable"
       ],
       "mouse_value_pick": false
-    }
+    },
+    "manufacturer_url": "https://atkgear.com/products/atk-blazing-sky-duckbill-wireless-mouse"
   },
   {
     "id": "atk_f1_extreme",
@@ -7950,8 +7957,8 @@
     "brand": "ATK",
     "category": "mouse",
     "price_range_usd": [
-      305,
-      305
+      31,
+      90
     ],
     "product_url": "https://www.amazon.com/s?k=ATK+U2&tag=gearmatch-20",
     "recommendation_tags": [
@@ -7962,12 +7969,12 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "flagship",
+      "price_tier": "midrange",
       "platform_fit": [
         "pc"
       ],
@@ -8008,7 +8015,8 @@
         "portable"
       ],
       "mouse_value_pick": false
-    }
+    },
+    "manufacturer_url": "https://atkgear.com/products/atk-blazing-sky-u2-series-wireless-mouse"
   },
   {
     "id": "atk_u2_mini",
@@ -10322,11 +10330,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "Attack Shark",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight and polling rate checked against Attack Shark."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -10929,8 +10937,8 @@
     "brand": "AULA",
     "category": "mouse",
     "price_range_usd": [
-      60,
-      66
+      44,
+      44
     ],
     "product_url": "https://www.amazon.com/dp/B0FCM9LJGR?tag=gearmatch-20",
     "recommendation_tags": [
@@ -10941,7 +10949,7 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
@@ -12845,11 +12853,11 @@
       "ultralight"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "Cooler Master",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight and polling rate checked against Cooler Master."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -13040,7 +13048,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B07W8WL7WJ?tag=gearmatch-20",
     "recommendation_tags": [
-      "ultralight"
+      "ultralight",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -13103,7 +13112,9 @@
       87
     ],
     "product_url": "https://www.amazon.com/dp/B07ZGG7GSY?tag=gearmatch-20",
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
@@ -14460,11 +14471,11 @@
       "budget_value"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "TechPowerUp, Tom's Hardware",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight and polling rate checked against TechPowerUp, Tom's Hardware."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -15924,7 +15935,8 @@
         "portable"
       ],
       "mouse_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0631/9590/6271/products/dareu-a950pro-paw3395-mouse-mechkeysshop-a950pro-white-1k-727092.jpg?v=1759154813"
   },
   {
     "id": "dareu_a950_pro_4k",
@@ -19724,11 +19736,11 @@
       "large_hands_friendly"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "Overclockers UK, LDLC",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight and polling rate checked against Overclockers UK, LDLC."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -20770,7 +20782,10 @@
       ],
       "mouse_value_pick": false
     },
-    "image_url": "https://mechkeys.com/cdn/shop/files/edifier-hecate-g5m-pro-paw3395-swappable-wireless-mouse-mechkeysshop-465937_grande.jpg?v=1772110910"
+    "image_url": "https://mechkeys.com/cdn/shop/files/edifier-hecate-g5m-pro-paw3395-swappable-wireless-mouse-mechkeysshop-465937_grande.jpg?v=1772110910",
+    "retailer_urls": {
+      "mechkeys": "https://mechkeys.com/products/edifier-hecate-g5m-pro"
+    }
   },
   {
     "id": "elecom_vm501bk",
@@ -21689,8 +21704,8 @@
     "brand": "Endgame Gear",
     "category": "mouse",
     "price_range_usd": [
-      70,
-      90
+      50,
+      50
     ],
     "product_url": "https://www.amazon.com/dp/B0CDCBDGGT?tag=gearmatch-20",
     "recommendation_tags": [
@@ -21701,7 +21716,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-01"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.2,
@@ -21711,7 +21726,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "upper_midrange",
+      "price_tier": "midrange",
       "platform_fit": [
         "pc"
       ],
@@ -21840,8 +21855,8 @@
     "brand": "Endgame Gear",
     "category": "mouse",
     "price_range_usd": [
-      40,
-      40
+      50,
+      50
     ],
     "product_url": "https://www.amazon.com/dp/B0DG5YN8VT?tag=gearmatch-20",
     "recommendation_tags": [
@@ -21995,8 +22010,8 @@
     "brand": "Endgame Gear",
     "category": "mouse",
     "price_range_usd": [
-      80,
-      100
+      40,
+      40
     ],
     "image_url": "https://c1.neweggimages.com/productimage/nb300/B7VES2401060WMD0Q69.jpg",
     "product_url": "https://www.amazon.com/dp/B0BVKZ2RR3?tag=gearmatch-20",
@@ -22008,7 +22023,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-01"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 6,
@@ -22017,7 +22032,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "upper_midrange",
+      "price_tier": "lower_midrange",
       "platform_fit": [
         "pc",
         "mac"
@@ -22142,8 +22157,8 @@
     "brand": "Epomaker",
     "category": "mouse",
     "price_range_usd": [
-      70,
-      70
+      56,
+      56
     ],
     "product_url": "https://www.amazon.com/dp/B0DSBY97VT?tag=gearmatch-20",
     "recommendation_tags": [
@@ -22157,7 +22172,7 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
@@ -22288,11 +22303,11 @@
       "8k_polling"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "EVGA, TechPowerUp",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight and polling rate checked against EVGA, TechPowerUp."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -22685,7 +22700,8 @@
       ],
       "mouse_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0655/3917/8649/files/L1_Pro_Gradient_Purple_c76850f7-4a4e-49c9-97ed-65e6a39f1111.png"
+    "image_url": "https://cdn.shopify.com/s/files/1/0655/3917/8649/files/L1_Pro_Gradient_Purple_c76850f7-4a4e-49c9-97ed-65e6a39f1111.png",
+    "manufacturer_url": "https://eweadn.com/products/eweadn-l1-magnesium-alloy-gaming-mouse"
   },
   {
     "id": "eweadn_m9",
@@ -22818,7 +22834,8 @@
       ],
       "mouse_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0655/3917/8649/files/EWEADN_S7_BLACK.png?v=1756453432"
+    "image_url": "https://cdn.shopify.com/s/files/1/0655/3917/8649/files/EWEADN_S7_BLACK.png?v=1756453432",
+    "manufacturer_url": "https://eweadn.com/products/eweadn-s7-gaming-mouse"
   },
   {
     "id": "eweadn_s7_max",
@@ -23497,7 +23514,8 @@
       ],
       "mouse_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0655/3917/8649/files/X23_Raspberry_Pink_abe3980a-7b92-4959-a883-70bb3a555924.png?v=1752645776"
+    "image_url": "https://cdn.shopify.com/s/files/1/0655/3917/8649/files/X23_Raspberry_Pink_abe3980a-7b92-4959-a883-70bb3a555924.png?v=1752645776",
+    "manufacturer_url": "https://eweadn.com/products/eweadn-x23-gaming-mouse"
   },
   {
     "id": "eweadn_x23_max",
@@ -23761,8 +23779,8 @@
     "brand": "Fantech",
     "category": "mouse",
     "price_range_usd": [
-      31,
-      37
+      21,
+      35
     ],
     "product_url": "https://www.amazon.com/s?k=Fantech%20Aria%20E&tag=gearmatch-20",
     "recommendation_tags": [
@@ -23773,7 +23791,7 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
@@ -23818,7 +23836,8 @@
       ],
       "mouse_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0630/1689/4649/files/ProductImage_AriaEBlack.png?v=1732257324"
+    "image_url": "https://cdn.shopify.com/s/files/1/0630/1689/4649/files/ProductImage_AriaEBlack.png?v=1732257324",
+    "manufacturer_url": "https://fantechworld.com/products/aria-e"
   },
   {
     "id": "fantech_aria_ii",
@@ -24230,7 +24249,8 @@
       ],
       "mouse_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0630/1689/4649/files/ProductImage_HeliosIIProSXD3V34K8KBlack.png?v=1717055541"
+    "image_url": "https://cdn.shopify.com/s/files/1/0630/1689/4649/files/ProductImage_HeliosIIProSXD3V34K8KBlack.png?v=1717055541",
+    "manufacturer_url": "https://fantechworld.com/products/helios-ⅱ-pro-s-xd3v3-4k8k"
   },
   {
     "id": "fantech_helios_xd3",
@@ -24238,8 +24258,8 @@
     "brand": "Fantech",
     "category": "mouse",
     "price_range_usd": [
-      30,
-      45
+      60,
+      60
     ],
     "product_url": "https://www.amazon.com/dp/B091B1DW5F?tag=gearmatch-20",
     "recommendation_tags": [
@@ -24250,7 +24270,7 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
@@ -24363,8 +24383,8 @@
     "brand": "Fantech",
     "category": "mouse",
     "price_range_usd": [
-      43,
-      44
+      30,
+      53
     ],
     "product_url": "https://www.amazon.com/s?k=Fantech%20Tanto&tag=gearmatch-20",
     "recommendation_tags": [
@@ -24374,7 +24394,7 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
@@ -24419,7 +24439,8 @@
       ],
       "mouse_value_pick": false
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0630/1689/4649/files/Product_Image_Tanto_S_Pink.png?v=1749435415"
+    "image_url": "https://cdn.shopify.com/s/files/1/0630/1689/4649/files/Product_Image_Tanto_S_Pink.png?v=1749435415",
+    "manufacturer_url": "https://fantechworld.com/products/tanto"
   },
   {
     "id": "fantech_tanto_e",
@@ -24629,7 +24650,8 @@
     ],
     "product_url": "https://www.amazon.com/s?k=Finalmouse+Air58&tag=gearmatch-20",
     "recommendation_tags": [
-      "large_hands_friendly"
+      "large_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -24693,7 +24715,8 @@
     ],
     "product_url": "https://www.amazon.com/s?k=Finalmouse%20Scream%20One&tag=gearmatch-20",
     "recommendation_tags": [
-      "large_hands_friendly"
+      "large_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -24761,7 +24784,8 @@
       "premium_build",
       "safe_shape",
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -24837,7 +24861,8 @@
     "product_url": "https://www.amazon.com/s?k=Finalmouse%20Starlight-12%20Medium&tag=gearmatch-20",
     "recommendation_tags": [
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -24907,7 +24932,8 @@
       "premium_build",
       "safe_shape",
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -24986,7 +25012,8 @@
     "recommendation_tags": [
       "safe_shape",
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -25063,7 +25090,8 @@
     ],
     "product_url": "https://www.amazon.com/s?k=Finalmouse+Ultralight+2&tag=gearmatch-20",
     "recommendation_tags": [
-      "ultralight"
+      "ultralight",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -25128,7 +25156,8 @@
     ],
     "product_url": "https://www.amazon.com/s?k=Finalmouse+Ultralight+Phantom&tag=gearmatch-20",
     "recommendation_tags": [
-      "large_hands_friendly"
+      "large_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -25192,7 +25221,8 @@
     ],
     "product_url": "https://www.amazon.com/s?k=Finalmouse+Ultralight+Pro&tag=gearmatch-20",
     "recommendation_tags": [
-      "large_hands_friendly"
+      "large_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -25256,7 +25286,8 @@
     ],
     "product_url": "https://www.amazon.com/s?k=Finalmouse%20Ultralight%20Pro%20Sunset&tag=gearmatch-20",
     "recommendation_tags": [
-      "large_hands_friendly"
+      "large_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -26772,7 +26803,8 @@
       ],
       "mouse_value_pick": false
     },
-    "image_url": "https://shop.g-wolves.com/cdn/shop/files/01-01-01_9a3cc9bc-aa8f-4128-9256-9128e7f54f4f.png?v=1741744714&width=1024"
+    "image_url": "https://shop.g-wolves.com/cdn/shop/files/01-01-01_9a3cc9bc-aa8f-4128-9256-9128e7f54f4f.png?v=1741744714&width=1024",
+    "manufacturer_url": "https://g-wolves.com/products/g-wolves-fenris-max-8k-wireless-mouse"
   },
   {
     "id": "g_wolves_fenrir_pro_8k",
@@ -29743,7 +29775,8 @@
     "product_url": "https://www.amazon.com/dp/B0CJ5W7G41?tag=gearmatch-20",
     "recommendation_tags": [
       "large_hands_friendly",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -29886,8 +29919,8 @@
     "brand": "Glorious",
     "category": "mouse",
     "price_range_usd": [
-      150,
-      150
+      100,
+      100
     ],
     "product_url": "https://www.amazon.com/dp/B0FQDXXGM2?tag=gearmatch-20",
     "retailer_urls": {
@@ -29906,7 +29939,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "premium",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -30029,7 +30062,8 @@
     "product_url": "https://www.amazon.com/dp/B0B63YG8XC?tag=gearmatch-20",
     "recommendation_tags": [
       "large_hands_friendly",
-      "mmo_specialist"
+      "mmo_specialist",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -30324,7 +30358,8 @@
     "recommendation_tags": [
       "large_hands_friendly",
       "safe_shape",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -30573,7 +30608,8 @@
     "product_url": "https://www.amazon.com/dp/B0B5PLKDCS?tag=gearmatch-20",
     "recommendation_tags": [
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -31105,8 +31141,8 @@
     "brand": "GravaStar",
     "category": "mouse",
     "price_range_usd": [
-      140,
-      140
+      90,
+      90
     ],
     "product_url": "https://www.amazon.com/dp/B0DRJ8J218?tag=gearmatch-20",
     "retailer_urls": {
@@ -31121,12 +31157,12 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "premium",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -32040,7 +32076,8 @@
     "product_url": "https://www.amazon.com/dp/B07X828YG9?tag=gearmatch-20",
     "recommendation_tags": [
       "mmo_specialist",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -32108,7 +32145,8 @@
     ],
     "product_url": "https://www.amazon.com/HyperX-Pulsefire-FPS-Pro-Customization/dp/B07FLP9391?tag=gearmatch-20",
     "recommendation_tags": [
-      "large_hands_friendly"
+      "large_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -32498,7 +32536,8 @@
     "product_url": "https://www.amazon.com/dp/B09TLCRGMN?tag=gearmatch-20",
     "recommendation_tags": [
       "safe_shape",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -32574,7 +32613,8 @@
     "product_url": "https://www.amazon.com/HyperX-Pulsefire-Raid-Software-Controlled-Customization/dp/B0828NDB43?tag=gearmatch-20",
     "recommendation_tags": [
       "large_hands_friendly",
-      "mmo_specialist"
+      "mmo_specialist",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -32657,8 +32697,8 @@
     "brand": "HyperX",
     "category": "mouse",
     "price_range_usd": [
-      100,
-      120
+      80,
+      80
     ],
     "product_url": "https://www.amazon.com/dp/B0DSQ4L7VK?tag=gearmatch-20",
     "retailer_urls": {
@@ -32677,7 +32717,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "work": 7.2,
@@ -32686,7 +32726,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "premium",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -32746,7 +32786,9 @@
     "retailer_urls": {
       "newegg": "https://www.newegg.com/p/2RC-02TH-00056"
     },
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
@@ -34475,15 +34517,16 @@
     "brand": "IPI",
     "category": "mouse",
     "price_range_usd": [
-      207,
-      350
+      57,
+      70
     ],
     "product_url": "https://www.amazon.com/s?k=IPI+Float&tag=gearmatch-20",
     "retailer_urls": {
       "bestbuy": "https://www.bestbuy.com/site/samsung-27-odyssey-g50d-qhd-ips-180hz-1ms-amd-freesync-and-g-sync-compatible-gaming-monitor-with-hdr-400-displayport-hdmi-black/6573717.p",
       "walmart": "https://www.walmart.com/ip/SAMSUNG-27-Odyssey-G50D-QHD-Fast-IPS-180Hz-1ms-DisplayHDR-400-Gaming-Monitor/5510970404",
       "bhphoto": "https://www.bhphotovideo.com/c/product/1804724-REG/samsung_ls27dg500enxza_27_odyssey_g50d_qhd.html",
-      "newegg": "https://www.newegg.com/samsung-ls27dg500enxza-27-qhd-180-hz-odyssey-g50d-fast-ips-black/p/N82E16824027313R"
+      "newegg": "https://www.newegg.com/samsung-ls27dg500enxza-27-qhd-180-hz-odyssey-g50d-fast-ips-black/p/N82E16824027313R",
+      "mechkeys": "https://mechkeys.com/products/ipi-float-18-88-wireless-dual-8khz-mode-carbon-fiber-mouse-paw3395-26000dpi-wired-wireless-bluetooth-high-performance-mouse"
     },
     "recommendation_tags": [
       "8k_polling",
@@ -34494,12 +34537,12 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "flagship",
+      "price_tier": "midrange",
       "platform_fit": [
         "pc"
       ],
@@ -34962,8 +35005,8 @@
     "brand": "IROK",
     "category": "mouse",
     "price_range_usd": [
-      5,
-      7
+      100,
+      100
     ],
     "product_url": "https://www.amazon.com/s?k=IROK+HE6&tag=gearmatch-20",
     "recommendation_tags": [
@@ -34978,12 +35021,12 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "budget",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -35025,7 +35068,11 @@
         "portable"
       ],
       "mouse_value_pick": false
-    }
+    },
+    "retailer_urls": {
+      "mechkeys": "https://mechkeys.com/products/irok-he6"
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0631/9590/6271/files/irok-he6-carbon-fiber-paw3950-gaming-mouse-mechkeysshop-908617.jpg?v=1774709820"
   },
   {
     "id": "ironcat_hpc01m",
@@ -36579,7 +36626,7 @@
     "category": "mouse",
     "price_range_usd": [
       59,
-      69
+      60
     ],
     "product_url": "https://www.amazon.com/Lemokey-PixArt-Lightweight-Programmable-Connection/dp/B0FN2HG8P5?tag=gearmatch-20",
     "recommendation_tags": [
@@ -36593,7 +36640,7 @@
       "data_confidence": "high",
       "primary_source_type": "manufacturer",
       "source_name": "Keychron Official",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -36656,7 +36703,8 @@
     "mouse_wireless": true,
     "mouse_battery_life_hr": 140,
     "mouse_buttons_programmable": 5,
-    "mouse_stock_status": "in_stock"
+    "mouse_stock_status": "in_stock",
+    "image_url": "https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Lemokey-G2-Wireless-Mouse-01.jpg?v=1787019263"
   },
   {
     "id": "keychron_m1_wired",
@@ -36822,8 +36870,8 @@
     "brand": "Keychron",
     "category": "mouse",
     "price_range_usd": [
-      60,
-      128
+      40,
+      60
     ],
     "product_url": "https://www.amazon.com/s?k=Keychron+M2&tag=gearmatch-20",
     "retailer_urls": {
@@ -36838,12 +36886,12 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "upper_midrange",
+      "price_tier": "midrange",
       "platform_fit": [
         "pc"
       ],
@@ -36885,7 +36933,8 @@
       ],
       "mouse_value_pick": false
     },
-    "image_url": "https://www.keychron.com/cdn/shop/files/Keychron-M2-8K-Wireless-Mouse-Black.jpg?v=1750327364"
+    "image_url": "https://www.keychron.com/cdn/shop/files/Keychron-M2-8K-Wireless-Mouse-Black.jpg?v=1750327364",
+    "manufacturer_url": "https://www.keychron.com/products/keychron-m2-wireless-mouse"
   },
   {
     "id": "keychron_m2_4k",
@@ -36962,12 +37011,13 @@
     "category": "mouse",
     "price_range_usd": [
       60,
-      178
+      70
     ],
     "product_url": "https://www.amazon.com/s?k=Keychron+M2+8K&tag=gearmatch-20",
     "retailer_urls": {
       "manufacturer": "https://www.keychron.com/products/keychron-k8-non-backlight-wireless-mechanical-keyboard?variant=39424209780825",
-      "newegg": "https://www.newegg.com/p/0GA-0993-007A4"
+      "newegg": "https://www.newegg.com/p/0GA-0993-007A4",
+      "mechanicalKeyboards": "https://mechanicalkeyboards.com/products/keychron-m2-8k-mouse"
     },
     "recommendation_tags": [
       "8k_polling",
@@ -36980,12 +37030,12 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "premium",
+      "price_tier": "midrange",
       "platform_fit": [
         "pc"
       ],
@@ -37037,8 +37087,8 @@
     "brand": "Keychron",
     "category": "mouse",
     "price_range_usd": [
-      49,
-      59
+      40,
+      60
     ],
     "product_url": "https://www.amazon.com/Keychron-M2-Mini-Wireless-Mouse/dp/B0DQVBH9D7?tag=gearmatch-20",
     "recommendation_tags": [
@@ -37049,7 +37099,7 @@
       "data_confidence": "high",
       "primary_source_type": "manufacturer",
       "source_name": "Keychron Official",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -37113,7 +37163,8 @@
     "mouse_wireless": true,
     "mouse_battery_life_hr": 140,
     "mouse_buttons_programmable": 5,
-    "mouse_stock_status": "in_stock"
+    "mouse_stock_status": "in_stock",
+    "image_url": "https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron-M2-Mini-Wireless-Mouse-with-2.4-GHz-Receivers-Black-Version.jpg?v=1761202653"
   },
   {
     "id": "keychron_m3",
@@ -47848,8 +47899,8 @@
     "brand": "MAMBASNAKE",
     "category": "mouse",
     "price_range_usd": [
-      55,
-      70
+      30,
+      33
     ],
     "image_url": "https://m.media-amazon.com/images/I/71ySw7Wh1RL._AC_SL1500_.jpg",
     "product_url": "https://www.amazon.com/dp/B0F6BG2RRV?tag=gearmatch-20",
@@ -47863,11 +47914,11 @@
       "data_confidence": "medium",
       "primary_source_type": "mixed",
       "source_name": "Amazon",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "lower_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -47963,8 +48014,8 @@
     "brand": "MAMBASNAKE",
     "category": "mouse",
     "price_range_usd": [
-      45,
-      60
+      19,
+      21
     ],
     "image_url": "https://m.media-amazon.com/images/I/61k5SzdP+QL._AC_SL1500_.jpg",
     "product_url": "https://www.amazon.com/dp/B0F6D13F1J?tag=gearmatch-20",
@@ -47978,11 +48029,11 @@
       "data_confidence": "medium",
       "primary_source_type": "mixed",
       "source_name": "Amazon",
-      "last_verified": "2026-03"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "budget",
       "platform_fit": [
         "pc"
       ],
@@ -48250,7 +48301,10 @@
       ],
       "mouse_value_pick": false
     },
-    "image_url": "https://www.mchose.store/cdn/shop/files/mchose-official-mouse-a5-pro-black-mchose-a5-series-wireless-mouse-1166639920.jpg?v=1767167885"
+    "image_url": "https://www.mchose.store/cdn/shop/files/mchose-official-mouse-a5-pro-black-mchose-a5-series-wireless-mouse-1166639920.jpg?v=1767167885",
+    "retailer_urls": {
+      "mechkeys": "https://mechkeys.com/products/mchose-a5-series-wireless-mouse"
+    }
   },
   {
     "id": "mchose_a5_pro",
@@ -48673,7 +48727,10 @@
       ],
       "mouse_value_pick": false
     },
-    "image_url": "https://www.mchose.store/cdn/shop/files/mchose-official-mouse-a7-white-mchose-a7-series-lightweight-wireless-gaming-mouse-1166639730.jpg?v=1755742881"
+    "image_url": "https://www.mchose.store/cdn/shop/files/mchose-official-mouse-a7-white-mchose-a7-series-lightweight-wireless-gaming-mouse-1166639730.jpg?v=1755742881",
+    "retailer_urls": {
+      "mechkeys": "https://mechkeys.com/products/mchose-a7"
+    }
   },
   {
     "id": "mchose_a7_pro",
@@ -50050,8 +50107,8 @@
     "brand": "MCHOSE",
     "category": "mouse",
     "price_range_usd": [
-      51,
-      51
+      29,
+      34
     ],
     "product_url": "https://www.amazon.com/dp/B0G8ZVZJQ9?tag=gearmatch-20",
     "recommendation_tags": [
@@ -50061,12 +50118,12 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "lower_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -53578,7 +53635,7 @@
     "brand": "Ninjutso",
     "category": "mouse",
     "price_range_usd": [
-      85,
+      60,
       100
     ],
     "product_url": "https://www.amazon.com/s?k=Ninjutso%20Ten&tag=gearmatch-20",
@@ -53591,7 +53648,7 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
@@ -53642,7 +53699,8 @@
     "mouse_weight_class": "light",
     "retailer_urls": {
       "amazon": "https://www.amazon.com/s?k=Ninjutso+Ten+mouse&tag=gearmatch-20"
-    }
+    },
+    "manufacturer_url": "https://ninjutso.com/products/ninjutso-ten-wireless-gaming-mouse"
   },
   {
     "id": "ninjutso_ten_air",
@@ -54534,7 +54592,8 @@
     },
     "image_url": "https://nyfter.com/cdn/shop/files/ELT_Black_Gamingmouse_Main_1024px.webp?v=1768559337&width=1024",
     "mouse_stock_status": "limited",
-    "mouse_weight_class": "ultra_light"
+    "mouse_weight_class": "ultra_light",
+    "manufacturer_url": "https://nyfter.com/products/nyfter-nyf-elt-4k-wireless-gaming-mouse"
   },
   {
     "id": "nzxt_lift",
@@ -55042,13 +55101,14 @@
     "brand": "PHYLINA",
     "category": "mouse",
     "price_range_usd": [
-      55,
-      75
+      40,
+      46
     ],
     "image_url": "https://i5.walmartimages.com/asr/bab4ddcc-9b91-40f1-a940-13c3dc574574.338942ee3feca602f87604f02521c78c.webp?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/s?k=PHYLINA%20S480&tag=gearmatch-20",
     "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/17352862894"
+      "walmart": "https://www.walmart.com/ip/17352862894",
+      "mechkeys": "https://mechkeys.com/products/phylina-s480"
     },
     "recommendation_tags": [
       "8k_polling",
@@ -55061,7 +55121,7 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
@@ -55326,7 +55386,8 @@
       "8k_polling",
       "small_hands_friendly",
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -55394,7 +55455,8 @@
     "product_url": "https://www.amazon.com/s?k=PMM+BLAZE&tag=gearmatch-20",
     "recommendation_tags": [
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -55460,7 +55522,8 @@
     "recommendation_tags": [
       "small_hands_friendly",
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -55529,7 +55592,8 @@
     "recommendation_tags": [
       "8k_polling",
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -55604,7 +55668,8 @@
       "8k_polling",
       "small_hands_friendly",
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -55677,7 +55742,8 @@
       "8k_polling",
       "small_hands_friendly",
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -55821,7 +55887,8 @@
     "recommendation_tags": [
       "8k_polling",
       "small_hands_friendly",
-      "ultralight"
+      "ultralight",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -55891,7 +55958,8 @@
     "recommendation_tags": [
       "ergonomic",
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -55960,7 +56028,8 @@
       "8k_polling",
       "ergonomic",
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -56028,7 +56097,8 @@
     "recommendation_tags": [
       "8k_polling",
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -56097,7 +56167,8 @@
     "recommendation_tags": [
       "8k_polling",
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -56242,7 +56313,8 @@
       "8k_polling",
       "large_hands_friendly",
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -56311,7 +56383,8 @@
     "product_url": "https://www.amazon.com/s?k=PMM%20TITAN%20M&tag=gearmatch-20",
     "recommendation_tags": [
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -56381,7 +56454,8 @@
     "product_url": "https://www.amazon.com/s?k=PMM%20TITAN%20S&tag=gearmatch-20",
     "recommendation_tags": [
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -56450,7 +56524,8 @@
     "recommendation_tags": [
       "4k_polling",
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -56522,7 +56597,8 @@
     "recommendation_tags": [
       "8k_polling",
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -56591,7 +56667,8 @@
     "recommendation_tags": [
       "8k_polling",
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -56660,7 +56737,8 @@
     "product_url": "https://www.amazon.com/s?k=PMM%20VORTEX%20M&tag=gearmatch-20",
     "recommendation_tags": [
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -56728,7 +56806,8 @@
     "product_url": "https://www.amazon.com/s?k=PMM%20VORTEX%20S&tag=gearmatch-20",
     "recommendation_tags": [
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -56800,7 +56879,8 @@
       "large_hands_friendly",
       "top_tier_competitive_fps",
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -56878,7 +56958,8 @@
       "esports_grade_latency",
       "top_tier_competitive_fps",
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -57357,8 +57438,8 @@
     "brand": "Pulsar",
     "category": "mouse",
     "price_range_usd": [
-      110,
-      110
+      180,
+      180
     ],
     "product_url": "https://www.amazon.com/dp/B0DZGHZQ7V?tag=gearmatch-20",
     "recommendation_tags": [
@@ -57377,7 +57458,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "premium",
+      "price_tier": "flagship",
       "platform_fit": [
         "pc"
       ],
@@ -58213,7 +58294,8 @@
     "product_url": "https://www.amazon.com/dp/B09WXGMTDS?tag=gearmatch-20",
     "recommendation_tags": [
       "premium_build",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -58291,7 +58373,8 @@
     "recommendation_tags": [
       "8k_polling",
       "premium_build",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -58736,7 +58819,8 @@
     "product_url": "https://www.amazon.com/dp/B0932V7S5P?tag=gearmatch-20",
     "recommendation_tags": [
       "budget_value",
-      "ultralight"
+      "ultralight",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -58801,7 +58885,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B08T91BXSL?tag=gearmatch-20",
     "recommendation_tags": [
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -58945,8 +59030,8 @@
     "brand": "Pulsar",
     "category": "mouse",
     "price_range_usd": [
-      70,
-      70
+      130,
+      130
     ],
     "product_url": "https://www.amazon.com/s?k=Pulsar%20ZywOo%20The%20Chosen%20Mouse%20-%20Mini&tag=gearmatch-20",
     "recommendation_tags": [
@@ -58965,7 +59050,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "premium",
       "platform_fit": [
         "pc"
       ],
@@ -59012,7 +59097,8 @@
     },
     "image_url": "https://www.pulsar.gg/cdn/shop/files/PulsarZywooTheChosenMouse_Black_Mini_01.png?v=1747269187",
     "mouse_stock_status": "out_of_stock",
-    "mouse_weight_class": "light"
+    "mouse_weight_class": "light",
+    "manufacturer_url": "https://www.pulsar.gg/products/zywoo-the-chosen-mouse-mini"
   },
   {
     "id": "puretrak_valor_wireless",
@@ -63835,7 +63921,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B07PKRFP6L?tag=gearmatch-20",
     "recommendation_tags": [
-      "small_hands_friendly"
+      "small_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -64201,7 +64288,8 @@
     "product_url": "https://www.amazon.com/dp/B085BWWBL1?tag=gearmatch-20",
     "recommendation_tags": [
       "large_hands_friendly",
-      "mmo_specialist"
+      "mmo_specialist",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -65003,7 +65091,8 @@
     "image_url": "https://c1.neweggimages.com/productimage/nb640/26-153-168-01.jpg",
     "product_url": "https://www.amazon.com/dp/B00MYTSN18?tag=gearmatch-20",
     "recommendation_tags": [
-      "large_hands_friendly"
+      "large_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -65069,7 +65158,8 @@
     "product_url": "https://www.amazon.com/dp/B01LXC1QL0?tag=gearmatch-20",
     "recommendation_tags": [
       "large_hands_friendly",
-      "mmo_specialist"
+      "mmo_specialist",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -65274,7 +65364,8 @@
     "recommendation_tags": [
       "large_hands_friendly",
       "mmo_specialist",
-      "premium_build"
+      "premium_build",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -65352,7 +65443,8 @@
       "large_hands_friendly",
       "mmo_specialist",
       "premium_build",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -66183,7 +66275,8 @@
     "recommendation_tags": [
       "large_hands_friendly",
       "mmo_specialist",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -68001,7 +68094,8 @@
     "image_url": "https://i5.walmartimages.com/asr/07e99aae-d934-44b7-9c25-b7376763498d.435d45b960f882c62bb61baf218f47fb.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/s?k=Redragon%20G49%20Pro&tag=gearmatch-20",
     "retailer_urls": {
-      "walmart": "https://www.walmart.com/ip/7218562442"
+      "walmart": "https://www.walmart.com/ip/7218562442",
+      "mechkeys": "https://mechkeys.com/products/redragon-g49-pro-paw3395-4khz-mouse"
     },
     "recommendation_tags": [
       "4k_polling",
@@ -69365,7 +69459,9 @@
     "retailer_urls": {
       "walmart": "https://www.walmart.com/ip/2378580397"
     },
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
@@ -69428,7 +69524,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B08JX791DW?tag=gearmatch-20",
     "recommendation_tags": [
-      "budget_value"
+      "budget_value",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -69491,7 +69588,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B09WX3MNYM?tag=gearmatch-20",
     "recommendation_tags": [
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -69629,7 +69727,9 @@
     "retailer_urls": {
       "newegg": "https://www.newegg.com/p/1B4-00CH-00124"
     },
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
@@ -69699,7 +69799,8 @@
       "newegg": "https://www.newegg.com/p/0GA-0993-003J4"
     },
     "recommendation_tags": [
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -69766,7 +69867,8 @@
     "product_url": "https://www.amazon.com/dp/B07YCFZJN4?tag=gearmatch-20",
     "recommendation_tags": [
       "large_hands_friendly",
-      "mmo_specialist"
+      "mmo_specialist",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -69843,7 +69945,8 @@
     "recommendation_tags": [
       "budget_value",
       "large_hands_friendly",
-      "premium_build"
+      "premium_build",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -69912,7 +70015,8 @@
     "product_url": "https://www.amazon.com/dp/B07Z33RNW4?tag=gearmatch-20",
     "recommendation_tags": [
       "budget_value",
-      "mmo_specialist"
+      "mmo_specialist",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -70251,6 +70355,9 @@
         "portable"
       ],
       "mouse_value_pick": false
+    },
+    "retailer_urls": {
+      "mechkeys": "https://mechkeys.com/products/roccat-pure-air-pure-sel-wireless-mouse"
     }
   },
   {
@@ -71271,8 +71378,8 @@
     "brand": "SteelSeries",
     "category": "mouse",
     "price_range_usd": [
-      60,
-      133
+      120,
+      120
     ],
     "image_url": "https://i5.walmartimages.com/asr/b8097b0e-4d0b-429d-91b2-274fbd57f3fb.3aa9f6b484f8cb8f506c85839ac2f30b.webp?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0966V1GPG?tag=gearmatch-20",
@@ -71287,7 +71394,7 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
@@ -71790,7 +71897,8 @@
     },
     "recommendation_tags": [
       "large_hands_friendly",
-      "premium_build"
+      "premium_build",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -71918,8 +72026,8 @@
     "brand": "SteelSeries",
     "category": "mouse",
     "price_range_usd": [
-      40,
-      40
+      35,
+      35
     ],
     "image_url": "https://i5.walmartimages.com/asr/68bd2614-e586-4124-b384-fc3f4ae3d46c.7ac0ae180d6b960e6412c3aff62c339d.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0F6BDV5Q8?tag=gearmatch-20",
@@ -71936,7 +72044,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-02"
+      "last_verified": "2026-12"
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -72078,7 +72186,8 @@
       "newegg": "https://www.newegg.com/p/32K-000W-00052"
     },
     "recommendation_tags": [
-      "large_hands_friendly"
+      "large_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -72434,7 +72543,8 @@
     },
     "recommendation_tags": [
       "large_hands_friendly",
-      "mmo_specialist"
+      "mmo_specialist",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -72506,7 +72616,8 @@
     "recommendation_tags": [
       "large_hands_friendly",
       "mmo_specialist",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -72713,7 +72824,8 @@
       "newegg": "https://www.newegg.com/p/0TP-000A-001S0"
     },
     "recommendation_tags": [
-      "large_hands_friendly"
+      "large_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -72842,8 +72954,8 @@
     "brand": "Swiftpoint",
     "category": "mouse",
     "price_range_usd": [
-      130,
-      140
+      100,
+      100
     ],
     "product_url": "https://www.amazon.com/s?k=Swiftpoint%20Creator&tag=gearmatch-20",
     "recommendation_tags": [
@@ -72854,7 +72966,7 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
@@ -72910,7 +73022,8 @@
     "mouse_weight_class": "heavy",
     "retailer_urls": {
       "amazon": "https://www.amazon.com/dp/B0BTCSHD3J?tag=gearmatch-20"
-    }
+    },
+    "manufacturer_url": "https://swiftpoint.com/products/content-creator-mice"
   },
   {
     "id": "swiftpoint_ergopoint",
@@ -72919,7 +73032,7 @@
     "category": "mouse",
     "price_range_usd": [
       30,
-      45
+      30
     ],
     "image_url": "https://i5.walmartimages.com/asr/e1d9db26-6d8d-4e44-94f0-1c07fadeb256.a500a5785be65dd3ecdb5132d1729557.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/s?k=Swiftpoint%20ErgoPoint&tag=gearmatch-20",
@@ -72935,7 +73048,7 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
@@ -72983,7 +73096,8 @@
       "mouse_value_pick": false
     },
     "mouse_stock_status": "in_stock",
-    "mouse_weight_class": "heavy"
+    "mouse_weight_class": "heavy",
+    "manufacturer_url": "https://swiftpoint.com/products/ergonomic-mice-ergopoint"
   },
   {
     "id": "swiftpoint_tracer",
@@ -77020,7 +77134,8 @@
     },
     "image_url": "https://vgnlab.com/cdn/shop/files/20250923110250_149_606.jpg?v=1758609296",
     "mouse_stock_status": "in_stock",
-    "mouse_weight_class": "light"
+    "mouse_weight_class": "light",
+    "manufacturer_url": "https://vgnlab.com/products/vgn-dragonfly-f1-se-wireless-mouse"
   },
   {
     "id": "vgn_dragonfly_f2_pro_max",
@@ -77232,7 +77347,8 @@
     },
     "image_url": "https://vgnlab.com/cdn/shop/files/94c2558a604b8dbcbafdfbe57abae0e6.jpg?v=1761285982",
     "mouse_stock_status": "in_stock",
-    "mouse_weight_class": "light"
+    "mouse_weight_class": "light",
+    "manufacturer_url": "https://vgnlab.com/products/vgn-dragonfly-king-magnesium-alloy-wireless-gaming-mouse"
   },
   {
     "id": "vgn_r1",
@@ -77706,7 +77822,9 @@
     "mouse_weight_class": "ultra_light",
     "retailer_urls": {
       "mechkeys": "https://mechkeys.com/products/vgn-y2"
-    }
+    },
+    "manufacturer_url": "https://vgnlab.com/products/vgn-dragonfly-y2-ultra-lightweight-wireless-mouse",
+    "image_url": "https://cdn.shopify.com/s/files/1/0775/4927/3398/files/3_52ec3ef9-3b66-4e5f-ba0c-2c1e7f053b81.png?v=1751357017"
   },
   {
     "id": "vxe_mad_r",
@@ -78301,8 +78419,8 @@
     "brand": "Waizowl",
     "category": "mouse",
     "price_range_usd": [
-      96,
-      96
+      70,
+      70
     ],
     "product_url": "https://www.amazon.com/s?k=Waizowl%20Cloud%20XS&tag=gearmatch-20",
     "recommendation_tags": [
@@ -78316,7 +78434,7 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
+      "last_verified": "2026-12",
       "notes": "Auto-imported from eloshapes CSV. Specs need verification."
     },
     "core_attributes": {
@@ -78371,7 +78489,8 @@
     "retailer_urls": {
       "waizowl": "https://waizowl.com/products/%E9%9B%B2cloud-xs",
       "mechkeys": "https://mechkeys.com/products/waizowl-cloud-xs"
-    }
+    },
+    "manufacturer_url": "https://waizowl.com/products/雲cloud-xs"
   },
   {
     "id": "waizowl_ogm_one",

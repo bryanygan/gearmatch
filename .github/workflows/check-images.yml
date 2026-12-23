@@ -1,0 +1,23 @@
+name: Product pictures
+# Product pictures are loaded from other sites, so they can disappear at any
+# time. This run fails, and GitHub emails the repository owner, when one is gone.
+on:
+  schedule:
+    - cron: "41 12 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pictures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: node scripts/check-images.mjs
