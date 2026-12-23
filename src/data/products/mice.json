@@ -1132,7 +1132,7 @@
     "brand": "AJAZZ",
     "category": "mouse",
     "price_range_usd": [
-      52,
+      55,
       70
     ],
     "product_url": "https://www.amazon.com/dp/B0D5BCYL39?tag=gearmatch-20",
@@ -1143,11 +1143,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "AJAZZ, Newegg",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight (56g), 8000 Hz wireless polling rate and price checked against AJAZZ and Newegg."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -1201,23 +1201,23 @@
     "brand": "AJAZZ",
     "category": "mouse",
     "price_range_usd": [
-      33,
-      46
+      25,
+      35
     ],
     "product_url": "https://www.amazon.com/dp/B0DWWJG8C9?tag=gearmatch-20",
     "recommendation_tags": [
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "AJAZZ, Epomaker",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight (56g) and 1000 Hz polling rate checked against AJAZZ and Epomaker."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "lower_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -1265,23 +1265,23 @@
     "brand": "AJAZZ",
     "category": "mouse",
     "price_range_usd": [
-      30,
-      45
+      25,
+      35
     ],
     "product_url": "https://www.amazon.com/dp/B0D964S339?tag=gearmatch-20",
     "recommendation_tags": [
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "AJAZZ, MechLands",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight (56-58g) and 1000 Hz polling rate checked against AJAZZ and MechLands."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "lower_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -1332,7 +1332,7 @@
     "category": "mouse",
     "price_range_usd": [
       60,
-      70
+      75
     ],
     "product_url": "https://www.amazon.com/AJAZZ-AJ179APEX-Wireless-Lightweight-Ergonomic/dp/B0D964S339?tag=gearmatch-20",
     "recommendation_tags": [
@@ -1342,11 +1342,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "AJAZZ, MechLands",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight (56-58g), 8000 Hz wireless polling rate and price checked against AJAZZ and MechLands."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -1403,8 +1403,8 @@
     "brand": "AJAZZ",
     "category": "mouse",
     "price_range_usd": [
-      40,
-      60
+      45,
+      55
     ],
     "product_url": "https://www.amazon.com/FIRSTBLOOD-ONLY-GAME-AJ179PRO-Bluetooth/dp/B0DDQKH7W1?tag=gearmatch-20",
     "recommendation_tags": [
@@ -1412,11 +1412,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "AJAZZ, MechLands",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight (56-58g), 8000 Hz wireless polling rate and price checked against AJAZZ and MechLands."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -1609,23 +1609,23 @@
     "brand": "AJAZZ",
     "category": "mouse",
     "price_range_usd": [
-      36,
-      46
+      30,
+      40
     ],
     "product_url": "https://ajazzbrand.com/products/ajazz-aj179pmc-mouse",
     "recommendation_tags": [
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "AJAZZ, MechLands",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight (56-58g) and 1000 Hz polling rate checked against AJAZZ and MechLands."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "lower_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -1874,8 +1874,8 @@
     "brand": "AJAZZ",
     "category": "mouse",
     "price_range_usd": [
-      50,
-      50
+      38,
+      56
     ],
     "product_url": "https://www.amazon.com/AJAZZ-AJ199-Wireless-Gaming-Mouse/dp/B0CQ4V727Q?tag=gearmatch-20",
     "recommendation_tags": [
@@ -1883,11 +1883,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "TechPowerUp, WhatGeek",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight (59-64g), 4000 Hz wireless polling rate and price checked against TechPowerUp and WhatGeek."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -2290,7 +2290,7 @@
     "category": "mouse",
     "price_range_usd": [
       60,
-      73
+      60
     ],
     "product_url": "https://www.amazon.com/s?k=Akko%20AG%20ONE%208K&tag=gearmatch-20",
     "recommendation_tags": [
@@ -2299,11 +2299,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "Akko",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size (125x67x37 mm), weight (65g), 8000 Hz polling rate and $59.99 MSRP checked against Akko."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -3318,15 +3318,15 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "AQIRYS, TechPowerUp",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight (65g), 1000 Hz polling rate and price checked against AQIRYS and TechPowerUp."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -3848,11 +3848,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "DNS, MouseShape",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight (67g), 1000 Hz polling rate and price checked against DNS and MouseShape. Primarily sold via DNS (Eastern Europe)."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -3866,7 +3866,7 @@
       "wireless": true,
       "latency_class": "low",
       "software_support": "basic",
-      "availability_class": "easy",
+      "availability_class": "sometimes",
       "mouse_handedness": "right",
       "mouse_weight_g": 67,
       "mouse_weight_class": "light",
@@ -6821,7 +6821,7 @@
     "category": "mouse",
     "price_range_usd": [
       40,
-      55
+      65
     ],
     "product_url": "https://www.amazon.com/s?k=ATK%20A9%20Pro&tag=gearmatch-20",
     "recommendation_tags": [
@@ -6831,11 +6831,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "MaxGaming, RespawnGT",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight (53g), 8000 Hz polling rate and price checked against MaxGaming and RespawnGT."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -7027,7 +7027,7 @@
     "brand": "ATK",
     "category": "mouse",
     "price_range_usd": [
-      80,
+      55,
       80
     ],
     "product_url": "https://www.amazon.com/dp/B0FSZZBVXS?tag=gearmatch-20",
@@ -7043,15 +7043,15 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "ATK, MaxGaming",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight (53-55g), 8000 Hz polling rate and price checked against ATK and MaxGaming."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "upper_midrange",
+      "price_tier": "midrange",
       "platform_fit": [
         "pc"
       ],
@@ -7102,8 +7102,8 @@
     "brand": "ATK",
     "category": "mouse",
     "price_range_usd": [
-      55,
-      70
+      65,
+      75
     ],
     "product_url": "https://www.amazon.com/dp/B0FNC9V73S?tag=gearmatch-20",
     "recommendation_tags": [
@@ -7115,11 +7115,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "MaxEsport, ATK",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight (53g), 8000 Hz polling rate and price checked against MaxEsport and ATK."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -7185,11 +7185,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "ATK, MaxGaming",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight (53g) and 8000 Hz polling rate checked against ATK A9 Ultra series specs."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -7319,8 +7319,8 @@
     "brand": "ATK",
     "category": "mouse",
     "price_range_usd": [
-      80,
-      80
+      70,
+      100
     ],
     "image_url": "https://cdn.shopify.com/s/files/1/0691/4942/5882/files/3b7fec1e156030a5aa8bb136b4b3c475.jpg?v=1753871955&width=200",
     "product_url": "https://www.amazon.com/s?k=ATK%20Duckbill&tag=gearmatch-20",
@@ -7332,15 +7332,15 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
+      "source_name": "ATK, TechPowerUp",
       "last_verified": "2026-12",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "notes": "Imported from eloshapes; size, weight, 8000 Hz polling rate and price checked against ATK and TechPowerUp."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -7536,7 +7536,7 @@
     "brand": "ATK",
     "category": "mouse",
     "price_range_usd": [
-      79,
+      60,
       80
     ],
     "product_url": "https://www.amazon.com/dp/B0FJM59MCY?tag=gearmatch-20",
@@ -7548,11 +7548,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "ATK, MouseLog",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight (50g), 8000 Hz polling rate and price checked against ATK and MouseLog."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -16650,8 +16650,8 @@
     "brand": "Dark",
     "category": "mouse",
     "price_range_usd": [
-      65,
-      75
+      60,
+      80
     ],
     "product_url": "https://www.amazon.com/s?k=Dark%20Project%20Novus&tag=gearmatch-20",
     "recommendation_tags": [
@@ -16660,11 +16660,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "Dark Project",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size (125x65x39 mm), weight (51g) and polling rate (1000-2000 Hz) checked against Dark Project."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -17894,23 +17894,23 @@
     "brand": "Darmoshark",
     "category": "mouse",
     "price_range_usd": [
-      65,
-      75
+      50,
+      70
     ],
     "product_url": "https://www.amazon.com/dp/B0D5QTY5NW?tag=gearmatch-20",
     "recommendation_tags": [
-      "4k_polling",
       "ergonomic",
       "small_hands_friendly",
       "ultralight",
-      "wireless"
+      "wireless",
+      "8k_polling"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "TechPowerUp, MaxGaming",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight and polling rate (up to 8000 Hz with compatible 8K dongle) checked against TechPowerUp and MaxGaming."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -17944,7 +17944,7 @@
       "mouse_button_count": 5,
       "mouse_button_count_class": "low",
       "mouse_scroll_features": [],
-      "mouse_polling_rate_max_hz": "4000",
+      "mouse_polling_rate_max_hz": "8000",
       "mouse_sensor_class": "great",
       "mouse_build_quality": "good",
       "mouse_feet_quality": "ok",
@@ -17963,8 +17963,8 @@
     "brand": "Darmoshark",
     "category": "mouse",
     "price_range_usd": [
-      100,
-      149
+      95,
+      110
     ],
     "product_url": "https://www.amazon.com/dp/B0FJL6CSN2?tag=gearmatch-20",
     "recommendation_tags": [
@@ -17977,15 +17977,15 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "Darmoshark, Voptronics",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight (31g), 8000 Hz polling rate and price checked against Darmoshark and Voptronics."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -18038,7 +18038,7 @@
     "brand": "Darmoshark",
     "category": "mouse",
     "price_range_usd": [
-      79,
+      70,
       90
     ],
     "product_url": "https://www.amazon.com/dp/B0DHZ7PLP2?tag=gearmatch-20",
@@ -18052,15 +18052,15 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "MaxGaming, WhatGeek",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size, weight (38g), 8000 Hz polling rate and price checked against MaxGaming and WhatGeek."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -18112,8 +18112,8 @@
     "brand": "Darmoshark",
     "category": "mouse",
     "price_range_usd": [
-      40,
-      50
+      35,
+      45
     ],
     "product_url": "https://www.amazon.com/dp/B0BXSFLRDH?tag=gearmatch-20",
     "recommendation_tags": [
@@ -18121,15 +18121,15 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "MaxEsport, manuals.plus",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; weight (59-63g), 1000 Hz stock polling rate and price checked against MaxEsport and manuals.plus."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "lower_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -19140,19 +19140,19 @@
     "brand": "Delux",
     "category": "mouse",
     "price_range_usd": [
-      40,
-      50
+      49,
+      60
     ],
     "product_url": "https://www.amazon.com/dp/B09Z1YM474?tag=gearmatch-20",
     "recommendation_tags": [
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "TechPowerUp, Newegg, MechKeys",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size (124x64x38 mm), weight (68-72g), 1000 Hz polling rate and price checked against TechPowerUp, Newegg and MechKeys."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -22739,7 +22739,7 @@
     "brand": "EWEADN",
     "category": "mouse",
     "price_range_usd": [
-      50,
+      40,
       60
     ],
     "product_url": "https://www.amazon.com/s?k=EWEADN%20M9&tag=gearmatch-20",
@@ -22749,11 +22749,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "EloShapes, manuals.plus",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; weight (52g) and 8000 Hz dual polling rate checked against EloShapes and manuals.plus."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -23744,25 +23744,24 @@
     "brand": "Fallen",
     "category": "mouse",
     "price_range_usd": [
-      10,
-      25
+      90,
+      160
     ],
     "product_url": "https://www.amazon.com/s?k=Fallen+Pantera+Pro&tag=gearmatch-20",
     "recommendation_tags": [
-      "budget_value",
       "large_hands_friendly",
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "Fallen Store",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; corrected price ($90-160, was $10-25 budget) and dimensions against Fallen Store."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "budget",
+      "price_tier": "premium",
       "platform_fit": [
         "pc"
       ],
@@ -23772,13 +23771,13 @@
       "wireless": true,
       "latency_class": "low",
       "software_support": "basic",
-      "availability_class": "easy",
+      "availability_class": "sometimes",
       "mouse_handedness": "right",
       "mouse_weight_g": 69,
       "mouse_weight_class": "light",
       "mouse_length_mm": 125,
-      "mouse_width_mm": 63,
-      "mouse_height_mm": 39.8,
+      "mouse_width_mm": 63.1,
+      "mouse_height_mm": 39.6,
       "mouse_size_class": "large",
       "mouse_shape_profile": "center_hump",
       "mouse_grip_fit": [
@@ -26701,15 +26700,15 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "G-Wolves, TechPowerUp, MaxGaming",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size (75x63x27 mm), weight (20.3g), 8000 Hz polling rate and price ($159) checked against G-Wolves and TechPowerUp."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "flagship",
       "platform_fit": [
         "pc"
       ],
@@ -26719,7 +26718,7 @@
       "wireless": true,
       "latency_class": "very_low",
       "software_support": "basic",
-      "availability_class": "easy",
+      "availability_class": "sometimes",
       "mouse_handedness": "right",
       "mouse_weight_g": 20.3,
       "mouse_weight_class": "ultralight",
@@ -27271,8 +27270,8 @@
     "brand": "G-Wolves",
     "category": "mouse",
     "price_range_usd": [
-      139,
-      139
+      149,
+      149
     ],
     "product_url": "https://www.amazon.com/dp/B0DPQVM7D4?tag=gearmatch-20",
     "recommendation_tags": [
@@ -27282,15 +27281,15 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "G-Wolves, MaxGaming",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size (110x61x37 mm), weight (32.9g), 8000 Hz polling rate and $149 MSRP checked against G-Wolves and MaxGaming."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "premium",
       "platform_fit": [
         "pc"
       ],
@@ -27300,7 +27299,7 @@
       "wireless": true,
       "latency_class": "very_low",
       "software_support": "basic",
-      "availability_class": "easy",
+      "availability_class": "sometimes",
       "mouse_handedness": "right",
       "mouse_weight_g": 33,
       "mouse_weight_class": "ultralight",
@@ -27340,8 +27339,8 @@
     "brand": "G-Wolves",
     "category": "mouse",
     "price_range_usd": [
-      149,
-      169
+      159,
+      159
     ],
     "product_url": "https://www.amazon.com/s?k=G-Wolves%20HT-S2%20Pro%208K&tag=gearmatch-20",
     "recommendation_tags": [
@@ -27353,15 +27352,15 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "G-Wolves",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size (112x61x37 mm), weight (28.4g), 8000 Hz polling rate and $159 MSRP checked against G-Wolves."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "flagship",
       "platform_fit": [
         "pc"
       ],
@@ -27371,9 +27370,9 @@
       "wireless": true,
       "latency_class": "very_low",
       "software_support": "basic",
-      "availability_class": "easy",
+      "availability_class": "sometimes",
       "mouse_handedness": "right",
-      "mouse_weight_g": 26.4,
+      "mouse_weight_g": 28.4,
       "mouse_weight_class": "ultralight",
       "mouse_length_mm": 112,
       "mouse_width_mm": 61,
@@ -28958,14 +28957,15 @@
     ],
     "product_url": "https://www.amazon.com/dp/B087NYG75P?tag=gearmatch-20",
     "recommendation_tags": [
-      "ultralight"
+      "ultralight",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "last_verified": "2026-12",
+      "notes": "Discontinued; 2020 wired honeycomb model phased out by G-Wolves."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -30025,15 +30025,13 @@
     "retailer_urls": {
       "microcenter": "https://www.microcenter.com/product/702307/glorious-model-d3-wired-blk"
     },
-    "recommendation_tags": [
-      "8k_polling"
-    ],
+    "recommendation_tags": [],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
+      "source_name": "Glorious, Micro Center",
       "last_verified": "2026-12",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "notes": "Imported from eloshapes; corrected polling rate to 1000 Hz (removed 8k_polling) and width to 68.1 mm against Glorious and Micro Center."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -30052,7 +30050,7 @@
       "mouse_weight_g": 57,
       "mouse_weight_class": "light",
       "mouse_length_mm": 121.7,
-      "mouse_width_mm": 63.7,
+      "mouse_width_mm": 68.1,
       "mouse_height_mm": 41.7,
       "mouse_size_class": "medium",
       "mouse_shape_profile": "ergo_hump",
@@ -30067,7 +30065,7 @@
       "mouse_button_count": 5,
       "mouse_button_count_class": "low",
       "mouse_scroll_features": [],
-      "mouse_polling_rate_max_hz": "8000",
+      "mouse_polling_rate_max_hz": "1000",
       "mouse_sensor_class": "great",
       "mouse_build_quality": "good",
       "mouse_feet_quality": "ok",
@@ -42843,13 +42841,15 @@
       "microcenter": "https://www.microcenter.com/product/608589/G403_HERO_Wired_Optical_Gaming_Mouse_-_Black",
       "bestbuy": "https://www.bestbuy.com/product/logitech-g403-hero-wired-optical-gaming-mouse-wired-black/J7H7ZYXSYZ/sku/11066370"
     },
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "last_verified": "2026-12",
+      "notes": "Discontinued by Logitech (phased out of Logitech's active lineup)."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -51569,13 +51569,15 @@
     "retailer_urls": {
       "walmart": "https://www.walmart.com/ip/858403308"
     },
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "last_verified": "2026-12",
+      "notes": "Discontinued by Microsoft."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -51914,14 +51916,15 @@
     "recommendation_tags": [
       "8k_polling",
       "small_hands_friendly",
-      "ultralight"
+      "ultralight",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "last_verified": "2026-12",
+      "notes": "Excluded from recommendations: 3D-printed mod kit requiring Endgame Gear OP1 8K donor internals, not a standalone retail mouse."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -53905,15 +53908,15 @@
       "ultralight"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "Nitrite Labs",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; price ($149) checked against Nitrite Labs."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "premium",
       "platform_fit": [
         "pc"
       ],
@@ -53923,7 +53926,7 @@
       "wireless": false,
       "latency_class": "very_low",
       "software_support": "basic",
-      "availability_class": "easy",
+      "availability_class": "limited_release",
       "mouse_handedness": "right",
       "mouse_weight_g": 19,
       "mouse_weight_class": "ultralight",
@@ -54783,8 +54786,8 @@
     "brand": "NZXT",
     "category": "mouse",
     "price_range_usd": [
-      45,
-      60
+      50,
+      50
     ],
     "image_url": "https://i5.walmartimages.com/asr/24badfc6-43d2-447a-abe5-0853e0526f11.875d617e7025148b7c79b41adc3a3696.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
     "product_url": "https://www.amazon.com/dp/B0D97BMPSV?tag=gearmatch-20",
@@ -54798,11 +54801,11 @@
       "large_hands_friendly"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "Micro Center, Adorama, B&H",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size (126.8x67.1x38.3 mm), weight (58g), 8000 Hz wired polling rate and $49.99 MSRP checked against Micro Center, B&H and Adorama."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -55227,11 +55230,11 @@
     "product_url": "https://www.amazon.com/s?k=Pichau%20Hive%20S&tag=gearmatch-20",
     "recommendation_tags": [],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "MouseBest",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size (120x63.5x39 mm), weight (67g) and 1000 Hz polling rate checked against MouseBest. Primarily sold in Brazil/LATAM."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -55245,7 +55248,7 @@
       "wireless": false,
       "latency_class": "low",
       "software_support": "basic",
-      "availability_class": "easy",
+      "availability_class": "sometimes",
       "mouse_handedness": "right",
       "mouse_weight_g": 67,
       "mouse_weight_class": "light",
@@ -55862,15 +55865,15 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "PMM, GamingSupply",
+      "last_verified": "2026-12",
+      "notes": "Custom 3D-printed mouse available as a mod-kit or pre-built (~GBP 146 / ~$160-180 pre-built). Dimensions/weight checked against PMM Cyber OP/8K."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "flagship",
       "platform_fit": [
         "pc"
       ],
@@ -55880,7 +55883,7 @@
       "wireless": true,
       "latency_class": "very_low",
       "software_support": "basic",
-      "availability_class": "easy",
+      "availability_class": "limited_release",
       "mouse_handedness": "ambi",
       "mouse_weight_g": 24,
       "mouse_weight_class": "ultralight",
@@ -56284,15 +56287,15 @@
       "ultralight"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "PMM",
+      "last_verified": "2026-12",
+      "notes": "Custom 3D-printed mouse available as a mod-kit or pre-built (~GBP 163 pre-built). Specs checked against PMM Pulse 3.0."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "flagship",
       "platform_fit": [
         "pc"
       ],
@@ -56302,7 +56305,7 @@
       "wireless": false,
       "latency_class": "very_low",
       "software_support": "basic",
-      "availability_class": "easy",
+      "availability_class": "limited_release",
       "mouse_handedness": "right",
       "mouse_weight_g": 30,
       "mouse_weight_class": "ultralight",
@@ -57066,8 +57069,8 @@
     "brand": "Precision",
     "category": "mouse",
     "price_range_usd": [
-      0,
-      0
+      300,
+      300
     ],
     "product_url": "https://www.amazon.com/s?k=Precision%20GG%20Titan-0&tag=gearmatch-20",
     "recommendation_tags": [
@@ -57075,15 +57078,15 @@
       "ultralight"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "Precision Gaming Gear",
+      "last_verified": "2026-12",
+      "notes": "Corrected price from $0 to EUR 280 (~$300 USD), tier to flagship and availability to limited_release. Pen-grip specialty mouse; 8 kHz internal / 1 kHz USB polling."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "flagship",
       "platform_fit": [
         "pc"
       ],
@@ -57093,7 +57096,7 @@
       "wireless": false,
       "latency_class": "low",
       "software_support": "basic",
-      "availability_class": "easy",
+      "availability_class": "limited_release",
       "mouse_handedness": "right",
       "mouse_weight_g": 13,
       "mouse_weight_class": "ultralight",
@@ -59084,11 +59087,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
+      "source_name": "Pulsar, Lethal Gaming Gear",
       "last_verified": "2026-12",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "notes": "Imported from eloshapes; size (114.5x64.8x41.8 mm), weight (55g), 8000 Hz polling rate and $129.95 MSRP checked against Pulsar and Lethal Gaming Gear."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -59291,13 +59294,15 @@
       140
     ],
     "product_url": "https://www.amazon.com/dp/B08KRWPF7C?tag=gearmatch-20",
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "last_verified": "2026-12",
+      "notes": "Discontinued; listed in Pwnage's legacy lineup."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -59633,13 +59638,15 @@
       79
     ],
     "product_url": "https://www.amazon.com/Pwnage-Ultra-Custom-Symm-Symmetrical/dp/B09F6MPK5Z?tag=gearmatch-20",
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "last_verified": "2026-12",
+      "notes": "Discontinued; listed in Pwnage's legacy lineup."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -59698,14 +59705,15 @@
     ],
     "product_url": "https://www.amazon.com/Pwnage-Ultra-Custom-Wireless-Gaming/dp/B09Q1LMJ7T?tag=gearmatch-20",
     "recommendation_tags": [
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "last_verified": "2026-12",
+      "notes": "Discontinued; listed in Pwnage's legacy lineup."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -62249,8 +62257,8 @@
     "brand": "Rapoo",
     "category": "mouse",
     "price_range_usd": [
-      59,
-      69
+      50,
+      70
     ],
     "product_url": "https://www.amazon.com/Rapoo-VT7-MAX-Lightweight-Programmable/dp/B0FQNJ29RY?tag=gearmatch-20",
     "recommendation_tags": [
@@ -62263,11 +62271,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "Rapoo, TechPowerUp",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size (127.4x64.3x39.8 mm), weight (53-56g), 8000 Hz polling rate and price checked against Rapoo and TechPowerUp."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -62327,7 +62335,7 @@
     "brand": "Rapoo",
     "category": "mouse",
     "price_range_usd": [
-      45,
+      50,
       60
     ],
     "product_url": "https://www.amazon.com/s?k=Rapoo%20VT9%20Air&tag=gearmatch-20",
@@ -62337,11 +62345,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "Rapoo, MechKeys",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size (120.1x65.8x37.5 mm), weight (59-61g), 4000 Hz wireless / 8000 Hz wired polling rate and price checked against MechKeys and DVHardware."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -62402,8 +62410,8 @@
     "brand": "Rapoo",
     "category": "mouse",
     "price_range_usd": [
-      36,
-      183
+      30,
+      50
     ],
     "image_url": "https://cdn.shopify.com/s/files/1/0585/2875/9937/files/VT9PRP-1K-BK.png?v=1776742544&width=200",
     "product_url": "https://www.amazon.com/dp/B0CDFTKJT9?tag=gearmatch-20",
@@ -62415,15 +62423,15 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "Rapoo",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; corrected anomalous $36-183 price range to $30-50. 4K wireless / 8K wired with compatible dongle/firmware."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "premium",
+      "price_tier": "lower_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -64181,11 +64189,11 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "Razer, Windows Central, PCMag",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; size (111.5x75.9x41.4 mm), weight (76g) and 1000 Hz polling rate checked against Windows Central and PCMag."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -66177,14 +66185,15 @@
     },
     "recommendation_tags": [
       "mmo_specialist",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "last_verified": "2026-12",
+      "notes": "Discontinued by Razer (2017 laser mouse)."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -69146,7 +69155,7 @@
     "brand": "Redragon",
     "category": "mouse",
     "price_range_usd": [
-      30,
+      35,
       40
     ],
     "image_url": "https://i5.walmartimages.com/asr/c04f9af3-91db-409b-916d-0cc068ee2074.0564633c507ce61c9a01ff059e82ec53.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff",
@@ -69160,15 +69169,15 @@
       "wireless"
     ],
     "data_quality": {
-      "data_confidence": "low",
+      "data_confidence": "medium",
       "primary_source_type": "manufacturer",
-      "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "source_name": "Redragon",
+      "last_verified": "2026-12",
+      "notes": "Imported from eloshapes; corrected dimensions (121x64x38 mm) and checked weight (51g), 1000 Hz polling rate and price against Redragon."
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "lower_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -69182,9 +69191,9 @@
       "mouse_handedness": "right",
       "mouse_weight_g": 51,
       "mouse_weight_class": "ultralight",
-      "mouse_length_mm": 126,
-      "mouse_width_mm": 63.8,
-      "mouse_height_mm": 39.9,
+      "mouse_length_mm": 121,
+      "mouse_width_mm": 64,
+      "mouse_height_mm": 38,
       "mouse_size_class": "large",
       "mouse_shape_profile": "low_hump",
       "mouse_grip_fit": [
