@@ -9,7 +9,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import type { Loadout, LoadoutCategory } from "@/types/loadout";
-import { formatTag } from "./ProductSpecBadges";
+import { formatTag } from "@/lib/format-tag";
 
 // ─── Category icon/color map ─────────────────────────────────────────────────
 

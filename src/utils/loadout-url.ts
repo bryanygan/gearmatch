@@ -6,6 +6,17 @@
 
 import type { LoadoutItem } from "@/types/loadout";
 
+// Only known renames and merged duplicates. Never substitute a different model.
+export const loadoutAliases = new Map([
+  ["asus_tuf_gaming_vg259qm", "asus_tuf_vg259qm"],
+  ["roccat_pure_sel", "turtle_beach_pure_sel"],
+  ["sony_ult_wear", "sony_ult_wear_wireless"],
+  ["bose_qc_headphones", "bose_qc_headphones_wireless"],
+  ["beats_studio_pro", "beats_studio_pro_wireless"],
+  ["sennheiser_hd_620s_wireless", "sennheiser_hd_620s"],
+  ["focal_bathys", "focal_bathys_wireless"],
+]);
+
 /**
  * Encode a list of loadout items into a URL path + query string.
  * Returns "/loadout" if the loadout has no items.

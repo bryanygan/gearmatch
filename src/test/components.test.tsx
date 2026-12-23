@@ -283,6 +283,26 @@ describe("AnswerSummary", () => {
     expect(params.get("grip-style")).toBe("palm,claw,fingertip");
   });
 
+  it("clears gaming-only settings when changing monitor use to office", () => {
+    const answers: MonitorQuizAnswers = {
+      "primary-use": ["gaming", "office"],
+      "size-preference": "standard",
+      resolution: "1440p",
+      "refresh-rate": "high",
+      "hdr-needs": "important",
+    };
+    renderWithRouter(
+      <AnswerSummary answers={answers} category="monitor" />,
+      "/?primary-use=gaming,office&size-preference=standard&resolution=1440p&refresh-rate=high&hdr-needs=important",
+    );
+    fireEvent.click(screen.getByText("Gaming, Office/Productivity"));
+    fireEvent.click(screen.getByRole("button", { name: "Gaming" }));
+    const params = new URLSearchParams(screen.getByTestId("search").textContent ?? "");
+    expect(params.get("primary-use")).toBe("office");
+    expect(params.has("refresh-rate")).toBe(false);
+    expect(params.has("hdr-needs")).toBe(false);
+  });
+
   it("links to the quiz with the current answers", () => {
     const answers: MonitorQuizAnswers = {
       "primary-use": ["gaming"],

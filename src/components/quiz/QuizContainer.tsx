@@ -162,6 +162,7 @@ function QuizContainer<TAnswers extends object>({
   };
 
   const handleStart = () => {
+    if (saved) clearQuiz(category);
     engine.setMode(selectedMode);
     setSaved(null);
     goTo("question", "forward");

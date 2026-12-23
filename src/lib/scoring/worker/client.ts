@@ -54,7 +54,7 @@ function getWorker(): Worker {
 
 function postToWorker<T>(
   category: WorkerRequest["category"],
-  answers: unknown,
+  answers: WorkerRequest["answers"],
   options?: RecommendationOptions
 ): Promise<T> {
   return new Promise((resolve, reject) => {
@@ -77,28 +77,28 @@ export function getMouseRecommendationsWorker(
   answers: MouseQuizAnswers,
   options?: RecommendationOptions
 ): Promise<RecommendationResult<MouseProduct>> {
-  return postToWorker("mouse", answers, options);
+  return postToWorker("mouse", { ...answers }, options);
 }
 
 export function getAudioRecommendationsWorker(
   answers: AudioQuizAnswers,
   options?: RecommendationOptions
 ): Promise<RecommendationResult<AudioProduct>> {
-  return postToWorker("audio", answers, options);
+  return postToWorker("audio", { ...answers }, options);
 }
 
 export function getKeyboardRecommendationsWorker(
   answers: KeyboardQuizAnswers,
   options?: RecommendationOptions
 ): Promise<RecommendationResult<KeyboardProduct>> {
-  return postToWorker("keyboard", answers, options);
+  return postToWorker("keyboard", { ...answers }, options);
 }
 
 export function getMonitorRecommendationsWorker(
   answers: MonitorQuizAnswers,
   options?: RecommendationOptions
 ): Promise<RecommendationResult<MonitorProduct>> {
-  return postToWorker("monitor", answers, options);
+  return postToWorker("monitor", { ...answers }, options);
 }
 
 export function terminateScoringWorker(): void {

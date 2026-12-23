@@ -106,7 +106,7 @@ async function getPreFilteredRecommendations<T extends Product>(
     try {
       const filterResponse = await productsApi.filter({
         category,
-        answers: answers as Record<string, unknown>,
+        answers: { ...answers },
       });
 
       const candidateSet = new Set(filterResponse.candidateIds);

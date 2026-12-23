@@ -4,6 +4,7 @@ import { cn } from "@/lib/utils";
 import { Link, useSearchParams } from "react-router-dom";
 import { ListChecks, Pencil, Check } from "lucide-react";
 import { toast } from "sonner";
+import { cleanResultParams } from "@/lib/quiz/results";
 import { getEditPath, toggleMultiSelect } from "@/lib/quiz/answers";
 import {
   Popover,
@@ -288,7 +289,7 @@ const AnswerSummary = ({ answers, category }: AnswerSummaryProps) => {
     setSearchParams((prev) => {
       const next = new URLSearchParams(prev);
       next.set(pill.key, selected.join(","));
-      return next;
+      return cleanResultParams(category, next);
     });
     const newLabel = selected
       .map((v) => pill.options.find((o) => o.value === v)?.label ?? v)
@@ -297,7 +298,7 @@ const AnswerSummary = ({ answers, category }: AnswerSummaryProps) => {
       id: `answer-${pill.key}`,
       duration: 2500,
     });
-  }, [setSearchParams]);
+  }, [category, setSearchParams]);
 
   return (
     <div className="flex flex-wrap items-center justify-center gap-2">

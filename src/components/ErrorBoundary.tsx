@@ -1,5 +1,5 @@
 import { Component, ErrorInfo, ReactNode } from "react";
-import * as Sentry from "@sentry/react";
+import { reportError } from "@/instrument";
 import { Button } from "@/components/ui/button";
 import { AlertTriangle, RefreshCw, Home } from "lucide-react";
 
@@ -28,6 +28,7 @@ function sanitizeErrorMessage(message: string, maxLength = 200): string {
   const noHtml = message.replace(/<[^>]*>/g, "");
 
   // Remove control characters except newlines and tabs
+  // eslint-disable-next-line no-control-regex
   const noControl = noHtml.replace(/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/g, "");
 
   // Truncate if too long
@@ -54,9 +55,7 @@ export class ErrorBoundary extends Component<Props, State> {
       console.error("Component stack:", errorInfo.componentStack);
     }
 
-    Sentry.captureException(error, {
-      extra: { componentStack: errorInfo.componentStack },
-    });
+    reportError(error);
   }
 
   handleRefresh = () => {
@@ -87,8 +86,7 @@ export class ErrorBoundary extends Component<Props, State> {
                 Something went wrong
               </h1>
               <p className="text-muted-foreground">
-                We encountered an unexpected error. This has been logged and
-                we'll look into it.
+                We encountered an unexpected error. Try refreshing the page.
               </p>
             </div>
 

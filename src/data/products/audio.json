@@ -1275,7 +1275,7 @@
     "category": "audio",
     "price_range_usd": [
       40,
-      49
+      40
     ],
     "product_url": "https://www.amazon.com/dp/B096L3ZJ26?tag=gearmatch-20",
     "retailer_urls": {
@@ -1786,8 +1786,7 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": false
-    },
-    "image_url": "https://row.hyperx.com/cdn/shop/products/hyperx_cloud_flight_s_01_main.jpg?v=1662449692"
+    }
   },
   {
     "id": "steelseries_arctis_7x_wireless",
@@ -2229,8 +2228,7 @@
       "audio_virtual_surround": [],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    },
-    "image_url": "https://www.fractal-design.com/app/uploads/2025/05/Scape_Dark_iF_Design_Award-scaled.jpg"
+    }
   },
   {
     "id": "logitech_g933_wireless",
@@ -3007,8 +3005,8 @@
     "brand": "HyperX",
     "category": "audio",
     "price_range_usd": [
-      115,
-      200
+      109,
+      109
     ],
     "product_url": "https://www.amazon.com/dp/B09TRW57WB?tag=gearmatch-20",
     "retailer_urls": {
@@ -3074,7 +3072,7 @@
       "audio_repairability": "ok",
       "audio_value_pick": true
     },
-    "image_url": "http://hyperx.com/cdn/shop/files/hyperx_cloud_alpha_wireless_1_main_99b8c28d-57bd-42df-bc89-b1d776d5d1d5.jpg?v=1763563176"
+    "image_url": "https://hyperx.com/cdn/shop/files/hyperx_cloud_alpha_wireless_1_main_99b8c28d-57bd-42df-bc89-b1d776d5d1d5.jpg?v=1763563176"
   },
   {
     "id": "razer_blackshark_v2_pro_wireless_2023",
@@ -3083,7 +3081,7 @@
     "category": "audio",
     "price_range_usd": [
       110,
-      200
+      130
     ],
     "product_url": "https://www.amazon.com/dp/B0BY1FXC9N?tag=gearmatch-20",
     "retailer_urls": {
@@ -4330,8 +4328,7 @@
       "audio_virtual_surround": [],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    },
-    "image_url": "https://row.hyperx.com/cdn/shop/products/hyperx_cloud_20flight_1_main.jpg?v=1662435222"
+    }
   },
   {
     "id": "roccat_elo_7_1_air_wireless",
@@ -5758,7 +5755,7 @@
       "audio_repairability": "ok",
       "audio_value_pick": false
     },
-    "image_url": "http://kr.hifiman.com/cdn/shop/files/AryaOrganic-1600x1600-2.jpg?v=1759115990"
+    "image_url": "https://kr.hifiman.com/cdn/shop/files/AryaOrganic-1600x1600-2.jpg?v=1759115990"
   },
   {
     "id": "audio_technica_ath_m20x",
@@ -8358,7 +8355,7 @@
       "audio_repairability": "poor",
       "audio_value_pick": true
     },
-    "image_url": "http://www.skullcandy.com/cdn/shop/files/Dime3_PSR-Blue_1.png?v=1762210407"
+    "image_url": "https://www.skullcandy.com/cdn/shop/files/Dime3_PSR-Blue_1.png?v=1762210407"
   },
   {
     "id": "skullcandy_push_active",
@@ -9171,7 +9168,7 @@
       "audio_repairability": "good",
       "audio_value_pick": true
     },
-    "image_url": "http://artti.cn/cdn/shop/files/ArttiT10best-budgetplanariem.jpg?v=1760594211",
+    "image_url": "https://artti.cn/cdn/shop/files/ArttiT10best-budgetplanariem.jpg?v=1760594211",
     "retailer_urls": {
       "manufacturer": "https://artti.cn/products/artti-t10-huge-planar-headphones-wired-in-ear-monitors-hifi-earphones"
     }
@@ -9591,7 +9588,7 @@
       "audio_repairability": "great",
       "audio_value_pick": true
     },
-    "image_url": "http://letshuoer.net/cdn/shop/files/Logo_1200x1200.png?v=1669269037"
+    "image_url": "https://letshuoer.net/cdn/shop/files/Logo_1200x1200.png?v=1669269037"
   },
   {
     "id": "simgot_supermix_4",
@@ -9783,7 +9780,7 @@
       "audio_repairability": "good",
       "audio_value_pick": true
     },
-    "image_url": "http://mezeaudio.com/cdn/shop/files/Meze-Audio-Alba-earphone-01.webp?v=1726120501&width=2048"
+    "image_url": "https://mezeaudio.com/cdn/shop/files/Meze-Audio-Alba-earphone-01.webp?v=1726120501&width=2048"
   },
   {
     "id": "aful_performer_7",
@@ -9903,7 +9900,7 @@
       "audio_repairability": "good",
       "audio_value_pick": true
     },
-    "image_url": "http://www.ziigaat.com/cdn/shop/files/IMG_9317.jpg?v=1728957935"
+    "image_url": "https://www.ziigaat.com/cdn/shop/files/IMG_9317.jpg?v=1728957935"
   },
   {
     "id": "softears_volume_s",
@@ -10093,7 +10090,7 @@
       "audio_repairability": "good",
       "audio_value_pick": false
     },
-    "image_url": "http://www.linsoul.com/cdn/shop/files/3_1_e2bdeb75-8ec1-4fd5-8afd-6ba80c8b32bf.jpg?v=1772185843"
+    "image_url": "https://www.linsoul.com/cdn/shop/files/3_1_e2bdeb75-8ec1-4fd5-8afd-6ba80c8b32bf.jpg?v=1772185843"
   },
   {
     "id": "xenns_mangird_top_pro",
@@ -10155,7 +10152,7 @@
       "audio_repairability": "good",
       "audio_value_pick": false
     },
-    "image_url": "http://www.linsoul.com/cdn/shop/files/3_1_e2bdeb75-8ec1-4fd5-8afd-6ba80c8b32bf.jpg?v=1772185843"
+    "image_url": "https://www.linsoul.com/cdn/shop/files/3_1_e2bdeb75-8ec1-4fd5-8afd-6ba80c8b32bf.jpg?v=1772185843"
   },
   {
     "id": "dunu_dk3001bd",
@@ -11263,8 +11260,7 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    },
-    "image_url": "https://www.eposaudio.com/globalassets/__pim/products/gtw-series/gtw-270-hybrid/516da445-b2fd-42df-baf3-08e2ced50533_39223_gtw-270_a5_view-on-surface_open_dongle_fullsizepng.png?width=1200"
+    }
   },
   {
     "id": "jbl_quantum_800_wireless",
@@ -12459,7 +12455,7 @@
       173,
       173
     ],
-    "image_url": "http://us.sennheiser-hearing.com/cdn/shop/files/Sennheiser_MOMENTUM_4_Wireless_Denim_Headphones.jpg?v=1759796370",
+    "image_url": "https://us.sennheiser-hearing.com/cdn/shop/files/Sennheiser_MOMENTUM_4_Wireless_Denim_Headphones.jpg?v=1759796370",
     "product_url": "https://www.amazon.com/dp/B0B6GHW1SX?tag=gearmatch-20",
     "retailer_urls": {
       "bestbuy": "https://www.bestbuy.com/product/sennheiser-momemtum-4-wireless-adaptive-noise-canceling-over-the-ear-headphones-denim/J3GW2LH65F/sku/6557562",
@@ -15121,8 +15117,7 @@
       "audio_virtual_surround": [],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    },
-    "image_url": "https://hifigo.com/cdn/shop/files/dunu-x-gizaudio-davinci-2dd4ba-hybrid-in-ear-earphones-hifigo-195879.jpg"
+    }
   },
   {
     "id": "penon_serial",
@@ -15444,6 +15439,7 @@
       499,
       589
     ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0263/5058/3844/files/MEGA5EST_IN-EAR_MONITOR_11zon.jpg?v=1757052279&width=200",
     "product_url": "https://www.amazon.com/dp/B0DCJKH1YD?tag=gearmatch-20",
     "retailer_urls": {
       "manufacturer": "https://hifigo.com/products/hisenior-mega5est"
@@ -15493,8 +15489,7 @@
       "audio_virtual_surround": [],
       "audio_repairability": "ok",
       "audio_value_pick": false
-    },
-    "image_url": "https://hifigo.com/cdn/shop/files/hisenior-mega5est-10mm-1dd2ba2est-tribrid-in-ear-earphones-hifigo-standard-edition-488936.jpg"
+    }
   },
   {
     "id": "apple_airpods_pro_2",
@@ -16831,6 +16826,7 @@
       279,
       329
     ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/files/Kiwi_Ears_Astral_2.jpg?v=1766137254&width=200",
     "product_url": "https://www.linsoul.com/products/kiwi-ears-astral",
     "retailer_urls": {
       "manufacturer": "https://kiwiears.com/products/kiwi-ears-astral"
@@ -16879,8 +16875,7 @@
       "audio_virtual_surround": [],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    },
-    "image_url": "https://www.linsoul.com/cdn/shop/products/KiwiEarsAstral.jpg"
+    }
   },
   {
     "id": "thieaudio_hype_4",
@@ -17011,6 +17006,7 @@
       319,
       349
     ],
+    "image_url": "https://cdn.shopify.com/s/files/1/0040/7201/3924/files/IMG_6681_253c984e-4c70-4c5a-b8a5-b1d1e3e03a87.jpg?v=1758853889&width=200",
     "product_url": "https://www.linsoul.com/products/ziigaat-horizon",
     "retailer_urls": {
       "manufacturer": "https://www.linsoul.com/products/ziigaat-horizon"
@@ -17059,8 +17055,7 @@
       "audio_virtual_surround": [],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    },
-    "image_url": "https://www.linsoul.com/cdn/shop/files/Ziigaat_Horizon_Front.jpg"
+    }
   },
   {
     "id": "tanchjim_bunny",
@@ -17250,7 +17245,7 @@
       109,
       129
     ],
-    "product_url": "https://www.amazon.com/dp/B0D5CM84SJ?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=SteelSeries%20Arctis%20Nova%205P&tag=gearmatch-20",
     "recommendation_tags": [
       "playstation_gaming",
       "wireless",
@@ -17302,7 +17297,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/746057-Product-0-I-638501198407899035.jpg?v=1714523114"
   },
   {
     "id": "steelseries_arctis_nova_5x",
@@ -17313,7 +17309,7 @@
       109,
       129
     ],
-    "product_url": "https://www.amazon.com/dp/B0D5CL4YTJ?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=SteelSeries%20Arctis%20Nova%205X&tag=gearmatch-20",
     "recommendation_tags": [
       "xbox_gaming",
       "wireless",
@@ -17365,68 +17361,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
-  },
-  {
-    "id": "corsair_hs80_rgb_wireless_v2",
-    "name": "Corsair HS80 RGB Wireless V2",
-    "brand": "Corsair",
-    "category": "audio",
-    "price_range_usd": [
-      139,
-      159
-    ],
-    "product_url": "https://www.amazon.com/dp/B0D3JRYQ7V?tag=gearmatch-20",
-    "recommendation_tags": [
-      "premium_wireless",
-      "spatial_audio",
-      "comfortable",
-      "pc_gaming"
-    ],
-    "data_quality": {
-      "data_confidence": "medium",
-      "primary_source_type": "community_poll",
-      "source_name": "Head-Fi",
-      "last_verified": "2026-03"
     },
-    "core_attributes": {
-      "category_subtype": "headset",
-      "price_tier": "upper_midrange",
-      "platform_fit": [
-        "pc",
-        "playstation"
-      ],
-      "connection_type": [
-        "wireless_2_4_dongle",
-        "wired_usb",
-        "wired_3_5mm"
-      ],
-      "wireless": true,
-      "battery_life_hr": 24,
-      "latency_class": "very_low",
-      "software_support": "great",
-      "eq_support": true,
-      "availability_class": "easy",
-      "audio_type": "headset",
-      "audio_open_back": false,
-      "audio_has_mic": true,
-      "audio_mic_type": "fixed_boom",
-      "audio_mic_quality": "good",
-      "audio_sound_signature": "warm",
-      "audio_competitive_fps": "good",
-      "audio_immersion": "great",
-      "audio_isolation": "medium",
-      "audio_anc": false,
-      "audio_comfort": "great",
-      "audio_weight_g": 320,
-      "audio_needs_amp": "no",
-      "audio_driver_type": "dynamic",
-      "audio_virtual_surround": [
-        "dolby_atmos"
-      ],
-      "audio_repairability": "ok",
-      "audio_value_pick": false
-    }
+    "image_url": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/746058-Product-0-I-638501199007001822.jpg?v=1714523176"
   },
   {
     "id": "razer_barracuda_x_2024",
@@ -17437,7 +17373,7 @@
       79,
       99
     ],
-    "product_url": "https://www.amazon.com/dp/B0D4JQFM6N?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Razer%20Barracuda%20X%20(2024)&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_wireless",
       "multiplatform",
@@ -17502,7 +17438,7 @@
       160,
       160
     ],
-    "product_url": "https://www.amazon.com/dp/B0DFHM7QWX?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Razer%20Kraken%20V4&tag=gearmatch-20",
     "recommendation_tags": [
       "wired_gaming",
       "thx_spatial",
@@ -17564,7 +17500,7 @@
       349,
       399
     ],
-    "product_url": "https://www.amazon.com/dp/B0DFHLQFTJ?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Razer%20Kraken%20V4%20Pro&tag=gearmatch-20",
     "recommendation_tags": [
       "flagship_wireless",
       "haptic_feedback",
@@ -17626,7 +17562,7 @@
       190,
       230
     ],
-    "product_url": "https://www.amazon.com/dp/B0C9PD8G3V?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Logitech%20G%20PRO%20X%202%20Lightspeed&tag=gearmatch-20",
     "recommendation_tags": [
       "esports",
       "pro_wireless",
@@ -17692,7 +17628,7 @@
       149,
       179
     ],
-    "product_url": "https://www.amazon.com/dp/B09BFDDQWB?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=EPOS%20H6PRO%20Closed%20Acoustic&tag=gearmatch-20",
     "recommendation_tags": [
       "audiophile_gaming",
       "wired",
@@ -17742,7 +17678,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://media.ldlc.com/r1600/ld/products/00/05/88/81/LD0005888153_1.jpg"
   },
   {
     "id": "epos_h6_pro_open",
@@ -17753,7 +17690,7 @@
       149,
       179
     ],
-    "product_url": "https://www.amazon.com/dp/B09BFDPG7K?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=EPOS%20H6PRO%20Open%20Acoustic&tag=gearmatch-20",
     "recommendation_tags": [
       "audiophile_gaming",
       "open_back",
@@ -17803,7 +17740,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://media.ldlc.com/r1600/ld/products/00/05/88/93/LD0005889356_1.jpg"
   },
   {
     "id": "turtle_beach_atlas_air",
@@ -17814,7 +17752,7 @@
       150,
       150
     ],
-    "product_url": "https://www.amazon.com/dp/B0DFNY6PTR?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Turtle%20Beach%20Atlas%20Air&tag=gearmatch-20",
     "recommendation_tags": [
       "open_back_wireless",
       "ultralight",
@@ -17878,7 +17816,7 @@
       149,
       179
     ],
-    "product_url": "https://www.amazon.com/dp/B0DFNXZKQT?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Turtle%20Beach%20Stealth%20700%20Gen%203&tag=gearmatch-20",
     "recommendation_tags": [
       "premium_wireless",
       "anc",
@@ -17942,7 +17880,7 @@
       249,
       299
     ],
-    "product_url": "https://www.amazon.com/dp/B0C8J5T42H?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=JBL%20Quantum%20910X%20Wireless&tag=gearmatch-20",
     "recommendation_tags": [
       "xbox_wireless",
       "anc",
@@ -18007,7 +17945,7 @@
       79,
       99
     ],
-    "product_url": "https://www.amazon.com/dp/B0C8J3NKFT?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=JBL%20Quantum%20360P%20Wireless&tag=gearmatch-20",
     "recommendation_tags": [
       "playstation_wireless",
       "budget",
@@ -18070,7 +18008,7 @@
       299,
       349
     ],
-    "product_url": "https://www.amazon.com/dp/B0D9KZQHP3?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Beyerdynamic%20MMX%20330%20PRO&tag=gearmatch-20",
     "recommendation_tags": [
       "audiophile_gaming",
       "open_back",
@@ -18132,7 +18070,7 @@
       199,
       249
     ],
-    "product_url": "https://www.amazon.com/dp/B0D9L2MR4C?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Beyerdynamic%20MMX%20200%20Wireless&tag=gearmatch-20",
     "recommendation_tags": [
       "audiophile_wireless",
       "closed_back",
@@ -18197,7 +18135,7 @@
       79,
       99
     ],
-    "product_url": "https://www.amazon.com/dp/B09BNBR5S9?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Audio-Technica%20ATH-GL3&tag=gearmatch-20",
     "recommendation_tags": [
       "lightweight_wired",
       "open_back",
@@ -18259,7 +18197,7 @@
       149,
       179
     ],
-    "product_url": "https://www.amazon.com/dp/B09BNCZN6B?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Audio-Technica%20ATH-GDL3&tag=gearmatch-20",
     "recommendation_tags": [
       "open_back_gaming",
       "hi_fi",
@@ -18321,7 +18259,7 @@
       179,
       199
     ],
-    "product_url": "https://www.amazon.com/dp/B0BGYBH3BD?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=ASUS%20ROG%20Delta%20S%20Wireless&tag=gearmatch-20",
     "recommendation_tags": [
       "wireless_gaming",
       "dual_wireless",
@@ -18373,7 +18311,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://dlcdnwebimgs.asus.com/gain/F223AA9E-DC85-421B-990A-EA07C27D19E5/w1000"
   },
   {
     "id": "asus_rog_fusion_ii_500",
@@ -18384,7 +18323,7 @@
       229,
       269
     ],
-    "product_url": "https://www.amazon.com/dp/B0BGYB9QPV?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=ASUS%20ROG%20Fusion%20II%20500&tag=gearmatch-20",
     "recommendation_tags": [
       "hi_res_gaming",
       "quad_dac",
@@ -18436,127 +18375,6 @@
     "image_url": "https://dlcdnwebimgs.asus.com/gain/0B6F7E0D-DE7D-48BC-BBB1-75F35E2D5CC9"
   },
   {
-    "id": "fnatic_react_pro",
-    "name": "Fnatic React+ Pro",
-    "brand": "Fnatic",
-    "category": "audio",
-    "price_range_usd": [
-      119,
-      139
-    ],
-    "product_url": "https://www.amazon.com/dp/B0C9QXYJ7Z?tag=gearmatch-20",
-    "recommendation_tags": [
-      "esports",
-      "wired",
-      "competitive",
-      "detachable_mic"
-    ],
-    "data_quality": {
-      "data_confidence": "medium",
-      "primary_source_type": "community_poll",
-      "source_name": "Head-Fi",
-      "last_verified": "2026-03"
-    },
-    "core_attributes": {
-      "category_subtype": "headset",
-      "price_tier": "midrange",
-      "platform_fit": [
-        "pc",
-        "playstation",
-        "xbox"
-      ],
-      "connection_type": [
-        "wired_3_5mm",
-        "wired_usb"
-      ],
-      "wireless": false,
-      "latency_class": "very_low",
-      "software_support": "basic",
-      "eq_support": false,
-      "availability_class": "easy",
-      "audio_type": "headset",
-      "audio_open_back": false,
-      "audio_has_mic": true,
-      "audio_mic_type": "detachable_boom",
-      "audio_mic_quality": "good",
-      "audio_sound_signature": "neutral",
-      "audio_competitive_fps": "great",
-      "audio_immersion": "good",
-      "audio_isolation": "high",
-      "audio_anc": false,
-      "audio_comfort": "good",
-      "audio_weight_g": 296,
-      "audio_needs_amp": "no",
-      "audio_impedance_ohm": 32,
-      "audio_driver_type": "dynamic",
-      "audio_virtual_surround": [
-        "none"
-      ],
-      "audio_repairability": "ok",
-      "audio_value_pick": false
-    }
-  },
-  {
-    "id": "endgame_gear_eg1",
-    "name": "Endgame Gear EG1",
-    "brand": "Endgame Gear",
-    "category": "audio",
-    "price_range_usd": [
-      89,
-      109
-    ],
-    "product_url": "https://www.amazon.com/dp/B0DFZH7QCR?tag=gearmatch-20",
-    "recommendation_tags": [
-      "esports_wired",
-      "lightweight",
-      "neutral_sound",
-      "detachable_cable"
-    ],
-    "data_quality": {
-      "data_confidence": "medium",
-      "primary_source_type": "community_poll",
-      "source_name": "Head-Fi",
-      "last_verified": "2026-03"
-    },
-    "core_attributes": {
-      "category_subtype": "headset",
-      "price_tier": "midrange",
-      "platform_fit": [
-        "pc",
-        "playstation",
-        "xbox"
-      ],
-      "connection_type": [
-        "wired_3_5mm"
-      ],
-      "wireless": false,
-      "latency_class": "very_low",
-      "software_support": "none",
-      "eq_support": false,
-      "availability_class": "sometimes",
-      "audio_type": "headset",
-      "audio_open_back": false,
-      "audio_has_mic": true,
-      "audio_mic_type": "detachable_boom",
-      "audio_mic_quality": "good",
-      "audio_sound_signature": "neutral",
-      "audio_competitive_fps": "great",
-      "audio_immersion": "good",
-      "audio_isolation": "medium",
-      "audio_anc": false,
-      "audio_comfort": "good",
-      "audio_weight_g": 248,
-      "audio_needs_amp": "no",
-      "audio_impedance_ohm": 32,
-      "audio_driver_type": "dynamic",
-      "audio_virtual_surround": [
-        "none"
-      ],
-      "audio_repairability": "ok",
-      "audio_value_pick": true
-    }
-  },
-  {
     "id": "creative_zen_hybrid_sxfi",
     "name": "Creative Zen Hybrid SXFI",
     "brand": "Creative",
@@ -18565,7 +18383,7 @@
       59,
       79
     ],
-    "product_url": "https://www.amazon.com/dp/B0CX5QKJM2?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Creative%20Zen%20Hybrid%20SXFI&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_anc",
       "bluetooth",
@@ -18632,7 +18450,7 @@
       69,
       89
     ],
-    "product_url": "https://www.amazon.com/dp/B0BZY8FGLM?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=MSI%20Immerse%20GH50%20Wireless&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_wireless",
       "lightweight",
@@ -18682,7 +18500,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://media.arvutitark.ee/gBbeWVgBAOMEN42vBrrXbFQplX0=/trim/fit-in/800x800/https%3A%2F%2Fcms.arvutitark.ee%2Fstorage%2Fmedia-hub-olev%2F2023%2F09%2F464159%2F0-93706600-1695996325.jpg"
   },
   {
     "id": "lenovo_legion_h600_wireless",
@@ -18693,7 +18512,7 @@
       79,
       99
     ],
-    "product_url": "https://www.amazon.com/dp/B0B4V1V4YN?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Lenovo%20Legion%20H600%20Wireless&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_wireless",
       "usb_c",
@@ -18747,66 +18566,6 @@
     "image_url": "https://p1-ofp.static.pub/ShareResource/560x450/SSNP/New_Legion_Logo_Update/GXD1A03963/GXD1A03963-560x450-07.png"
   },
   {
-    "id": "hp_omen_blast_wireless",
-    "name": "HP OMEN Blast Wireless",
-    "brand": "HP",
-    "category": "audio",
-    "price_range_usd": [
-      99,
-      119
-    ],
-    "product_url": "https://www.amazon.com/dp/B0CZXR8TYP?tag=gearmatch-20",
-    "recommendation_tags": [
-      "wireless_gaming",
-      "omen_software",
-      "usb_c_dongle",
-      "balanced"
-    ],
-    "data_quality": {
-      "data_confidence": "medium",
-      "primary_source_type": "manufacturer",
-      "source_name": "manufacturer",
-      "last_verified": "2026-03"
-    },
-    "core_attributes": {
-      "category_subtype": "headset",
-      "price_tier": "midrange",
-      "platform_fit": [
-        "pc",
-        "playstation"
-      ],
-      "connection_type": [
-        "wireless_2_4_dongle",
-        "wired_3_5mm"
-      ],
-      "wireless": true,
-      "battery_life_hr": 30,
-      "latency_class": "low",
-      "software_support": "good",
-      "eq_support": true,
-      "availability_class": "easy",
-      "audio_type": "headset",
-      "audio_open_back": false,
-      "audio_has_mic": true,
-      "audio_mic_type": "detachable_boom",
-      "audio_mic_quality": "ok",
-      "audio_sound_signature": "v_shaped",
-      "audio_competitive_fps": "good",
-      "audio_immersion": "good",
-      "audio_isolation": "medium",
-      "audio_anc": false,
-      "audio_comfort": "good",
-      "audio_weight_g": 300,
-      "audio_needs_amp": "no",
-      "audio_driver_type": "dynamic",
-      "audio_virtual_surround": [
-        "dts_headphone_x"
-      ],
-      "audio_repairability": "poor",
-      "audio_value_pick": false
-    }
-  },
-  {
     "id": "nacon_rig_600_pro_hx",
     "name": "Nacon RIG 600 PRO HX",
     "brand": "Nacon",
@@ -18815,7 +18574,7 @@
       99,
       119
     ],
-    "product_url": "https://www.amazon.com/dp/B0CX6LR5KR?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Nacon%20RIG%20600%20PRO%20HX&tag=gearmatch-20",
     "recommendation_tags": [
       "xbox_wireless",
       "dual_wireless",
@@ -18865,7 +18624,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://www.jbhifi.co.nz/cdn/shop/files/472693-Product-0-I-639077061004740936.jpg?v=1772109365&width=1200"
   },
   {
     "id": "nacon_rig_900_max_hx",
@@ -18876,7 +18636,7 @@
       199,
       249
     ],
-    "product_url": "https://www.amazon.com/dp/B0CX6LZ5KM?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Nacon%20RIG%20900%20MAX%20HX&tag=gearmatch-20",
     "recommendation_tags": [
       "premium_wireless",
       "xbox_official",
@@ -18926,7 +18686,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://media.nacongaming.com/media/catalog/product/r/i/rig900max_main.webp"
   },
   {
     "id": "hyperx_cloud_stinger_2_wireless",
@@ -18937,7 +18698,7 @@
       69,
       89
     ],
-    "product_url": "https://www.amazon.com/dp/B0CJ5M6YGR?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=HyperX%20Cloud%20Stinger%202%20Wireless&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_wireless",
       "lightweight",
@@ -18997,7 +18758,7 @@
       39,
       59
     ],
-    "product_url": "https://www.amazon.com/dp/B0CGYXRL2H?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Razer%20BlackShark%20V2%20X%20USB&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_gaming",
       "usb_audio",
@@ -19056,7 +18817,7 @@
       249,
       299
     ],
-    "product_url": "https://www.amazon.com/dp/B0CXWZ42QN?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Corsair%20Virtuoso%20Pro&tag=gearmatch-20",
     "recommendation_tags": [
       "audiophile_gaming",
       "open_back",
@@ -19118,7 +18879,7 @@
       1599,
       1699
     ],
-    "product_url": "https://www.amazon.com/dp/B0BGKQX2FZ?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Audeze%20MM-500&tag=gearmatch-20",
     "recommendation_tags": [
       "planar_magnetic",
       "studio_reference",
@@ -19178,7 +18939,7 @@
       299,
       329
     ],
-    "product_url": "https://www.amazon.com/dp/B07X6HKFXN?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=HyperX%20Cloud%20Orbit%20S&tag=gearmatch-20",
     "recommendation_tags": [
       "planar_magnetic",
       "head_tracking",
@@ -19228,7 +18989,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://media.ldlc.com/r1600/ld/products/00/05/42/97/LD0005429710_2.jpg"
   },
   {
     "id": "fifine_h9",
@@ -19239,7 +19001,7 @@
       29,
       39
     ],
-    "product_url": "https://www.amazon.com/dp/B0CJDX3RYZ?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=FIFINE%20H9%20Gaming%20Headset&tag=gearmatch-20",
     "recommendation_tags": [
       "ultra_budget",
       "rgb",
@@ -19299,7 +19061,7 @@
       59,
       79
     ],
-    "product_url": "https://www.amazon.com/dp/B0DFBY2QR3?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=PDP%20Airlite%20Pro%20Wireless%20Headset&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_wireless",
       "ultralight",
@@ -19347,130 +19109,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
-  },
-  {
-    "id": "roccat_nova_pro_wireless",
-    "name": "ROCCAT Nova Pro Wireless",
-    "brand": "ROCCAT",
-    "category": "audio",
-    "price_range_usd": [
-      299,
-      349
-    ],
-    "product_url": "https://www.amazon.com/dp/B0B8YLFPV4?tag=gearmatch-20",
-    "recommendation_tags": [
-      "flagship_wireless",
-      "swappable_battery",
-      "anc",
-      "smart_hub"
-    ],
-    "data_quality": {
-      "data_confidence": "high",
-      "primary_source_type": "lab_test",
-      "source_name": "RTINGS",
-      "last_verified": "2026-03"
     },
-    "core_attributes": {
-      "category_subtype": "headset",
-      "price_tier": "flagship",
-      "platform_fit": [
-        "pc",
-        "playstation"
-      ],
-      "connection_type": [
-        "wireless_2_4_dongle",
-        "bluetooth",
-        "wired_3_5mm"
-      ],
-      "wireless": true,
-      "battery_life_hr": 22,
-      "latency_class": "very_low",
-      "software_support": "great",
-      "eq_support": true,
-      "availability_class": "easy",
-      "audio_type": "headset",
-      "audio_open_back": false,
-      "audio_has_mic": true,
-      "audio_mic_type": "detachable_boom",
-      "audio_mic_quality": "good",
-      "audio_sound_signature": "neutral",
-      "audio_competitive_fps": "good",
-      "audio_immersion": "great",
-      "audio_isolation": "high",
-      "audio_anc": true,
-      "audio_comfort": "good",
-      "audio_weight_g": 346,
-      "audio_needs_amp": "no",
-      "audio_driver_type": "dynamic",
-      "audio_virtual_surround": [
-        "none"
-      ],
-      "audio_repairability": "ok",
-      "audio_value_pick": false
-    }
-  },
-  {
-    "id": "lucidsound_ls50x_gen2",
-    "name": "LucidSound LS50X Gen 2",
-    "brand": "LucidSound",
-    "category": "audio",
-    "price_range_usd": [
-      149,
-      179
-    ],
-    "product_url": "https://www.amazon.com/dp/B0D7JLYQK5?tag=gearmatch-20",
-    "recommendation_tags": [
-      "xbox_wireless",
-      "dual_connectivity",
-      "premium_build",
-      "detachable_mic"
-    ],
-    "data_quality": {
-      "data_confidence": "medium",
-      "primary_source_type": "community_poll",
-      "source_name": "Head-Fi",
-      "last_verified": "2026-03"
-    },
-    "core_attributes": {
-      "category_subtype": "headset",
-      "price_tier": "upper_midrange",
-      "platform_fit": [
-        "pc",
-        "xbox",
-        "mobile"
-      ],
-      "connection_type": [
-        "wireless_2_4_dongle",
-        "bluetooth",
-        "wired_3_5mm"
-      ],
-      "wireless": true,
-      "battery_life_hr": 20,
-      "latency_class": "very_low",
-      "software_support": "basic",
-      "eq_support": false,
-      "availability_class": "easy",
-      "audio_type": "headset",
-      "audio_open_back": false,
-      "audio_has_mic": true,
-      "audio_mic_type": "detachable_boom",
-      "audio_mic_quality": "good",
-      "audio_sound_signature": "warm",
-      "audio_competitive_fps": "good",
-      "audio_immersion": "good",
-      "audio_isolation": "medium",
-      "audio_anc": false,
-      "audio_comfort": "good",
-      "audio_weight_g": 330,
-      "audio_needs_amp": "no",
-      "audio_driver_type": "dynamic",
-      "audio_virtual_surround": [
-        "dolby_atmos"
-      ],
-      "audio_repairability": "ok",
-      "audio_value_pick": false
-    }
+    "image_url": "https://www.firstshop.co.za/cdn/shop/files/049-021-bk-gaming-headsets-1149783107.jpg?v=1742412550&width=1200"
   },
   {
     "id": "sennheiser_hd_620s",
@@ -19481,7 +19121,7 @@
       200,
       300
     ],
-    "product_url": "https://www.amazon.com/dp/B0DGM7QC16?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Sennheiser%20HD%20620S&tag=gearmatch-20",
     "recommendation_tags": [
       "closed_back_audiophile",
       "neutral_tuning",
@@ -19542,7 +19182,7 @@
       400,
       500
     ],
-    "product_url": "https://www.amazon.com/dp/B0BYZ5GXZM?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Sennheiser%20HD%20660S2&tag=gearmatch-20",
     "recommendation_tags": [
       "audiophile_open_back",
       "reference_tuning",
@@ -19602,7 +19242,7 @@
       250,
       310
     ],
-    "product_url": "https://www.amazon.com/dp/B09FTNXDQ1?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Beyerdynamic%20DT%20900%20PRO%20X&tag=gearmatch-20",
     "recommendation_tags": [
       "open_back_studio",
       "wide_soundstage",
@@ -19663,7 +19303,7 @@
       230,
       290
     ],
-    "product_url": "https://www.amazon.com/dp/B09FTN2KQG?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Beyerdynamic%20DT%20700%20PRO%20X&tag=gearmatch-20",
     "recommendation_tags": [
       "closed_back_studio",
       "great_isolation",
@@ -19724,7 +19364,7 @@
       300,
       350
     ],
-    "product_url": "https://www.amazon.com/dp/B00SCMFMHW?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Audio-Technica%20ATH-R70x&tag=gearmatch-20",
     "recommendation_tags": [
       "reference_open_back",
       "lightweight_comfort",
@@ -19784,7 +19424,7 @@
       90,
       130
     ],
-    "product_url": "https://www.amazon.com/dp/B009S332TQ?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Audio-Technica%20ATH-AD700X&tag=gearmatch-20",
     "recommendation_tags": [
       "wide_soundstage",
       "competitive_fps_legend",
@@ -19845,7 +19485,7 @@
       220,
       300
     ],
-    "product_url": "https://www.amazon.com/dp/B077XDWT7X?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=HiFiMAN%20Sundara&tag=gearmatch-20",
     "recommendation_tags": [
       "planar_magnetic_entry",
       "fast_transients",
@@ -19905,7 +19545,7 @@
       350,
       450
     ],
-    "product_url": "https://www.amazon.com/dp/B09KLVGRQP?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=HiFiMAN%20Edition%20XS&tag=gearmatch-20",
     "recommendation_tags": [
       "planar_wide_soundstage",
       "immersive_music",
@@ -19965,7 +19605,7 @@
       350,
       450
     ],
-    "product_url": "https://www.amazon.com/dp/B07QVDM9VN?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=HiFiMAN%20Ananda&tag=gearmatch-20",
     "recommendation_tags": [
       "planar_flagship_sound",
       "expansive_soundstage",
@@ -20025,7 +19665,7 @@
       70,
       110
     ],
-    "product_url": "https://www.amazon.com/dp/B08Z2LGN8Z?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=HiFiMAN%20HE400se&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_planar",
       "great_value",
@@ -20085,7 +19725,7 @@
       200,
       280
     ],
-    "product_url": "https://www.amazon.com/dp/B00DCXWXEI?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=AKG%20K712%20Pro&tag=gearmatch-20",
     "recommendation_tags": [
       "open_back_studio",
       "wide_soundstage",
@@ -20145,7 +19785,7 @@
       80,
       120
     ],
-    "product_url": "https://www.amazon.com/dp/B07WTK1JFZ?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=AKG%20K371&tag=gearmatch-20",
     "recommendation_tags": [
       "harman_target",
       "closed_back_reference",
@@ -20206,7 +19846,7 @@
       120,
       170
     ],
-    "product_url": "https://www.amazon.com/dp/B01N5VHLUG?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Philips%20Fidelio%20X2HR&tag=gearmatch-20",
     "recommendation_tags": [
       "fun_open_back",
       "strong_bass_for_open",
@@ -20267,7 +19907,7 @@
       180,
       250
     ],
-    "product_url": "https://www.amazon.com/dp/B08B4F3FLW?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Philips%20Fidelio%20X3&tag=gearmatch-20",
     "recommendation_tags": [
       "open_back_fidelity",
       "premium_build",
@@ -20316,7 +19956,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://media.ldlc.com/r1600/ld/products/00/05/83/04/LD0005830484_1.jpg"
   },
   {
     "id": "focal_celestee",
@@ -20327,7 +19968,7 @@
       700,
       900
     ],
-    "product_url": "https://www.amazon.com/dp/B08RRNS8NR?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Focal%20Celestee&tag=gearmatch-20",
     "recommendation_tags": [
       "luxury_closed_back",
       "premium_materials",
@@ -20388,7 +20029,7 @@
       900,
       1200
     ],
-    "product_url": "https://www.amazon.com/dp/B09FXLVF2T?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Focal%20Clear%20Mg&tag=gearmatch-20",
     "recommendation_tags": [
       "endgame_open_back",
       "magnesium_driver",
@@ -20448,7 +20089,7 @@
       700,
       800
     ],
-    "product_url": "https://www.amazon.com/dp/B0BLZ2JY5B?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Meze%20Audio%20109%20Pro&tag=gearmatch-20",
     "recommendation_tags": [
       "handcrafted_wood",
       "easy_to_drive",
@@ -20509,7 +20150,7 @@
       270,
       320
     ],
-    "product_url": "https://www.amazon.com/dp/B01A3HVTEE?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Meze%2099%20Classics&tag=gearmatch-20",
     "recommendation_tags": [
       "warm_fun_sound",
       "beautiful_walnut_wood",
@@ -20570,7 +20211,7 @@
       700,
       900
     ],
-    "product_url": "https://www.amazon.com/dp/B09F8N4FXJ?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Dan%20Clark%20Audio%20AEON%202%20Noire&tag=gearmatch-20",
     "recommendation_tags": [
       "planar_closed_back",
       "foldable_portable",
@@ -20631,7 +20272,7 @@
       95,
       125
     ],
-    "product_url": "https://www.amazon.com/dp/B09MDM4K28?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Grado%20SR80x&tag=gearmatch-20",
     "recommendation_tags": [
       "classic_grado_sound",
       "bright_energetic",
@@ -20692,7 +20333,7 @@
       275,
       325
     ],
-    "product_url": "https://www.amazon.com/dp/B09MDM3T7N?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Grado%20SR325x&tag=gearmatch-20",
     "recommendation_tags": [
       "detailed_bright",
       "metal_housing",
@@ -20753,7 +20394,7 @@
       700,
       900
     ],
-    "product_url": "https://www.amazon.com/dp/B07FYS71GJ?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Audeze%20LCD-2%20Classic&tag=gearmatch-20",
     "recommendation_tags": [
       "planar_warmth",
       "rich_bass",
@@ -20813,7 +20454,7 @@
       180,
       220
     ],
-    "product_url": "https://www.amazon.com/dp/B0C4V7YW1Y?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Drop%20%2B%20Sennheiser%20HD%206XX&tag=gearmatch-20",
     "recommendation_tags": [
       "hd650_clone",
       "audiophile_entry",
@@ -20873,7 +20514,7 @@
       70,
       100
     ],
-    "product_url": "https://www.amazon.com/dp/B0BHVQLQ2T?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Drop%20%2B%20HiFiMAN%20HE-X4&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_planar",
       "drop_exclusive",
@@ -20932,7 +20573,7 @@
       35,
       50
     ],
-    "product_url": "https://www.amazon.com/dp/B002LBSEQS?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Samson%20SR850&tag=gearmatch-20",
     "recommendation_tags": [
       "ultra_budget_open_back",
       "semi_open_design",
@@ -20993,7 +20634,7 @@
       25,
       40
     ],
-    "product_url": "https://www.amazon.com/dp/B003JOETX8?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Superlux%20HD%20668B&tag=gearmatch-20",
     "recommendation_tags": [
       "ultra_budget",
       "semi_open_back",
@@ -21042,7 +20683,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://www.thomann.de/thumb/opengraph/pics/prod/240342.jpg"
   },
   {
     "id": "akg_k240_studio",
@@ -21053,7 +20695,7 @@
       50,
       70
     ],
-    "product_url": "https://www.amazon.com/dp/B0001ARCFA?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=AKG%20K240%20Studio&tag=gearmatch-20",
     "recommendation_tags": [
       "studio_classic",
       "semi_open_back",
@@ -21114,7 +20756,7 @@
       35,
       50
     ],
-    "product_url": "https://www.amazon.com/dp/B00001P4ZH?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Koss%20Porta%20Pro&tag=gearmatch-20",
     "recommendation_tags": [
       "legendary_budget",
       "retro_design",
@@ -21175,7 +20817,7 @@
       35,
       50
     ],
-    "product_url": "https://www.amazon.com/dp/B0BSFWQXB2?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Koss%20KPH40&tag=gearmatch-20",
     "recommendation_tags": [
       "utility_player",
       "porta_pro_successor",
@@ -21236,7 +20878,7 @@
       140,
       180
     ],
-    "product_url": "https://www.amazon.com/dp/B0011UB9CQ?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Beyerdynamic%20DT%20990%20Pro&tag=gearmatch-20",
     "recommendation_tags": [
       "studio_classic",
       "wide_soundstage",
@@ -21296,7 +20938,7 @@
       150,
       200
     ],
-    "product_url": "https://www.amazon.com/dp/B001B1QENY?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Beyerdynamic%20DT%20880%20Pro&tag=gearmatch-20",
     "recommendation_tags": [
       "semi_open_reference",
       "balanced_tuning",
@@ -21356,7 +20998,7 @@
       15,
       22
     ],
-    "product_url": "https://www.amazon.com/dp/B09YL6SLNF?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=KZ%20ZSN%20Pro%20X&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_king",
       "v_shaped_fun",
@@ -21418,7 +21060,7 @@
       20,
       30
     ],
-    "product_url": "https://www.amazon.com/dp/B09QHWCWJN?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=KZ%20ZEX%20Pro%20(x%20Crinacle%20CRN)&tag=gearmatch-20",
     "recommendation_tags": [
       "collab_tuning",
       "neutral_leaning",
@@ -21480,7 +21122,7 @@
       25,
       35
     ],
-    "product_url": "https://www.amazon.com/dp/B0C5HHMXM2?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=KZ%20PR1%20Pro&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_planar",
       "detailed_sound",
@@ -21541,7 +21183,7 @@
       10,
       16
     ],
-    "product_url": "https://www.amazon.com/dp/B0BM3TMMW8?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=CCA%20CRA%2B&tag=gearmatch-20",
     "recommendation_tags": [
       "ultra_budget",
       "fun_tuning",
@@ -21595,67 +21237,6 @@
     "image_url": "https://cdn.shopify.com/s/files/1/0741/2180/5964/files/CCA_CRA_Dynamic_Driver_IEM_cable_2.png?v=1768356609"
   },
   {
-    "id": "cca_rhino",
-    "name": "CCA Rhino",
-    "brand": "CCA",
-    "category": "audio",
-    "price_range_usd": [
-      18,
-      28
-    ],
-    "product_url": "https://www.amazon.com/dp/B0CMHVV6TF?tag=gearmatch-20",
-    "recommendation_tags": [
-      "hybrid_driver",
-      "budget_detail",
-      "detachable_cable",
-      "balanced_sound"
-    ],
-    "data_quality": {
-      "data_confidence": "medium",
-      "primary_source_type": "community_poll",
-      "source_name": "Head-Fi",
-      "last_verified": "2026-03"
-    },
-    "core_attributes": {
-      "category_subtype": "iem",
-      "price_tier": "budget",
-      "platform_fit": [
-        "pc",
-        "mobile"
-      ],
-      "connection_type": [
-        "wired_3_5mm"
-      ],
-      "wireless": false,
-      "latency_class": "very_low",
-      "software_support": "none",
-      "eq_support": false,
-      "availability_class": "easy",
-      "audio_type": "iem",
-      "audio_open_back": false,
-      "audio_has_mic": true,
-      "audio_mic_type": "inline",
-      "audio_mic_quality": "ok",
-      "audio_sound_signature": "neutral",
-      "audio_competitive_fps": "good",
-      "audio_immersion": "good",
-      "audio_isolation": "medium",
-      "audio_anc": false,
-      "audio_comfort": "good",
-      "audio_weight_g": 7,
-      "audio_needs_amp": "no",
-      "audio_impedance_ohm": 22,
-      "audio_sensitivity_db": 108,
-      "audio_driver_type": "hybrid",
-      "audio_wireless_codec_support": [],
-      "audio_virtual_surround": [
-        "none"
-      ],
-      "audio_repairability": "good",
-      "audio_value_pick": true
-    }
-  },
-  {
     "id": "trn_mt1_pro",
     "name": "TRN MT1 Pro",
     "brand": "TRN",
@@ -21664,7 +21245,7 @@
       12,
       18
     ],
-    "product_url": "https://www.amazon.com/dp/B0C7J4ZBKD?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=TRN%20MT1%20Pro&tag=gearmatch-20",
     "recommendation_tags": [
       "ultra_budget",
       "warm_smooth",
@@ -21726,7 +21307,7 @@
       10,
       15
     ],
-    "product_url": "https://www.amazon.com/dp/B0CR1D1T5P?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=TRN%20Conch&tag=gearmatch-20",
     "recommendation_tags": [
       "ultra_budget",
       "neutral_tuning",
@@ -21788,7 +21369,7 @@
       10,
       15
     ],
-    "product_url": "https://www.amazon.com/dp/B0BFNP4LQF?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=QKZ%20x%20HBB&tag=gearmatch-20",
     "recommendation_tags": [
       "ultra_budget",
       "hbb_tuned",
@@ -21850,7 +21431,7 @@
       40,
       50
     ],
-    "product_url": "https://www.amazon.com/dp/B09C85YDTX?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Tin%20HiFi%20T2%20Plus&tag=gearmatch-20",
     "recommendation_tags": [
       "neutral_reference",
       "analytical",
@@ -21911,7 +21492,7 @@
       18,
       25
     ],
-    "product_url": "https://www.amazon.com/dp/B0BXGG1PSG?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Tin%20HiFi%20C2&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_neutral",
       "single_dd",
@@ -21972,7 +21553,7 @@
       13,
       18
     ],
-    "product_url": "https://www.amazon.com/dp/B0BLN4TM4K?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Moondrop%20Quarks%20DSP&tag=gearmatch-20",
     "recommendation_tags": [
       "usb_c_dsp",
       "ultra_budget",
@@ -22034,7 +21615,7 @@
       179,
       199
     ],
-    "product_url": "https://www.amazon.com/dp/B09NRFQY3N?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Moondrop%20KATO&tag=gearmatch-20",
     "recommendation_tags": [
       "premium_single_dd",
       "reference_tuning",
@@ -22095,7 +21676,7 @@
       49,
       59
     ],
-    "product_url": "https://www.amazon.com/dp/B0CDJQ4Z2S?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Moondrop%20Dawn&tag=gearmatch-20",
     "recommendation_tags": [
       "built_in_dac",
       "usb_c",
@@ -22145,7 +21726,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0225/2721/3642/products/apos-audio-moondrop-headphone-dac-amp-moondrop-dawn-full-balanced-mini-usb-dac-amp-37166590263532.png?v=1654881380"
   },
   {
     "id": "truthear_shio",
@@ -22156,7 +21738,7 @@
       30,
       40
     ],
-    "product_url": "https://www.amazon.com/dp/B0D1JLVCVQ?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=TRUTHEAR%20Shio&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_reference",
       "crinacle_tuned",
@@ -22217,7 +21799,7 @@
       25,
       35
     ],
-    "product_url": "https://www.amazon.com/dp/B0CNH6KS2D?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Kiwi%20Ears%20Dolce&tag=gearmatch-20",
     "recommendation_tags": [
       "warm_musical",
       "single_dd",
@@ -22278,7 +21860,7 @@
       99,
       129
     ],
-    "product_url": "https://www.amazon.com/dp/B0D3JZN8GC?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Kiwi%20Ears%20Quintet&tag=gearmatch-20",
     "recommendation_tags": [
       "5_driver_hybrid",
       "detailed_resolving",
@@ -22339,7 +21921,7 @@
       20,
       30
     ],
-    "product_url": "https://www.amazon.com/dp/B0CJG1Q58S?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=BLON%20BL-A8%20Prometheus&tag=gearmatch-20",
     "recommendation_tags": [
       "warm_bassy",
       "budget_fun",
@@ -22400,7 +21982,7 @@
       25,
       35
     ],
-    "product_url": "https://www.amazon.com/dp/B0CW1LZJYH?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=BLON%20Z200&tag=gearmatch-20",
     "recommendation_tags": [
       "10mm_dd",
       "warm_musical",
@@ -22461,7 +22043,7 @@
       15,
       22
     ],
-    "product_url": "https://www.amazon.com/dp/B09DFHQDS4?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Tanchjim%20Tanya&tag=gearmatch-20",
     "recommendation_tags": [
       "ultra_budget",
       "dsp_tuned",
@@ -22523,7 +22105,7 @@
       89,
       99
     ],
-    "product_url": "https://www.amazon.com/dp/B09VKDX7MX?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Tripowin%20x%20HBB%20Olina&tag=gearmatch-20",
     "recommendation_tags": [
       "hbb_tuned",
       "harman_target",
@@ -22572,7 +22154,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://www.linsoul.com/cdn/shop/articles/OLINA_cover.jpg?v=1643452098&width=1200"
   },
   {
     "id": "tripowin_piccolo",
@@ -22583,7 +22166,7 @@
       20,
       28
     ],
-    "product_url": "https://www.amazon.com/dp/B0CGDN3KFD?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Tripowin%20Piccolo&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_neutral",
       "lightweight",
@@ -22632,7 +22215,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://www.headphonezone.in/cdn/shop/files/Headphone-Zone-Tripowin-Piccolo-Silver-03.jpg?v=1689685237&width=1200"
   },
   {
     "id": "tripowin_rhombus",
@@ -22643,7 +22227,7 @@
       15,
       20
     ],
-    "product_url": "https://www.amazon.com/dp/B0D2HQNWKR?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Tripowin%20Rhombus&tag=gearmatch-20",
     "recommendation_tags": [
       "ultra_budget",
       "planar_driver",
@@ -22692,7 +22276,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://audio46.com/cdn/shop/products/IMG_6686_f47c1602-5cde-431b-9d99-5e71ad847080_1200x1200.png?v=1762462976"
   },
   {
     "id": "fiio_fh15",
@@ -22703,7 +22288,7 @@
       129,
       149
     ],
-    "product_url": "https://www.amazon.com/dp/B0C3J65X2T?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=FiiO%20FH15&tag=gearmatch-20",
     "recommendation_tags": [
       "hybrid_4_driver",
       "swappable_tuning",
@@ -22764,7 +22349,7 @@
       29,
       39
     ],
-    "product_url": "https://www.amazon.com/dp/B0D4KZSWPY?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=FiiO%20FD11&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_single_dd",
       "bass_forward",
@@ -22825,7 +22410,7 @@
       49,
       59
     ],
-    "product_url": "https://www.amazon.com/dp/B09GY69DP1?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=FiiO%20JH3&tag=gearmatch-20",
     "recommendation_tags": [
       "hybrid_triple",
       "balanced_tuning",
@@ -22874,7 +22459,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://nwzimg.wezhan.net/contents/sitefiles3600/18000638/images/5200480.jpg"
   },
   {
     "id": "dunu_sa6_mk2",
@@ -22885,7 +22471,7 @@
       289,
       329
     ],
-    "product_url": "https://www.amazon.com/dp/B0BXPJFNPJ?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Dunu%20SA6%20MK2&tag=gearmatch-20",
     "recommendation_tags": [
       "6_ba_driver",
       "tuning_switches",
@@ -22946,7 +22532,7 @@
       220,
       260
     ],
-    "product_url": "https://www.amazon.com/dp/B0B3TMDP66?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=LETSHUOER%20EJ07M&tag=gearmatch-20",
     "recommendation_tags": [
       "tribrid_driver",
       "electrostatic_treble",
@@ -23007,7 +22593,7 @@
       99,
       119
     ],
-    "product_url": "https://www.amazon.com/dp/B0C8XQZWDW?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=ThieAudio%20Elixir&tag=gearmatch-20",
     "recommendation_tags": [
       "single_dd",
       "tuning_nozzles",
@@ -23068,7 +22654,7 @@
       99,
       130
     ],
-    "product_url": "https://www.amazon.com/dp/B0CK5PWQS7?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Kinera%20Celest%20Phoenix%20Call&tag=gearmatch-20",
     "recommendation_tags": [
       "tribrid_driver",
       "unique_design",
@@ -23129,7 +22715,7 @@
       25,
       35
     ],
-    "product_url": "https://www.amazon.com/dp/B0D3NRVCK8?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Kinera%20Celest%20Wyvern%20Pro&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_planar",
       "fast_response",
@@ -23190,7 +22776,7 @@
       239,
       279
     ],
-    "product_url": "https://www.amazon.com/dp/B0CGK3RFHD?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=XENNS%20Mangird%20Tea%202&tag=gearmatch-20",
     "recommendation_tags": [
       "6_ba_reference",
       "studio_monitor",
@@ -23251,7 +22837,7 @@
       49,
       59
     ],
-    "product_url": "https://www.amazon.com/dp/B0D5YLXQC9?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=AFUL%20MagicOne&tag=gearmatch-20",
     "recommendation_tags": [
       "single_dd_reference",
       "natural_timbre",
@@ -23312,7 +22898,7 @@
       159,
       199
     ],
-    "product_url": "https://www.amazon.com/dp/B0CR2JKWQ9?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Penon%20Fan%202&tag=gearmatch-20",
     "recommendation_tags": [
       "bone_conduction_hybrid",
       "unique_bass",
@@ -23372,7 +22958,7 @@
       199,
       249
     ],
-    "product_url": "https://www.amazon.com/dp/B07N8K1P7X?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Campfire%20Audio%20Honeydew&tag=gearmatch-20",
     "recommendation_tags": [
       "bass_cannon",
       "single_dd",
@@ -23421,7 +23007,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://www.e-earphone.jp/cdn/shop/files/413989_520215.jpg?v=1741381220"
   },
   {
     "id": "campfire_audio_andromeda_2020",
@@ -23432,7 +23019,7 @@
       999,
       1099
     ],
-    "product_url": "https://www.amazon.com/dp/B0873R34NR?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Campfire%20Audio%20Andromeda%202020&tag=gearmatch-20",
     "recommendation_tags": [
       "flagship_ba",
       "legendary_iem",
@@ -23481,7 +23068,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0844/4225/1545/files/52068-4__72692.1689031171.1280.1280.jpg?v=1769300269"
   },
   {
     "id": "64_audio_u12t",
@@ -23492,7 +23080,7 @@
       1799,
       1999
     ],
-    "product_url": "https://www.amazon.com/dp/B07R5YG28Z?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=64%20Audio%20U12t&tag=gearmatch-20",
     "recommendation_tags": [
       "12_driver_flagship",
       "endgame_iem",
@@ -23553,7 +23141,7 @@
       1299,
       1399
     ],
-    "product_url": "https://www.amazon.com/dp/B08NWMH6ZT?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=64%20Audio%20Nio&tag=gearmatch-20",
     "recommendation_tags": [
       "hybrid_flagship",
       "tia_driver",
@@ -23614,7 +23202,7 @@
       69,
       99
     ],
-    "product_url": "https://www.amazon.com/dp/B004PO10E2?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Shure%20SE215&tag=gearmatch-20",
     "recommendation_tags": [
       "stage_monitor",
       "great_isolation",
@@ -23675,7 +23263,7 @@
       299,
       399
     ],
-    "product_url": "https://www.amazon.com/dp/B0032FMKG0?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Shure%20SE535&tag=gearmatch-20",
     "recommendation_tags": [
       "triple_ba",
       "stage_monitor",
@@ -23736,7 +23324,7 @@
       699,
       899
     ],
-    "product_url": "https://www.amazon.com/dp/B00DHEJKZG?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Shure%20SE846&tag=gearmatch-20",
     "recommendation_tags": [
       "quad_ba_flagship",
       "tuneable_bass",
@@ -23797,7 +23385,7 @@
       99,
       129
     ],
-    "product_url": "https://www.amazon.com/dp/B07NSL5GBT?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Etymotic%20ER2XR&tag=gearmatch-20",
     "recommendation_tags": [
       "deep_insertion",
       "clinical_accuracy",
@@ -23858,7 +23446,7 @@
       279,
       349
     ],
-    "product_url": "https://www.amazon.com/dp/B01GW786FQ?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Etymotic%20ER4XR&tag=gearmatch-20",
     "recommendation_tags": [
       "reference_ba",
       "diffuse_field_target",
@@ -23919,7 +23507,7 @@
       499,
       599
     ],
-    "product_url": "https://www.amazon.com/dp/B09VLP4NMJ?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Westone%20Pro%20X50&tag=gearmatch-20",
     "recommendation_tags": [
       "5_ba_flagship",
       "stage_monitor",
@@ -23980,7 +23568,7 @@
       1099,
       1299
     ],
-    "product_url": "https://www.amazon.com/dp/B097TBJL2W?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Sennheiser%20IE%20900&tag=gearmatch-20",
     "recommendation_tags": [
       "flagship_single_dd",
       "x3r_technology",
@@ -24041,7 +23629,7 @@
       899,
       999
     ],
-    "product_url": "https://www.amazon.com/dp/B07GVFQPX7?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Sony%20IER-M9&tag=gearmatch-20",
     "recommendation_tags": [
       "5_ba_flagship",
       "stage_monitor",
@@ -24102,7 +23690,7 @@
       1499,
       1799
     ],
-    "product_url": "https://www.amazon.com/dp/B07GVFTN5G?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Sony%20IER-Z1R&tag=gearmatch-20",
     "recommendation_tags": [
       "hybrid_flagship",
       "endgame_sony",
@@ -24163,7 +23751,7 @@
       15,
       22
     ],
-    "product_url": "https://www.amazon.com/dp/B0D5ZLVCKM?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=CCA%20FLA&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_planar",
       "fast_transient",
@@ -24225,7 +23813,7 @@
       65,
       85
     ],
-    "product_url": "https://www.amazon.com/dp/B0BZ3CJPG6?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=TRN%20VX%20Pro&tag=gearmatch-20",
     "recommendation_tags": [
       "8_driver_hybrid",
       "detailed_resolving",
@@ -24286,7 +23874,7 @@
       59,
       79
     ],
-    "product_url": "https://www.amazon.com/dp/B0C4FV8Q2P?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Simgot%20EA500&tag=gearmatch-20",
     "recommendation_tags": [
       "tuning_switch",
       "single_dd",
@@ -24347,7 +23935,7 @@
       89,
       109
     ],
-    "product_url": "https://www.amazon.com/dp/B0BVXKZ6MQ?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Penon%20Vortex&tag=gearmatch-20",
     "recommendation_tags": [
       "dual_dd",
       "bass_texture",
@@ -24407,7 +23995,7 @@
       20,
       28
     ],
-    "product_url": "https://www.amazon.com/dp/B0CLVHQ3PV?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=KZ%20PR2&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_planar",
       "semi_open",
@@ -24468,7 +24056,7 @@
       89,
       109
     ],
-    "product_url": "https://www.amazon.com/dp/B0CY5FVL8F?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Tin%20HiFi%20T4%20Plus&tag=gearmatch-20",
     "recommendation_tags": [
       "10mm_dd",
       "neutral_reference",
@@ -24517,7 +24105,8 @@
       ],
       "audio_repairability": "good",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0031/0453/8673/files/1_16712ab3-ec5f-4231-9cb4-254884b82745.jpg?v=1672432572&width=1200"
   },
   {
     "id": "apple_airpods_4",
@@ -24528,7 +24117,7 @@
       84,
       84
     ],
-    "product_url": "https://www.amazon.com/dp/B0DGJ8HB5M?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Apple%20AirPods%204&tag=gearmatch-20",
     "recommendation_tags": [
       "apple_ecosystem",
       "open_ear",
@@ -24590,7 +24179,7 @@
       399,
       549
     ],
-    "product_url": "https://www.amazon.com/dp/B0DGJ7Y4NQ?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Apple%20AirPods%20Max%202%20(USB-C)&tag=gearmatch-20",
     "recommendation_tags": [
       "apple_ecosystem",
       "premium_anc",
@@ -24652,7 +24241,7 @@
       128,
       198
     ],
-    "product_url": "https://www.amazon.com/dp/B09YCTFHGS?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Sony%20LinkBuds%20S%20(WF-LS900N)&tag=gearmatch-20",
     "recommendation_tags": [
       "lightweight",
       "anc",
@@ -24715,7 +24304,7 @@
       199,
       199
     ],
-    "product_url": "https://www.amazon.com/dp/B0DK8TFJBZ?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Sony%20LinkBuds%20Open%20(WF-L910)&tag=gearmatch-20",
     "recommendation_tags": [
       "open_ear",
       "awareness",
@@ -24778,7 +24367,7 @@
       69,
       99
     ],
-    "product_url": "https://www.amazon.com/dp/B0CG5FRFLL?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Samsung%20Galaxy%20Buds%20FE&tag=gearmatch-20",
     "recommendation_tags": [
       "samsung_ecosystem",
       "budget_anc",
@@ -24840,7 +24429,7 @@
       179,
       279
     ],
-    "product_url": "https://www.amazon.com/dp/B0B4PSQHD5?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Bose%20QuietComfort%20Earbuds%20II&tag=gearmatch-20",
     "recommendation_tags": [
       "best_anc",
       "comfort",
@@ -24902,7 +24491,7 @@
       249,
       299
     ],
-    "product_url": "https://www.amazon.com/dp/B0D9STCGY4?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=JBL%20Tour%20Pro%203&tag=gearmatch-20",
     "recommendation_tags": [
       "smart_case",
       "hi_res",
@@ -24965,7 +24554,7 @@
       49,
       79
     ],
-    "product_url": "https://www.amazon.com/dp/B0CG5GRL17?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=JBL%20Tune%20Beam&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_anc",
       "jbl_sound",
@@ -25027,7 +24616,7 @@
       99,
       149
     ],
-    "product_url": "https://www.amazon.com/dp/B0BF4MYB1X?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=JBL%20Live%20Pro%202%20TWS&tag=gearmatch-20",
     "recommendation_tags": [
       "anc",
       "long_battery",
@@ -25089,7 +24678,7 @@
       129,
       179
     ],
-    "product_url": "https://www.amazon.com/dp/B0CQ2WKXWQ?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Sennheiser%20Accentum%20True%20Wireless&tag=gearmatch-20",
     "recommendation_tags": [
       "sennheiser_sound",
       "anc",
@@ -25152,7 +24741,7 @@
       349,
       399
     ],
-    "product_url": "https://www.amazon.com/dp/B0DBR6KLHG?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Bowers%20%26%20Wilkins%20Pi8&tag=gearmatch-20",
     "recommendation_tags": [
       "audiophile",
       "flagship",
@@ -25216,7 +24805,7 @@
       249,
       299
     ],
-    "product_url": "https://www.amazon.com/dp/B0DBR4H6J2?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Bowers%20%26%20Wilkins%20Pi6&tag=gearmatch-20",
     "recommendation_tags": [
       "audiophile",
       "anc",
@@ -25280,7 +24869,7 @@
       79,
       99
     ],
-    "product_url": "https://www.amazon.com/dp/B0D5G6YMQX?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Anker%20Soundcore%20Sleep%20A20&tag=gearmatch-20",
     "recommendation_tags": [
       "sleep",
       "comfort",
@@ -25342,7 +24931,7 @@
       69,
       99
     ],
-    "product_url": "https://www.amazon.com/dp/B0BCJ3KBZX?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=1MORE%20Aero&tag=gearmatch-20",
     "recommendation_tags": [
       "spatial_audio",
       "budget_anc",
@@ -25405,7 +24994,7 @@
       129,
       169
     ],
-    "product_url": "https://www.amazon.com/dp/B09YDZDD2D?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=1MORE%20EVO&tag=gearmatch-20",
     "recommendation_tags": [
       "hi_res",
       "anc",
@@ -25456,7 +25045,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
+    },
+    "image_url": "https://www.jib.co.th/img_master/product/original/2024082710463670143_1.jpg"
   },
   {
     "id": "edifier_neobuds_pro_2",
@@ -25467,7 +25057,7 @@
       99,
       129
     ],
-    "product_url": "https://www.amazon.com/dp/B0CQF3Q8MT?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Edifier%20NeoBuds%20Pro%202&tag=gearmatch-20",
     "recommendation_tags": [
       "hi_res",
       "hybrid_driver",
@@ -25518,7 +25108,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://new-edifier-us-oss.edifier.com/images/20231011/2377694adb35743b4dd06a671889d626.png"
   },
   {
     "id": "edifier_w830nb",
@@ -25529,7 +25120,7 @@
       59,
       79
     ],
-    "product_url": "https://www.amazon.com/dp/B0C1PHJBLF?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Edifier%20W830NB&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_anc",
       "over_ear",
@@ -25593,7 +25184,7 @@
       79,
       99
     ],
-    "product_url": "https://www.amazon.com/dp/B0CXPDWLQP?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=OnePlus%20Buds%203&tag=gearmatch-20",
     "recommendation_tags": [
       "android",
       "anc",
@@ -25656,7 +25247,7 @@
       159,
       179
     ],
-    "product_url": "https://www.amazon.com/dp/B0DFL5V7W3?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=OnePlus%20Buds%20Pro%203&tag=gearmatch-20",
     "recommendation_tags": [
       "premium_anc",
       "hi_res",
@@ -25718,7 +25309,7 @@
       139,
       169
     ],
-    "product_url": "https://www.amazon.com/dp/B0DKH1R5NZ?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Xiaomi%20Buds%205%20Pro&tag=gearmatch-20",
     "recommendation_tags": [
       "hi_res",
       "strong_anc",
@@ -25781,7 +25372,7 @@
       179,
       199
     ],
-    "product_url": "https://www.amazon.com/dp/B0C83TQ93D?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Marshall%20Motif%20II%20A.N.C.&tag=gearmatch-20",
     "recommendation_tags": [
       "style",
       "anc",
@@ -25844,7 +25435,7 @@
       299,
       349
     ],
-    "product_url": "https://www.amazon.com/dp/B0DFGR2NQP?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Devialet%20Gemini%20II&tag=gearmatch-20",
     "recommendation_tags": [
       "audiophile",
       "flagship",
@@ -25908,7 +25499,7 @@
       179,
       229
     ],
-    "product_url": "https://www.amazon.com/dp/B0C2QLGS43?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Technics%20EAH-AZ60M2&tag=gearmatch-20",
     "recommendation_tags": [
       "hi_res",
       "anc",
@@ -25971,7 +25562,7 @@
       99,
       149
     ],
-    "product_url": "https://www.amazon.com/dp/B0CNFLHK1W?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=JBL%20Quantum%20TWS&tag=gearmatch-20",
     "recommendation_tags": [
       "gaming",
       "low_latency",
@@ -26037,7 +25628,7 @@
       89,
       119
     ],
-    "product_url": "https://www.amazon.com/dp/B0CWXK4G2D?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=HyperX%20Cloud%20MIX%20Buds&tag=gearmatch-20",
     "recommendation_tags": [
       "gaming",
       "low_latency",
@@ -26091,72 +25682,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": false
-    }
-  },
-  {
-    "id": "asus_rog_cetra_true_wireless_pro",
-    "name": "ASUS ROG Cetra True Wireless Pro",
-    "brand": "ASUS",
-    "category": "audio",
-    "price_range_usd": [
-      179,
-      199
-    ],
-    "product_url": "https://www.amazon.com/dp/B0CTGG1HJC?tag=gearmatch-20",
-    "recommendation_tags": [
-      "gaming",
-      "low_latency",
-      "anc"
-    ],
-    "data_quality": {
-      "data_confidence": "medium",
-      "primary_source_type": "manufacturer",
-      "source_name": "manufacturer",
-      "last_verified": "2026-03"
     },
-    "core_attributes": {
-      "category_subtype": "earbud",
-      "price_tier": "upper_midrange",
-      "platform_fit": [
-        "pc",
-        "mobile"
-      ],
-      "connection_type": [
-        "bluetooth",
-        "wireless_2_4_dongle"
-      ],
-      "wireless": true,
-      "battery_life_hr": 5.5,
-      "latency_class": "low",
-      "software_support": "good",
-      "eq_support": true,
-      "availability_class": "easy",
-      "audio_type": "earbud",
-      "audio_open_back": false,
-      "audio_has_mic": true,
-      "audio_mic_type": "integrated",
-      "audio_mic_quality": "ok",
-      "audio_sound_signature": "v_shaped",
-      "audio_competitive_fps": "good",
-      "audio_immersion": "good",
-      "audio_isolation": "high",
-      "audio_anc": true,
-      "audio_comfort": "good",
-      "audio_weight_g": 5.9,
-      "audio_needs_amp": "no",
-      "audio_driver_type": "dynamic",
-      "audio_wireless_codec_support": [
-        "sbc",
-        "aac",
-        "aptx",
-        "aptx_adaptive"
-      ],
-      "audio_virtual_surround": [
-        "none"
-      ],
-      "audio_repairability": "poor",
-      "audio_value_pick": false
-    }
+    "image_url": "https://webobjects2.cdw.com/is/image/CDW/7220694?$product-main$"
   },
   {
     "id": "earfun_free_pro_3",
@@ -26167,7 +25694,7 @@
       59,
       79
     ],
-    "product_url": "https://www.amazon.com/dp/B0CHS3856Y?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=EarFun%20Free%20Pro%203&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_anc",
       "hi_res",
@@ -26219,7 +25746,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://api.myearfun.com/image/product/459qjfq5oi3.png"
   },
   {
     "id": "earfun_air_pro_4",
@@ -26230,7 +25758,7 @@
       69,
       79
     ],
-    "product_url": "https://www.amazon.com/dp/B0D7Q2C4PY?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=EarFun%20Air%20Pro%204&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_anc",
       "multipoint",
@@ -26294,7 +25822,7 @@
       25,
       35
     ],
-    "product_url": "https://www.amazon.com/dp/B0C7KM4NZX?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Moondrop%20Space%20Travel&tag=gearmatch-20",
     "recommendation_tags": [
       "budget",
       "audiophile_tuning",
@@ -26356,7 +25884,7 @@
       15,
       25
     ],
-    "product_url": "https://www.amazon.com/dp/B09YL8SNQT?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=QCY%20T13&tag=gearmatch-20",
     "recommendation_tags": [
       "ultra_budget",
       "long_battery",
@@ -26418,7 +25946,7 @@
       29,
       39
     ],
-    "product_url": "https://www.amazon.com/dp/B0C2YZZY65?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=QCY%20HT07%20ArcBuds&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_anc",
       "value",
@@ -26468,7 +25996,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://powerhouseexpress.com.pk/cdn/shop/files/qcy-ht-07-arc-buds-anc-wireless-earbuds_7cce5ceb-225e-4d5b-b0f7-cdb0a6d8f2b4.webp?v=1747327904"
   },
   {
     "id": "tozo_nc9",
@@ -26479,7 +26008,7 @@
       39,
       49
     ],
-    "product_url": "https://www.amazon.com/dp/B09GTBK4NW?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=TOZO%20NC9&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_anc",
       "value",
@@ -26541,7 +26070,7 @@
       22,
       32
     ],
-    "product_url": "https://www.amazon.com/dp/B09CTZRY6Q?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=TOZO%20T12&tag=gearmatch-20",
     "recommendation_tags": [
       "ultra_budget",
       "wireless_charging",
@@ -26603,7 +26132,7 @@
       25,
       35
     ],
-    "product_url": "https://www.amazon.com/dp/B0B8BJMS8N?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=KZ%20AZ09%20Pro&tag=gearmatch-20",
     "recommendation_tags": [
       "bluetooth_adapter",
       "iem_upgrade",
@@ -26666,7 +26195,7 @@
       95,
       95
     ],
-    "product_url": "https://www.amazon.com/dp/B0D64VGD6P?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Samsung%20Galaxy%20Buds3&tag=gearmatch-20",
     "recommendation_tags": [
       "samsung_ecosystem",
       "anc",
@@ -26728,7 +26257,7 @@
       99,
       149
     ],
-    "product_url": "https://www.amazon.com/dp/B0B5VCV2S6?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Jabra%20Elite%205&tag=gearmatch-20",
     "recommendation_tags": [
       "calls",
       "anc",
@@ -26792,7 +26321,7 @@
       249,
       299
     ],
-    "product_url": "https://www.amazon.com/dp/B0C1D5546N?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=JBL%20Tour%20One%20M2&tag=gearmatch-20",
     "recommendation_tags": [
       "spatial_audio",
       "anc",
@@ -26858,7 +26387,7 @@
       129,
       199
     ],
-    "product_url": "https://www.amazon.com/dp/B0CTP8K4M5?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=JBL%20Live%20770NC&tag=gearmatch-20",
     "recommendation_tags": [
       "anc",
       "long_battery",
@@ -26923,7 +26452,7 @@
       299,
       349
     ],
-    "product_url": "https://www.amazon.com/dp/B0D5R9K9GK?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Marshall%20Monitor%20III%20A.N.C.&tag=gearmatch-20",
     "recommendation_tags": [
       "style",
       "anc",
@@ -26990,7 +26519,7 @@
       99,
       149
     ],
-    "product_url": "https://www.amazon.com/dp/B0D5R8HGHB?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Marshall%20Major%20V&tag=gearmatch-20",
     "recommendation_tags": [
       "style",
       "long_battery",
@@ -27056,7 +26585,7 @@
       119,
       149
     ],
-    "product_url": "https://www.amazon.com/dp/B0CHFHG1QN?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Edifier%20WH950NB&tag=gearmatch-20",
     "recommendation_tags": [
       "value_anc",
       "hi_res",
@@ -27122,7 +26651,7 @@
       79,
       99
     ],
-    "product_url": "https://www.amazon.com/dp/B0C6KKCZ1G?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Soundcore%20Anker%20Soundcore%20Space%20One&tag=gearmatch-20",
     "recommendation_tags": [
       "value_anc",
       "long_battery",
@@ -27188,7 +26717,7 @@
       129,
       199
     ],
-    "product_url": "https://www.amazon.com/dp/B08F2562YJ?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Skullcandy%20Crusher%20Evo&tag=gearmatch-20",
     "recommendation_tags": [
       "bass_heavy",
       "haptic_bass",
@@ -27253,7 +26782,7 @@
       79,
       129
     ],
-    "product_url": "https://www.amazon.com/dp/B0BTDV82V8?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Skullcandy%20Hesh%20ANC&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_anc",
       "bass",
@@ -27306,7 +26835,8 @@
       ],
       "audio_repairability": "poor",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://sidewalk-pro.s3-us-west-2.amazonaws.com/images/fb079301-fabe-4311-9d1c-1813c161ee07"
   },
   {
     "id": "audio_technica_ath_m20xbt",
@@ -27317,7 +26847,7 @@
       79,
       99
     ],
-    "product_url": "https://www.amazon.com/dp/B0B68MBZPX?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Audio-Technica%20ATH-M20xBT&tag=gearmatch-20",
     "recommendation_tags": [
       "studio_sound",
       "value",
@@ -27382,7 +26912,7 @@
       49,
       59
     ],
-    "product_url": "https://www.amazon.com/dp/B09RGK2Q9G?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Audio-Technica%20ATH-S220BT&tag=gearmatch-20",
     "recommendation_tags": [
       "budget",
       "lightweight",
@@ -27447,7 +26977,7 @@
       52,
       79
     ],
-    "product_url": "https://www.amazon.com/dp/B0BJ6KSFVH?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=1MORE%20SonoFlow%20HC905&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_anc",
       "ldac",
@@ -27501,7 +27031,8 @@
       ],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://cdnp2.stackassets.com/02a0fbe9fdc357a157799101ea260124e68fb422/store/6a514d9a36cd22a6d28d9848cecc07af899d7072280daa506cd3d3ea88a7/01-ID_17c46592-7004-4cb9-ba94-672b71ada7da_650x650.jpg"
   },
   {
     "id": "bowers_wilkins_px7_s2e",
@@ -27512,7 +27043,7 @@
       299,
       399
     ],
-    "product_url": "https://www.amazon.com/dp/B0CD2S2D4N?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Bowers%20%26%20Wilkins%20Px7%20S2e&tag=gearmatch-20",
     "recommendation_tags": [
       "audiophile",
       "anc",
@@ -27578,7 +27109,7 @@
       799,
       999
     ],
-    "product_url": "https://www.amazon.com/dp/B0BQTFXH5T?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Mark%20Levinson%20No.%205909&tag=gearmatch-20",
     "recommendation_tags": [
       "audiophile",
       "flagship",
@@ -27645,7 +27176,7 @@
       49,
       69
     ],
-    "product_url": "https://www.amazon.com/dp/B0BZJ86SPS?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=JLab%20Studio%20ANC&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_anc",
       "value",
@@ -27710,7 +27241,7 @@
       29,
       39
     ],
-    "product_url": "https://www.amazon.com/dp/B0CVNL1QPM?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=JLab%20Go%20Work%20Pop&tag=gearmatch-20",
     "recommendation_tags": [
       "budget",
       "work_calls",
@@ -27774,7 +27305,7 @@
       149,
       179
     ],
-    "product_url": "https://www.amazon.com/dp/B0CCZFK3XL?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Sennheiser%20Accentum%20Wireless&tag=gearmatch-20",
     "recommendation_tags": [
       "anc",
       "sennheiser_sound",
@@ -27840,7 +27371,7 @@
       148,
       198
     ],
-    "product_url": "https://www.amazon.com/dp/B0CXL4FQBJ?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Sony%20ULT%20WEAR%20Wireless&tag=gearmatch-20",
     "recommendation_tags": [
       "extra_bass",
       "anc",
@@ -27898,69 +27429,6 @@
     "image_url": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/ULTWEAR-ISO.png?v=1762466901"
   },
   {
-    "id": "jbl_tune_520bt_v2",
-    "name": "JBL Tune 520BT v2",
-    "brand": "JBL",
-    "category": "audio",
-    "price_range_usd": [
-      39,
-      49
-    ],
-    "product_url": "https://www.amazon.com/dp/B0C1DL3VZ5?tag=gearmatch-20",
-    "recommendation_tags": [
-      "budget",
-      "jbl_sound",
-      "lightweight"
-    ],
-    "data_quality": {
-      "data_confidence": "medium",
-      "primary_source_type": "manufacturer",
-      "source_name": "manufacturer",
-      "last_verified": "2026-03"
-    },
-    "core_attributes": {
-      "category_subtype": "headphone",
-      "price_tier": "budget",
-      "platform_fit": [
-        "pc",
-        "mobile",
-        "mac"
-      ],
-      "connection_type": [
-        "bluetooth"
-      ],
-      "wireless": true,
-      "battery_life_hr": 57,
-      "latency_class": "high",
-      "software_support": "good",
-      "eq_support": true,
-      "availability_class": "easy",
-      "audio_type": "headphone",
-      "audio_open_back": false,
-      "audio_has_mic": true,
-      "audio_mic_type": "integrated",
-      "audio_mic_quality": "ok",
-      "audio_sound_signature": "bassy",
-      "audio_competitive_fps": "poor",
-      "audio_immersion": "ok",
-      "audio_isolation": "medium",
-      "audio_anc": false,
-      "audio_comfort": "ok",
-      "audio_weight_g": 155,
-      "audio_needs_amp": "no",
-      "audio_driver_type": "dynamic",
-      "audio_wireless_codec_support": [
-        "sbc",
-        "aac"
-      ],
-      "audio_virtual_surround": [
-        "none"
-      ],
-      "audio_repairability": "poor",
-      "audio_value_pick": true
-    }
-  },
-  {
     "id": "apple_airpods_max_1",
     "name": "Apple AirPods Max (1st Gen)",
     "brand": "Apple",
@@ -27969,7 +27437,7 @@
       399,
       549
     ],
-    "product_url": "https://www.amazon.com/dp/B08PZHYWJS?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Apple%20AirPods%20Max%20(1st%20Gen)&tag=gearmatch-20",
     "recommendation_tags": [
       "apple_ecosystem",
       "premium_anc",
@@ -28032,7 +27500,7 @@
       129,
       169
     ],
-    "product_url": "https://www.amazon.com/dp/B0DCZQNR18?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Soundcore%20Anker%20Soundcore%20Space%20One%20Pro&tag=gearmatch-20",
     "recommendation_tags": [
       "anc",
       "value",
@@ -28098,7 +27566,7 @@
       59,
       79
     ],
-    "product_url": "https://www.amazon.com/dp/B0CM1BQWC5?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Status%20Audio%20Between%203ANC&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_anc",
       "neutral_sound",
@@ -28163,7 +27631,7 @@
       39,
       59
     ],
-    "product_url": "https://www.amazon.com/dp/B0BG7YPZRW?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=OneOdio%20A10&tag=gearmatch-20",
     "recommendation_tags": [
       "budget_anc",
       "value",
@@ -28228,7 +27696,7 @@
       249,
       349
     ],
-    "product_url": "https://www.amazon.com/dp/B09N3XJJQS?tag=gearmatch-20",
+    "product_url": "https://www.amazon.com/s?k=Technics%20EAH-A800&tag=gearmatch-20",
     "recommendation_tags": [
       "anc",
       "audiophile",

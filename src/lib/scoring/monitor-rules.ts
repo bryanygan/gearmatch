@@ -413,7 +413,6 @@ export const budgetMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> = 
     }
 
     // Check if close to budget
-    const _allMatchingTiers = budgetPrefs.flatMap((b) => budgetToTiers[b] || []);
     const tierOrder = ["budget", "lower_midrange", "midrange", "upper_midrange", "premium", "flagship"];
     const productTierIndex = tierOrder.indexOf(priceTier);
     const isAboveBudget = budgetPrefs.includes("budget") && productTierIndex >= 3;
@@ -456,7 +455,6 @@ export const colorAccuracyRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> 
 
     const srgbCoverage = attrs.monitor_srgb_coverage || 0;
     const adobeRgb = attrs.monitor_adobe_rgb_coverage || 0;
-    const _dciP3 = attrs.monitor_dci_p3_coverage || 0;
     const colorScore = attrs.monitor_color_accuracy_score || 0;
     const accuracy = attrs.monitor_color_accuracy;
 

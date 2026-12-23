@@ -8,7 +8,7 @@ describe("cn utility", () => {
   });
 
   it("handles conditional classes", () => {
-    const result = cn("base", false && "hidden", true && "visible");
+    const result = cn("base", { hidden: false, visible: true });
     expect(result).toBe("base visible");
   });
 

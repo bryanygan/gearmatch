@@ -1,3 +1,4 @@
+import { priceLabel } from "@/lib/price";
 /**
  * useLoadoutState — state manager for the radial buy menu.
  *
@@ -19,7 +20,7 @@ import {
 } from "@/data/products";
 import { CURATED_LOADOUTS } from "@/data/curated-loadouts";
 import { useQuery } from "@tanstack/react-query";
-import { encodeLoadoutUrl } from "@/utils/loadout-url";
+import { encodeLoadoutUrl, loadoutAliases } from "@/utils/loadout-url";
 
 // ─── Constants ───────────────────────────────────────────────────────────────
 
@@ -141,7 +142,9 @@ function useAllProducts() {
     return map;
   }, [mice.data, audio.data, keyboards.data, monitors.data]);
 
-  return productMap;
+  const allLoaded = Boolean(mice.data && audio.data && keyboards.data && monitors.data);
+
+  return { productMap, allLoaded };
 }
 
 // ─── Initialiser (runs once) ─────────────────────────────────────────────────
@@ -155,7 +158,8 @@ function buildInitialState(urlProductIds?: string[]): InitialState {
   // Priority 1: URL params
   if (urlProductIds && urlProductIds.length > 0) {
     const items = new Map<string, LoadoutItem>();
-    for (const id of urlProductIds) {
+    for (const rawId of urlProductIds) {
+      const id = loadoutAliases.get(rawId) ?? rawId;
       // Category will be resolved once products load — use a placeholder
       items.set(id, { productId: id, category: "mouse", addedAt: Date.now() });
     }
@@ -167,7 +171,8 @@ function buildInitialState(urlProductIds?: string[]): InitialState {
   if (stored && stored.items.length > 0) {
     const items = new Map<string, LoadoutItem>();
     for (const item of stored.items) {
-      items.set(item.productId, item);
+      const productId = loadoutAliases.get(item.productId) ?? item.productId;
+      items.set(productId, { ...item, productId });
     }
     return { items, activeCuratedLoadout: stored.activeCuratedLoadout };
   }
@@ -196,7 +201,7 @@ export interface LoadoutState {
   getShareUrl: () => string;
 
   /* computed */
-  totalPriceRange: [number, number];
+  totalPriceLabel: string;
   itemCount: number;
   itemsByCategory: Record<LoadoutCategory, LoadoutItem[]>;
   productMap: Map<string, Product>;
@@ -215,11 +220,11 @@ export function useLoadoutState(urlProductIds?: string[]): LoadoutState {
   >(() => initialState.activeCuratedLoadout);
   const [isModified, setIsModified] = useState(false);
 
-  const productMap = useAllProducts();
+  const { productMap, allLoaded } = useAllProducts();
 
   // ── Fix up categories for URL-hydrated items as products load ─────────
   // Runs on every productMap change so items from late-loading categories
-  // still get corrected. Items whose products haven't loaded yet are kept.
+  // still get corrected. Items are kept until all categories have loaded.
   useEffect(() => {
     if (productMap.size === 0) return;
     setLoadoutItems((prev) => {
@@ -227,8 +232,15 @@ export function useLoadoutState(urlProductIds?: string[]): LoadoutState {
       const next = new Map(prev);
       for (const [id, item] of next) {
         const product = productMap.get(id);
-        // Skip items whose product data hasn't loaded yet
-        if (!product) continue;
+        if (!product) {
+          // Saved or shared items can outlive their product. Only drop them once
+          // every category has loaded; until then the data may just be pending.
+          if (allLoaded) {
+            next.delete(id);
+            changed = true;
+          }
+          continue;
+        }
         if (
           VALID_CATEGORIES.includes(product.category as LoadoutCategory) &&
           product.category !== item.category
@@ -243,7 +255,7 @@ export function useLoadoutState(urlProductIds?: string[]): LoadoutState {
       if (!changed) return prev;
       return next;
     });
-  }, [productMap]);
+  }, [productMap, allLoaded]);
 
   // ── Persist to localStorage on every change ────────────────────────────
   useEffect(() => {
@@ -328,17 +340,20 @@ export function useLoadoutState(urlProductIds?: string[]): LoadoutState {
 
   // ── Computed ─────────────────────────────────────────────────────────────
 
-  const totalPriceRange = useMemo<[number, number]>(() => {
+  const totalPriceLabel = useMemo(() => {
     let min = 0;
     let max = 0;
-    for (const [id] of loadoutItems) {
+    let partial = false;
+    for (const id of loadoutItems.keys()) {
       const product = productMap.get(id);
-      if (product) {
-        min += product.price_range_usd[0];
-        max += product.price_range_usd[1];
-      }
+      if (!product) return "Loading prices…";
+      const [low, high] = product.price_range_usd;
+      if (!high) partial = true;
+      min += low;
+      max += high;
     }
-    return [min, max];
+    const price = priceLabel(min, max);
+    return partial && max > 0 ? "Subtotal " + price : price;
   }, [loadoutItems, productMap]);
 
   const itemCount = loadoutItems.size;
@@ -371,7 +386,7 @@ export function useLoadoutState(urlProductIds?: string[]): LoadoutState {
     loadCuratedLoadout,
     clearAll,
     getShareUrl,
-    totalPriceRange,
+    totalPriceLabel,
     itemCount,
     itemsByCategory,
     productMap,

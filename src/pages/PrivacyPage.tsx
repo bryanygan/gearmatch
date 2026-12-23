@@ -22,7 +22,7 @@ const PrivacyPage = () => {
               Your privacy matters. Here's exactly how we handle your information.
             </p>
             <p className="text-sm text-muted-foreground mt-4">
-              Last updated: March 2026
+              Last updated: December 2026
             </p>
           </div>
         </div>
@@ -55,16 +55,17 @@ const PrivacyPage = () => {
                   <p>
                     <strong className="text-foreground">Quiz Answers:</strong> When you
                     take a quiz, your answers are encoded in the URL. This allows you to
-                    bookmark and share your results. We do not store your quiz answers on
-                    our servers. Until you finish, your answers are also kept in your
-                    browser's localStorage so you can resume; they are removed when you
-                    see your results or start over.
+                    bookmark and share your results. Anyone with the link can see
+                    those answers. Unfinished quizzes are saved in your browser so
+                    you can resume them for up to 30 days. Finishing or discarding
+                    a saved quiz removes it from local storage.
                   </p>
                   <p>
                     <strong className="text-foreground">Loadout Preferences:</strong> If
                     you use the Loadout Builder, your selected products are saved in your
-                    browser's localStorage. This data never leaves your device — it is
-                    never transmitted to our servers.
+                    browser. Shared loadout URLs include the selected product IDs.
+                    Opening a shared quiz or loadout link sends its URL to our
+                    hosting provider.
                   </p>
                   <p>
                     <strong className="text-foreground">Analytics Data:</strong> We use
@@ -76,11 +77,11 @@ const PrivacyPage = () => {
                   </p>
                   <p>
                     <strong className="text-foreground">Error Reports (Sentry):</strong>{" "}
-                    We use Sentry (sentry.io) for application error monitoring. When an
-                    error occurs in your browser, Sentry automatically collects your IP
-                    address, browser type, operating system, device information, and a
-                    technical report of the error (stack trace). This data is used solely
-                    to identify and fix bugs. Sentry retains error data for up to 90 days.
+                    When enabled, Sentry receives technical error reports, including
+                    the error type and stack locations. We remove request details,
+                    query strings and navigation history from these reports. We do
+                    not record session replays. Sentry processes your IP address
+                    when receiving a report. Sentry retains error data for up to 90 days.
                     See{" "}
                     <a
                       href="https://sentry.io/privacy/"
@@ -165,8 +166,7 @@ const PrivacyPage = () => {
                       <span className="text-accent mt-1">•</span>
                       <span>
                         <strong className="text-foreground">Sentry</strong> — error
-                        monitoring. Receives your IP address, browser/device info, and
-                        crash reports when application errors occur. Data retained up to
+                        monitoring. Receives diagnostic reports when application errors occur. Data retained up to
                         90 days. See{" "}
                         <a
                           href="https://sentry.io/privacy/"

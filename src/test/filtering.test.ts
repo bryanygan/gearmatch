@@ -8,13 +8,11 @@ import {
 import {
   micFilter,
   wirelessFilter as audioWirelessFilter,
-  audioPreFilters,
 } from "@/lib/filtering/audio-filters";
-import { connectivityFilter, keyboardPreFilters } from "@/lib/filtering/keyboard-filters";
+import { connectivityFilter } from "@/lib/filtering/keyboard-filters";
 import {
   resolutionFilter,
   sizeFilter,
-  monitorPreFilters,
 } from "@/lib/filtering/monitor-filters";
 import type { MouseProduct, AudioProduct, KeyboardProduct } from "@/types/products";
 import type { MonitorProduct } from "@/types/monitor";
@@ -185,8 +183,8 @@ const createMockMonitor = (
     monitor_curved: false,
     monitor_curve_radius_mm: undefined,
     monitor_hdr_level: "basic",
-    monitor_peak_brightness_nits: 400,
-    monitor_color_accuracy_tier: "good",
+    monitor_peak_brightness: 400,
+    monitor_color_accuracy: "good",
     monitor_srgb_coverage: 99,
     monitor_adobe_rgb_coverage: undefined,
     monitor_dci_p3_coverage: undefined,
@@ -209,7 +207,7 @@ const createMockMonitor = (
     monitor_value_pick: false,
     ...overrides,
   },
-});
+} as unknown as MonitorProduct);
 
 const baseMouseAnswers: MouseQuizAnswers = {
   "hand-size": "medium",

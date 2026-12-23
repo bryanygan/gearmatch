@@ -35,12 +35,12 @@ export default function MobileLoadoutBar({ state }: MobileLoadoutBarProps) {
       >
         <div className="flex h-[60px] items-center justify-between border-t border-slate-700/50 bg-slate-950/90 px-4 backdrop-blur-md">
           {/* Totals */}
-          <div className="flex items-baseline gap-3">
+          <div className="flex flex-col sm:flex-row sm:items-baseline sm:gap-3">
             <span className="font-mono text-sm text-slate-200">
               {state.itemCount} {state.itemCount === 1 ? "item" : "items"}
             </span>
             <span className="font-mono text-sm font-bold text-emerald-400">
-              ${state.totalPriceRange[0].toLocaleString()}–${state.totalPriceRange[1].toLocaleString()}
+              {state.totalPriceLabel}
             </span>
           </div>
 
@@ -73,7 +73,7 @@ export default function MobileLoadoutBar({ state }: MobileLoadoutBarProps) {
             <LoadoutSummary
               itemsByCategory={state.itemsByCategory}
               productMap={state.productMap}
-              totalPriceRange={state.totalPriceRange}
+              totalPriceLabel={state.totalPriceLabel}
               itemCount={state.itemCount}
               onRemoveItem={state.removeItem}
               onClearAll={state.clearAll}

@@ -184,10 +184,10 @@ const faqCategories: FAQCategory[] = [
             <p className="mb-3">We currently have 2,300+ products across 4 categories:</p>
             <ul className="list-disc list-inside space-y-1 mb-3">
               <li>
-                <strong>Mice</strong>: 1,154 products
+                <strong>Mice</strong>: 1,153 products
               </li>
               <li>
-                <strong>Audio</strong>: 484 products (headsets, headphones, IEMs, earbuds)
+                <strong>Audio</strong>: 475 products (headsets, headphones, IEMs, earbuds)
               </li>
               <li>
                 <strong>Keyboards</strong>: 312 products

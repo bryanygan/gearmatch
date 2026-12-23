@@ -1,3 +1,4 @@
+import { priceLabel } from "@/lib/price";
 import { useState } from "react";
 import {
   Mouse,
@@ -72,7 +73,7 @@ function formatRetailerName(key: string): string {
 export interface LoadoutSummaryProps {
   itemsByCategory: Record<LoadoutCategory, LoadoutItem[]>;
   productMap: Map<string, Product>;
-  totalPriceRange: [number, number];
+  totalPriceLabel: string;
   itemCount: number;
   onRemoveItem: (productId: string) => void;
   onClearAll: () => void;
@@ -84,7 +85,7 @@ export interface LoadoutSummaryProps {
 export default function LoadoutSummary({
   itemsByCategory,
   productMap,
-  totalPriceRange,
+  totalPriceLabel,
   itemCount,
   onRemoveItem,
   onClearAll,
@@ -118,6 +119,10 @@ export default function LoadoutSummary({
       }
     }
   };
+
+  const hasUnpricedItems = Array.from(loadoutItems.keys()).some(
+    (id) => productMap.get(id)?.price_range_usd[1] === 0,
+  );
 
   // Check for discontinued items
   const discontinuedItems = Array.from(loadoutItems.values()).filter((item) => {
@@ -183,12 +188,7 @@ export default function LoadoutSummary({
                     const product = productMap.get(item.productId);
                     if (!product) return null;
                     const [min, max] = product.price_range_usd;
-                    const price =
-                      min === 0 && max === 0
-                        ? "Price N/A"
-                        : min === max
-                          ? `$${min}`
-                          : `$${min}–$${max}`;
+                    const price = priceLabel(min, max);
                     return (
                       <div
                         key={item.productId}
@@ -236,10 +236,16 @@ export default function LoadoutSummary({
           </span>
           {itemCount > 0 && (
             <span className="text-sm font-mono font-bold text-emerald-400">
-              ${totalPriceRange[0].toLocaleString()}–${totalPriceRange[1].toLocaleString()}
+              {totalPriceLabel}
             </span>
           )}
         </div>
+
+        {itemCount > 0 && (
+          <p className="mb-3 text-[11px] text-slate-400">
+            Prices are approximate{hasUnpricedItems && ", and items without prices are excluded"}.
+          </p>
+        )}
 
         {/* Action buttons */}
         <div className="flex items-center gap-2">
@@ -330,7 +336,7 @@ function RetailerLinks({ product }: { product: Product }) {
       <a
         href={safePrimaryUrl}
         target="_blank"
-        rel="noopener noreferrer" referrerPolicy="no-referrer"
+        rel="sponsored noopener"
         className="shrink-0 rounded p-1 text-slate-500 hover:bg-slate-700 hover:text-slate-300 transition-colors"
         aria-label={`View ${product.name}`}
       >
@@ -359,14 +365,14 @@ function RetailerLinks({ product }: { product: Product }) {
         <p className="px-2 py-1 text-[10px] font-mono font-bold uppercase tracking-wider text-slate-500">
           Buy from
         </p>
-        <p className="px-2 pb-1 text-[9px] text-slate-600">
+        <p className="px-2 pb-1 text-[11px] text-slate-400">
           affiliate links — same price for you
         </p>
         {safePrimaryUrl && (
           <a
             href={safePrimaryUrl}
             target="_blank"
-            rel="noopener noreferrer" referrerPolicy="no-referrer"
+            rel="sponsored noopener"
             className="flex items-center gap-2 rounded-md px-2 py-1.5 text-xs text-slate-200 hover:bg-slate-800 transition-colors"
           >
             <ExternalLink size={11} className="shrink-0 text-slate-500" />
@@ -382,7 +388,7 @@ function RetailerLinks({ product }: { product: Product }) {
                 key={key}
                 href={safeUrl}
                 target="_blank"
-                rel="noopener noreferrer" referrerPolicy="no-referrer"
+                rel="sponsored noopener"
                 className="flex items-center gap-2 rounded-md px-2 py-1.5 text-xs text-slate-200 hover:bg-slate-800 transition-colors"
               >
                 <ExternalLink size={11} className="shrink-0 text-slate-500" />

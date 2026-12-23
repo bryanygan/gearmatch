@@ -1,3 +1,4 @@
+import { priceLabel } from "@/lib/price";
 import React, { useRef, useEffect, useState } from "react";
 import {
   Check,
@@ -14,7 +15,8 @@ import { cn } from "@/lib/utils";
 import type { Product } from "@/types/products";
 import type { LoadoutCategory } from "@/types/loadout";
 import { sanitizeUrl } from "@/utils/sanitize-url";
-import ProductSpecBadges, { formatTag } from "./ProductSpecBadges";
+import ProductSpecBadges from "./ProductSpecBadges";
+import { formatTag } from "@/lib/format-tag";
 
 // ─── Icon map for placeholders ───────────────────────────────────────────────
 
@@ -43,7 +45,6 @@ const ProductListItem = React.memo(function ProductListItem({
   onToggle,
 }: ProductListItemProps) {
   const [min, max] = product.price_range_usd;
-  const priceLabel = min === 0 && max === 0 ? "Price N/A" : min === max ? `$${min}` : `$${min}–$${max}`;
   const category = product.category as LoadoutCategory;
   const PlaceholderIcon = CATEGORY_ICON[category] ?? Mouse;
 
@@ -106,6 +107,7 @@ const ProductListItem = React.memo(function ProductListItem({
 
       {/* Thumbnail / placeholder */}
       <ProductThumbnail
+        key={product.id}
         product={product}
         accentColor={accentColor}
         PlaceholderIcon={PlaceholderIcon}
@@ -121,7 +123,7 @@ const ProductListItem = React.memo(function ProductListItem({
             <a
               href={linkUrl}
               target="_blank"
-              rel="noopener noreferrer" referrerPolicy="no-referrer"
+              rel="sponsored noopener"
               className="shrink-0 text-slate-500 hover:text-slate-300 transition-colors"
               onClick={(e) => e.stopPropagation()}
               aria-label={`View ${product.name} product page`}
@@ -133,7 +135,7 @@ const ProductListItem = React.memo(function ProductListItem({
 
         <p className="text-xs text-slate-400">{product.brand}</p>
         <p className="mt-0.5 text-xs font-mono font-bold text-emerald-400">
-          {priceLabel}
+          {priceLabel(min, max)}
         </p>
 
         {/* Spec badges */}
@@ -178,27 +180,31 @@ function ProductThumbnail({
   accentColor: string;
   PlaceholderIcon: LucideIcon;
 }) {
-  if (product.image_url) {
+  // Images live on other sites, so any of them can disappear: try each link,
+  // then fall back to the category icon.
+  const sources = [product.image_url, product.image_url_fallback].filter(Boolean);
+  const [failed, setFailed] = useState(0);
+  const source = sources[failed];
+
+  if (source) {
     return (
       <img
-        src={product.image_url}
+        src={source}
         alt={product.name}
         width={48}
         height={48}
         loading="lazy"
+        referrerPolicy="no-referrer"
         className="h-12 w-12 rounded-md object-cover"
-        onError={(e) => {
-          const img = e.currentTarget;
-          if (product.image_url_fallback && img.src !== product.image_url_fallback) {
-            img.src = product.image_url_fallback;
-          }
-        }}
+        onError={() => setFailed((n) => n + 1)}
       />
     );
   }
 
   return (
     <div
+      role="img"
+      aria-label="Product photo unavailable"
       className="flex h-12 w-12 items-center justify-center rounded-md"
       style={{ backgroundColor: `${accentColor}18` }}
     >

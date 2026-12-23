@@ -4,7 +4,6 @@ import {
   initSearchIndex,
   searchProducts,
   isSearchIndexReady,
-  type SearchableProduct,
 } from "@/lib/search";
 import type { Product } from "@/types/products";
 

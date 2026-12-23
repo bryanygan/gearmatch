@@ -14190,7 +14190,6 @@
       160,
       448
     ],
-    "image_url": "https://c1.neweggimages.com/ProductImage/BT4YD2407020PVOUI8E.jpg",
     "product_url": "https://www.amazon.com/dp/B07X51X3CB?tag=gearmatch-20",
     "retailer_urls": {
       "newegg": "https://www.newegg.com/p/3C6-00AB-000C2"
@@ -30256,7 +30255,7 @@
     "brand": "ASUS",
     "category": "monitor",
     "price_range_usd": [
-      748,
+      699,
       759
     ],
     "image_url": "https://c1.neweggimages.com/productimage/nb300/24-281-333-10.jpg",
@@ -36515,7 +36514,8 @@
         "freesync"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://images.samsung.com/is/image/samsung/p6pim/ca/lc24t550fdnxza/gallery/ca-curved-monitor-c27t55-lc24t550fdnxza-536589967?$1164_776_PNG$"
   },
   {
     "id": "cooler_master_tempest_gp27u",
@@ -38534,7 +38534,7 @@
     "brand": "Dell",
     "category": "monitor",
     "price_range_usd": [
-      689,
+      850,
       850
     ],
     "image_url": "https://c1.neweggimages.com/productimage/nb300/V18MD2509300NHPTXCC.jpg",
@@ -39230,7 +39230,6 @@
       750,
       1050
     ],
-    "image_url": "https://c1.neweggimages.com/ProductImage/BDN0D24100407ZZD99C.jpg",
     "product_url": "https://www.amazon.com/dp/B0D63Y6WYJ?tag=gearmatch-20",
     "retailer_urls": {
       "bestbuy": "https://www.bestbuy.com/product/dell-ultrasharp-34-inch-1440p-120-hz-curved-monitor-with-dock-pro-station-bundle-black/JJG2FX3RQK",
@@ -43299,7 +43298,8 @@
         "hdr"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://www.asus.com/media/global/gallery/fkvges0wj6f7szck_setting_xxx_0_90_end_1000.png"
   },
   {
     "id": "lg_25g590b_b",
@@ -43399,7 +43399,8 @@
         "freesync"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/4c322e9a-016e-4f0b-9d99-9d12e3cefab5/Monitors_25G590B-B_gallery-01_5000x5000?io=transform:fill,width:1536"
   },
   {
     "id": "lg_27g610a_b",
@@ -43494,7 +43495,8 @@
         "freesync"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/74423654-5460-4022-aca3-0006100210e3/Monitor_27G610A-B_gallery-08_5000x5000?io=transform:fill,width:1536"
   },
   {
     "id": "lg_32g60wa_b",
@@ -43589,7 +43591,8 @@
         "freesync"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/5b273d7e-1623-4c56-8c5a-ae682af0b2d7/Monitor-32G60WA-B-LG-Ultragear-gallery_01_5000x5000?io=transform:fill,width:1536"
   },
   {
     "id": "lg_34g600a_b",
@@ -43690,7 +43693,8 @@
         "freesync"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/a2151d9c-1f86-431d-9910-063314e903c6/Monitor-34G600A-B-gallery-01_5000x5000?io=transform:fill,width:1536"
   },
   {
     "id": "lg_32u701b_b",
@@ -43776,7 +43780,8 @@
         "hdr"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/0b005d20-d612-4283-ab37-6be5a5b732be/Monitor_32U701B-B_gallery-01_5000x5000?io=transform:fill,width:1536"
   },
   {
     "id": "lg_34u650a_b",
@@ -43872,7 +43877,8 @@
         "speakers"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/56bfdb21-6c32-4c6a-ab8d-b45c5913118b/Monitor_34U650A-B_gallery-01_5000x5000?io=transform:fill,width:1536"
   },
   {
     "id": "asus_tuf_gaming_vg259qmr5a",
@@ -43971,7 +43977,8 @@
         "freesync"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://dlcdnwebimgs.asus.com/gain/f7d07ea1-b937-42d7-bd7c-20d7454ab53c/w1000"
   },
   {
     "id": "asus_tuf_gaming_vg279qml5a",
@@ -44071,7 +44078,8 @@
         "freesync"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://dlcdnwebimgs.asus.com/gain/ac1ba4bc-1dd6-4800-86c4-c67d25403122/w1000"
   },
   {
     "id": "asus_tuf_gaming_vg27aql3a",
@@ -44173,7 +44181,8 @@
         "freesync"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://dlcdnwebimgs.asus.com/gain/93aa5bfa-cb46-40b1-9782-25e3f567098f/w1000"
   },
   {
     "id": "asus_proart_display_pa27ucge",
@@ -44283,7 +44292,8 @@
         "speakers"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://dlcdnwebimgs.asus.com/gain/45cd1308-c900-465c-9fe1-1d2c453e77b0/w1000"
   },
   {
     "id": "asus_proart_display_pa32uce",
@@ -44387,7 +44397,8 @@
         "speakers"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://dlcdnwebimgs.asus.com/gain/d2f1cf59-041d-4222-9ff6-0b8e6777965c/w1000"
   },
   {
     "id": "asus_proart_display_pa278cgrv",
@@ -44497,7 +44508,8 @@
         "freesync"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://dlcdnwebimgs.asus.com/gain/b0ab1e10-4e45-416d-a6fd-26684c50e914/w1000"
   },
   {
     "id": "asus_proart_display_pa278qgv",
@@ -44596,7 +44608,8 @@
         "speakers"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://dlcdnwebimgs.asus.com/gain/77b6a31e-3743-404e-adfd-be5837f4124f/w1000"
   },
   {
     "id": "asus_proart_display_pa248qv2",
@@ -44694,7 +44707,8 @@
         "speakers"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://dlcdnwebimgs.asus.com/gain/550c70c0-7c4e-4a54-990d-d5c616a3610f/w1000"
   },
   {
     "id": "asus_proart_display_pa34vcnv",
@@ -44799,7 +44813,8 @@
         "speakers"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://dlcdnwebimgs.asus.com/gain/28a74271-928a-4ba3-adf9-f6b66f6ec98e/w1000"
   },
   {
     "id": "benq_pd2730s",
@@ -44903,7 +44918,8 @@
         "speakers"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://image.benq.com/is/image/benqco/pd2730s-1?$ResponsivePreset$&wid=1200"
   },
   {
     "id": "benq_pd2770u",
@@ -45006,7 +45022,8 @@
         "kvm"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://image.benq.com/is/image/benqco/3pd2770u-right45-hood?$ResponsivePreset$&wid=1200"
   },
   {
     "id": "benq_pd3226g",
@@ -45117,7 +45134,8 @@
         "freesync"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://image.benq.com/is/image/benqco/pd3226g-1?$ResponsivePreset$&wid=1200"
   },
   {
     "id": "benq_pd2706qn",
@@ -45220,7 +45238,8 @@
         "speakers"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://image.benq.com/is/image/benqco/pd2706qn-right45?$ResponsivePreset$&wid=1200"
   },
   {
     "id": "benq_ma270s",
@@ -45324,7 +45343,8 @@
         "speakers"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://image.benq.com/is/image/benqco/ma270s-thumbnail-right45?$ResponsivePreset$&wid=1200"
   },
   {
     "id": "benq_ma320up",
@@ -45425,7 +45445,8 @@
         "speakers"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://image.benq.com/is/image/benqco/thumbnail-ma320u-right45?$ResponsivePreset$&wid=1200"
   },
   {
     "id": "benq_gw2486tc",
@@ -45517,7 +45538,8 @@
         "speakers"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://image.benq.com/is/image/benqco/GW2486tc-right45?$ResponsivePreset$"
   },
   {
     "id": "ktc_m27p6s",
@@ -45633,7 +45655,8 @@
         "freesync"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0668/4160/8391/files/M27P6S-1.jpg?v=1789459101&width=1200"
   },
   {
     "id": "ktc_m27t6s",
@@ -45737,7 +45760,8 @@
         "freesync"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0668/4160/8391/files/M27T6S.jpg?v=1782973387&width=1200"
   },
   {
     "id": "ktc_25m5",
@@ -45841,7 +45865,8 @@
         "freesync"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0668/4160/8391/files/25M5-1.jpg?v=1789531495&width=1200"
   },
   {
     "id": "ktc_h27p6",
@@ -45953,7 +45978,8 @@
         "freesync"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0668/4160/8391/files/H27P6S-1.jpg?v=1795579896&width=1200"
   },
   {
     "id": "ktc_25m1",
@@ -46054,7 +46080,8 @@
         "freesync"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0668/4160/8391/files/25M1_7e59d544-a31b-42e2-849b-d9d6d473492d.jpg?v=1786341276&width=1200"
   },
   {
     "id": "apple_studio_display_2026",
@@ -46147,7 +46174,8 @@
         "speakers"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://www.apple.com/v/studio-display/specs/b/images/meta/studio-display_specs__d7kv1hkz4ioi_og.png?202606251537"
   },
   {
     "id": "apple_studio_display_xdr",
@@ -46245,7 +46273,8 @@
         "gsync"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://www.apple.com/v/studio-display-xdr/b/images/meta/studio_display_xdr__dvvwjvcv36uu_og.png?202606251537"
   },
   {
     "id": "msi_mpg_272qrf_x36",
@@ -46345,7 +46374,8 @@
         "gsync"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/msi_mpg_272qrf_x36_27_360hz_wqhd_05ms_hdr_10_rapid_ips_gaming_monitor_ac96831_61809.jpg?v=1787800580"
   },
   {
     "id": "msi_mpg_322ur_qd_oled_x24",
@@ -48963,7 +48993,8 @@
         "freesync"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/35a31c57-1b0b-43ae-a9fd-abe83de61776/Monitor-27GX790B-B-OLED-Gallery_3000x3000?io=transform:fill,width:1536"
   },
   {
     "id": "lg_39gx950b_b",
@@ -49083,7 +49114,8 @@
         "freesync"
       ],
       "monitor_value_pick": false
-    }
+    },
+    "image_url": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/38a0864a-6c88-44b5-b0f2-9be63158d79d/Monitor-39GX950B-B-gallery-01-new-5000x5000?io=transform:fill,width:1536"
   },
   {
     "id": "gigabyte_mo32u24",

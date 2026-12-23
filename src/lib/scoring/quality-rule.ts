@@ -12,7 +12,7 @@
  * It acts as a tiebreaker and mild promotion of quality/accessible products.
  */
 
-import type { Product } from "@/types/products";
+import type { AnyProduct, Product as BaseProduct } from "@/types/products";
 import type { ScoringRule, RuleResult } from "./types";
 
 // Points breakdown (max 20):
@@ -25,7 +25,7 @@ const MAX_POINTS = 20;
 
 function evaluateQuality<TAnswers>(
   _answers: TAnswers,
-  product: Product
+  product: AnyProduct
 ): RuleResult {
   // Discontinued products score 0 and surface a concern
   if ((product.recommendation_tags ?? []).includes("discontinued")) {
@@ -72,7 +72,7 @@ function evaluateQuality<TAnswers>(
 
   // ── Value pick flag ──────────────────────────────────────────────
   const tags = product.recommendation_tags ?? [];
-  const ca = product.core_attributes as Record<string, unknown>;
+  const ca = product.core_attributes as unknown as Record<string, unknown>;
   const isValuePick =
     tags.includes("value_pick") ||
     tags.includes("budget_value") ||
@@ -98,7 +98,7 @@ function evaluateQuality<TAnswers>(
  * Creates a quality/availability bonus rule for any product category.
  * Weight should be kept ≤ 0.06 to act as a gentle tiebreaker.
  */
-export function makeQualityRule<TAnswers, TProduct extends Product>(
+export function makeQualityRule<TAnswers, TProduct extends BaseProduct>(
   weight = 0.05
 ): ScoringRule<TAnswers, TProduct> {
   return {
@@ -106,6 +106,6 @@ export function makeQualityRule<TAnswers, TProduct extends Product>(
     weight,
     maxPoints: MAX_POINTS,
     evaluate: (answers, product) =>
-      evaluateQuality(answers, product as unknown as Product),
+      evaluateQuality(answers, product as unknown as AnyProduct),
   };
 }

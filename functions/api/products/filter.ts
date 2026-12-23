@@ -31,6 +31,34 @@ const CATEGORY_SCHEMAS = {
   monitor: monitorAnswersSchema,
 } as const;
 
+/** Quiz answers are well under 2 KB; anything far larger is not a real request */
+const MAX_BODY_BYTES = 10_000;
+
+// Limit the actual stream even when Content-Length is missing or inaccurate.
+async function readBody(request: Request): Promise<string | null> {
+  if (Number(request.headers.get("content-length")) > MAX_BODY_BYTES) return null;
+  if (!request.body) return "";
+
+  const reader = request.body.getReader();
+  const bytes = new Uint8Array(MAX_BODY_BYTES);
+  let length = 0;
+  try {
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      if (length + value.byteLength > MAX_BODY_BYTES) {
+        void reader.cancel().catch(() => {});
+        return null;
+      }
+      bytes.set(value, length);
+      length += value.byteLength;
+    }
+    return new TextDecoder("utf-8", { fatal: true, ignoreBOM: false }).decode(bytes.subarray(0, length));
+  } finally {
+    reader.releaseLock();
+  }
+}
+
 type FilterCategory = keyof typeof CATEGORY_SCHEMAS;
 
 const CATEGORY_FILE_MAP: Record<FilterCategory, string> = {
@@ -42,7 +70,7 @@ const CATEGORY_FILE_MAP: Record<FilterCategory, string> = {
 
 const filterRequestSchema = z.object({
   category: z.enum(["mouse", "audio", "keyboard", "monitor"]),
-  answers: z.record(z.unknown()),
+  answers: z.record(z.string(), z.unknown()),
   maxCandidates: z.number().int().min(1).max(500).optional(),
 });
 
@@ -226,7 +254,14 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
   // Parse request body
   let body: unknown;
   try {
-    body = await context.request.json();
+    const text = await readBody(context.request);
+    if (text === null) {
+      return new Response(
+        JSON.stringify({ error: "Request body too large" }),
+        { status: 413, headers: { "Content-Type": "application/json" } }
+      );
+    }
+    body = JSON.parse(text);
   } catch {
     return new Response(
       JSON.stringify({ error: "Invalid JSON body" }),

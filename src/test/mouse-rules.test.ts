@@ -4,7 +4,6 @@ import {
   sizeHandMatchRule,
   weightPreferenceRule,
   connectionTypeRule,
-  useCaseFitRule,
   bonusPointsRule,
   handednessRule,
   shapeProfileRule,
