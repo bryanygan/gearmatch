@@ -18,7 +18,8 @@
       "dual_wireless_bluetooth_plus_dongle",
       "strong_bass_presence",
       "not_for_travel_noise",
-      "multi_platform"
+      "multi_platform",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -96,7 +97,8 @@
       "great_mic_quality",
       "comfortable_fit",
       "durable_build",
-      "good_isolation"
+      "good_isolation",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -332,7 +334,8 @@
       "wireless_gaming",
       "long_battery",
       "ski_band",
-      "retractable_mic"
+      "retractable_mic",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -483,7 +486,8 @@
       "budget",
       "rgb",
       "usb_audio",
-      "steelseries"
+      "steelseries",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -553,7 +557,8 @@
       "premium",
       "dock",
       "dolby_atmos",
-      "semi_open"
+      "semi_open",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -969,7 +974,7 @@
       "audio_repairability": "ok",
       "audio_value_pick": true
     },
-    "image_url": "https://cdn.shopify.com/s/files/1/0564/3612/9997/files/hyperx_cloud_earbuds_iii_red_bn7s0aa_main_1.jpg"
+    "image_url": "https://cdn.shopify.com/s/files/1/0561/8345/5901/files/hyperx_cloud_iii_red_66x0049_main_1_c34cc86e-20fb-464e-99c2-c898f103089b.jpg?v=1788484558"
   },
   {
     "id": "astro_a10",
@@ -1735,7 +1740,8 @@
       "wireless_gaming",
       "qi_charging",
       "programmable_buttons",
-      "long_battery"
+      "long_battery",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -2029,7 +2035,8 @@
       "wireless_gaming",
       "dock",
       "dolby_7_1",
-      "premium_build"
+      "premium_build",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -2165,8 +2172,8 @@
     "brand": "Fractal",
     "category": "audio",
     "price_range_usd": [
-      180,
-      180
+      200,
+      200
     ],
     "product_url": "https://www.amazon.com/dp/B0D5HGK3C2?tag=gearmatch-20",
     "recommendation_tags": [
@@ -2179,7 +2186,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-01"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 6.2,
@@ -2228,7 +2235,8 @@
       "audio_virtual_surround": [],
       "audio_repairability": "ok",
       "audio_value_pick": true
-    }
+    },
+    "image_url": "https://assets.fractal-design.com/images/uxzbxy2o/production/0c1e37bb960c397dd0f16dcde727482a119ca618-2560x2560.jpg?w=800&fm=jpg"
   },
   {
     "id": "logitech_g933_wireless",
@@ -2587,7 +2595,8 @@
       "wireless_gaming",
       "great_mic",
       "long_battery",
-      "comfortable"
+      "comfortable",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -2800,7 +2809,8 @@
       "gaming",
       "wireless",
       "xbox",
-      "bluetooth"
+      "bluetooth",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -3084,13 +3094,6 @@
       130
     ],
     "product_url": "https://www.amazon.com/dp/B0BY1FXC9N?tag=gearmatch-20",
-    "retailer_urls": {
-      "manufacturer": "https://www.razer.com/gaming-headsets/razer-blackshark-v2-pro/RZ04-04530100-R3U1",
-      "bestbuy": "https://www.bestbuy.com/product/razer-blackshark-v2-pro-wireless-over-the-ear-gaming-headset-for-xbox-black/J39HWFH9LZ",
-      "walmart": "https://www.walmart.com/ip/Razer-BlackShark-V2-Pro-Wireless-PC-Gaming-Headset-2-4GHz-BT-HyperSpeed-Wireless-70Hr-Battery-320g-Black/1278691914",
-      "bhphoto": "https://www.bhphotovideo.com/c/product/1851614-REG/razer_rz04_04530100_r3u1_blackshark_v2_pro_wireless.html",
-      "newegg": "https://www.newegg.com/razer-rz04-04530500-r3ua-wireless-black/p/0TH-00TR-00167"
-    },
     "recommendation_tags": [
       "gaming",
       "wireless",
@@ -3319,7 +3322,8 @@
       "wireless",
       "bluetooth",
       "pc",
-      "playstation"
+      "playstation",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -4710,10 +4714,7 @@
     "product_url": "https://www.amazon.com/dp/B071FSRJXV?tag=gearmatch-20",
     "retailer_urls": {
       "bestbuy": "https://www.bestbuy.com/product/turtle-beach-stealth-700-gen-3-wireless-over-ear-multiplatform-gaming-headset-for-pc-ps5-ps4-mobile-with-80-hr-battery-black/JXK5HFF8Q4/sku/6590340",
-      "microcenter": "https://www.microcenter.com/product/685197/Stealth_700_Wireless_Gaming_Headset_Xbox_(Black);_CrossPlay_Wireless_System;_Huge_60mm_Drivers;_Flip_to_Mute_Mic;_80Hr_Battery_Life",
-      "walmart": "https://www.walmart.com/ip/Turtle-Beach-Stealth-700-Wireless-Gaming-Headset-for-Xbox-X-S-Xbox-One-PC-PS5-PS4-NSW-Mobile/6534722115",
-      "newegg": "https://www.newegg.com/p/N82E16826502090",
-      "manufacturer": "https://www.turtlebeach.com/products/stealth-700-gen-3-headset"
+      "walmart": "https://www.walmart.com/ip/Turtle-Beach-Stealth-700-Wireless-Gaming-Headset-for-Xbox-X-S-Xbox-One-PC-PS5-PS4-NSW-Mobile/6534722115"
     },
     "recommendation_tags": [
       "wireless_gaming",
@@ -10041,10 +10042,6 @@
     ],
     "product_url": "https://www.amazon.com/dp/B0DDPPPCFF?tag=gearmatch-20",
     "manufacturer_url": "https://www.linsoul.com/products/xenns-mangird-tea-pro-kiwi-ears-allegro-pro",
-    "retailer_urls": {
-      "linsoul": "https://www.linsoul.com/products/xenns-mangird-tea-pro-kiwi-ears-allegro-pro",
-      "manufacturer": "https://www.linsoul.com/products/xenns-mangird-tea-pro-kiwi-ears-allegro-pro"
-    },
     "recommendation_tags": [
       "hybrid",
       "knowles_drivers",
@@ -10104,8 +10101,7 @@
     "product_url": "https://www.amazon.com/s?k=XENNS+Mangird+Top+Pro&tag=gearmatch-20",
     "manufacturer_url": "https://www.linsoul.com/products/xenns-mangird-tea-pro-kiwi-ears-allegro-pro",
     "retailer_urls": {
-      "linsoul": "https://www.linsoul.com/collections/xenns-mangird",
-      "manufacturer": "https://www.linsoul.com/products/xenns-mangird-tea-pro-kiwi-ears-allegro-pro"
+      "linsoul": "https://www.linsoul.com/collections/xenns-mangird"
     },
     "recommendation_tags": [
       "flagship",
@@ -10433,19 +10429,13 @@
       200
     ],
     "product_url": "https://www.amazon.com/dp/B08FQG96RP?tag=gearmatch-20",
-    "retailer_urls": {
-      "manufacturer": "https://www.razer.com/gaming-headsets/razer-blackshark-v2-pro/RZ04-04530100-R3U1",
-      "bestbuy": "https://www.bestbuy.com/product/razer-blackshark-v2-pro-wireless-over-the-ear-gaming-headset-for-xbox-black/J39HWFH9LZ",
-      "walmart": "https://www.walmart.com/ip/Razer-BlackShark-V2-Pro-Wireless-PC-Gaming-Headset-2-4GHz-BT-HyperSpeed-Wireless-70Hr-Battery-320g-Black/1278691914",
-      "bhphoto": "https://www.bhphotovideo.com/c/product/1851614-REG/razer_rz04_04530100_r3u1_blackshark_v2_pro_wireless.html",
-      "newegg": "https://www.newegg.com/razer-rz04-04530500-r3ua-wireless-black/p/0TH-00TR-00167"
-    },
     "recommendation_tags": [
       "competitive_fps",
       "wireless_gaming",
       "great_mic",
       "comfortable",
-      "esports"
+      "esports",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -10508,13 +10498,6 @@
       200
     ],
     "product_url": "https://www.amazon.com/dp/B08D45GCMJ?tag=gearmatch-20",
-    "retailer_urls": {
-      "bestbuy": "https://www.bestbuy.com/product/turtle-beach-stealth-700-gen-3-wireless-over-ear-multiplatform-gaming-headset-for-pc-ps5-ps4-mobile-with-80-hr-battery-black/JXK5HFF8Q4/sku/6590340",
-      "microcenter": "https://www.microcenter.com/product/685197/Stealth_700_Wireless_Gaming_Headset_Xbox_(Black);_CrossPlay_Wireless_System;_Huge_60mm_Drivers;_Flip_to_Mute_Mic;_80Hr_Battery_Life",
-      "walmart": "https://www.walmart.com/ip/Turtle-Beach-Stealth-700-Wireless-Gaming-Headset-for-Xbox-X-S-Xbox-One-PC-PS5-PS4-NSW-Mobile/6534722115",
-      "newegg": "https://www.newegg.com/p/N82E16826502090",
-      "manufacturer": "https://www.turtlebeach.com/products/stealth-700-gen-3-headset"
-    },
     "recommendation_tags": [
       "xbox_gaming",
       "wireless_gaming",
@@ -10876,8 +10859,8 @@
     "brand": "Noble",
     "category": "audio",
     "price_range_usd": [
-      399,
-      450
+      649,
+      649
     ],
     "product_url": "https://www.amazon.com/s?k=Noble+FoKus+Apollo&tag=gearmatch-20",
     "recommendation_tags": [
@@ -10893,7 +10876,7 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-01"
+      "last_verified": "2026-12"
     },
     "rtings_scores": {
       "travel": 8.2,
@@ -10965,7 +10948,8 @@
       "wired_gaming",
       "neutral_sound",
       "office",
-      "travel"
+      "travel",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -12017,7 +12001,8 @@
       "open_back",
       "great_mic",
       "esports",
-      "mixamp"
+      "mixamp",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -13578,7 +13563,8 @@
       "console_gaming",
       "superamp_dac",
       "great_mic",
-      "premium_gaming"
+      "premium_gaming",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -13646,7 +13632,8 @@
       "bluetooth_hybrid",
       "long_battery",
       "icue_software",
-      "console_compatible"
+      "console_compatible",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -14216,9 +14203,6 @@
       45
     ],
     "product_url": "https://www.amazon.com/dp/B09SP3XGWV?tag=gearmatch-20",
-    "retailer_urls": {
-      "manufacturer": "https://www.tanchjim.com"
-    },
     "recommendation_tags": [
       "budget",
       "wired_mic",
@@ -17067,9 +17051,6 @@
       26
     ],
     "product_url": "https://www.amazon.com/dp/B0DNK3JPTG?tag=gearmatch-20",
-    "retailer_urls": {
-      "manufacturer": "https://www.tanchjim.com"
-    },
     "recommendation_tags": [
       "budget",
       "neutral",
@@ -17633,7 +17614,8 @@
       "audiophile_gaming",
       "wired",
       "premium_mic",
-      "closed_back"
+      "closed_back",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -17695,7 +17677,8 @@
       "audiophile_gaming",
       "open_back",
       "soundstage",
-      "premium_mic"
+      "premium_mic",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
@@ -26325,7 +26308,8 @@
     "recommendation_tags": [
       "spatial_audio",
       "anc",
-      "jbl_app"
+      "jbl_app",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",

@@ -7,7 +7,7 @@
 
 import type { KeyboardProduct } from "@/types/products";
 import type { KeyboardQuizAnswers, ScoringRule, RuleResult } from "./types";
-import { KEYBOARD_FORM_FACTOR_LABELS } from "@/lib/keyboard-labels";
+import { KEYBOARD_FORM_FACTOR_LABELS, KEYBOARD_SIZE_FIT } from "@/lib/keyboard-labels";
 import { makeQualityRule } from "./quality-rule";
 
 // =============================================================================
@@ -138,23 +138,9 @@ export const formFactorRule: ScoringRule<KeyboardQuizAnswers, KeyboardProduct> =
     const preferences = answers["form-factor"];
     const formFactor = product.core_attributes.keyboard_form_factor;
 
-    const matches: Record<string, string[]> = {
-      "full-size": ["full_size_100_percent"],
-      "tkl": ["tkl_80_percent"],
-      "75-percent": ["75_percent"],
-      "60-65-percent": ["60_percent", "65_percent"],
-    };
-
-    const acceptable: Record<string, string[]> = {
-      "full-size": ["96_percent"],
-      "tkl": ["75_percent", "96_percent"],
-      "75-percent": ["tkl_80_percent", "65_percent", "96_percent"],
-      "60-65-percent": ["75_percent"],
-    };
-
     // Check for perfect match with any selected preference
     for (const preference of preferences) {
-      if (matches[preference]?.includes(formFactor)) {
+      if (KEYBOARD_SIZE_FIT[preference]?.exact.includes(formFactor)) {
         return {
           points: 20,
           reason: `Perfect ${KEYBOARD_FORM_FACTOR_LABELS[formFactor]} layout match`,
@@ -164,7 +150,7 @@ export const formFactorRule: ScoringRule<KeyboardQuizAnswers, KeyboardProduct> =
 
     // Check for acceptable match with any selected preference
     for (const preference of preferences) {
-      if (acceptable[preference]?.includes(formFactor)) {
+      if (KEYBOARD_SIZE_FIT[preference]?.close.includes(formFactor)) {
         return {
           points: 14,
           reason: `Close size match with ${KEYBOARD_FORM_FACTOR_LABELS[formFactor]} layout`,

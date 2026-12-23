@@ -63,7 +63,7 @@ Question counts are maximums. Some questions depend on earlier answers.
   | Loadout | Approx. total |
   |---------|---------------|
   | Budget FPS Setup | $272–$293 |
-  | Premium Productivity Pack | $1,511–$1,531 |
+  | Premium Productivity Pack | $1,495–$1,531 |
   | Competitive Esports Kit | $1,188–$1,278 |
   | Streaming Pro Loadout | $770–$900 |
 
