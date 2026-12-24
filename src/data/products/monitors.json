@@ -49224,7 +49224,7 @@
     ],
     "image_url": "https://images.samsung.com/is/image/samsung/p6pim/us/ls27fg602snxza/gallery/us-monitors-ls27fg602snxza-----odyssey-oled-g--g--sf-qhd----hz-gaming-monitor-silver-555391527?$product-details-jpg$",
     "product_url": "https://www.amazon.com/s?k=Samsung+Odyssey+OLED+G6+G60SF&tag=gearmatch-20",
-    "manufacturer_url": "https://www.samsung.com/us/computing/monitors/gaming/27-inch-odyssey-oled-g6-g60sf-gaming-monitor-ls27fg602snxza/",
+    "manufacturer_url": "https://www.samsung.com/us/monitors/gaming/27-inch-odyssey-oled-g6-g60sf-qhd-500hz-gaming-monitor-sku-ls27fg602snxza/",
     "recommendation_tags": [
       "oled",
       "high_refresh",
@@ -49570,7 +49570,7 @@
     ],
     "image_url": "https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/0405077d-a8a9-4c4f-b0e3-a5906161574a/Monitor-32GX870A-OLED-Gallery_3000x3000?io=transform:fill,width:1536",
     "product_url": "https://www.amazon.com/s?k=LG+UltraGear+32GX870A&tag=gearmatch-20",
-    "manufacturer_url": "https://www.lg.com/us/monitors/lg-32gx870a-b-oled-gaming-monitor",
+    "manufacturer_url": "https://www.lg.com/us/monitors/lg-32gx870a-b-gaming-monitor",
     "recommendation_tags": [
       "oled",
       "4k",
@@ -49580,7 +49580,8 @@
       "esports",
       "hdr",
       "usb_c_hub",
-      "kvm"
+      "kvm",
+      "speakers"
     ],
     "data_quality": {
       "data_confidence": "medium",
@@ -49648,7 +49649,7 @@
       "monitor_usb_c_pd_watts": 90,
       "monitor_usb_hub_ports": 2,
       "monitor_kvm": true,
-      "monitor_speakers": false,
+      "monitor_speakers": true,
       "monitor_audio_out": true,
       "monitor_connectivity": [
         "displayport_2_1",
@@ -49677,7 +49678,10 @@
         "freesync",
         "low_input_lag"
       ],
-      "monitor_value_pick": false
+      "monitor_value_pick": false,
+      "monitor_features": [
+        "speakers"
+      ]
     }
   },
   {
@@ -49704,7 +49708,7 @@
       "primary_source_type": "manufacturer",
       "source_name": "BenQ ZOWIE",
       "last_verified": "2026-12",
-      "notes": "24.1-inch 1080p 600Hz Fast TN esports monitor with DyAc 2 dual-backlight blur reduction, vivid color film, S-Switch, and side shields."
+      "notes": "24.1-inch 1080p 600Hz Fast TN esports monitor with DyAc 2 dual-backlight blur reduction, vivid color film, S-Switch, and side shields. VRR requires DyAc 2 to be disabled."
     },
     "core_attributes": {
       "category_subtype": "monitor",
@@ -49729,7 +49733,7 @@
       "monitor_refresh_class": "360hz_plus",
       "monitor_max_refresh_dp": 600,
       "monitor_max_refresh_hdmi": 600,
-      "monitor_vrr": false,
+      "monitor_vrr": true,
       "monitor_freesync": false,
       "monitor_gsync": "none",
       "monitor_contrast_ratio": 1000,
@@ -49791,7 +49795,7 @@
     ],
     "image_url": "https://cdn.sanity.io/images/hf5b3axp/production/9a4c53be009e04234be82686533b189e30da8f34-5280x4920.png?w=1920&fit=max&auto=format",
     "product_url": "https://www.amazon.com/s?k=AOC+U27G4XM&tag=gearmatch-20",
-    "manufacturer_url": "https://aoc.com/product/U27G4XM-69",
+    "manufacturer_url": "https://www.aoc.com/us/gaming/monitors/u27g4xm",
     "recommendation_tags": [
       "4k",
       "hdr",

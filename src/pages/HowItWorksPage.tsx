@@ -256,7 +256,7 @@ const HowItWorksPage = () => {
               Our <span className="text-gradient">Database</span>
             </h2>
             <p className="text-muted-foreground text-lg">
-              2,300+ products across 4 categories, with detailed specs and real performance data.
+              2,400+ products across 4 categories, with detailed specs and real performance data.
             </p>
           </div>
 

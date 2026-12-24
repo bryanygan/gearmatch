@@ -85673,7 +85673,7 @@
   {
     "id": "lamzu_orcus",
     "name": "Lamzu Orcus",
-    "brand": "Lamzu",
+    "brand": "LAMZU",
     "category": "mouse",
     "price_range_usd": [
       130,
@@ -85700,7 +85700,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "upper_midrange",
+      "price_tier": "premium",
       "platform_fit": [
         "pc"
       ],
@@ -85774,7 +85774,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "premium",
       "platform_fit": [
         "pc"
       ],
@@ -85851,7 +85851,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "premium",
       "platform_fit": [
         "pc"
       ],
@@ -85927,7 +85927,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "premium",
       "platform_fit": [
         "pc"
       ],
@@ -86006,7 +86006,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "upper_midrange",
+      "price_tier": "premium",
       "platform_fit": [
         "pc"
       ],
@@ -86082,7 +86082,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "upper_midrange",
+      "price_tier": "premium",
       "platform_fit": [
         "pc"
       ],
@@ -86139,7 +86139,7 @@
     ],
     "image_url": "https://endgamegear.com/cdn/shop/files/EGG-XM2-8K.black_top_down-3000x3000-2567b33.jpg?v=1736944692&width=2175",
     "product_url": "https://www.amazon.com/s?k=Endgame+Gear+XM2+8k+v2&tag=gearmatch-20",
-    "manufacturer_url": "https://www.endgamegear.com/",
+    "manufacturer_url": "https://endgamegear.com/products/xm2-8k-gaming-mouse-copy",
     "recommendation_tags": [
       "8k_polling",
       "claw_grip",
@@ -86156,7 +86156,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "midrange",
+      "price_tier": "upper_midrange",
       "platform_fit": [
         "pc"
       ],
@@ -86212,7 +86212,7 @@
     ],
     "image_url": "https://endgamegear.com/cdn/shop/files/EGG-XM2w-4k_black-rearside-wsb-3000x3000-2567b33_1.jpg?v=1736777918&width=3000",
     "product_url": "https://www.amazon.com/s?k=Endgame+Gear+XM2w+4k+v2&tag=gearmatch-20",
-    "manufacturer_url": "https://www.endgamegear.com/",
+    "manufacturer_url": "https://endgamegear.com/products/xm2w-4k-v2-wireless-gaming-mouse",
     "recommendation_tags": [
       "4k_polling",
       "claw_grip",
@@ -86229,7 +86229,7 @@
     },
     "core_attributes": {
       "category_subtype": "mouse",
-      "price_tier": "upper_midrange",
+      "price_tier": "premium",
       "platform_fit": [
         "pc"
       ],

@@ -31781,7 +31781,7 @@
     ],
     "image_url": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw555bdc78/01.LS_JBL_Quantum-950_Product-Image_Hero_Black.png",
     "product_url": "https://www.bhphotovideo.com/c/product/1952351-REG/jbl_jblqtum950xblkam_quantum_950_wireless_gaming.html",
-    "manufacturer_url": "https://www.jbl.com/quantum-950/JBLQUANTUM950BLK.html",
+    "manufacturer_url": "https://global.jbl.com/gaming-headsets/QUANTUM950.html",
     "recommendation_tags": [
       "wireless",
       "anc",
@@ -31924,8 +31924,8 @@
       229
     ],
     "image_url": "https://dlcdnwebimgs.asus.com/gain/46BDC9FB-449D-4549-BADE-1E5A4EACA111/w717/h525/fwebp",
-    "product_url": "https://rog.asus.com/headsets-audio/wireless-headsets/rog-delta-ii/",
-    "manufacturer_url": "https://rog.asus.com/headsets-audio/wireless-headsets/rog-delta-ii/",
+    "product_url": "https://rog.asus.com/headsets-audio/headsets/wireless-headsets/rog-delta-ii/",
+    "manufacturer_url": "https://rog.asus.com/headsets-audio/headsets/wireless-headsets/rog-delta-ii/",
     "recommendation_tags": [
       "wireless",
       "long_battery",
@@ -32126,7 +32126,7 @@
       "competitive_fps",
       "audiophile",
       "hybrid_driver",
-      "flagship"
+      "competitive"
     ],
     "data_quality": {
       "data_confidence": "medium",
@@ -32137,7 +32137,7 @@
     },
     "core_attributes": {
       "category_subtype": "iem",
-      "price_tier": "flagship",
+      "price_tier": "premium",
       "platform_fit": [
         "pc",
         "playstation",

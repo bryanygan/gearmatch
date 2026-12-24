@@ -26260,7 +26260,8 @@
       "8k_polling",
       "aluminum",
       "competitive_gaming",
-      "enthusiast"
+      "enthusiast",
+      "competitive"
     ],
     "data_quality": {
       "data_confidence": "medium",
@@ -26339,14 +26340,15 @@
       220
     ],
     "image_url": "https://dlcdnwebimgs.asus.com/gain/ABD68970-AA02-47CE-9D1B-E59EE60C1ACD/w717/h525/fwebp",
-    "product_url": "https://rog.asus.com/keyboards/keyboards/75-percent/rog-falchion-ace-75-he/",
-    "manufacturer_url": "https://rog.asus.com/keyboards/keyboards/75-percent/rog-falchion-ace-75-he/",
+    "product_url": "https://rog.asus.com/keyboards/keyboards/compact/rog-falchion-ace-75-he/",
+    "manufacturer_url": "https://rog.asus.com/keyboards/keyboards/compact/rog-falchion-ace-75-he/",
     "recommendation_tags": [
       "hall_effect",
       "rapid_trigger",
       "8k_polling",
       "competitive_gaming",
-      "portable"
+      "portable",
+      "competitive"
     ],
     "data_quality": {
       "data_confidence": "medium",
@@ -26420,15 +26422,16 @@
       199
     ],
     "image_url": "https://chilkey.com/cdn/shop/files/Slice75_MainImage_GunmetalGrey_01_5a1f44ff-23c1-4ac0-a06a-eaf884674f85.png",
-    "product_url": "https://chilkey.com/products/chilkey-slice75-he-keyboard",
-    "manufacturer_url": "https://chilkey.com/products/chilkey-slice75-he-keyboard",
+    "product_url": "https://chilkey.com/products/slice75-he-keyboard",
+    "manufacturer_url": "https://chilkey.com/products/slice75-he-keyboard",
     "recommendation_tags": [
       "hall_effect",
       "rapid_trigger",
       "8k_polling",
       "aluminum",
       "gasket_mount",
-      "competitive_gaming"
+      "competitive_gaming",
+      "competitive"
     ],
     "data_quality": {
       "data_confidence": "medium",
@@ -26514,7 +26517,6 @@
       "enthusiast",
       "aluminum",
       "wireless",
-      "gasket_mount",
       "qmk_via",
       "hot_swappable",
       "value_pick"
@@ -26549,7 +26551,7 @@
       "keyboard_output_type": "non_adjustable",
       "keyboard_hot_swappable": true,
       "keyboard_case_material": "aluminum",
-      "keyboard_mount_style": "gasket",
+      "keyboard_mount_style": "unknown",
       "keyboard_keycap_material": "pbt",
       "keyboard_keycap_profile": "cherry",
       "keyboard_polling_rate_max_hz": "1000",
@@ -26699,7 +26701,8 @@
       "rapid_trigger",
       "8k_polling",
       "value_pick",
-      "competitive_gaming"
+      "competitive_gaming",
+      "competitive"
     ],
     "data_quality": {
       "data_confidence": "medium",
@@ -26798,7 +26801,7 @@
     },
     "core_attributes": {
       "category_subtype": "keyboard",
-      "price_tier": "midrange",
+      "price_tier": "lower_midrange",
       "platform_fit": [
         "pc",
         "mac"
@@ -26811,7 +26814,7 @@
       "wireless": true,
       "latency_class": "low",
       "software_support": "great",
-      "availability_class": "easy",
+      "availability_class": "sometimes",
       "keyboard_form_factor": "75_percent",
       "keyboard_switch_type": "mechanical",
       "keyboard_switch_feel": "linear",

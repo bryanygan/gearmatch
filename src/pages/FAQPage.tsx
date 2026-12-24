@@ -181,7 +181,7 @@ const faqCategories: FAQCategory[] = [
         question: "How many products are in the database?",
         answer: (
           <>
-            <p className="mb-3">We currently have 2,300+ products across 4 categories:</p>
+            <p className="mb-3">We currently have 2,400+ products across 4 categories:</p>
             <ul className="list-disc list-inside space-y-1 mb-3">
               <li>
                 <strong>Mice</strong>: 1,161 products
