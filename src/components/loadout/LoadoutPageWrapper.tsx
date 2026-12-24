@@ -56,7 +56,7 @@ export default function LoadoutPageWrapper() {
       loadout.loadCuratedLoadout(id);
       const params = new URLSearchParams(searchParams);
       params.delete("items");
-      params.set("loadout", id);
+      params.delete("loadout");
       setSearchParams(params, { replace: true });
     },
   };
@@ -119,6 +119,7 @@ export default function LoadoutPageWrapper() {
       {state.catalogFailed && (
         <div role="alert" className="mb-4 text-amber-300">
           Some products and prices couldn't be loaded. Check your connection.
+          {state.savePaused && " Changes won't be saved until products load."}
           <button className="ml-2 min-h-11 underline" onClick={state.retryCatalog}>Retry</button>
         </div>
       )}

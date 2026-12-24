@@ -141,6 +141,7 @@ export interface LoadoutState {
   canReplace: boolean;
   linkedItemsUnavailable: "all" | "some" | null;
   saveFailed: boolean;
+  savePaused: boolean;
   retrySave: () => void;
   catalogFailed: boolean;
   retryCatalog: () => void;
@@ -196,7 +197,8 @@ export function useLoadoutState(
     else if (available.length < urlProductIds.length) linkedItemsUnavailable = "some";
   }
   const resolved = [...loadoutItems].every(([id, item]) => productMap.get(id)?.category === item.category);
-  const canReplace = allLoaded && resolved && loadoutItems.size > 0 && linkedItemsUnavailable !== "all";
+  const canReplace = allLoaded && resolved && loadoutItems.size > 0;
+  const savePaused = !isPreviewing && Boolean(urlProductIds) && !resolved && catalogFailed;
 
   // ── Fix up categories for URL-hydrated items as products load ─────────
   // Runs on every productMap change so items from late-loading categories
@@ -383,6 +385,7 @@ export function useLoadoutState(
     canReplace,
     linkedItemsUnavailable,
     saveFailed,
+    savePaused,
     retrySave: () => { if (!isPreviewing) persist(); },
     catalogFailed,
     retryCatalog,

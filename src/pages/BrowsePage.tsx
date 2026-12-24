@@ -9,6 +9,7 @@ import NavbarV2 from "@/components/landing-v2/NavbarV2";
 import FooterV2 from "@/components/landing-v2/FooterV2";
 import { usePageTitle } from "@/hooks/usePageTitle";
 import { cn } from "@/lib/utils";
+import { MAX_QUERY_LENGTH } from "@/lib/search";
 import { getMouseProducts, getAudioProducts, getKeyboardProducts, getMonitorProducts } from "@/data/products";
 import ProductBrowseCard from "@/components/browse/ProductBrowseCard";
 import {
@@ -59,7 +60,7 @@ const SORT_LABELS: Record<SortOption, string> = {
   name: "Name A-Z",
 };
 
-const MAX_SEARCH_LENGTH = 100;
+const MAX_SEARCH_LENGTH = MAX_QUERY_LENGTH;
 
 /** Reads a URL parameter, using the fallback for missing or unknown values. */
 function readOption<T extends string>(params: URLSearchParams, key: string, options: readonly T[], fallback: T): T {

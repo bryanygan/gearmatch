@@ -22,9 +22,9 @@ const MAX_ID_LENGTH = 128;
 
 function limitIds(rawIds: string[]) {
   const ids = new Set<string>();
-  let invalid = false;
-  for (const raw of rawIds) {
-    const id = raw.trim();
+  const trimmed = rawIds.map((raw) => raw.trim()).filter(Boolean);
+  let invalid = rawIds.length > 0 && trimmed.length === 0;
+  for (const id of trimmed) {
     // Catalog IDs are URL-safe ASCII. With 50 IDs of at most 128 characters
     // the encoded query stays below the original 7,500-character budget.
     if (id.length > MAX_ID_LENGTH || !/^[a-z0-9_-]+$/i.test(id)) {

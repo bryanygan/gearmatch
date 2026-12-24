@@ -105,12 +105,40 @@ describe("opening a linked loadout", () => {
     expect(banner()).toBeNull();
   });
 
-  it("replaces stale URL items with a curated link", async () => {
-    open("?items=outdated");
+  it("clears stale URL params when loading a curated loadout so later edits persist on refresh", async () => {
+    const { unmount } = open("?items=outdated");
     await screen.findByText(/The linked items are unavailable/);
     fireEvent.click(screen.getAllByRole("button", { name: "Load Loadout" })[0]);
-    expect(screen.getByTestId("search")).toHaveTextContent(`?loadout=${curated.id}`);
+    expect(screen.getByTestId("search").textContent).toBe("");
     expect(screen.queryByText(/The linked items are unavailable/)).toBeNull();
+    const curatedIds = curated.items.map((item) => item.productId);
+    await waitFor(() => expect(savedIds()).toEqual(curatedIds));
+
+    // Adding an item after loading a curated loadout persists without reverting on reload
+    fireEvent.click(await screen.findByRole("button", { name: `Add ${second.name} to loadout` }));
+    await waitFor(() => expect(savedIds()).toEqual([...curatedIds, second.id]));
+    unmount();
+
+    const edited = open("");
+    expect(banner()).toBeNull();
+    expect(savedIds()).toEqual([...curatedIds, second.id]);
+
+    // Clearing after loading a curated loadout stays empty on reload
+    fireEvent.click(screen.getByRole("button", { name: /View Loadout/i }));
+    fireEvent.click(await screen.findByRole("button", { name: "Clear" }));
+    fireEvent.click(await screen.findByRole("button", { name: "Clear All" }));
+    await waitFor(() => expect(savedIds()).toEqual([]));
+    edited.unmount();
+
+    open("");
+    expect(banner()).toBeNull();
+    expect(savedIds()).toEqual([]);
+  });
+
+  it("ignores trailing empty segments in ?items= links", async () => {
+    open(`?items=${shared},`);
+    await waitFor(() => expect(savedIds()).toEqual([shared]));
+    expect(screen.queryByText(/Some linked items are unavailable/)).toBeNull();
   });
 
   it("renders 24 mobile products at a time and resets on category change", async () => {
