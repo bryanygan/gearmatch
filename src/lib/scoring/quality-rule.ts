@@ -12,6 +12,7 @@
  * It acts as a tiebreaker and mild promotion of quality/accessible products.
  */
 
+import { isDiscontinued } from "@/lib/filtering/discontinued-filter";
 import type { AnyProduct, Product as BaseProduct } from "@/types/products";
 import type { ScoringRule, RuleResult } from "./types";
 
@@ -28,7 +29,7 @@ function evaluateQuality<TAnswers>(
   product: AnyProduct
 ): RuleResult {
   // Discontinued products score 0 and surface a concern
-  if ((product.recommendation_tags ?? []).includes("discontinued")) {
+  if (isDiscontinued(product)) {
     return {
       points: 0,
       concern: "This product has been discontinued",

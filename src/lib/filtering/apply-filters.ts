@@ -1,3 +1,4 @@
+import { isDiscontinued } from "./discontinued-filter";
 import type { Product } from "@/types/products";
 import type { PreFilter, PreFilterResult } from "./types";
 
@@ -10,16 +11,21 @@ export function applyPreFilters<TAnswers, TProduct extends Product>(
   products: TProduct[],
   filters: PreFilter<TAnswers, TProduct>[]
 ): PreFilterResult<TProduct> {
-  const total = products.length;
-  const filtered = products.filter((product) =>
-    filters.every((filter) => filter(answers, product))
-  );
-  const filteredIds = new Set(filtered.map(p => p.id));
-  const eliminatedProducts = products.filter(p => !filteredIds.has(p.id));
+  const filtered: TProduct[] = [];
+  const eliminatedProducts: TProduct[] = [];
+  for (const product of products) {
+    // Only preference mismatches belong in "outside your filters".
+    if (isDiscontinued(product)) continue;
+    if (filters.every((filter) => filter(answers, product))) {
+      filtered.push(product);
+    } else {
+      eliminatedProducts.push(product);
+    }
+  }
   return {
     filtered,
-    eliminated: total - filtered.length,
-    total,
+    eliminated: eliminatedProducts.length,
+    total: filtered.length + eliminatedProducts.length,
     eliminatedProducts,
   };
 }

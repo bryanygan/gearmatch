@@ -1,7 +1,6 @@
 import type { MonitorProduct } from "@/types/monitor";
 import type { MonitorQuizAnswers } from "@/lib/scoring/types";
 import type { PreFilter } from "./types";
-import { discontinuedFilter } from "./discontinued-filter";
 
 /**
  * Eliminate monitors outside the user's resolution preference.
@@ -57,7 +56,6 @@ export const monitorPreFilters: PreFilter<
   MonitorQuizAnswers,
   MonitorProduct
 >[] = [
-  discontinuedFilter as PreFilter<MonitorQuizAnswers, MonitorProduct>,
   resolutionFilter,
   sizeFilter,
 ];

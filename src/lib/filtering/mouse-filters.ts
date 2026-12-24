@@ -1,7 +1,11 @@
 import type { MouseProduct } from "@/types/products";
 import type { MouseQuizAnswers } from "@/lib/scoring/types";
 import type { PreFilter } from "./types";
-import { discontinuedFilter } from "./discontinued-filter";
+
+export function supportsWired(product: MouseProduct): boolean {
+  const { wireless, connection_type: connections = [] } = product.core_attributes;
+  return wireless === false || connections.includes("wired_usb") || connections.includes("wired_usb_c");
+}
 
 /**
  * Eliminate products that don't match wireless/wired preference.
@@ -14,7 +18,7 @@ export const wirelessFilter: PreFilter<MouseQuizAnswers, MouseProduct> = (
     return product.core_attributes.wireless === true;
   }
   if (answers.wireless === "wired") {
-    return product.core_attributes.wireless === false;
+    return supportsWired(product);
   }
   return true; // "either" keeps all
 };
@@ -41,7 +45,6 @@ export const handednessFilter: PreFilter<MouseQuizAnswers, MouseProduct> = (
 };
 
 export const mousePreFilters: PreFilter<MouseQuizAnswers, MouseProduct>[] = [
-  discontinuedFilter as PreFilter<MouseQuizAnswers, MouseProduct>,
   wirelessFilter,
   handednessFilter,
 ];

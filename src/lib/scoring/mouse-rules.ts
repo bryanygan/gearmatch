@@ -6,6 +6,7 @@
  */
 
 import type { MouseProduct, MouseGripFit, MouseSizeClass } from "@/types/products";
+import { supportsWired } from "@/lib/filtering/mouse-filters";
 import type { MouseQuizAnswers, ScoringRule, RuleResult } from "./types";
 import { makeQualityRule } from "./quality-rule";
 
@@ -224,9 +225,21 @@ export const weightPreferenceRule: ScoringRule<MouseQuizAnswers, MouseProduct> =
   weight: 0.17, // Reduced from 0.20 to accommodate new rules
   maxPoints: 20,
   evaluate: (answers, product): RuleResult => {
-    const preferences = answers["weight-preference"];
+    const selected = answers["weight-preference"];
     const weightClass = product.core_attributes.mouse_weight_class;
     const actualWeight = product.core_attributes.mouse_weight_g;
+
+    // The catalog's heavy class starts at 90g, but the quiz promises over 100g.
+    if (selected.includes("heavy") && actualWeight > 100) {
+      return { points: 20, reason: `Heavy weight (${actualWeight}g) matches your preference` };
+    }
+    const preferences = selected.filter((preference) => preference !== "heavy");
+    if (!preferences.length) {
+      return {
+        points: actualWeight >= 80 ? 12 : 4,
+        concern: `At ${actualWeight}g, this mouse falls short of your over-100g preference`,
+      };
+    }
 
     // Map user preferences to acceptable weight classes
     const weightMap: Record<string, { ideal: string[]; acceptable: string[] }> = {
@@ -241,10 +254,6 @@ export const weightPreferenceRule: ScoringRule<MouseQuizAnswers, MouseProduct> =
       medium: {
         ideal: ["light", "mid"],
         acceptable: ["ultralight", "heavy"],
-      },
-      heavy: {
-        ideal: ["mid", "heavy"],
-        acceptable: ["light"],
       },
     };
 
@@ -300,10 +309,7 @@ export const connectionTypeRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
   evaluate: (answers, product): RuleResult => {
     const preference = answers.wireless;
     const isWireless = product.core_attributes.wireless;
-    const connectionTypes = product.core_attributes.connection_type;
-    const hasWired =
-      connectionTypes.includes("wired_usb") ||
-      connectionTypes.includes("wired_usb_c");
+    const hasWired = supportsWired(product);
     const batteryLife = product.core_attributes.battery_life_hr;
 
     if (preference === "either") {
@@ -553,9 +559,8 @@ export const handednessRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
   maxPoints: 10,
   evaluate: (answers, product): RuleResult => {
     const userHand = answers.handedness;
-    // If not specified, treat as right-handed (most common)
     if (!userHand) {
-      return { points: 8, reason: "Compatible with standard right-handed use" };
+      return { points: 8 };
     }
 
     const mouseHand = product.core_attributes.mouse_handedness;

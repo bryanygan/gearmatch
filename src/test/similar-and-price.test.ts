@@ -30,6 +30,10 @@ const validate = {
 };
 
 describe("getSimilarAnswers", () => {
+  it("excludes the source product on every results link", () => {
+    expect(all.filter((p) => getSimilarAnswers(p).get("exclude") !== p.id)).toEqual([]);
+  });
+
   it("gives a valid results link for every product in the catalog", () => {
     const broken = all
       .filter((p) => !validate[p.category](searchParamsToObject(getSimilarAnswers(p))))

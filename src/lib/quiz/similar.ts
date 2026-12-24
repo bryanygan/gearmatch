@@ -17,6 +17,7 @@ function audioFormFactor(a: AudioCoreAttributes): string {
 /** Quiz answers, as results page parameters, that describe the given product. */
 export function getSimilarAnswers(product: AnyProduct): URLSearchParams {
   const params = new URLSearchParams();
+  params.set("exclude", product.id);
   const priceBudgetMap: Record<PriceTier, string> = {
     budget: "budget",
     lower_midrange: "mid-range",

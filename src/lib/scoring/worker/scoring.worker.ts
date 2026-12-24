@@ -75,7 +75,7 @@ self.onmessage = async (event: MessageEvent<WorkerRequest>) => {
     // which TypeScript cannot follow across the union.
     /* eslint-disable @typescript-eslint/no-explicit-any */
     // Pre-filter
-    const { filtered: products } = applyPreFilters(
+    const { filtered: products, total: totalEvaluated } = applyPreFilters(
       answers as any,
       allProducts as any,
       config.filters as any
@@ -103,7 +103,7 @@ self.onmessage = async (event: MessageEvent<WorkerRequest>) => {
       topPicks,
       alternates,
       filters: { category, wireless },
-      totalEvaluated: allProducts.length,
+      totalEvaluated,
     };
 
     (self as unknown as Worker).postMessage({

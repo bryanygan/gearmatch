@@ -9,6 +9,12 @@ import type { MonitorProduct, MonitorSizeClass, MonitorResolutionClass } from "@
 import type { MonitorQuizAnswers, ScoringRule, RuleResult } from "./types";
 import { makeQualityRule } from "./quality-rule";
 
+function averageMeasured(...scores: (number | undefined)[]): number | undefined {
+  const measured = scores.filter((score): score is number => Number.isFinite(score));
+  if (!measured.length) return undefined;
+  return measured.reduce((sum, score) => sum + score, 0) / measured.length;
+}
+
 // =============================================================================
 // Rule 1: Primary Use Fit (weight: 0.25, max: 25 points)
 // =============================================================================
@@ -24,6 +30,13 @@ export const primaryUseFitRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> 
   evaluate: (answers, product): RuleResult => {
     const uses = answers["primary-use"];
     const attrs = product.core_attributes;
+    const ratings = product.rtings_scores;
+    const gamingScore = attrs.monitor_pc_gaming_score ?? ratings?.pc_gaming ??
+      attrs.monitor_console_gaming_score ?? ratings?.console_gaming;
+    const editingScore = attrs.monitor_editing_score ?? ratings?.editing;
+    const colorScore = attrs.monitor_color_accuracy_score ?? ratings?.color_accuracy;
+    const officeScore = attrs.monitor_office_score ?? ratings?.office;
+    const overallScore = attrs.monitor_overall_score ?? ratings?.overall;
 
     let totalScore = 0;
     let matchCount = 0;
@@ -35,7 +48,7 @@ export const primaryUseFitRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> 
 
       switch (use) {
         case "gaming": {
-          const gamingScore = attrs.monitor_pc_gaming_score || attrs.monitor_console_gaming_score || 0;
+          if (gamingScore == null) continue;
           if (gamingScore >= 8.5) {
             useScore = 25;
             reasons.push("Excellent gaming performance");
@@ -51,25 +64,24 @@ export const primaryUseFitRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> 
           break;
         }
         case "content-creation": {
-          const editingScore = attrs.monitor_editing_score || 0;
-          const colorScore = attrs.monitor_color_accuracy_score || 0;
-          const avgScore = (editingScore + colorScore) / 2;
+          const avgScore = averageMeasured(editingScore, colorScore);
+          if (avgScore == null) continue;
           if (avgScore >= 8.5) {
             useScore = 25;
             reasons.push("Excellent for content creation");
           } else if (avgScore >= 7.5) {
             useScore = 20;
-            reasons.push("Great color accuracy for editing");
+            reasons.push("Great for content creation");
           } else if (avgScore >= 6.5) {
             useScore = 15;
           } else {
             useScore = 8;
-            concerns.push("Color accuracy may be limited for professional work");
+            concerns.push("May be limited for professional editing");
           }
           break;
         }
         case "office": {
-          const officeScore = attrs.monitor_office_score || 0;
+          if (officeScore == null) continue;
           if (officeScore >= 8) {
             useScore = 25;
             reasons.push("Excellent for office work");
@@ -84,11 +96,8 @@ export const primaryUseFitRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> 
           break;
         }
         case "mixed": {
-          const overallScore = attrs.monitor_overall_score || 0;
-          const gamingScore = attrs.monitor_pc_gaming_score || 0;
-          const officeScore = attrs.monitor_office_score || 0;
-          const editingScore = attrs.monitor_editing_score || 0;
-          const avgScore = (overallScore + gamingScore + officeScore + editingScore) / 4;
+          const avgScore = averageMeasured(overallScore, gamingScore, officeScore, editingScore);
+          if (avgScore == null) continue;
 
           if (avgScore >= 8) {
             useScore = 25;
@@ -109,7 +118,9 @@ export const primaryUseFitRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> 
       matchCount++;
     }
 
-    const avgScore = matchCount > 0 ? Math.round(totalScore / matchCount) : 10;
+    // Unknown uses neither dilute measured uses nor produce warnings.
+    if (!matchCount) return { points: 15 };
+    const avgScore = Math.round(totalScore / matchCount);
     const finalScore = Math.min(avgScore, 25);
 
     return {
@@ -233,15 +244,10 @@ export const resolutionMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduct
     }
 
     // Adjacent resolutions
-    const adjacent: Record<string, MonitorResolutionClass[]> = {
-      "1080p": ["1440p"],
-      "1440p": ["1080p", "4k"],
-      "4k": ["1440p", "5k"],
-    };
-
-    const isAdjacent = adjacent[preference]?.includes(resClass);
-    if (isAdjacent) {
-      const isHigher = resClass === "4k" || (resClass === "1440p" && preference === "1080p");
+    const order: MonitorResolutionClass[] = ["1080p", "1440p", "4k", "5k", "8k"];
+    const difference = order.indexOf(resClass) - order.indexOf(preference);
+    if (Math.abs(difference) === 1) {
+      const isHigher = difference > 0;
       return {
         points: 9,
         reason: isHigher ? `Higher ${resClass} resolution available` : undefined,
@@ -379,45 +385,38 @@ export const panelTypeMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduct>
 // Rule 6: Budget Match (weight: 0.08, max: 8 points)
 // =============================================================================
 
-/**
- * Evaluates how well the price tier matches the user's budget.
- */
+// Quiz price bands have an exclusive lower bound and an inclusive upper bound.
+const budgetRanges = {
+  budget: [0, 300],
+  "mid-range": [300, 600],
+  premium: [600, 1000],
+  enthusiast: [1000, Infinity],
+} as const;
+
 export const budgetMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> = {
   name: "Budget Match",
   weight: 0.08,
   maxPoints: 8,
   evaluate: (answers, product): RuleResult => {
     const budgetPrefs = answers.budget;
-    const priceTier = product.core_attributes.price_tier;
-
-    if (!budgetPrefs || budgetPrefs.length === 0) {
+    const [low, high] = product.price_range_usd ?? [];
+    if (!budgetPrefs?.length || !Number.isFinite(low) || !Number.isFinite(high) ||
+        low <= 0 || high < low) {
       return { points: 6 };
     }
 
-    // Map quiz budget options to price tiers
-    const budgetToTiers: Record<string, string[]> = {
-      budget: ["budget", "lower_midrange"],
-      "mid-range": ["lower_midrange", "midrange", "upper_midrange"],
-      premium: ["upper_midrange", "premium"],
-      enthusiast: ["premium", "flagship"],
-    };
-
-    for (const budgetPref of budgetPrefs) {
-      const matchingTiers = budgetToTiers[budgetPref] || [];
-      if (matchingTiers.includes(priceTier)) {
-        return {
-          points: 8,
-          reason: `Price fits your ${budgetPref} budget`,
-        };
-      }
+    const match = budgetPrefs.find((pref) => {
+      const [min, max] = budgetRanges[pref];
+      return high > min && low <= max;
+    });
+    if (match) {
+      return {
+        points: 8,
+        reason: match === "budget" ? "Price fits your budget" : `Price fits your ${match} budget`,
+      };
     }
 
-    // Check if close to budget
-    const tierOrder = ["budget", "lower_midrange", "midrange", "upper_midrange", "premium", "flagship"];
-    const productTierIndex = tierOrder.indexOf(priceTier);
-    const isAboveBudget = budgetPrefs.includes("budget") && productTierIndex >= 3;
-
-    if (isAboveBudget) {
+    if (budgetPrefs.every((pref) => low > budgetRanges[pref][1])) {
       return {
         points: 3,
         concern: "May exceed your budget",
@@ -453,33 +452,36 @@ export const colorAccuracyRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> 
       return { points: 5 };
     }
 
-    const srgbCoverage = attrs.monitor_srgb_coverage || 0;
-    const adobeRgb = attrs.monitor_adobe_rgb_coverage || 0;
-    const colorScore = attrs.monitor_color_accuracy_score || 0;
+    const srgbCoverage = attrs.monitor_srgb_coverage;
+    const adobeRgb = attrs.monitor_adobe_rgb_coverage;
+    const colorScore = attrs.monitor_color_accuracy_score ?? product.rtings_scores?.color_accuracy;
     const accuracy = attrs.monitor_color_accuracy;
 
     if (colorPref === "professional") {
-      if (accuracy === "professional" || (adobeRgb >= 90 && colorScore >= 8.5)) {
+      if (accuracy === "professional" ||
+          (adobeRgb != null && adobeRgb >= 90 && colorScore != null && colorScore >= 8.5)) {
         return { points: 6, reason: "Professional-grade color accuracy" };
       }
-      if (accuracy === "great" || (srgbCoverage >= 100 && colorScore >= 8)) {
+      if (accuracy === "great" ||
+          (srgbCoverage != null && srgbCoverage >= 100 && colorScore != null && colorScore >= 8)) {
         return { points: 4, reason: "Great color accuracy", concern: "May not meet professional standards" };
       }
+      if (!accuracy && colorScore == null) return { points: 4 };
       return { points: 2, concern: "Color accuracy may be insufficient for professional work" };
     }
 
     if (colorPref === "standard") {
-      if (srgbCoverage >= 99 || colorScore >= 8) {
+      if ((srgbCoverage != null && srgbCoverage >= 99) || (colorScore != null && colorScore >= 8)) {
         return { points: 6, reason: "Accurate sRGB colors" };
       }
-      if (srgbCoverage >= 95) {
+      if (srgbCoverage == null || srgbCoverage >= 95) {
         return { points: 4 };
       }
       return { points: 3, concern: "Color accuracy is limited" };
     }
 
     // Default scoring for content creation without preference
-    if (needsColor) {
+    if (needsColor && colorScore != null) {
       if (colorScore >= 8) return { points: 6, reason: "Excellent color accuracy" };
       if (colorScore >= 7) return { points: 4 };
     }
@@ -508,23 +510,27 @@ export const hdrPerformanceRule: ScoringRule<MonitorQuizAnswers, MonitorProduct>
     }
 
     const hdrLevel = attrs.monitor_hdr_level;
-    const hdrScore = attrs.monitor_hdr_picture_score || 0;
+    const hdrScore = attrs.monitor_hdr_picture_score ?? product.rtings_scores?.hdr_picture ??
+      product.rtings_scores?.hdr;
+    if (hdrScore == null && !hdrLevel && attrs.monitor_hdr10 !== false) return { points: 3 };
+    const excellent = hdrLevel === "excellent" || (hdrScore != null && hdrScore >= 8.5);
+    const good = excellent || hdrLevel === "great" || (hdrScore != null && hdrScore >= 7);
 
     if (hdrPref === "important") {
-      if (hdrLevel === "excellent" || hdrScore >= 8.5) {
+      if (excellent) {
         return { points: 4, reason: "Excellent HDR with true high brightness" };
       }
-      if (hdrLevel === "great" || hdrScore >= 7) {
+      if (good) {
         return { points: 3, reason: "Good HDR performance" };
       }
       return { points: 1, concern: "HDR performance may be underwhelming" };
     }
 
     // nice-to-have
+    if (good) {
+      return { points: 4, reason: "HDR support adds to the experience" };
+    }
     if (attrs.monitor_hdr10) {
-      if (hdrLevel === "excellent" || hdrLevel === "great") {
-        return { points: 4, reason: "HDR support adds to the experience" };
-      }
       return { points: 3, reason: "Basic HDR support available" };
     }
 
@@ -635,8 +641,8 @@ export const bonusPointsRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> = 
     }
 
     // High overall score bonus
-    const overallScore = attrs.monitor_overall_score || 0;
-    if (overallScore >= 8) {
+    const overallScore = attrs.monitor_overall_score ?? product.rtings_scores?.overall;
+    if (overallScore != null && overallScore >= 8) {
       bonusPoints += 0.5;
     }
 
