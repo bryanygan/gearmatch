@@ -17,3 +17,20 @@ export function sanitizeUrl(url: string | undefined | null): string | undefined 
     return undefined;
   }
 }
+
+const AMAZON_HOST_PATTERN =
+  /^(?:[a-z0-9-]+\.)*amazon\.(?:com|co\.uk|ca|de|fr|it|es|co\.jp|com\.au|in|com\.mx|com\.br|nl|se|pl|sg|ae|sa|com\.tr|com\.be|eg)$/i;
+
+/** Returns true only when `url` is an http(s) URL on an official Amazon domain. */
+export function isAmazonUrl(url: string | undefined | null): boolean {
+  if (!url) return false;
+  try {
+    const parsed = new URL(url);
+    return (
+      (parsed.protocol === "https:" || parsed.protocol === "http:") &&
+      AMAZON_HOST_PATTERN.test(parsed.hostname)
+    );
+  } catch {
+    return false;
+  }
+}

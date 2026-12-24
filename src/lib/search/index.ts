@@ -59,13 +59,16 @@ export function isSearchIndexReady(): boolean {
   return fuseInstance !== null;
 }
 
+const MAX_QUERY_LENGTH = 100;
+
 export function searchProducts(
   query: string,
   options?: { category?: Product["category"]; limit?: number }
 ): SearchResult[] {
-  if (!fuseInstance || query.length < 2) return [];
+  const trimmed = query.trim().slice(0, MAX_QUERY_LENGTH);
+  if (!fuseInstance || trimmed.length < 2) return [];
 
-  let results = fuseInstance.search(query);
+  let results = fuseInstance.search(trimmed);
 
   if (options?.category) {
     results = results.filter((r) => r.item.category === options.category);

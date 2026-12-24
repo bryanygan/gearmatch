@@ -2,7 +2,7 @@ import { ExternalLink, ShoppingBag } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
-import { sanitizeUrl } from "@/utils/sanitize-url";
+import { isAmazonUrl, sanitizeUrl } from "@/utils/sanitize-url";
 import { KEYBOARD_FORM_FACTOR_LABELS } from "@/lib/keyboard-labels";
 import type { MouseProduct, AudioProduct, KeyboardProduct, MonitorProduct } from "@/types/products";
 
@@ -63,10 +63,7 @@ const categoryColors: Record<string, string> = {
 const ProductBrowseCard = ({ product }: ProductBrowseCardProps) => {
   const specTags = getSpecTags(product);
   const primaryUrl = sanitizeUrl(product.product_url);
-  const isAmazon = primaryUrl ? (() => {
-    try { return new URL(primaryUrl).hostname.includes("amazon."); }
-    catch { return false; }
-  })() : false;
+  const isAmazon = isAmazonUrl(primaryUrl);
 
   return (
     <Card className="flex flex-col border border-border/50 hover:border-border transition-all hover:shadow-md">

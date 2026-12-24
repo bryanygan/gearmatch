@@ -14,7 +14,8 @@ const all = Object.values(catalog).flat() as unknown as AnyProduct[];
 describe("catalog links and counts", () => {
   it("uses https everywhere and tags every Amazon link", () => {
     for (const p of all) {
-      for (const url of [p.product_url, p.image_url, p.image_url_fallback]) {
+      const retailerUrls = p.retailer_urls ? Object.values(p.retailer_urls) : [];
+      for (const url of [p.product_url, p.manufacturer_url, p.image_url, p.image_url_fallback, ...retailerUrls]) {
         if (url) expect(url, p.id).toMatch(/^https:\/\//);
       }
       if (p.product_url?.includes("amazon.com")) {

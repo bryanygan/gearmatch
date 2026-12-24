@@ -5,6 +5,8 @@
  * Products are served from static JSON via the ASSETS binding.
  */
 
+import { jsonResponse, loadCategoryProducts, parsePositiveInt } from "../_products";
+
 interface Env {
   ASSETS: Fetcher;
 }
@@ -24,11 +26,11 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
 
   // Validate category
   if (!VALID_CATEGORIES.includes(category as ValidCategory)) {
-    return new Response(
-      JSON.stringify({
+    return jsonResponse(
+      {
         error: "Invalid category",
         validCategories: VALID_CATEGORIES,
-      }),
+      },
       { status: 400 }
     );
   }
@@ -38,71 +40,50 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
   const pageParam = url.searchParams.get("page");
   const limitParam = url.searchParams.get("limit");
 
-  const page = pageParam ? parseInt(pageParam, 10) : 1;
-  const limit = limitParam ? parseInt(limitParam, 10) : 50;
+  const page = pageParam !== null ? parsePositiveInt(pageParam) : 1;
+  const limit = limitParam !== null ? parsePositiveInt(limitParam) : 50;
 
-  if (isNaN(page) || page < 1) {
-    return new Response(
-      JSON.stringify({ error: "page must be a positive integer" }),
+  if (page === null) {
+    return jsonResponse(
+      { error: "page must be a positive integer" },
       { status: 400 }
     );
   }
 
-  if (isNaN(limit) || limit < 1 || limit > 100) {
-    return new Response(
-      JSON.stringify({ error: "limit must be between 1 and 100" }),
+  if (limit === null || limit > 100) {
+    return jsonResponse(
+      { error: "limit must be between 1 and 100" },
       { status: 400 }
     );
   }
 
-  // Fetch product data from static assets
+  // Fetch product data from static assets (cached per isolate)
   const file = CATEGORY_FILE_MAP[category as ValidCategory];
-  const assetResponse = await context.env.ASSETS.fetch(
-    new URL(`/data/products/${file}`, context.request.url)
+  const loaded = await loadCategoryProducts(
+    context.env.ASSETS,
+    context.request.url,
+    file
   );
 
-  if (!assetResponse.ok) {
-    return new Response(
-      JSON.stringify({ error: "Product data not found" }),
-      { status: 404 }
-    );
+  if (!loaded.ok) {
+    return jsonResponse({ error: loaded.error }, { status: loaded.status });
   }
 
-  let parsed: unknown;
-  try {
-    parsed = await assetResponse.json();
-  } catch {
-    return new Response(
-      JSON.stringify({ error: "Failed to parse product data" }),
-      { status: 500 }
-    );
-  }
-
-  if (!Array.isArray(parsed)) {
-    return new Response(
-      JSON.stringify({ error: "Product data is not an array" }),
-      { status: 500 }
-    );
-  }
-
-  const products = parsed;
+  const products = loaded.products;
   const totalProducts = products.length;
   const totalPages = Math.ceil(totalProducts / limit);
   const offset = (page - 1) * limit;
   const paginatedProducts = products.slice(offset, offset + limit);
 
-  return new Response(
-    JSON.stringify({
-      data: paginatedProducts,
-      pagination: {
-        page,
-        limit,
-        totalProducts,
-        totalPages,
-        hasNextPage: page < totalPages,
-        hasPreviousPage: page > 1,
-      },
-    }),
-    { headers: { "Content-Type": "application/json" } }
-  );
+  return jsonResponse({
+    data: paginatedProducts,
+    pagination: {
+      page,
+      limit,
+      totalProducts,
+      totalPages,
+      hasNextPage: page < totalPages,
+      hasPreviousPage: page > 1,
+    },
+  });
 };

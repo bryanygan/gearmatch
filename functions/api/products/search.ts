@@ -5,16 +5,15 @@
  * Searches name, brand, id, and recommendation_tags fields.
  */
 
+import {
+  jsonResponse,
+  loadCategoryProducts,
+  parsePositiveInt,
+  type ProductRecord,
+} from "../_products";
+
 interface Env {
   ASSETS: Fetcher;
-}
-
-interface ProductRecord {
-  id: string;
-  name: string;
-  brand: string;
-  recommendation_tags?: string[];
-  [key: string]: unknown;
 }
 
 const VALID_CATEGORIES = ["mouse", "keyboard", "audio", "monitor"] as const;
@@ -27,27 +26,10 @@ const CATEGORY_FILE_MAP: Record<ValidCategory, string> = {
   monitor: "monitors.json",
 };
 
-async function fetchProducts(
-  env: Env,
-  requestUrl: string,
-  category: ValidCategory
-): Promise<ProductRecord[]> {
-  const file = CATEGORY_FILE_MAP[category];
-  const response = await env.ASSETS.fetch(
-    new URL(`/data/products/${file}`, requestUrl)
-  );
-  if (!response.ok) return [];
-  try {
-    return await response.json() as ProductRecord[];
-  } catch {
-    return [];
-  }
-}
-
 function matchesSearch(product: ProductRecord, terms: string[]): boolean {
   const searchable = [
-    product.name,
-    product.brand,
+    product.name ?? "",
+    product.brand ?? "",
     product.id,
     ...(product.recommendation_tags || []),
   ]
@@ -65,38 +47,35 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
 
   // Validate query
   if (!rawQuery || rawQuery.trim().length === 0) {
-    return new Response(
-      JSON.stringify({ error: "q parameter is required" }),
-      { status: 400 }
-    );
+    return jsonResponse({ error: "q parameter is required" }, { status: 400 });
   }
 
   const query = rawQuery.trim().slice(0, 100).toLowerCase();
   const terms = query.split(/\s+/).filter(Boolean);
 
   if (terms.length === 0) {
-    return new Response(
-      JSON.stringify({ error: "q parameter must contain searchable terms" }),
+    return jsonResponse(
+      { error: "q parameter must contain searchable terms" },
       { status: 400 }
     );
   }
 
   // Validate optional category
   if (categoryParam && !VALID_CATEGORIES.includes(categoryParam as ValidCategory)) {
-    return new Response(
-      JSON.stringify({
+    return jsonResponse(
+      {
         error: "Invalid category",
         validCategories: VALID_CATEGORIES,
-      }),
+      },
       { status: 400 }
     );
   }
 
   // Validate limit
-  const limit = limitParam ? parseInt(limitParam, 10) : 20;
-  if (isNaN(limit) || limit < 1 || limit > 50) {
-    return new Response(
-      JSON.stringify({ error: "limit must be between 1 and 50" }),
+  const limit = limitParam !== null ? parsePositiveInt(limitParam) : 20;
+  if (limit === null || limit > 50) {
+    return jsonResponse(
+      { error: "limit must be between 1 and 50" },
       { status: 400 }
     );
   }
@@ -106,12 +85,17 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
     ? [categoryParam as ValidCategory]
     : [...VALID_CATEGORIES];
 
-  // Fetch and search products
+  // Fetch (cached per isolate) and search products
   const allResults: ProductRecord[] = [];
 
   for (const cat of categoriesToSearch) {
-    const products = await fetchProducts(context.env, context.request.url, cat);
-    for (const product of products) {
+    const loaded = await loadCategoryProducts(
+      context.env.ASSETS,
+      context.request.url,
+      CATEGORY_FILE_MAP[cat]
+    );
+    if (!loaded.ok) continue;
+    for (const product of loaded.products) {
       if (matchesSearch(product, terms)) {
         allResults.push(product);
         if (allResults.length >= limit) break;
@@ -120,13 +104,11 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
     if (allResults.length >= limit) break;
   }
 
-  return new Response(
-    JSON.stringify({
-      data: allResults.slice(0, limit),
-      query,
-      returnedResults: allResults.length,
-      hasMore: allResults.length >= limit,
-      category: categoryParam || null,
-    })
-  );
+  return jsonResponse({
+    data: allResults.slice(0, limit),
+    query,
+    returnedResults: allResults.length,
+    hasMore: allResults.length >= limit,
+    category: categoryParam || null,
+  });
 };
