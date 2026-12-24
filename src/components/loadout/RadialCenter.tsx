@@ -132,7 +132,7 @@ const RadialCenter = React.memo(function RadialCenter({
             </div>
           ) : (
             <span className="text-[10px] font-mono uppercase tracking-widest text-slate-400">
-              {totalItems === 0 ? "Your Loadout" : `${totalItems} items`}
+              {totalItems === 0 ? "Your Loadout" : `${totalItems} ${totalItems === 1 ? "item" : "items"}`}
             </span>
           )}
 

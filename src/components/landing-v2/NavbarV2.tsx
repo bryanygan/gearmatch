@@ -1,9 +1,10 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import SearchTrigger from "@/components/search/SearchTrigger";
 
 const NavbarV2 = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const toggleButtonRef = useRef<HTMLButtonElement>(null);
   const [scrolled, setScrolled] = useState(
     () => typeof window !== "undefined" && window.scrollY > 20,
   );
@@ -28,6 +29,19 @@ const NavbarV2 = () => {
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  // Handle Escape key to close mobile menu and restore focus to toggle button
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape" && !e.defaultPrevented) {
+        setIsOpen(false);
+        toggleButtonRef.current?.focus();
+      }
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [isOpen]);
 
   // Handle hash scroll after navigation from another page
   useEffect(() => {
@@ -225,6 +239,7 @@ const NavbarV2 = () => {
 
             {/* Mobile Hamburger */}
             <button
+              ref={toggleButtonRef}
               onClick={() => setIsOpen(!isOpen)}
               className="lg:hidden p-2"
               style={{ color: "var(--v2-text-muted)" }}

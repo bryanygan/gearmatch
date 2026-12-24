@@ -131,7 +131,8 @@ it("discloses affiliate links on loadout rows", () => {
       onToggle={() => {}}
     />
   );
-  expect(screen.getByRole("link", { name: `Search Amazon for ${mouse.name} (affiliate link)` })).toHaveTextContent("Affiliate link");
+  expect(screen.getByRole("link", { name: `Search Amazon for ${mouse.name} (affiliate link)` })).toHaveTextContent("Search Amazon");
+  expect(screen.getByText("(affiliate)")).toBeInTheDocument();
 });
 
 describe("results page", () => {

@@ -23,7 +23,7 @@ const AffiliateDisclosurePage = () => {
               affect) our recommendations.
             </p>
             <p className="text-sm text-muted-foreground mt-4">
-              Last updated: March 2026
+              Last updated: December 2026
             </p>
           </div>
         </div>
@@ -116,10 +116,12 @@ const AffiliateDisclosurePage = () => {
                         <strong className="text-foreground">
                           Recommendations come first.
                         </strong>{" "}
-                        Our scoring algorithm evaluates products based on how well they
-                        match your stated preferences — nothing else. Whether a product
-                        has a high or low affiliate commission (or none at all) has zero
-                        impact on its score or ranking.
+                        Our scoring algorithm ranks products primarily on how well
+                        they match your stated preferences, while also factoring in
+                        availability, data confidence, value flags, and independent
+                        review scores (such as RTINGS). Whether a product has a high
+                        or low affiliate commission (or none at all) has zero impact
+                        on its score or ranking.
                       </span>
                     </li>
                     <li className="flex items-start gap-3">

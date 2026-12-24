@@ -77,7 +77,7 @@ const HeroV2 = () => {
         }}
       >
         <div>v2.0.26</div>
-        <div>2000+ PRODUCTS</div>
+        <div>2,400+ PRODUCTS</div>
       </div>
 
       {/* Main Content Grid */}
@@ -305,7 +305,7 @@ const HeroV2 = () => {
                   background: "var(--v2-border-bright)",
                 }}
               />
-              <StatItem value="2,300+" label="products" />
+              <StatItem value="2,400+" label="products" />
               <div
                 style={{
                   width: "1px",
@@ -439,26 +439,6 @@ const StatItem = ({ value, label }: { value: string; label: string }) => (
 
 /* ---- RECOMMENDATION PREVIEW V2 ---- */
 
-/** Product display names for curated loadout items */
-const PRODUCT_NAMES: Record<string, string> = {
-  mchose_l7_pro: "MCHOSE L7 Pro",
-  steelseries_tusq: "SteelSeries TUSQ",
-  mchose_ace_60_pro: "MCHOSE Ace 60 Pro",
-  asus_tuf_vg259qm: "ASUS TUF VG259QM",
-  logitech_mx_master_4: "Logitech MX Master 4",
-  audeze_maxwell_2: "Audeze Maxwell 2",
-  keychron_q5_max: "Keychron Q5 Max",
-  dell_u2725qe: "Dell U2725QE",
-  logitech_g_pro_x_superlight_2_dex: "Logitech G Pro X Superlight 2 DEX",
-  hyperx_cloud_alpha_wireless: "HyperX Cloud Alpha Wireless",
-  wooting_80he: "Wooting 80HE",
-  dell_alienware_aw2725df: "Dell Alienware AW2725DF",
-  logitech_g_pro_x2_superstrike: "Logitech G Pro X2 SUPERSTRIKE",
-  razer_blackshark_v2_pro_wireless_2023: "Razer BlackShark V2 Pro 2023",
-  wooting_60he_v2: "Wooting 60HE v2",
-  asus_rog_swift_oled_pg27aqdm: "ASUS ROG Swift OLED PG27AQDM",
-};
-
 /** Accent color + category label per curated loadout */
 const LOADOUT_STYLE: Record<string, { accent: string; category: string }> = {
   "budget-fps-setup": { accent: "var(--v2-primary)", category: "Gaming • Budget" },
@@ -476,9 +456,7 @@ const PackCardV2 = ({
     accent: "var(--v2-primary)",
     category: "Loadout",
   };
-  const itemNames = loadout.items.map(
-    (item) => PRODUCT_NAMES[item.productId] ?? item.productId,
-  );
+  const itemNames = loadout.items.map((item) => item.name);
 
   return (
     <Link

@@ -26,7 +26,8 @@ function formatFormFactor(raw: string): string {
 function getMouseSpecs(attrs: Record<string, unknown>): string[] {
   const specs: string[] = [];
   if (attrs.mouse_weight_g != null) specs.push(`${attrs.mouse_weight_g}g`);
-  if (attrs.mouse_sensor_class != null) specs.push(formatTag(String(attrs.mouse_sensor_class)));
+  if (attrs.mouse_sensor_class != null)
+    specs.push(`Sensor: ${formatTag(String(attrs.mouse_sensor_class))}`);
   if (attrs.wireless === true) specs.push("Wireless");
   if (attrs.mouse_polling_rate_max_hz != null)
     specs.push(`${attrs.mouse_polling_rate_max_hz}Hz`);

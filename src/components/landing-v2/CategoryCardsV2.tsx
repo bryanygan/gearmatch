@@ -95,8 +95,8 @@ const categories = [
     available: false,
     cta: "Coming Soon",
     href: "#",
-    accent: "var(--v2-text-dim)",
-    accentBg: "rgba(63, 63, 80, 0.1)",
+    accent: "#A1A1AA",
+    accentBg: "rgba(161, 161, 170, 0.12)",
     btnClass: "v2-btn-ghost",
   },
 ];
@@ -171,11 +171,10 @@ const CategoryCardsV2 = () => {
               style={{ transitionDelay: `${0.1 + index * 0.08}s` }}
             >
               <div
-                className={`v2-card group relative overflow-hidden ${
-                  !cat.available ? "opacity-50" : ""
-                }`}
+                className="v2-card group relative overflow-hidden"
                 style={{
                   padding: "28px",
+                  borderStyle: cat.available ? undefined : "dashed",
                   clipPath:
                     "polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 20px 100%, 0 calc(100% - 20px))",
                 }}
@@ -234,9 +233,9 @@ const CategoryCardsV2 = () => {
                         <span
                           style={{
                             fontFamily: "var(--v2-font-mono)",
-                            fontSize: "10px",
+                            fontSize: "11px",
                             letterSpacing: "0.12em",
-                            color: "var(--v2-text-dim)",
+                            color: "#A1A1AA",
                             textTransform: "uppercase",
                           }}
                         >
@@ -252,7 +251,7 @@ const CategoryCardsV2 = () => {
                       fontFamily: "var(--v2-font-body)",
                       fontSize: "15px",
                       lineHeight: 1.7,
-                      color: "var(--v2-text-muted)",
+                      color: cat.available ? "var(--v2-text-muted)" : "#A1A1AA",
                       marginBottom: "16px",
                     }}
                   >
@@ -271,7 +270,7 @@ const CategoryCardsV2 = () => {
                           padding: "4px 10px",
                           background: "var(--v2-bg-surface)",
                           border: "1px solid var(--v2-border)",
-                          color: "var(--v2-text-muted)",
+                          color: cat.available ? "var(--v2-text-muted)" : "#A1A1AA",
                           textTransform: "uppercase",
                         }}
                       >
@@ -310,7 +309,8 @@ const CategoryCardsV2 = () => {
                       className="v2-btn v2-btn-ghost w-full"
                       style={{
                         justifyContent: "center",
-                        opacity: 0.5,
+                        color: "#A1A1AA",
+                        borderColor: "var(--v2-border-bright)",
                         cursor: "not-allowed",
                       }}
                     >
