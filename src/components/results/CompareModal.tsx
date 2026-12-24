@@ -187,19 +187,19 @@ function getBetterIndex(row: SpecRow): number | null {
   if (row.values.length !== 2) return null;
   if (!row.higherIsBetter && !row.lowerIsBetter) return null;
 
-  const parseNum = (s: string) => {
-    const n = parseFloat(s.replace(/[^0-9.]/g, ""));
-    return isNaN(n) ? null : n;
+  // Ranges like "$50-$80" compare by their low end, then by their high end
+  const parseRange = (s: string) => {
+    const numbers = (s.match(/\d[\d,]*(?:\.\d+)?/g) ?? []).map((n) => parseFloat(n.replace(/,/g, "")));
+    return numbers.length > 0 ? [numbers[0], numbers[numbers.length - 1]] : null;
   };
 
-  const a = parseNum(row.values[0]);
-  const b = parseNum(row.values[1]);
-  if (a === null || b === null) return null;
-  if (a === b) return null;
+  const a = parseRange(row.values[0]);
+  const b = parseRange(row.values[1]);
+  if (!a || !b) return null;
+  const difference = a[0] - b[0] || a[1] - b[1];
+  if (difference === 0) return null;
 
-  if (row.higherIsBetter) return a > b ? 0 : 1;
-  if (row.lowerIsBetter) return a < b ? 0 : 1;
-  return null;
+  return (difference > 0) === Boolean(row.higherIsBetter) ? 0 : 1;
 }
 
 const CompareModal = ({ products, scores, open, onClose }: CompareModalProps) => {

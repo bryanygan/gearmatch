@@ -3,6 +3,7 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { isAmazonUrl, sanitizeUrl } from "@/utils/sanitize-url";
+import { productLinkName, productLinkText } from "@/lib/retailers";
 import { KEYBOARD_FORM_FACTOR_LABELS } from "@/lib/keyboard-labels";
 import type { MouseProduct, AudioProduct, KeyboardProduct, MonitorProduct } from "@/types/products";
 
@@ -106,7 +107,7 @@ const ProductBrowseCard = ({ product }: ProductBrowseCardProps) => {
               href={primaryUrl}
               target="_blank"
               rel="sponsored noopener"
-              aria-label={`Buy ${product.name}`}
+              aria-label={isAmazon ? productLinkName(primaryUrl, product.name) : `Buy ${product.name}`}
               className={cn(
                 "inline-flex min-h-11 items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-medium transition-colors",
                 isAmazon
@@ -115,7 +116,7 @@ const ProductBrowseCard = ({ product }: ProductBrowseCardProps) => {
               )}
             >
               {isAmazon ? <ShoppingBag className="h-3 w-3" /> : <ExternalLink className="h-3 w-3" />}
-              {isAmazon ? "Amazon" : "Buy"}
+              {isAmazon ? productLinkText(primaryUrl) : "Buy"}
             </a>
           )}
         </div>

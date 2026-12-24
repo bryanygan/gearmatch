@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
+import SearchTrigger from "@/components/search/SearchTrigger";
 
 const NavbarV2 = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -87,7 +88,7 @@ const NavbarV2 = () => {
 
           {/* Desktop Nav Links */}
           <div
-            className="hidden md:flex items-center gap-8"
+            className="hidden lg:flex items-center gap-6 xl:gap-8"
             style={{ fontFamily: "var(--v2-font-ui)", fontSize: "13px" }}
           >
             <button
@@ -197,53 +198,58 @@ const NavbarV2 = () => {
             </Link>
           </div>
 
-          {/* Desktop CTA */}
-          <div className="hidden md:block">
-            <Link
-              to="/quiz/mouse"
-              className="v2-btn v2-btn-primary v2-btn-sm"
-              style={{ textDecoration: "none" }}
-            >
-              Get Started
-              <svg
-                width="14"
-                height="14"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2.5"
-              >
-                <path d="M5 12h14M12 5l7 7-7 7" />
-              </svg>
-            </Link>
-          </div>
+          {/* Search, desktop CTA and mobile menu button */}
+          <div className="flex items-center gap-1 md:gap-2">
+            <SearchTrigger />
 
-          {/* Mobile Hamburger */}
-          <button
-            onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden p-2"
-            style={{ color: "var(--v2-text-muted)" }}
-            aria-label="Toggle navigation menu"
-            aria-expanded={isOpen}
-            aria-controls="mobile-menu-v2"
-          >
-            {isOpen ? (
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                <path d="M18 6L6 18M6 6l12 12" />
-              </svg>
-            ) : (
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                <path d="M3 12h18M3 6h18M3 18h18" />
-              </svg>
-            )}
-          </button>
+            {/* Desktop CTA */}
+            <div className="hidden md:block">
+              <Link
+                to="/quiz/mouse"
+                className="v2-btn v2-btn-primary v2-btn-sm"
+                style={{ textDecoration: "none" }}
+              >
+                Get Started
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.5"
+                >
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </Link>
+            </div>
+
+            {/* Mobile Hamburger */}
+            <button
+              onClick={() => setIsOpen(!isOpen)}
+              className="lg:hidden p-2"
+              style={{ color: "var(--v2-text-muted)" }}
+              aria-label="Toggle navigation menu"
+              aria-expanded={isOpen}
+              aria-controls="mobile-menu-v2"
+            >
+              {isOpen ? (
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                  <path d="M18 6L6 18M6 6l12 12" />
+                </svg>
+              ) : (
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                  <path d="M3 12h18M3 6h18M3 18h18" />
+                </svg>
+              )}
+            </button>
+          </div>
         </div>
 
         {/* Mobile Menu */}
         {isOpen && (
           <div
             id="mobile-menu-v2"
-            className="md:hidden py-4"
+            className="lg:hidden py-4"
             style={{
               borderTop: "1px solid var(--v2-border)",
               fontFamily: "var(--v2-font-ui)",

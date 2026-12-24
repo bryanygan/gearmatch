@@ -68,12 +68,11 @@ const PrivacyPage = () => {
                     hosting provider.
                   </p>
                   <p>
-                    <strong className="text-foreground">Analytics Data:</strong> We use
-                    privacy-focused analytics to understand how people use GearMatch. This
-                    includes aggregate data such as page views, quiz completion rates, and
-                    general geographic regions derived from your IP address. Your IP
-                    address is processed to determine approximate location but is not
-                    stored in identifiable form.
+                    <strong className="text-foreground">Server and CDN Logs:</strong> We
+                    don't run analytics scripts or set analytics cookies. Like any website,
+                    our hosting provider, Cloudflare, processes your IP address, the
+                    requested URL, and basic browser details to deliver and protect the
+                    site, and may keep them in its logs.
                   </p>
                   <p>
                     <strong className="text-foreground">Error Reports (Sentry):</strong>{" "}
@@ -182,15 +181,6 @@ const PrivacyPage = () => {
                     <li className="flex items-start gap-3">
                       <span className="text-accent mt-1">•</span>
                       <span>
-                        <strong className="text-foreground">Analytics provider</strong> —
-                        privacy-focused analytics that collect aggregate page view data,
-                        general geographic regions, and device type. No personal
-                        identifiers are stored.
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <span className="text-accent mt-1">•</span>
-                      <span>
                         <strong className="text-foreground">Amazon</strong> — when you
                         click an affiliate link to Amazon, Amazon may set its own cookies
                         on your browser to track the referral. We have no control over
@@ -216,15 +206,11 @@ const PrivacyPage = () => {
                   Cookies
                 </h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  GearMatch itself uses minimal, functional cookies. We do not place
-                  advertising cookies or behavioral tracking cookies on your browser.
+                  GearMatch does not set analytics, advertising, or behavioral tracking
+                  cookies. Unfinished quizzes and your loadout are kept in your browser's
+                  local storage, not in cookies. Cloudflare may set cookies that are
+                  strictly necessary to protect the site.
                 </p>
-                <ul className="space-y-2 text-muted-foreground mb-4">
-                  <li className="flex items-start gap-3">
-                    <span className="text-accent mt-1">•</span>
-                    <span>Analytics cookies — anonymized, no personal identification</span>
-                  </li>
-                </ul>
                 <p className="text-muted-foreground leading-relaxed">
                   When you click affiliate links to third-party retailers (such as Amazon),
                   those retailers may place their own cookies on your browser to track the
@@ -260,8 +246,8 @@ const PrivacyPage = () => {
                 <p className="text-muted-foreground leading-relaxed">
                   GearMatch does not maintain user accounts and does not store personal
                   data on our servers beyond what is described above. Sentry retains error
-                  reports for up to 90 days. Analytics data is aggregated and anonymized
-                  per the analytics provider's own retention schedule. If you contact us
+                  reports for up to 90 days. Cloudflare keeps request logs under its own
+                  retention schedule. If you contact us
                   via email, we retain those communications for as long as necessary to
                   address your inquiry and for our records.
                 </p>

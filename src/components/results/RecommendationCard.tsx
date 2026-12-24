@@ -1,5 +1,5 @@
 import { memo, useMemo } from "react";
-import { Check, AlertTriangle, Trophy, Star, ExternalLink, Building2, ShoppingBag, PackageX, Scale, Sliders } from "lucide-react";
+import { Check, AlertTriangle, Trophy, Star, ExternalLink, Building2, ShoppingBag, PackageX, Plus, Scale, Sliders } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { toast } from "sonner";
 import { KEYBOARD_FORM_FACTOR_LABELS } from "@/lib/keyboard-labels";
@@ -11,7 +11,8 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import ScoreBreakdown from "./ScoreBreakdown";
 import { cn } from "@/lib/utils";
-import { formatRetailerName } from "@/lib/retailers";
+import { addToSavedLoadout } from "@/lib/loadout-storage";
+import { formatRetailerName, isAmazonSearchUrl, productLinkName, productLinkText } from "@/lib/retailers";
 import { isAmazonUrl, sanitizeUrl } from "@/utils/sanitize-url";
 
 interface RecommendationCardProps {
@@ -259,46 +260,96 @@ const RecommendationCard = memo(function RecommendationCard({
     }, 300);
   };
 
+  const handleAddToLoadout = () => {
+    const outcome = addToSavedLoadout(product.id, product.category);
+    if (outcome === "failed") {
+      toast.error("Your browser couldn't save the loadout");
+      return;
+    }
+    toast.success(
+      outcome === "added"
+        ? `${product.name} added to your loadout`
+        : `${product.name} is already in your loadout`,
+      { action: { label: "View loadout", onClick: () => navigate("/loadout") } }
+    );
+  };
+
   // Compact (list) view
   if (compact) {
     const primaryUrl = sanitizeUrl(product.product_url);
     return (
       <Card className="border border-border/50 hover:border-border transition-all">
-        <div className="flex items-center gap-3 px-4 py-3">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-2 px-4 py-3">
           <span className={cn(
             "shrink-0 font-display font-bold text-lg",
             getScoreColorClass(score, accentColor)
           )}>
             {score}%
           </span>
-          <div className="flex-1 min-w-0">
+          <div className="min-w-[8rem] flex-1">
             <p className="font-medium truncate">{product.name}</p>
             <p className="text-xs text-muted-foreground">{product.brand}</p>
           </div>
           <span className="shrink-0 text-sm text-muted-foreground">
             {formatPriceRange(product.price_range_usd)}
           </span>
-          {primaryUrl && (
-            <a
-              href={primaryUrl}
-              target="_blank"
-              rel="sponsored noopener"
-              aria-label={`Buy ${product.name}`}
-              className="shrink-0 inline-flex min-h-11 items-center gap-1 px-3 py-1 rounded-md text-xs font-medium bg-secondary text-secondary-foreground hover:bg-secondary/80 transition-colors"
-            >
-              <ExternalLink className="h-3 w-3" />
-              Buy
-            </a>
-          )}
-          {onExclude && (
+          <div className="ml-auto flex max-w-full flex-wrap items-center justify-end gap-1">
+            {primaryUrl && (
+              <div className="mr-1 flex flex-wrap items-center justify-end gap-x-2">
+                <span className="text-[11px] text-muted-foreground">Affiliate link</span>
+                <a
+                  href={primaryUrl}
+                  target="_blank"
+                  rel="sponsored noopener"
+                  aria-label={isAmazonSearchUrl(primaryUrl) ? productLinkName(primaryUrl, product.name) : `Buy ${product.name}`}
+                  className="shrink-0 inline-flex min-h-11 items-center gap-1 px-3 py-1 rounded-md text-xs font-medium bg-secondary text-secondary-foreground hover:bg-secondary/80 transition-colors"
+                >
+                  <ExternalLink className="h-3 w-3" />
+                  {isAmazonSearchUrl(primaryUrl) ? "Search Amazon" : "Buy"}
+                </a>
+              </div>
+            )}
             <button
-              onClick={() => { onExclude(); toast.info("Product excluded from results"); }}
-              aria-label="I own this product"
+              type="button"
+              onClick={handleAddToLoadout}
+              aria-label={`Add ${product.name} to loadout`}
+              title="Add to loadout"
               className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors"
             >
-              <PackageX className="h-3.5 w-3.5" />
+              <Plus className="h-3.5 w-3.5" />
             </button>
-          )}
+            {onCompareToggle && (
+              <button
+                type="button"
+                onClick={onCompareToggle}
+                disabled={compareDisabled}
+                aria-pressed={isCompareSelected}
+                aria-label={`Compare ${product.name}`}
+                title="Compare"
+                className={cn(
+                  "inline-flex h-11 w-11 shrink-0 items-center justify-center rounded transition-colors",
+                  isCompareSelected
+                    ? "bg-primary/10 text-primary"
+                    : compareDisabled
+                    ? "cursor-not-allowed text-muted-foreground/40"
+                    : "text-muted-foreground hover:bg-secondary hover:text-foreground"
+                )}
+              >
+                <Scale className="h-3.5 w-3.5" />
+              </button>
+            )}
+            {onExclude && (
+              <button
+                type="button"
+                onClick={onExclude}
+                aria-label="I own this product"
+                title="Own it"
+                className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors"
+              >
+                <PackageX className="h-3.5 w-3.5" />
+              </button>
+            )}
+          </div>
         </div>
       </Card>
     );
@@ -495,18 +546,18 @@ const RecommendationCard = memo(function RecommendationCard({
                   href={safeUrl}
                   target="_blank"
                   rel="sponsored noopener"
-                  aria-label={`View ${product.name} on Amazon`}
+                  aria-label={productLinkName(safeUrl, product.name)}
                   className="inline-flex min-h-11 items-center gap-1.5 px-3 py-1.5 rounded-md text-sm font-medium text-white bg-[#FF9900] hover:bg-[#E68A00] transition-colors"
                 >
                   <ShoppingBag className="w-3.5 h-3.5" />
-                  Amazon
+                  {productLinkText(safeUrl)}
                 </a>
               ) : (
                 <a
                   href={safeUrl}
                   target="_blank"
                   rel="sponsored noopener"
-                  aria-label={`View ${product.name} product page`}
+                  aria-label={productLinkName(safeUrl, product.name)}
                   className="inline-flex min-h-11 items-center gap-1.5 px-3 py-1.5 rounded-md text-sm font-medium bg-secondary text-secondary-foreground hover:bg-secondary/80 transition-colors"
                 >
                   <ExternalLink className="w-3.5 h-3.5" />
@@ -550,48 +601,55 @@ const RecommendationCard = memo(function RecommendationCard({
         )}
 
         {/* Action buttons row */}
-        {(onExclude || isTopPick || onCompareToggle) && (
-          <div className="flex flex-wrap items-center gap-2 pt-1">
-            {onExclude && (
-              <button
-                onClick={() => { onExclude(); toast.info("Product excluded from results"); }}
-                aria-label="I own this product"
-                className="inline-flex min-h-11 items-center gap-1.5 rounded-md px-3 py-1 text-xs text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors"
-              >
-                <PackageX className="h-3.5 w-3.5" />
-                Own it
-              </button>
-            )}
-            {isTopPick && (
-              <button
-                onClick={handleFindSimilar}
-                aria-label="Find similar products"
-                className="inline-flex min-h-11 items-center gap-1.5 rounded-md px-3 py-1 text-xs text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors"
-              >
-                <Sliders className="h-3.5 w-3.5" />
-                Find Similar
-              </button>
-            )}
-            {onCompareToggle && (
-              <button
-                onClick={onCompareToggle}
-                disabled={compareDisabled}
-                aria-label={isCompareSelected ? "Remove from comparison" : "Add to comparison"}
-                className={cn(
-                  "inline-flex min-h-11 items-center gap-1.5 rounded-md px-3 py-1 text-xs transition-colors",
-                  isCompareSelected
-                    ? "bg-primary/10 text-primary"
-                    : compareDisabled
-                    ? "cursor-not-allowed text-muted-foreground/40"
-                    : "text-muted-foreground hover:bg-secondary hover:text-foreground"
-                )}
-              >
-                <Scale className="h-3.5 w-3.5" />
-                {isCompareSelected ? "Comparing" : "Compare"}
-              </button>
-            )}
-          </div>
-        )}
+        <div className="flex flex-wrap items-center gap-2 pt-1">
+          <button
+            type="button"
+            onClick={handleAddToLoadout}
+            aria-label={`Add to loadout: ${product.name}`}
+            className="inline-flex min-h-11 items-center gap-1.5 rounded-md px-3 py-1 text-xs text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors"
+          >
+            <Plus className="h-3.5 w-3.5" />
+            Add to loadout
+          </button>
+          {onExclude && (
+            <button
+              onClick={onExclude}
+              aria-label="I own this product"
+              className="inline-flex min-h-11 items-center gap-1.5 rounded-md px-3 py-1 text-xs text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors"
+            >
+              <PackageX className="h-3.5 w-3.5" />
+              Own it
+            </button>
+          )}
+          {isTopPick && (
+            <button
+              onClick={handleFindSimilar}
+              aria-label="Find similar products"
+              className="inline-flex min-h-11 items-center gap-1.5 rounded-md px-3 py-1 text-xs text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors"
+            >
+              <Sliders className="h-3.5 w-3.5" />
+              Find Similar
+            </button>
+          )}
+          {onCompareToggle && (
+            <button
+              onClick={onCompareToggle}
+              disabled={compareDisabled}
+              aria-label={isCompareSelected ? "Remove from comparison" : "Add to comparison"}
+              className={cn(
+                "inline-flex min-h-11 items-center gap-1.5 rounded-md px-3 py-1 text-xs transition-colors",
+                isCompareSelected
+                  ? "bg-primary/10 text-primary"
+                  : compareDisabled
+                  ? "cursor-not-allowed text-muted-foreground/40"
+                  : "text-muted-foreground hover:bg-secondary hover:text-foreground"
+              )}
+            >
+              <Scale className="h-3.5 w-3.5" />
+              {isCompareSelected ? "Comparing" : "Compare"}
+            </button>
+          )}
+        </div>
 
         {/* Score breakdown (collapsible) */}
         {isTopPick && (

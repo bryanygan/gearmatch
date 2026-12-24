@@ -15,11 +15,11 @@ import {
 import ResultsViewToggle from "@/components/results/ResultsViewToggle";
 import CompareModal from "@/components/results/CompareModal";
 import { useMonitorRecommendations } from "@/hooks/use-recommendations";
+import { useResultSelection } from "@/hooks/use-result-selection";
 import {
   validateMonitorAnswers,
   searchParamsToObject,
 } from "@/lib/validation";
-import { toast } from "sonner";
 
 const MonitorResults = () => {
   usePageTitle("Monitor Results");
@@ -31,19 +31,7 @@ const MonitorResults = () => {
   const [visibleAlternatesCount, setVisibleAlternatesCount] = useState(2);
   const ALTERNATES_PER_PAGE = 10;
   const [view, setView] = useState<"grid" | "list">("grid");
-  const [compareList, setCompareList] = useState<string[]>([]);
-  const [excludeIds, setExcludeIds] = useState<string[]>(() => {
-    // Limit individual ID length and total count to prevent oversized URL payloads
-    const MAX_ID_LEN = 128;
-    const MAX_EXCLUDE = 100;
-    return (
-      searchParams
-        .get("exclude")
-        ?.split(",")
-        .filter((id) => id.length > 0 && id.length <= MAX_ID_LEN)
-        .slice(0, MAX_EXCLUDE) ?? []
-    );
-  });
+  const { excludeIds, compareList, handleExclude, handleCompareToggle, clearCompare } = useResultSelection();
   const [showFilteredOut, setShowFilteredOut] = useState(false);
 
   // Track if initial animation has played - only animate once per quiz completion
@@ -52,7 +40,7 @@ const MonitorResults = () => {
   // Get and validate answers from URL params first, then fall back to navigation state
   const answers = useMemo(() => {
     // Try to get answers from URL params
-    const urlAnswers = searchParamsToObject(cleanResultParams("monitor", searchParams));
+    const { exclude: _exclude, ...urlAnswers } = searchParamsToObject(cleanResultParams("monitor", searchParams));
 
     // If URL has answers, try to validate them
     if (Object.keys(urlAnswers).length > 0) {
@@ -135,16 +123,7 @@ const MonitorResults = () => {
   const { topPicks: rawTopPicks, alternates: rawAlternates, filteredOut: rawFilteredOut = [], totalEvaluated } = recommendations;
   const topPicks = rawTopPicks.filter(sp => !excludeIds.includes(sp.product.id));
   const alternates = rawAlternates.filter(sp => !excludeIds.includes(sp.product.id));
-
-  const handleExclude = (productId: string) => {
-    setExcludeIds(prev => [...prev, productId]);
-    toast.info("Product excluded from results");
-  };
-  const handleCompareToggle = (productId: string) => {
-    setCompareList(prev =>
-      prev.includes(productId) ? prev.filter(id => id !== productId) : prev.length < 2 ? [...prev, productId] : prev
-    );
-  };
+  const filteredOut = rawFilteredOut.filter(sp => !excludeIds.includes(sp.product.id));
 
   // Determine if this is the first render with results - animate only once
   const shouldAnimateInitial = !hasAnimatedRef.current;
@@ -196,7 +175,7 @@ const MonitorResults = () => {
                   isTopPick={true}
                   accentColor="tertiary"
                   compact={true}
-                  onExclude={() => handleExclude(scored.product.id)}
+                  onExclude={() => handleExclude(scored.product)}
                   onCompareToggle={() => handleCompareToggle(scored.product.id)}
                   isCompareSelected={compareList.includes(scored.product.id)}
                   compareDisabled={compareList.length >= 2 && !compareList.includes(scored.product.id)}
@@ -210,7 +189,7 @@ const MonitorResults = () => {
                     rank={1}
                     isTopPick={true}
                     accentColor="tertiary"
-                    onExclude={() => handleExclude(topPicks[0].product.id)}
+                    onExclude={() => handleExclude(topPicks[0].product)}
                     onCompareToggle={() => handleCompareToggle(topPicks[0].product.id)}
                     isCompareSelected={compareList.includes(topPicks[0].product.id)}
                     compareDisabled={compareList.length >= 2 && !compareList.includes(topPicks[0].product.id)}
@@ -229,7 +208,7 @@ const MonitorResults = () => {
                           rank={index + 2}
                           isTopPick={true}
                           accentColor="tertiary"
-                          onExclude={() => handleExclude(scored.product.id)}
+                          onExclude={() => handleExclude(scored.product)}
                           onCompareToggle={() => handleCompareToggle(scored.product.id)}
                           isCompareSelected={compareList.includes(scored.product.id)}
                           compareDisabled={compareList.length >= 2 && !compareList.includes(scored.product.id)}
@@ -260,7 +239,7 @@ const MonitorResults = () => {
                     isTopPick={false}
                     accentColor="tertiary"
                     compact={true}
-                    onExclude={() => handleExclude(scored.product.id)}
+                    onExclude={() => handleExclude(scored.product)}
                     onCompareToggle={() => handleCompareToggle(scored.product.id)}
                     isCompareSelected={compareList.includes(scored.product.id)}
                     compareDisabled={compareList.length >= 2 && !compareList.includes(scored.product.id)}
@@ -276,7 +255,7 @@ const MonitorResults = () => {
                       rank={topPicks.length + index + 1}
                       isTopPick={false}
                       accentColor="tertiary"
-                      onExclude={() => handleExclude(scored.product.id)}
+                      onExclude={() => handleExclude(scored.product)}
                       onCompareToggle={() => handleCompareToggle(scored.product.id)}
                       isCompareSelected={compareList.includes(scored.product.id)}
                       compareDisabled={compareList.length >= 2 && !compareList.includes(scored.product.id)}
@@ -304,18 +283,19 @@ const MonitorResults = () => {
         )}
 
         {/* Outside filters section */}
-        {rawFilteredOut.length > 0 && (
+        {filteredOut.length > 0 && (
           <div className="space-y-4 border-t border-border/30 pt-6">
             <button
               onClick={() => setShowFilteredOut(prev => !prev)}
+              aria-expanded={showFilteredOut}
               className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
             >
               <ChevronDown className={cn("h-4 w-4 transition-transform", showFilteredOut && "rotate-180")} />
-              Show products outside your filters ({rawFilteredOut.length})
+              Show products outside your filters ({filteredOut.length})
             </button>
             {showFilteredOut && (
               <div className={cn(view === "list" ? "space-y-2" : "grid gap-4 sm:grid-cols-2", "opacity-70")}>
-                {rawFilteredOut.slice(0, 10).map((scored, index) => (
+                {filteredOut.slice(0, 10).map((scored, index) => (
                   <div key={scored.product.id} className="relative">
                     <div className="absolute top-2 right-2 z-10">
                       <span className="rounded bg-secondary px-1.5 py-0.5 text-[10px] text-muted-foreground">Outside your filters</span>
@@ -361,7 +341,7 @@ const MonitorResults = () => {
             products={[p1.product, p2.product]}
             scores={[p1.score, p2.score]}
             open={true}
-            onClose={() => setCompareList([])}
+            onClose={clearCompare}
           />
         );
       })()}
