@@ -9494,7 +9494,7 @@
   {
     "id": "attack_shark_g3",
     "name": "Attack Shark G3",
-    "brand": "Attack",
+    "brand": "Attack Shark",
     "category": "mouse",
     "price_range_usd": [
       34,
@@ -9561,7 +9561,7 @@
   {
     "id": "attack_shark_g3_pro",
     "name": "Attack Shark G3 Pro",
-    "brand": "Attack",
+    "brand": "Attack Shark",
     "category": "mouse",
     "price_range_usd": [
       27,
@@ -9625,7 +9625,7 @@
   {
     "id": "attack_shark_r1",
     "name": "Attack Shark R1",
-    "brand": "Attack",
+    "brand": "Attack Shark",
     "category": "mouse",
     "price_range_usd": [
       22,
@@ -9690,7 +9690,7 @@
   {
     "id": "attack_shark_r11_ultra",
     "name": "Attack Shark R11 Ultra",
-    "brand": "Attack",
+    "brand": "Attack Shark",
     "category": "mouse",
     "price_range_usd": [
       100,
@@ -9763,7 +9763,7 @@
   {
     "id": "attack_shark_r2",
     "name": "Attack Shark R2",
-    "brand": "Attack",
+    "brand": "Attack Shark",
     "category": "mouse",
     "price_range_usd": [
       70,
@@ -9837,7 +9837,7 @@
   {
     "id": "attack_shark_r3",
     "name": "Attack Shark R3",
-    "brand": "Attack",
+    "brand": "Attack Shark",
     "category": "mouse",
     "price_range_usd": [
       85,
@@ -9906,7 +9906,7 @@
   {
     "id": "attack_shark_r5_ultra",
     "name": "Attack Shark R5 Ultra",
-    "brand": "Attack",
+    "brand": "Attack Shark",
     "category": "mouse",
     "price_range_usd": [
       68,
@@ -9978,7 +9978,7 @@
   {
     "id": "attack_shark_r6",
     "name": "Attack Shark R6",
-    "brand": "Attack",
+    "brand": "Attack Shark",
     "category": "mouse",
     "price_range_usd": [
       56,
@@ -10050,7 +10050,7 @@
   {
     "id": "attack_shark_v5",
     "name": "Attack Shark V5",
-    "brand": "Attack",
+    "brand": "Attack Shark",
     "category": "mouse",
     "price_range_usd": [
       56,
@@ -10120,7 +10120,7 @@
   {
     "id": "attack_shark_x1",
     "name": "Attack Shark X1",
-    "brand": "Attack",
+    "brand": "Attack Shark",
     "category": "mouse",
     "price_range_usd": [
       34,
@@ -10186,7 +10186,7 @@
   {
     "id": "attack_shark_x11",
     "name": "Attack Shark X11",
-    "brand": "Attack",
+    "brand": "Attack Shark",
     "category": "mouse",
     "price_range_usd": [
       30,
@@ -10255,7 +10255,7 @@
   {
     "id": "attack_shark_x11_se",
     "name": "Attack Shark X11 SE",
-    "brand": "Attack",
+    "brand": "Attack Shark",
     "category": "mouse",
     "price_range_usd": [
       30,
@@ -10324,7 +10324,7 @@
   {
     "id": "attack_shark_x6",
     "name": "Attack Shark X6",
-    "brand": "Attack",
+    "brand": "Attack Shark",
     "category": "mouse",
     "price_range_usd": [
       71,
@@ -10395,7 +10395,7 @@
   {
     "id": "attack_shark_x8_plus",
     "name": "Attack Shark X8 Plus",
-    "brand": "Attack",
+    "brand": "Attack Shark",
     "category": "mouse",
     "price_range_usd": [
       40,
@@ -10461,7 +10461,7 @@
   {
     "id": "attack_shark_x8_pro",
     "name": "Attack Shark X8 Pro",
-    "brand": "Attack",
+    "brand": "Attack Shark",
     "category": "mouse",
     "price_range_usd": [
       48,
@@ -10528,7 +10528,7 @@
   {
     "id": "attack_shark_x8_se",
     "name": "Attack Shark X8 SE",
-    "brand": "Attack",
+    "brand": "Attack Shark",
     "category": "mouse",
     "price_range_usd": [
       56,
@@ -10596,7 +10596,7 @@
   {
     "id": "attack_shark_x8_ultra",
     "name": "Attack Shark X8 Ultra",
-    "brand": "Attack",
+    "brand": "Attack Shark",
     "category": "mouse",
     "price_range_usd": [
       57,
@@ -10667,7 +10667,7 @@
   {
     "id": "attack_shark_x3",
     "name": "ATTACK SHARK X3",
-    "brand": "ATTACK SHARK",
+    "brand": "Attack Shark",
     "category": "mouse",
     "price_range_usd": [
       25,
@@ -11554,7 +11554,7 @@
   {
     "id": "benq_zowie_ec2_cw",
     "name": "BenQ ZOWIE EC2-CW",
-    "brand": "BenQ",
+    "brand": "Zowie",
     "category": "mouse",
     "price_range_usd": [
       130,
@@ -11629,7 +11629,7 @@
   {
     "id": "benq_zowie_ec2_dw",
     "name": "BenQ ZOWIE EC2-DW",
-    "brand": "BenQ",
+    "brand": "Zowie",
     "category": "mouse",
     "price_range_usd": [
       150,
@@ -11711,7 +11711,7 @@
   {
     "id": "benq_zowie_u2",
     "name": "BenQ ZOWIE U2",
-    "brand": "BenQ",
+    "brand": "Zowie",
     "category": "mouse",
     "price_range_usd": [
       130,
@@ -12723,7 +12723,7 @@
   {
     "id": "cooler_master_cm110",
     "name": "Cooler Master CM110",
-    "brand": "Cooler",
+    "brand": "Cooler Master",
     "category": "mouse",
     "price_range_usd": [
       20,
@@ -12784,7 +12784,7 @@
   {
     "id": "cooler_master_cm310",
     "name": "Cooler Master CM310",
-    "brand": "Cooler",
+    "brand": "Cooler Master",
     "category": "mouse",
     "price_range_usd": [
       18,
@@ -12849,7 +12849,7 @@
   {
     "id": "cooler_master_mm310",
     "name": "Cooler Master MM310",
-    "brand": "Cooler",
+    "brand": "Cooler Master",
     "category": "mouse",
     "price_range_usd": [
       18,
@@ -12917,7 +12917,7 @@
   {
     "id": "cooler_master_mm530",
     "name": "Cooler Master MM530",
-    "brand": "Cooler",
+    "brand": "Cooler Master",
     "category": "mouse",
     "price_range_usd": [
       30,
@@ -12985,7 +12985,7 @@
   {
     "id": "cooler_master_mm531",
     "name": "Cooler Master MM531",
-    "brand": "Cooler",
+    "brand": "Cooler Master",
     "category": "mouse",
     "price_range_usd": [
       20,
@@ -13053,7 +13053,7 @@
   {
     "id": "cooler_master_mm710",
     "name": "Cooler Master MM710",
-    "brand": "Cooler",
+    "brand": "Cooler Master",
     "category": "mouse",
     "price_range_usd": [
       25,
@@ -13118,7 +13118,7 @@
   {
     "id": "cooler_master_mm711",
     "name": "Cooler Master MM711",
-    "brand": "Cooler",
+    "brand": "Cooler Master",
     "category": "mouse",
     "price_range_usd": [
       69,
@@ -13182,7 +13182,7 @@
   {
     "id": "cooler_master_mm711_lite",
     "name": "Cooler Master MM711 Lite",
-    "brand": "Cooler",
+    "brand": "Cooler Master",
     "category": "mouse",
     "price_range_usd": [
       30,
@@ -13247,7 +13247,7 @@
   {
     "id": "cooler_master_mm712",
     "name": "Cooler Master MM712",
-    "brand": "Cooler",
+    "brand": "Cooler Master",
     "category": "mouse",
     "price_range_usd": [
       40,
@@ -13311,7 +13311,7 @@
   {
     "id": "cooler_master_mm730",
     "name": "Cooler Master MM730",
-    "brand": "Cooler",
+    "brand": "Cooler Master",
     "category": "mouse",
     "price_range_usd": [
       50,
@@ -13378,7 +13378,7 @@
   {
     "id": "cooler_master_mm731",
     "name": "Cooler Master MM731",
-    "brand": "Cooler",
+    "brand": "Cooler Master",
     "category": "mouse",
     "price_range_usd": [
       32,
@@ -13444,7 +13444,7 @@
   {
     "id": "cooler_master_mm830",
     "name": "Cooler Master MM830",
-    "brand": "Cooler",
+    "brand": "Cooler Master",
     "category": "mouse",
     "price_range_usd": [
       60,
@@ -13513,7 +13513,7 @@
   {
     "id": "cooler_master_mm831",
     "name": "Cooler Master MM831",
-    "brand": "Cooler",
+    "brand": "Cooler Master",
     "category": "mouse",
     "price_range_usd": [
       27,
@@ -19749,7 +19749,7 @@
   {
     "id": "dream_machines_dm1_fps",
     "name": "Dream Machines DM1 FPS",
-    "brand": "Dream",
+    "brand": "Dream Machines",
     "category": "mouse",
     "price_range_usd": [
       30,
@@ -19814,7 +19814,7 @@
   {
     "id": "dream_machines_dm2_comfy_s",
     "name": "Dream Machines DM2 Comfy S",
-    "brand": "Dream",
+    "brand": "Dream Machines",
     "category": "mouse",
     "price_range_usd": [
       30,
@@ -19883,7 +19883,7 @@
   {
     "id": "dream_machines_dm4_evo",
     "name": "Dream Machines DM4 Evo",
-    "brand": "Dream",
+    "brand": "Dream Machines",
     "category": "mouse",
     "price_range_usd": [
       40,
@@ -19951,7 +19951,7 @@
   {
     "id": "dream_machines_dm4_evo_s",
     "name": "Dream Machines DM4 Evo S",
-    "brand": "Dream",
+    "brand": "Dream Machines",
     "category": "mouse",
     "price_range_usd": [
       40,
@@ -20019,7 +20019,7 @@
   {
     "id": "dream_machines_dm5_blink",
     "name": "Dream Machines DM5 Blink",
-    "brand": "Dream",
+    "brand": "Dream Machines",
     "category": "mouse",
     "price_range_usd": [
       18,
@@ -20088,7 +20088,7 @@
   {
     "id": "dream_machines_dm6_duo",
     "name": "Dream Machines DM6 Duo",
-    "brand": "Dream",
+    "brand": "Dream Machines",
     "category": "mouse",
     "price_range_usd": [
       45,
@@ -20155,7 +20155,7 @@
   {
     "id": "dream_machines_dm6_holey",
     "name": "Dream Machines DM6 Holey",
-    "brand": "Dream",
+    "brand": "Dream Machines",
     "category": "mouse",
     "price_range_usd": [
       30,
@@ -20221,7 +20221,7 @@
   {
     "id": "dream_machines_dm6_holey_s",
     "name": "Dream Machines DM6 Holey S",
-    "brand": "Dream",
+    "brand": "Dream Machines",
     "category": "mouse",
     "price_range_usd": [
       35,
@@ -20288,7 +20288,7 @@
   {
     "id": "dream_machines_dm6_trio",
     "name": "Dream Machines DM6 Trio",
-    "brand": "Dream",
+    "brand": "Dream Machines",
     "category": "mouse",
     "price_range_usd": [
       35,
@@ -20355,7 +20355,7 @@
   {
     "id": "dream_machines_dm9_skill_wired",
     "name": "Dream Machines DM9 Skill Wired",
-    "brand": "Dream",
+    "brand": "Dream Machines",
     "category": "mouse",
     "price_range_usd": [
       30,
@@ -20421,7 +20421,7 @@
   {
     "id": "dream_machines_dm9_skill_wireless",
     "name": "Dream Machines DM9 Skill Wireless",
-    "brand": "Dream",
+    "brand": "Dream Machines",
     "category": "mouse",
     "price_range_usd": [
       49,
@@ -21304,7 +21304,7 @@
   {
     "id": "endgame_gear_op1_rgb",
     "name": "Endgame Gear OP1 RGB",
-    "brand": "Endgame",
+    "brand": "Endgame Gear",
     "category": "mouse",
     "price_range_usd": [
       60,
@@ -21371,7 +21371,7 @@
   {
     "id": "endgame_gear_op1w_4k",
     "name": "Endgame Gear OP1w 4k",
-    "brand": "Endgame",
+    "brand": "Endgame Gear",
     "category": "mouse",
     "price_range_usd": [
       120,
@@ -21438,7 +21438,7 @@
   {
     "id": "endgame_gear_op1w_4k_v2",
     "name": "Endgame Gear OP1w 4k v2",
-    "brand": "Endgame",
+    "brand": "Endgame Gear",
     "category": "mouse",
     "price_range_usd": [
       120,
@@ -21509,7 +21509,7 @@
   {
     "id": "endgame_gear_xm1_rgb",
     "name": "Endgame Gear XM1 RGB",
-    "brand": "Endgame",
+    "brand": "Endgame Gear",
     "category": "mouse",
     "price_range_usd": [
       65,
@@ -29101,7 +29101,7 @@
   {
     "id": "gamesense_meta_wired",
     "name": "GameSense Meta Wired",
-    "brand": "GameSense",
+    "brand": "Gamesense",
     "category": "mouse",
     "price_range_usd": [
       14,
@@ -30702,7 +30702,7 @@
   {
     "id": "glorious_model_d_2",
     "name": "GLORIOUS Model D 2",
-    "brand": "GLORIOUS",
+    "brand": "Glorious",
     "category": "mouse",
     "price_range_usd": [
       50,
@@ -30776,7 +30776,7 @@
   {
     "id": "glorious_model_d_2_wireless",
     "name": "GLORIOUS Model D 2 Wireless",
-    "brand": "GLORIOUS",
+    "brand": "Glorious",
     "category": "mouse",
     "price_range_usd": [
       80,
@@ -30848,7 +30848,7 @@
   {
     "id": "glorious_model_i_2_wireless",
     "name": "GLORIOUS Model I 2 Wireless",
-    "brand": "GLORIOUS",
+    "brand": "Glorious",
     "category": "mouse",
     "price_range_usd": [
       70,
@@ -30926,7 +30926,7 @@
   {
     "id": "glorious_model_o3_wireless",
     "name": "GLORIOUS Model O3 Wireless",
-    "brand": "GLORIOUS",
+    "brand": "Glorious",
     "category": "mouse",
     "price_range_usd": [
       124,
@@ -41965,7 +41965,8 @@
     "recommendation_tags": [
       "wired",
       "gaming",
-      "symmetrical"
+      "symmetrical",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "medium",
@@ -44865,7 +44866,8 @@
     "recommendation_tags": [
       "wireless",
       "bluetooth",
-      "office"
+      "office",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -51845,7 +51847,8 @@
     "product_url": "https://www.amazon.com/s?k=Midnight%20Thread%20C1&tag=gearmatch-20",
     "recommendation_tags": [
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -52049,7 +52052,9 @@
       37
     ],
     "product_url": "https://www.amazon.com/dp/B09GB9GK48?tag=gearmatch-20",
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
@@ -54046,7 +54051,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B01HHGHCH8?tag=gearmatch-20",
     "recommendation_tags": [
-      "large_hands_friendly"
+      "large_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -57075,7 +57081,8 @@
     "product_url": "https://www.amazon.com/s?k=Precision%20GG%20Titan-0&tag=gearmatch-20",
     "recommendation_tags": [
       "small_hands_friendly",
-      "ultralight"
+      "ultralight",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "medium",
@@ -57419,7 +57426,8 @@
       "esports_grade_latency",
       "top_tier_competitive_fps",
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -63831,7 +63839,8 @@
       "4k_polling",
       "esports_grade_latency",
       "top_tier_competitive_fps",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -68071,7 +68080,7 @@
   {
     "id": "realforce_rm1",
     "name": "Realforce RM1",
-    "brand": "Realforce",
+    "brand": "REALFORCE",
     "category": "mouse",
     "price_range_usd": [
       109,
@@ -74395,7 +74404,8 @@
       "8k_polling",
       "esports_grade_latency",
       "top_tier_competitive_fps",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -74519,7 +74529,7 @@
   {
     "id": "turtle_beach_burst_ii_air",
     "name": "Turtle Beach Burst II Air",
-    "brand": "Turtle",
+    "brand": "Turtle Beach",
     "category": "mouse",
     "price_range_usd": [
       79,
@@ -74587,7 +74597,7 @@
   {
     "id": "turtle_beach_burst_ii_pro",
     "name": "Turtle Beach Burst II Pro",
-    "brand": "Turtle",
+    "brand": "Turtle Beach",
     "category": "mouse",
     "price_range_usd": [
       59,
@@ -74659,7 +74669,7 @@
   {
     "id": "turtle_beach_kone_ii",
     "name": "Turtle Beach Kone II",
-    "brand": "Turtle",
+    "brand": "Turtle Beach",
     "category": "mouse",
     "price_range_usd": [
       57,
@@ -74730,7 +74740,7 @@
   {
     "id": "turtle_beach_kone_ii_air",
     "name": "Turtle Beach Kone II Air",
-    "brand": "Turtle",
+    "brand": "Turtle Beach",
     "category": "mouse",
     "price_range_usd": [
       74,
@@ -74805,7 +74815,7 @@
   {
     "id": "turtle_beach_kone_xp_air",
     "name": "Turtle Beach Kone XP Air",
-    "brand": "Turtle",
+    "brand": "Turtle Beach",
     "category": "mouse",
     "price_range_usd": [
       163,
@@ -74880,7 +74890,7 @@
   {
     "id": "turtle_beach_pure_air",
     "name": "Turtle Beach Pure Air",
-    "brand": "Turtle",
+    "brand": "Turtle Beach",
     "category": "mouse",
     "price_range_usd": [
       68,
@@ -74950,7 +74960,7 @@
   {
     "id": "turtle_beach_pure_sel",
     "name": "Turtle Beach Pure SEL",
-    "brand": "Turtle",
+    "brand": "Turtle Beach",
     "category": "mouse",
     "price_range_usd": [
       25,
@@ -75111,7 +75121,8 @@
       "esports_grade_latency",
       "top_tier_competitive_fps",
       "ultralight",
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -76098,7 +76109,7 @@
   {
     "id": "vaxee_xe",
     "name": "Vaxee XE",
-    "brand": "Vaxee",
+    "brand": "VAXEE",
     "category": "mouse",
     "price_range_usd": [
       60,
@@ -76172,7 +76183,7 @@
   {
     "id": "vaxee_xe_v2_wireless_4k",
     "name": "Vaxee XE v2 Wireless (4K)",
-    "brand": "Vaxee",
+    "brand": "VAXEE",
     "category": "mouse",
     "price_range_usd": [
       130,
@@ -76250,7 +76261,7 @@
   {
     "id": "vaxee_xe_wireless",
     "name": "Vaxee XE Wireless",
-    "brand": "Vaxee",
+    "brand": "VAXEE",
     "category": "mouse",
     "price_range_usd": [
       90,
@@ -76325,7 +76336,7 @@
   {
     "id": "vaxee_xe_s_wireless_4k",
     "name": "Vaxee XE-S Wireless (4K)",
-    "brand": "Vaxee",
+    "brand": "VAXEE",
     "category": "mouse",
     "price_range_usd": [
       120,
@@ -76403,7 +76414,7 @@
   {
     "id": "vaxee_zygen_np01s_wireless_4k",
     "name": "Vaxee ZYGEN NP-01S Wireless (4K)",
-    "brand": "Vaxee",
+    "brand": "VAXEE",
     "category": "mouse",
     "price_range_usd": [
       90,
@@ -79236,7 +79247,8 @@
     ],
     "product_url": "https://www.amazon.com/s?k=Xenics%20Titan%20GX%20Air%20Wireless&tag=gearmatch-20",
     "recommendation_tags": [
-      "wireless"
+      "wireless",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -81127,7 +81139,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B077K3W9BJ?tag=gearmatch-20",
     "recommendation_tags": [
-      "large_hands_friendly"
+      "large_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -81195,7 +81208,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B0BB139ZDR?tag=gearmatch-20",
     "recommendation_tags": [
-      "large_hands_friendly"
+      "large_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -81538,7 +81552,9 @@
       90
     ],
     "product_url": "https://www.amazon.com/dp/B0B9ZNF72J?tag=gearmatch-20",
-    "recommendation_tags": [],
+    "recommendation_tags": [
+      "discontinued"
+    ],
     "data_quality": {
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
@@ -81808,7 +81824,8 @@
     ],
     "product_url": "https://www.amazon.com/dp/B08BZVRKLD?tag=gearmatch-20",
     "recommendation_tags": [
-      "large_hands_friendly"
+      "large_hands_friendly",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "low",
@@ -85651,6 +85668,612 @@
         "large_hands_friendly"
       ],
       "mouse_value_pick": true
+    }
+  },
+  {
+    "id": "lamzu_orcus",
+    "name": "Lamzu Orcus",
+    "brand": "LAMZU",
+    "category": "mouse",
+    "price_range_usd": [
+      130,
+      130
+    ],
+    "image_url": "https://lamzu.com/cdn/shop/files/4_011b9fe4-b573-44ce-a4a9-c969ac6a1d44.png?v=1787910005",
+    "product_url": "https://lamzu.com/products/lamzu-orcus",
+    "manufacturer_url": "https://lamzu.com/products/lamzu-orcus",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "fingertip",
+      "small_hands_friendly",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "Lamzu",
+      "last_verified": "2026-12",
+      "notes": "Pure fingertip shape with PixArt PAW NEXT I sensor, Nordic 54H20 MCU, Kailh Optical V2 switches, and 8K wireless dongle."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "sometimes",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 38,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 92,
+      "mouse_width_mm": 56,
+      "mouse_height_mm": 35,
+      "mouse_size_class": "small",
+      "mouse_shape_profile": "low_hump",
+      "mouse_grip_fit": [
+        "fingertip"
+      ],
+      "mouse_game_fit": [
+        "fps"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "great",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "niche_shape",
+        "small_hands_friendly",
+        "fingertip_only",
+        "ultralight",
+        "competitive",
+        "esports_shape",
+        "fast"
+      ],
+      "mouse_value_pick": false
+    }
+  },
+  {
+    "id": "hitscan_hyperlight_x",
+    "name": "Hitscan Hyperlight X",
+    "brand": "Hitscan",
+    "category": "mouse",
+    "price_range_usd": [
+      110,
+      110
+    ],
+    "image_url": "https://hitscan.com/cdn/shop/files/hitscan-hyperlight-x-black-and-white.jpg",
+    "product_url": "https://hitscan.com/products/hyperlight-x",
+    "manufacturer_url": "https://hitscan.com/products/hyperlight-x",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "Hitscan",
+      "last_verified": "2026-12",
+      "notes": "Updated Hyperlight featuring Nordic nRF54L15 MCU, PAW3950 sensor, Huano SPDT switches, and included 8K wireless dongle."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 38,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 118,
+      "mouse_width_mm": 61,
+      "mouse_height_mm": 38,
+      "mouse_size_class": "small",
+      "mouse_shape_profile": "center_hump",
+      "mouse_grip_fit": [
+        "claw",
+        "fingertip"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "moba",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "great",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "safe_shape",
+        "small_hands_friendly",
+        "ultralight",
+        "competitive",
+        "esports_shape",
+        "fast"
+      ],
+      "mouse_value_pick": true
+    }
+  },
+  {
+    "id": "hitscan_hyperlight_n",
+    "name": "Hitscan Hyperlight N",
+    "brand": "Hitscan",
+    "category": "mouse",
+    "price_range_usd": [
+      110,
+      110
+    ],
+    "image_url": "https://hitscan.com/cdn/shop/files/hitscan-hyperlight-n-black-top-view.jpg?v=1796563940",
+    "product_url": "https://hitscan.com/products/hyperlight-n",
+    "manufacturer_url": "https://hitscan.com/products/hyperlight-n",
+    "recommendation_tags": [
+      "8k_polling",
+      "claw_grip",
+      "esports_grade_latency",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "Hitscan",
+      "last_verified": "2026-12",
+      "notes": "Rear-hump claw-grip sibling to Hyperlight X with PAW3950, Nordic nRF54L15, Huano SPDT switches, and included 8K dongle."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 37,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 121,
+      "mouse_width_mm": 63,
+      "mouse_height_mm": 38,
+      "mouse_size_class": "medium",
+      "mouse_shape_profile": "rear_hump",
+      "mouse_grip_fit": [
+        "claw",
+        "fingertip"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "moba",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "great",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "ultralight",
+        "competitive",
+        "esports_shape",
+        "fast"
+      ],
+      "mouse_value_pick": true
+    }
+  },
+  {
+    "id": "teevolution_terra_pro",
+    "name": "Teevolution Terra Pro",
+    "brand": "Teevolution",
+    "category": "mouse",
+    "price_range_usd": [
+      105,
+      110
+    ],
+    "image_url": "https://www.teevolution.gg/cdn/shop/files/Terra_Pro_Black_8K_Included_New_Render_Shopify_01.png?v=1776673429",
+    "product_url": "https://www.teevolution.gg/products/terra-pro",
+    "manufacturer_url": "https://www.teevolution.gg/products/terra-pro",
+    "recommendation_tags": [
+      "8k_polling",
+      "ergonomic",
+      "esports_grade_latency",
+      "large_hands_friendly",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Teevolution + TechPowerUp",
+      "last_verified": "2026-12",
+      "notes": "G403/G703-inspired lightweight ergo with PAW3950, Nordic nRF52840, optical switches, tri-mode connectivity, and up to 70h battery."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 70,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ergo_right",
+      "mouse_weight_g": 49,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 124.7,
+      "mouse_width_mm": 68.7,
+      "mouse_height_mm": 42.6,
+      "mouse_size_class": "large",
+      "mouse_shape_profile": "ergo_hump",
+      "mouse_grip_fit": [
+        "palm",
+        "claw"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "moba",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "good",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "ergo_right",
+        "ergonomic",
+        "large_hands_friendly",
+        "safe_shape",
+        "competitive",
+        "ultralight"
+      ],
+      "mouse_value_pick": true
+    }
+  },
+  {
+    "id": "wlmouse_beast_x_pro",
+    "name": "WLmouse Beast X Pro",
+    "brand": "WLmouse",
+    "category": "mouse",
+    "price_range_usd": [
+      145,
+      155
+    ],
+    "image_url": "https://www.wlmouse.com/cdn/shop/files/beastx.jpg?v=1755482362&width=2000",
+    "product_url": "https://www.amazon.com/s?k=WLmouse+Beast+X+Pro&tag=gearmatch-20",
+    "manufacturer_url": "https://www.wlmouse.com/",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "magnesium",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "WLmouse",
+      "last_verified": "2026-12",
+      "notes": "Magnesium alloy shell (39g side slits / 41g solid sides), PAW3950HS sensor, Nordic 52840, 8K dongle included."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "sometimes",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 39,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 122,
+      "mouse_width_mm": 62,
+      "mouse_height_mm": 37,
+      "mouse_size_class": "medium",
+      "mouse_shape_profile": "low_hump",
+      "mouse_grip_fit": [
+        "claw",
+        "fingertip"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "moba"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "great",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "premium_feel",
+        "ultralight",
+        "competitive",
+        "esports_shape",
+        "fast"
+      ],
+      "mouse_value_pick": false
+    }
+  },
+  {
+    "id": "wlmouse_beast_x_mini_pro",
+    "name": "WLmouse Beast X Mini Pro",
+    "brand": "WLmouse",
+    "category": "mouse",
+    "price_range_usd": [
+      139,
+      145
+    ],
+    "image_url": "https://www.wlmouse.com/cdn/shop/files/beastxmini.jpg?v=1755482767&width=2000",
+    "product_url": "https://www.amazon.com/s?k=WLmouse+Beast+X+Mini+Pro&tag=gearmatch-20",
+    "manufacturer_url": "https://www.wlmouse.com/",
+    "recommendation_tags": [
+      "8k_polling",
+      "esports_grade_latency",
+      "magnesium",
+      "small_hands_friendly",
+      "top_tier_competitive_fps",
+      "ultralight",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "WLmouse",
+      "last_verified": "2026-12",
+      "notes": "Compact magnesium alloy shell (34g side slits / 36g solid sides), PAW3950HS sensor, Nordic 52840, 8K dongle included."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "sometimes",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 34,
+      "mouse_weight_class": "ultralight",
+      "mouse_length_mm": 116,
+      "mouse_width_mm": 58,
+      "mouse_height_mm": 35,
+      "mouse_size_class": "small",
+      "mouse_shape_profile": "low_hump",
+      "mouse_grip_fit": [
+        "fingertip",
+        "claw"
+      ],
+      "mouse_game_fit": [
+        "fps"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "great",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "premium_feel",
+        "small_hands_friendly",
+        "ultralight",
+        "competitive",
+        "esports_shape",
+        "fast"
+      ],
+      "mouse_value_pick": false
+    }
+  },
+  {
+    "id": "endgame_gear_xm2_8k_v2",
+    "name": "Endgame Gear XM2 8k v2",
+    "brand": "Endgame Gear",
+    "category": "mouse",
+    "price_range_usd": [
+      90,
+      90
+    ],
+    "image_url": "https://endgamegear.com/cdn/shop/files/EGG-XM2-8K.black_top_down-3000x3000-2567b33.jpg?v=1736944692&width=2175",
+    "product_url": "https://www.amazon.com/s?k=Endgame+Gear+XM2+8k+v2&tag=gearmatch-20",
+    "manufacturer_url": "https://endgamegear.com/products/xm2-8k-gaming-mouse-copy",
+    "recommendation_tags": [
+      "8k_polling",
+      "claw_grip",
+      "esports_grade_latency",
+      "top_tier_competitive_fps",
+      "wired"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Endgame Gear + TechPowerUp",
+      "last_verified": "2026-12",
+      "notes": "Wired v2 refresh with custom PixArt PAW3950 sensor, Nuvoton M483 MCU, Kailh GX SPDT switches, and 8K polling."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "upper_midrange",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wired_usb"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 51.5,
+      "mouse_weight_class": "light",
+      "mouse_length_mm": 122,
+      "mouse_width_mm": 66,
+      "mouse_height_mm": 38,
+      "mouse_size_class": "medium",
+      "mouse_shape_profile": "rear_hump",
+      "mouse_grip_fit": [
+        "claw"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "moba",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "8000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "great",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "grippy",
+        "competitive",
+        "esports_shape",
+        "light_clicks",
+        "fast"
+      ],
+      "mouse_value_pick": true
+    }
+  },
+  {
+    "id": "endgame_gear_xm2w_4k_v2",
+    "name": "Endgame Gear XM2w 4k v2",
+    "brand": "Endgame Gear",
+    "category": "mouse",
+    "price_range_usd": [
+      130,
+      130
+    ],
+    "image_url": "https://endgamegear.com/cdn/shop/files/EGG-XM2w-4k_black-rearside-wsb-3000x3000-2567b33_1.jpg?v=1736777918&width=3000",
+    "product_url": "https://www.amazon.com/s?k=Endgame+Gear+XM2w+4k+v2&tag=gearmatch-20",
+    "manufacturer_url": "https://endgamegear.com/products/xm2w-4k-v2-wireless-gaming-mouse",
+    "recommendation_tags": [
+      "4k_polling",
+      "claw_grip",
+      "esports_grade_latency",
+      "top_tier_competitive_fps",
+      "wireless"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Endgame Gear + TechPowerUp",
+      "last_verified": "2026-12",
+      "notes": "Wireless v2 refresh with custom PixArt PAW3950, Nordic nRF52840, Kailh GX SPDT switches, and included 4K wireless dongle."
+    },
+    "core_attributes": {
+      "category_subtype": "mouse",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "wired_usb_c"
+      ],
+      "wireless": true,
+      "battery_life_hr": 30,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "mouse_handedness": "ambi",
+      "mouse_weight_g": 61,
+      "mouse_weight_class": "light",
+      "mouse_length_mm": 122,
+      "mouse_width_mm": 66,
+      "mouse_height_mm": 38,
+      "mouse_size_class": "medium",
+      "mouse_shape_profile": "rear_hump",
+      "mouse_grip_fit": [
+        "claw"
+      ],
+      "mouse_game_fit": [
+        "fps",
+        "moba",
+        "general"
+      ],
+      "mouse_button_count": 5,
+      "mouse_button_count_class": "low",
+      "mouse_scroll_features": [],
+      "mouse_polling_rate_max_hz": "4000",
+      "mouse_sensor_class": "flagship",
+      "mouse_build_quality": "great",
+      "mouse_feet_quality": "great",
+      "mouse_coating": "matte",
+      "mouse_feel_tags": [
+        "grippy",
+        "competitive",
+        "esports_shape",
+        "light_clicks",
+        "premium_feel"
+      ],
+      "mouse_value_pick": false
     }
   }
 ]

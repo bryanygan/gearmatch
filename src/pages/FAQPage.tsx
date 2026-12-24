@@ -184,19 +184,19 @@ const faqCategories: FAQCategory[] = [
         question: "How many products are in the database?",
         answer: (
           <>
-            <p className="mb-3">We currently have 2,300+ products across 4 categories:</p>
+            <p className="mb-3">We currently have 2,400+ products across 4 categories:</p>
             <ul className="list-disc list-inside space-y-1 mb-3">
               <li>
-                <strong>Mice</strong>: 1,153 products
+                <strong>Mice</strong>: 1,161 products
               </li>
               <li>
-                <strong>Audio</strong>: 475 products (headsets, headphones, IEMs, earbuds)
+                <strong>Audio</strong>: 482 products (headsets, headphones, IEMs, earbuds)
               </li>
               <li>
-                <strong>Keyboards</strong>: 312 products
+                <strong>Keyboards</strong>: 319 products
               </li>
               <li>
-                <strong>Monitors</strong>: 432 products
+                <strong>Monitors</strong>: 439 products
               </li>
             </ul>
             <p>We're constantly adding new products and expanding coverage.</p>
