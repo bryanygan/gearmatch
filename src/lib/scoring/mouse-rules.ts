@@ -229,8 +229,12 @@ export const weightPreferenceRule: ScoringRule<MouseQuizAnswers, MouseProduct> =
     const weightClass = product.core_attributes.mouse_weight_class;
     const actualWeight = product.core_attributes.mouse_weight_g;
 
+    if (!selected.length) {
+      return { points: 10 };
+    }
+    const wantsHeavy = selected.includes("heavy");
     // The catalog's heavy class starts at 90g, but the quiz promises over 100g.
-    if (selected.includes("heavy") && actualWeight > 100) {
+    if (wantsHeavy && actualWeight > 100) {
       return { points: 20, reason: `Heavy weight (${actualWeight}g) matches your preference` };
     }
     const preferences = selected.filter((preference) => preference !== "heavy");
@@ -286,6 +290,13 @@ export const weightPreferenceRule: ScoringRule<MouseQuizAnswers, MouseProduct> =
           reason: `${weightClass.charAt(0).toUpperCase() + weightClass.slice(1)} weight (${weightDisplay}) is close to your preferences`,
         };
       }
+    }
+
+    if (wantsHeavy && actualWeight >= 80) {
+      return {
+        points: 12,
+        concern: `At ${actualWeight}g, this mouse falls short of your over-100g preference`,
+      };
     }
 
     return {

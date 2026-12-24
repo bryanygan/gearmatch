@@ -474,7 +474,7 @@ export const colorAccuracyRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> 
       if ((srgbCoverage != null && srgbCoverage >= 99) || (colorScore != null && colorScore >= 8)) {
         return { points: 6, reason: "Accurate sRGB colors" };
       }
-      if (srgbCoverage == null || srgbCoverage >= 95) {
+      if (srgbCoverage == null || srgbCoverage <= 0 || srgbCoverage >= 95) {
         return { points: 4 };
       }
       return { points: 3, concern: "Color accuracy is limited" };

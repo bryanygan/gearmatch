@@ -91,10 +91,9 @@ async function getPreFilteredRecommendations<T extends Product>(
   const { minScore = 50, topPickCount = 3 } = options;
 
   const allProducts = (await config.getProducts()) as T[];
-  const totalEvaluated = allProducts.length;
 
   // Apply client-side pre-filters (same as engine.ts)
-  const { filtered } = applyPreFilters(
+  const { filtered, total: totalEvaluated } = applyPreFilters(
     answers,
     allProducts,
     config.preFilters as PreFilter<AnyQuizAnswers, T>[]

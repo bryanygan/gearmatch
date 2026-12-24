@@ -40,7 +40,7 @@ const availabilityRank: Record<Availability, number> = {
 };
 
 function availability(product: Product & { core_attributes?: { availability_class: Availability } }) {
-  return product.core_attributes ? availabilityRank[product.core_attributes.availability_class] : 0;
+  return product.core_attributes ? (availabilityRank[product.core_attributes.availability_class] ?? 0) : 0;
 }
 
 type RankedProduct<T extends Product> = ScoredProduct<T> & { rawScore: number };
