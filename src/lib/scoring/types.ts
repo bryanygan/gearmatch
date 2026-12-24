@@ -18,11 +18,14 @@ import type { MonitorProduct } from "@/types/monitor";
  * Optional fields are from the enhanced quiz (Phase 2 questions).
  */
 export interface MouseQuizAnswers {
-  "hand-size": "small" | "medium" | "large";
-  "grip-style": ("palm" | "claw" | "fingertip" | "relaxed-claw")[];
+  /** "any" is the "Not sure" option */
+  "hand-size": "small" | "medium" | "large" | "any";
+  "grip-style": ("palm" | "claw" | "fingertip" | "relaxed-claw" | "any")[];
   "weight-preference": ("ultralight" | "light" | "medium" | "heavy")[];
   wireless: "wireless" | "wired" | "either";
-  "primary-use": ("precision" | "productivity" | "creative" | "mixed")[];
+  "primary-use": ("gaming" | "precision" | "productivity" | "creative" | "mixed")[];
+  // Optional so that links from before the question existed stay valid
+  budget?: ("budget" | "mid-range" | "premium" | "enthusiast" | "any")[];
   // Enhanced quiz fields (optional for backwards compatibility)
   handedness?: "right" | "left" | "ambidextrous";
   "shape-profile"?: ("low_hump" | "rear_hump" | "center_hump" | "ergo_hump" | "any")[];

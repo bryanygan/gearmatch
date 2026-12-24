@@ -62,9 +62,9 @@ describe("inferQuizMode", () => {
 
 describe("countQuestions and formatAnswer", () => {
   it("marks counts with conditional questions as a maximum", () => {
-    expect(countQuestions(mouseQuestions, "quick")).toEqual({ count: 3, isMaximum: false });
-    expect(countQuestions(mouseQuestions, "personalized")).toEqual({ count: 6, isMaximum: false });
-    expect(countQuestions(mouseQuestions, "expert")).toEqual({ count: 9, isMaximum: true });
+    expect(countQuestions(mouseQuestions, "quick")).toEqual({ count: 4, isMaximum: false });
+    expect(countQuestions(mouseQuestions, "personalized")).toEqual({ count: 7, isMaximum: false });
+    expect(countQuestions(mouseQuestions, "expert")).toEqual({ count: 10, isMaximum: true });
   });
 
   it("uses option titles", () => {

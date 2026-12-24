@@ -15,6 +15,8 @@ import {
 interface AnswerSummaryProps {
   answers: MouseQuizAnswers | AudioQuizAnswers | KeyboardQuizAnswers | MonitorQuizAnswers;
   category: "mouse" | "audio" | "keyboard" | "monitor";
+  /** Name of the product that "Find Similar" started from */
+  similarTo?: string;
 }
 
 // Each entry: { key, label, options: [{value, label}] }
@@ -36,6 +38,7 @@ const mouseOptionDefs: Record<string, { label: string; options: { value: string;
       { value: "small", label: "Small hands" },
       { value: "medium", label: "Medium hands" },
       { value: "large", label: "Large hands" },
+      { value: "any", label: "Hand size not sure" },
     ],
   },
   "grip-style": {
@@ -45,6 +48,7 @@ const mouseOptionDefs: Record<string, { label: string; options: { value: string;
       { value: "claw", label: "Claw grip" },
       { value: "fingertip", label: "Fingertip grip" },
       { value: "relaxed-claw", label: "Relaxed claw" },
+      { value: "any", label: "Grip not sure" },
     ],
   },
   "weight-preference": {
@@ -67,10 +71,29 @@ const mouseOptionDefs: Record<string, { label: string; options: { value: string;
   "primary-use": {
     label: "Primary Use",
     options: [
-      { value: "precision", label: "Precision/Gaming" },
+      { value: "gaming", label: "Gaming" },
+      { value: "precision", label: "Precision work" },
       { value: "productivity", label: "Productivity" },
       { value: "creative", label: "Creative work" },
       { value: "mixed", label: "Mixed use" },
+    ],
+  },
+  budget: {
+    label: "Budget",
+    options: [
+      { value: "budget", label: "Under $50" },
+      { value: "mid-range", label: "$50-100" },
+      { value: "premium", label: "$100-150" },
+      { value: "enthusiast", label: "$150+" },
+      { value: "any", label: "Any price" },
+    ],
+  },
+  handedness: {
+    label: "Handedness",
+    options: [
+      { value: "right", label: "Right-handed" },
+      { value: "left", label: "Left-handed" },
+      { value: "ambidextrous", label: "Either hand" },
     ],
   },
 };
@@ -238,7 +261,7 @@ const categoryOptionDefs = {
 // ─── Keys to display per category (in display order) ────────────────────────
 
 const categoryDisplayKeys: Record<string, string[]> = {
-  mouse: ["grip-style", "hand-size", "weight-preference", "wireless", "primary-use"],
+  mouse: ["grip-style", "hand-size", "weight-preference", "wireless", "primary-use", "budget", "handedness"],
   audio: ["primary-use", "form-factor", "mic-needs", "session-length", "budget"],
   keyboard: ["primary-use", "form-factor", "switch-type", "connectivity", "budget"],
   monitor: ["primary-use", "size-preference", "resolution", "refresh-rate", "panel-type", "budget"],
@@ -246,7 +269,7 @@ const categoryDisplayKeys: Record<string, string[]> = {
 
 // ─── Component ──────────────────────────────────────────────────────────────
 
-const AnswerSummary = ({ answers, category }: AnswerSummaryProps) => {
+const AnswerSummary = ({ answers, category, similarTo }: AnswerSummaryProps) => {
   const [searchParams, setSearchParams] = useSearchParams();
   const [openKey, setOpenKey] = useState<string | null>(null);
   const [flashKey, setFlashKey] = useState<string | null>(null);
@@ -302,6 +325,11 @@ const AnswerSummary = ({ answers, category }: AnswerSummaryProps) => {
 
   return (
     <div className="flex flex-wrap items-center justify-center gap-2">
+      {similarTo && (
+        <p className="w-full text-sm text-muted-foreground">
+          Similar to <span className="font-medium text-foreground">{similarTo}</span>
+        </p>
+      )}
       {pills.map((pill, index) => (
         <span key={pill.key} className="flex items-center gap-2">
           <Popover open={openKey === pill.key} onOpenChange={(open) => setOpenKey(open ? pill.key : null)}>

@@ -7,6 +7,7 @@
 
 import type { MonitorProduct, MonitorSizeClass, MonitorResolutionClass } from "@/types/monitor";
 import type { MonitorQuizAnswers, ScoringRule, RuleResult } from "./types";
+import { MONITOR_PRICE_BANDS, scoreBudget } from "./budget";
 import { makeQualityRule } from "./quality-rule";
 
 function averageMeasured(...scores: (number | undefined)[]): number | undefined {
@@ -16,7 +17,7 @@ function averageMeasured(...scores: (number | undefined)[]): number | undefined 
 }
 
 // =============================================================================
-// Rule 1: Primary Use Fit (weight: 0.25, max: 25 points)
+// Rule 1: Primary Use Fit (max: 25 points)
 // =============================================================================
 
 /**
@@ -25,7 +26,7 @@ function averageMeasured(...scores: (number | undefined)[]): number | undefined 
  */
 export const primaryUseFitRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> = {
   name: "Primary Use Fit",
-  weight: 0.25,
+  weight: 0.18,
   maxPoints: 25,
   evaluate: (answers, product): RuleResult => {
     const uses = answers["primary-use"];
@@ -132,15 +133,32 @@ export const primaryUseFitRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> 
 };
 
 // =============================================================================
-// Rule 2: Size Match (weight: 0.15, max: 15 points)
+// Rule 2: Size Match (max: 15 points)
 // =============================================================================
+
+const isUltrawide = (size: MonitorSizeClass) => size === "ultrawide" || size === "super_ultrawide";
+
+/** Size of each quiz answer, for comparison with a monitor that misses it. */
+const preferredInches: Record<string, { size: number; label: string }> = {
+  compact: { size: 24, label: '24-25"' },
+  standard: { size: 27, label: '27"' },
+  large: { size: 32, label: '32"' },
+};
+
+/** How a monitor of another size class differs from the size asked for. */
+function describeSizeDifference(sizeClass: MonitorSizeClass, inches: number, preference: string): string {
+  const preferred = preferredInches[preference];
+  if (!preferred) return `${inches}" standard-width screen, not an ultrawide`;
+  if (isUltrawide(sizeClass)) return `${inches}" ultrawide, larger than the ${preferred.label} you asked for`;
+  return `${inches}" is ${inches < preferred.size ? "smaller" : "larger"} than the ${preferred.label} you asked for`;
+}
 
 /**
  * Evaluates how well the monitor size matches the user's preference.
  */
 export const sizeMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> = {
   name: "Size Match",
-  weight: 0.15,
+  weight: 0.13,
   maxPoints: 15,
   evaluate: (answers, product): RuleResult => {
     const preference = answers["size-preference"];
@@ -173,30 +191,25 @@ export const sizeMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> = {
     const isAdjacent = adjacentSizes.includes(monitorSizeClass);
 
     if (isIdeal) {
-      return {
-        points: 15,
-        reason: `${sizeInches}" is ideal for your ${preference} preference`,
-      };
+      return { points: 15, reason: `${sizeInches}"${isUltrawide(monitorSizeClass) ? " ultrawide" : ""} is the size you asked for` };
     }
+
+    const difference = describeSizeDifference(monitorSizeClass, sizeInches, preference);
 
     if (isAdjacent) {
-      return {
-        points: 10,
-        reason: `${sizeInches}" is close to your ${preference} preference`,
-        concern: `Slightly ${sizeInches < 27 ? "smaller" : "larger"} than ideal`,
-      };
+      return { points: 10, concern: difference };
     }
 
-    return {
-      points: 5,
-      concern: `${sizeInches}" may be ${sizeInches < 27 ? "smaller" : "larger"} than preferred`,
-    };
+    return { points: 5, concern: difference };
   },
 };
 
 // =============================================================================
-// Rule 3: Resolution Match (weight: 0.15, max: 15 points)
+// Rule 3: Resolution Match (max: 15 points)
 // =============================================================================
+
+/** "4k" reads as "4K", while "1440p" stays as it is. */
+const formatResolution = (resolution: string) => resolution.replace(/k$/, "K");
 
 /**
  * Evaluates how well the resolution matches the user's preference.
@@ -204,7 +217,7 @@ export const sizeMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> = {
  */
 export const resolutionMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> = {
   name: "Resolution Match",
-  weight: 0.15,
+  weight: 0.13,
   maxPoints: 15,
   evaluate: (answers, product): RuleResult => {
     const preference = answers.resolution;
@@ -234,12 +247,12 @@ export const resolutionMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduct
       if (isIdealPairing) {
         return {
           points: 15,
-          reason: `${resClass} resolution at ${sizeInches}" is an excellent combination`,
+          reason: `${formatResolution(resClass)} resolution at ${sizeInches}" is an excellent combination`,
         };
       }
       return {
         points: 13,
-        reason: `${resClass} resolution as requested`,
+        reason: `${formatResolution(resClass)} resolution as requested`,
       };
     }
 
@@ -250,20 +263,20 @@ export const resolutionMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduct
       const isHigher = difference > 0;
       return {
         points: 9,
-        reason: isHigher ? `Higher ${resClass} resolution available` : undefined,
-        concern: !isHigher ? `Lower ${resClass} resolution than preferred` : undefined,
+        reason: isHigher ? `Higher ${formatResolution(resClass)} resolution available` : undefined,
+        concern: !isHigher ? `Lower ${formatResolution(resClass)} resolution than preferred` : undefined,
       };
     }
 
     return {
       points: 5,
-      concern: `${resClass} differs from your ${preference} preference`,
+      concern: `${formatResolution(resClass)} resolution instead of the ${formatResolution(preference)} you asked for`,
     };
   },
 };
 
 // =============================================================================
-// Rule 4: Refresh Rate Match (weight: 0.12, max: 12 points)
+// Rule 4: Refresh Rate Match (max: 12 points)
 // =============================================================================
 
 /**
@@ -271,7 +284,7 @@ export const resolutionMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduct
  */
 export const refreshRateMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> = {
   name: "Refresh Rate Match",
-  weight: 0.12,
+  weight: 0.1,
   maxPoints: 12,
   evaluate: (answers, product): RuleResult => {
     const preference = answers["refresh-rate"];
@@ -292,10 +305,10 @@ export const refreshRateMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduc
       return { points: 8 };
     }
 
-    const refreshMap: Record<string, { min: number; ideal: number }> = {
-      basic: { min: 60, ideal: 75 },
-      standard: { min: 120, ideal: 165 },
-      high: { min: 240, ideal: 360 },
+    const refreshMap: Record<string, { min: number; ideal: number; label: string }> = {
+      basic: { min: 60, ideal: 75, label: "60-75Hz" },
+      standard: { min: 120, ideal: 165, label: "120-165Hz" },
+      high: { min: 240, ideal: 360, label: "240Hz+" },
     };
 
     const target = refreshMap[preference];
@@ -306,26 +319,26 @@ export const refreshRateMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduc
     if (maxHz >= target.ideal) {
       return {
         points: 12,
-        reason: `${maxHz}Hz exceeds your ${preference} refresh rate needs`,
+        reason: `${maxHz}Hz covers the ${target.label} you asked for`,
       };
     }
 
     if (maxHz >= target.min) {
       return {
         points: 10,
-        reason: `${maxHz}Hz meets your ${preference} refresh rate needs`,
+        reason: `${maxHz}Hz meets the ${target.label} you asked for`,
       };
     }
 
     return {
       points: 5,
-      concern: `${maxHz}Hz may feel less smooth for ${preference} use`,
+      concern: `${maxHz}Hz is below the ${target.label} you asked for`,
     };
   },
 };
 
 // =============================================================================
-// Rule 5: Panel Type Match (weight: 0.08, max: 8 points)
+// Rule 5: Panel Type Match (max: 8 points)
 // =============================================================================
 
 /**
@@ -333,7 +346,7 @@ export const refreshRateMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduc
  */
 export const panelTypeMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> = {
   name: "Panel Type Match",
-  weight: 0.08,
+  weight: 0.1,
   maxPoints: 8,
   evaluate: (answers, product): RuleResult => {
     const preferences = answers["panel-type"];
@@ -374,64 +387,28 @@ export const panelTypeMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduct>
       };
     }
 
+    const wanted = preferences.map((pref) => pref.toUpperCase()).join(" or ");
     return {
-      points: 4,
-      concern: `${panelType} differs from your preferred panel type`,
+      points: 1,
+      concern: `${panelType} panel instead of the ${wanted} you asked for`,
     };
   },
 };
 
 // =============================================================================
-// Rule 6: Budget Match (weight: 0.08, max: 8 points)
+// Rule 6: Budget Match (max: 8 points)
 // =============================================================================
-
-// Quiz price bands have an exclusive lower bound and an inclusive upper bound.
-const budgetRanges = {
-  budget: [0, 300],
-  "mid-range": [300, 600],
-  premium: [600, 1000],
-  enthusiast: [1000, Infinity],
-} as const;
 
 export const budgetMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> = {
   name: "Budget Match",
-  weight: 0.08,
+  weight: 0.15, // Clearly over budget should cost a whole score tier
   maxPoints: 8,
-  evaluate: (answers, product): RuleResult => {
-    const budgetPrefs = answers.budget;
-    const [low, high] = product.price_range_usd ?? [];
-    if (!budgetPrefs?.length || !Number.isFinite(low) || !Number.isFinite(high) ||
-        low <= 0 || high < low) {
-      return { points: 6 };
-    }
-
-    const match = budgetPrefs.find((pref) => {
-      const [min, max] = budgetRanges[pref];
-      return high > min && low <= max;
-    });
-    if (match) {
-      return {
-        points: 8,
-        reason: match === "budget" ? "Price fits your budget" : `Price fits your ${match} budget`,
-      };
-    }
-
-    if (budgetPrefs.every((pref) => low > budgetRanges[pref][1])) {
-      return {
-        points: 3,
-        concern: "May exceed your budget",
-      };
-    }
-
-    return {
-      points: 5,
-      concern: "Price may not align with your budget preference",
-    };
-  },
+  evaluate: (answers, product): RuleResult =>
+    scoreBudget(MONITOR_PRICE_BANDS, answers.budget, product.price_range_usd, 8, 6),
 };
 
 // =============================================================================
-// Rule 7: Color Accuracy (weight: 0.06, max: 6 points)
+// Rule 7: Color Accuracy (max: 6 points)
 // =============================================================================
 
 /**
@@ -439,7 +416,7 @@ export const budgetMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> = 
  */
 export const colorAccuracyRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> = {
   name: "Color Accuracy",
-  weight: 0.06,
+  weight: 0.04,
   maxPoints: 6,
   evaluate: (answers, product): RuleResult => {
     const colorPref = answers["color-accuracy"];
@@ -491,7 +468,7 @@ export const colorAccuracyRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> 
 };
 
 // =============================================================================
-// Rule 8: HDR Performance (weight: 0.04, max: 4 points)
+// Rule 8: HDR Performance (max: 4 points)
 // =============================================================================
 
 /**
@@ -499,7 +476,7 @@ export const colorAccuracyRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> 
  */
 export const hdrPerformanceRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> = {
   name: "HDR Performance",
-  weight: 0.04,
+  weight: 0.03,
   maxPoints: 4,
   evaluate: (answers, product): RuleResult => {
     const hdrPref = answers["hdr-needs"];
@@ -539,7 +516,7 @@ export const hdrPerformanceRule: ScoringRule<MonitorQuizAnswers, MonitorProduct>
 };
 
 // =============================================================================
-// Rule 9: Features Match (weight: 0.04, max: 4 points)
+// Rule 9: Features Match (max: 4 points)
 // =============================================================================
 
 /**
@@ -547,7 +524,7 @@ export const hdrPerformanceRule: ScoringRule<MonitorQuizAnswers, MonitorProduct>
  */
 export const featuresMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> = {
   name: "Features Match",
-  weight: 0.04,
+  weight: 0.03,
   maxPoints: 4,
   evaluate: (answers, product): RuleResult => {
     const features = answers.features;
@@ -605,7 +582,7 @@ export const featuresMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> 
 };
 
 // =============================================================================
-// Rule 10: Bonus Points (weight: 0.03, max: 3 points)
+// Rule 10: Bonus Points (max: 3 points)
 // =============================================================================
 
 /**
@@ -613,7 +590,7 @@ export const featuresMatchRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> 
  */
 export const bonusPointsRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> = {
   name: "Bonus Points",
-  weight: 0.03,
+  weight: 0.02,
   maxPoints: 3,
   evaluate: (answers, product): RuleResult => {
     const uses = answers["primary-use"];
@@ -660,7 +637,7 @@ export const bonusPointsRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> = 
 };
 
 // =============================================================================
-// Curved Preference Rule (weight: 0.03, max: 3 points)
+// Curved Preference Rule (max: 3 points)
 // =============================================================================
 
 /**
@@ -668,7 +645,7 @@ export const bonusPointsRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> = 
  */
 export const curvedPreferenceRule: ScoringRule<MonitorQuizAnswers, MonitorProduct> = {
   name: "Curved Preference",
-  weight: 0.03,
+  weight: 0.05,
   maxPoints: 3,
   evaluate: (answers, product): RuleResult => {
     const preference = answers.curved;
@@ -687,8 +664,10 @@ export const curvedPreferenceRule: ScoringRule<MonitorQuizAnswers, MonitorProduc
     }
 
     return {
-      points: 1,
-      concern: preference === "curved" ? "Screen is flat" : "Screen is curved",
+      points: 0,
+      concern: preference === "curved"
+        ? "Flat screen, but you asked for curved"
+        : "Curved screen, but you asked for flat",
     };
   },
 };
@@ -697,6 +676,7 @@ export const curvedPreferenceRule: ScoringRule<MonitorQuizAnswers, MonitorProduc
 // Export All Rules
 // =============================================================================
 
+/** Weights sum to 1. */
 export const monitorRules: ScoringRule<MonitorQuizAnswers, MonitorProduct>[] = [
   primaryUseFitRule,
   sizeMatchRule,
@@ -709,5 +689,5 @@ export const monitorRules: ScoringRule<MonitorQuizAnswers, MonitorProduct>[] = [
   featuresMatchRule,
   bonusPointsRule,
   curvedPreferenceRule,
-  makeQualityRule<MonitorQuizAnswers, MonitorProduct>(),
+  makeQualityRule<MonitorQuizAnswers, MonitorProduct>(0.04),
 ];

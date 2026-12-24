@@ -613,6 +613,15 @@ export const budgetMatchRule: ScoringRule<KeyboardQuizAnswers, KeyboardProduct> 
 // Rule 8: Switch Technology (weight: 0.06, max: 6 points) - NEW
 // =============================================================================
 
+const SWITCH_TECHNOLOGY_LABELS: Record<string, string> = {
+  mechanical: "mechanical",
+  magnetic_hall_effect: "magnetic Hall effect",
+  magnetic_tmr: "magnetic TMR",
+  optical: "optical",
+  scissor: "scissor",
+  rubber_dome: "rubber dome",
+};
+
 /**
  * Evaluates if the keyboard's switch technology matches user preference.
  * Only applies when user has specified switch technology preference.
@@ -646,7 +655,7 @@ export const switchTechnologyRule: ScoringRule<KeyboardQuizAnswers, KeyboardProd
           if (hasRapidTrigger) {
             return {
               points: 6,
-              reason: "Magnetic hall effect switches with Rapid Trigger",
+              reason: "Magnetic switches with Rapid Trigger",
             };
           }
           return { points: 6, reason: "Magnetic switches for adjustable actuation" };
@@ -669,7 +678,7 @@ export const switchTechnologyRule: ScoringRule<KeyboardQuizAnswers, KeyboardProd
 
     return {
       points: 2,
-      concern: `Has ${switchType} switches, you preferred ${prefs.join(" or ")}`,
+      concern: `Has ${SWITCH_TECHNOLOGY_LABELS[switchType] ?? switchType} switches, you preferred ${prefs.join(" or ")}`,
     };
   },
 };
@@ -746,6 +755,7 @@ export const keycapMaterialRule: ScoringRule<KeyboardQuizAnswers, KeyboardProduc
     }
 
     const material = product.core_attributes.keyboard_keycap_material;
+    const materialName = material === "pbt" || material === "abs" ? material.toUpperCase() : "unspecified";
 
     // Direct match
     if (pref === material) {
@@ -759,13 +769,13 @@ export const keycapMaterialRule: ScoringRule<KeyboardQuizAnswers, KeyboardProduc
     if (product.core_attributes.keyboard_hot_swappable) {
       return {
         points: 2,
-        reason: `Has ${material} keycaps (easily replaceable)`,
+        reason: `Has ${materialName} keycaps (easily replaceable)`,
       };
     }
 
     return {
       points: 1,
-      concern: `Has ${material} keycaps, you preferred ${pref.toUpperCase()}`,
+      concern: `Has ${materialName} keycaps, you preferred ${pref.toUpperCase()}`,
     };
   },
 };

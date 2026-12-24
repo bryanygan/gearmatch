@@ -21,6 +21,10 @@ import {
   Grip,
   Square,
   Circle,
+  Crown,
+  DollarSign,
+  HelpCircle,
+  Layers,
 } from "lucide-react";
 import type { EnhancedQuizQuestion } from "../types";
 import type { MouseQuizAnswers } from "@/lib/scoring/types";
@@ -69,6 +73,12 @@ export const mouseQuestions: EnhancedQuizQuestion<ExtendedMouseQuizAnswers>[] = 
         title: "Large",
         description: "Over 19cm / 7.5 inches",
       },
+      {
+        id: "any",
+        icon: HelpCircle,
+        title: "Not Sure",
+        description: "Leave size out of my score",
+      },
     ],
   },
   {
@@ -105,6 +115,12 @@ export const mouseQuestions: EnhancedQuizQuestion<ExtendedMouseQuizAnswers>[] = 
         title: "Relaxed Claw",
         description: "Mix of palm and claw",
       },
+      {
+        id: "any",
+        icon: HelpCircle,
+        title: "Not Sure",
+        description: "Leave grip out of my score",
+      },
     ],
   },
   {
@@ -133,6 +149,50 @@ export const mouseQuestions: EnhancedQuizQuestion<ExtendedMouseQuizAnswers>[] = 
         icon: Mouse,
         title: "No Preference",
         description: "Either works for me",
+      },
+    ],
+  },
+  {
+    // Links from before this question existed have no budget; they still work,
+    // and score every price alike.
+    id: "budget",
+    title: "What's your budget?",
+    subtitle: "Select all ranges you'd consider",
+    helpText:
+      "Great mice exist at every price. More money mostly buys lower weight, better wireless and faster sensors.",
+    category: "core",
+    importance: 7,
+    multiSelect: true,
+    options: [
+      {
+        id: "budget",
+        icon: DollarSign,
+        title: "Under $50",
+        description: "Best value picks",
+      },
+      {
+        id: "mid-range",
+        icon: DollarSign,
+        title: "$50-100",
+        description: "Where most mice sit",
+      },
+      {
+        id: "premium",
+        icon: DollarSign,
+        title: "$100-150",
+        description: "High-end wireless",
+      },
+      {
+        id: "enthusiast",
+        icon: Crown,
+        title: "$150+",
+        description: "Flagship and boutique",
+      },
+      {
+        id: "any",
+        icon: Circle,
+        title: "No Preference",
+        description: "Show me any price",
       },
     ],
   },
@@ -189,10 +249,16 @@ export const mouseQuestions: EnhancedQuizQuestion<ExtendedMouseQuizAnswers>[] = 
     defaultValue: ["mixed"],
     options: [
       {
+        id: "gaming",
+        icon: Gamepad2,
+        title: "Gaming",
+        description: "FPS, MOBA, MMO and more",
+      },
+      {
         id: "precision",
         icon: Target,
         title: "Precision Work",
-        description: "Gaming, design, editing",
+        description: "Design, CAD, detailed editing",
       },
       {
         id: "productivity",
@@ -208,7 +274,7 @@ export const mouseQuestions: EnhancedQuizQuestion<ExtendedMouseQuizAnswers>[] = 
       },
       {
         id: "mixed",
-        icon: Gamepad2,
+        icon: Layers,
         title: "Mixed Use",
         description: "A bit of everything",
       },
@@ -306,10 +372,11 @@ export const mouseQuestions: EnhancedQuizQuestion<ExtendedMouseQuizAnswers>[] = 
     multiSelect: true,
     defaultValue: ["general"],
     showWhen: (answers) => {
-      // Only show for gaming/precision users
+      // "precision" used to be the gaming answer, so older links keep their genre
       const uses = answers["primary-use"];
       return (
-        Array.isArray(uses) && (uses.includes("precision") || uses.includes("mixed"))
+        Array.isArray(uses) &&
+        (uses.includes("gaming") || uses.includes("precision") || uses.includes("mixed"))
       );
     },
     options: [

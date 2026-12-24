@@ -7,6 +7,7 @@ import type {
   PriceTier,
 } from "@/types/products";
 import type { MonitorProduct } from "@/types/monitor";
+import { bandForPrice, MONITOR_PRICE_BANDS, MOUSE_PRICE_BANDS } from "@/lib/scoring/budget";
 
 function audioFormFactor(a: AudioCoreAttributes): string {
   if (a.audio_type === "iem" || a.audio_type === "earbud") return "iem";
@@ -18,6 +19,8 @@ function audioFormFactor(a: AudioCoreAttributes): string {
 export function getSimilarAnswers(product: AnyProduct): URLSearchParams {
   const params = new URLSearchParams();
   params.set("exclude", product.id);
+  // Other products join `exclude` later, so the source is named separately
+  params.set("similar", product.id);
   const priceBudgetMap: Record<PriceTier, string> = {
     budget: "budget",
     lower_midrange: "mid-range",
@@ -36,7 +39,10 @@ export function getSimilarAnswers(product: AnyProduct): URLSearchParams {
       : "heavy";
     params.set("weight-preference", wc);
     params.set("wireless", m.wireless ? "wireless" : "wired");
-    params.set("primary-use", m.mouse_game_fit.includes("fps") ? "precision" : "mixed");
+    const plays = m.mouse_game_fit.some((fit) => fit === "fps" || fit === "moba" || fit === "mmo");
+    params.set("primary-use", plays ? "gaming" : "mixed");
+    const band = bandForPrice(MOUSE_PRICE_BANDS, product.price_range_usd);
+    if (band) params.set("budget", band);
   } else if (product.category === "audio") {
     const a = (product as AudioProduct).core_attributes;
     params.set("form-factor", audioFormFactor(a));
@@ -76,6 +82,8 @@ export function getSimilarAnswers(product: AnyProduct): URLSearchParams {
     params.set("refresh-rate", rr);
     const ptMap: Record<string, string> = { IPS: "ips", VA: "va", OLED: "oled", "QD-OLED": "oled", TN: "ips", "Mini-LED": "ips" };
     params.set("panel-type", ptMap[mn.monitor_panel_type] ?? "ips");
+    const band = bandForPrice(MONITOR_PRICE_BANDS, product.price_range_usd);
+    if (band) params.set("budget", band);
   }
   return params;
 }

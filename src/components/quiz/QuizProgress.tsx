@@ -20,9 +20,10 @@ const QuizProgress = ({
   categories,
   currentCategory,
 }: QuizProgressProps) => {
-  // Progress is based on completed questions, so last question shows (n-1)/n
-  // This reserves 100% for the results page
-  const progress = totalSteps > 0 ? Math.round(((currentStep - 1) / totalSteps) * 100) : 0;
+  // Counts answered questions, like the category badges above the bar, so both
+  // always agree. Without categories, the earlier questions count as answered.
+  const completed = categories?.reduce((sum, cat) => sum + cat.completed, 0) ?? currentStep - 1;
+  const progress = totalSteps > 0 ? Math.round((completed / totalSteps) * 100) : 0;
   const stepLabel = `Question ${currentStep} of ${totalSteps}`;
   const accent = quizAccent[accentColor];
   // Conditions may leave a category without questions
@@ -64,7 +65,7 @@ const QuizProgress = ({
         style={{ fontFamily: "var(--v2-font-ui)" }}
       >
         <span className="text-muted-foreground">{stepLabel}</span>
-        <span className={cn("font-medium", accent.text)}>{progress}%</span>
+        <span className={cn("font-medium", accent.text)}>{progress}% complete</span>
       </div>
 
       <div
@@ -73,7 +74,7 @@ const QuizProgress = ({
         aria-valuemin={0}
         aria-valuemax={100}
         aria-valuenow={progress}
-        aria-valuetext={stepLabel}
+        aria-valuetext={`${stepLabel}, ${progress}% complete`}
         className="h-2 w-full overflow-hidden rounded-full bg-[var(--v2-border)]"
       >
         <div

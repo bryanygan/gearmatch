@@ -13,11 +13,13 @@ import { z } from "zod";
 // =============================================================================
 
 export const mouseAnswersSchema = z.object({
-  "hand-size": z.enum(["small", "medium", "large"]),
-  "grip-style": z.array(z.enum(["palm", "claw", "fingertip", "relaxed-claw"])).min(1),
+  "hand-size": z.enum(["small", "medium", "large", "any"]),
+  "grip-style": z.array(z.enum(["palm", "claw", "fingertip", "relaxed-claw", "any"])).min(1),
   "weight-preference": z.array(z.enum(["ultralight", "light", "medium", "heavy"])).min(1),
   wireless: z.enum(["wireless", "wired", "either"]),
-  "primary-use": z.array(z.enum(["precision", "productivity", "creative", "mixed"])).min(1),
+  "primary-use": z.array(z.enum(["gaming", "precision", "productivity", "creative", "mixed"])).min(1),
+  // Optional so that links from before the question existed stay valid
+  budget: z.array(z.enum(["budget", "mid-range", "premium", "enthusiast", "any"])).optional(),
   // Enhanced quiz fields (optional for backwards compatibility)
   handedness: z.enum(["right", "left", "ambidextrous"]).optional(),
   "shape-profile": z.array(z.enum(["low_hump", "rear_hump", "center_hump", "ergo_hump", "any"])).optional(),

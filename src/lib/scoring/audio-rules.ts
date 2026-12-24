@@ -5,13 +5,27 @@
  * Each rule evaluates a specific aspect of the match and returns points.
  */
 
-import type { AudioProduct, PriceTier } from "@/types/products";
+import type { AudioProduct } from "@/types/products";
 import type { AudioQuizAnswers, ScoringRule, RuleResult } from "./types";
+import { AUDIO_PRICE_BANDS, scoreBudget } from "./budget";
 import { makeQualityRule } from "./quality-rule";
 
 // =============================================================================
-// Rule 1: Form Factor (weight: 0.25, max: 25 points)
+// Rule 1: Form Factor (max: 25 points)
 // =============================================================================
+
+const AUDIO_TYPE_LABELS: Record<AudioProduct["core_attributes"]["audio_type"], string> = {
+  headset: "Headset",
+  headphone: "Headphone",
+  iem: "In-ear monitor",
+  earbud: "Earbud",
+};
+
+/** "mid_forward" reads as "Mid-forward". */
+function formatSignature(signature: string): string {
+  const name = signature.replace(/_/g, "-");
+  return name.charAt(0).toUpperCase() + name.slice(1);
+}
 
 /**
  * Evaluates how well the audio product form factor matches user preference.
@@ -72,12 +86,12 @@ function evaluateSingleFormFactor(
       return { points: 8, concern: "Closed-back design doesn't provide the open soundstage you prefer" };
   }
 
-  return { points: 5, concern: `${audioType} form factor differs from your preference` };
+  return { points: 5, concern: `${AUDIO_TYPE_LABELS[audioType]} form factor differs from your preference` };
 }
 
 export const formFactorRule: ScoringRule<AudioQuizAnswers, AudioProduct> = {
   name: "Form Factor",
-  weight: 0.2, // Reduced from 0.25 to accommodate new rules
+  weight: 0.19,
   maxPoints: 25,
   evaluate: (answers, product): RuleResult => {
     const preferences = answers["form-factor"];
@@ -93,7 +107,7 @@ export const formFactorRule: ScoringRule<AudioQuizAnswers, AudioProduct> = {
 };
 
 // =============================================================================
-// Rule 2: Primary Use (weight: 0.20, max: 20 points)
+// Rule 2: Primary Use (max: 20 points)
 // =============================================================================
 
 /**
@@ -144,7 +158,7 @@ function evaluateSingleAudioPrimaryUse(
         return {
           points: finalScore,
           reason: sigBonus > 0
-            ? `Excellent immersion with ${soundSig} sound signature`
+            ? `Excellent immersion with a ${formatSignature(soundSig).toLowerCase()} sound signature`
             : "Excellent immersive audio quality with engaging presentation",
         };
       }
@@ -199,7 +213,7 @@ function evaluateSingleAudioPrimaryUse(
 
 export const primaryUseRule: ScoringRule<AudioQuizAnswers, AudioProduct> = {
   name: "Primary Use",
-  weight: 0.15, // Reduced from 0.20 to accommodate new rules
+  weight: 0.14,
   maxPoints: 20,
   evaluate: (answers, product): RuleResult => {
     const primaryUses = answers["primary-use"];
@@ -226,7 +240,7 @@ export const primaryUseRule: ScoringRule<AudioQuizAnswers, AudioProduct> = {
 };
 
 // =============================================================================
-// Rule 3: Microphone (weight: 0.20, max: 20 points)
+// Rule 3: Microphone (max: 20 points)
 // =============================================================================
 
 /**
@@ -234,7 +248,7 @@ export const primaryUseRule: ScoringRule<AudioQuizAnswers, AudioProduct> = {
  */
 export const microphoneRule: ScoringRule<AudioQuizAnswers, AudioProduct> = {
   name: "Microphone",
-  weight: 0.15, // Reduced from 0.20 to accommodate new rules
+  weight: 0.13,
   maxPoints: 20,
   evaluate: (answers, product): RuleResult => {
     const micNeed = answers["mic-needs"];
@@ -318,7 +332,7 @@ export const microphoneRule: ScoringRule<AudioQuizAnswers, AudioProduct> = {
 };
 
 // =============================================================================
-// Rule 4: Comfort/Session Length (weight: 0.15, max: 15 points)
+// Rule 4: Comfort/Session Length (max: 15 points)
 // =============================================================================
 
 /**
@@ -394,7 +408,7 @@ function evaluateSingleSessionComfort(
 
 export const comfortSessionRule: ScoringRule<AudioQuizAnswers, AudioProduct> = {
   name: "Comfort & Session",
-  weight: 0.1, // Reduced from 0.15 to accommodate new rules
+  weight: 0.09,
   maxPoints: 15,
   evaluate: (answers, product): RuleResult => {
     const sessionLengths = answers["session-length"];
@@ -413,87 +427,23 @@ export const comfortSessionRule: ScoringRule<AudioQuizAnswers, AudioProduct> = {
 };
 
 // =============================================================================
-// Rule 5: Budget (weight: 0.15, max: 15 points)
+// Rule 5: Budget (max: 15 points)
 // =============================================================================
 
 /**
- * Evaluates if the audio product fits the user's budget tier.
+ * Evaluates the listed price, not the catalog's price tier: tiers describe the
+ * market segment and overlap the price ranges offered in the quiz.
  */
 export const budgetRule: ScoringRule<AudioQuizAnswers, AudioProduct> = {
   name: "Budget",
-  weight: 0.1, // Reduced from 0.15 to accommodate new rules
+  weight: 0.16, // Clearly over budget should cost a whole score tier
   maxPoints: 15,
-  evaluate: (answers, product): RuleResult => {
-    const budgetPrefs = answers.budget;
-    const priceTier = product.core_attributes.price_tier;
-    const priceRange = product.price_range_usd;
-
-    // Map budget preferences to acceptable price tiers
-    const budgetTierMap: Record<string, { ideal: PriceTier[]; acceptable: PriceTier[] }> = {
-      budget: { ideal: ["budget"], acceptable: ["lower_midrange", "midrange"] },
-      "mid-range": { ideal: ["lower_midrange", "midrange", "upper_midrange"], acceptable: ["budget", "premium"] },
-      premium: { ideal: ["upper_midrange", "premium"], acceptable: ["midrange", "flagship"] },
-      "no-limit": { ideal: ["premium", "flagship"], acceptable: ["upper_midrange", "midrange", "lower_midrange", "budget"] },
-    };
-
-    const priceDisplay =
-      priceRange[0] === priceRange[1]
-        ? `$${priceRange[0]}`
-        : `$${priceRange[0]}-${priceRange[1]}`;
-
-    // Check if product is ideal for any selected budget
-    for (const budget of budgetPrefs) {
-      const mapping = budgetTierMap[budget];
-      if (mapping.ideal.includes(priceTier)) {
-        if (budget === "no-limit" && (priceTier === "flagship" || priceTier === "premium")) {
-          return { points: 15, reason: `Premium option at ${priceDisplay} with top-tier features` };
-        }
-        if (budget === "budget" && priceTier === "budget") {
-          return { points: 15, reason: `Budget-friendly at ${priceDisplay}` };
-        }
-        return { points: 15, reason: `Good value at ${priceDisplay} matching your budget` };
-      }
-    }
-
-    // Check if product is acceptable for any selected budget
-    for (const budget of budgetPrefs) {
-      const mapping = budgetTierMap[budget];
-      if (mapping.acceptable.includes(priceTier)) {
-        if (budget === "budget" && priceTier === "midrange") {
-          return {
-            points: 10,
-            reason: `Mid-range pricing at ${priceDisplay}`,
-            concern: "Slightly above budget tier but may offer better value",
-          };
-        }
-        if (budget === "no-limit") {
-          return { points: 12, reason: `Priced at ${priceDisplay}` };
-        }
-        return {
-          points: 10,
-          reason: `${priceDisplay} is near your budget preferences`,
-        };
-      }
-    }
-
-    // Outside all selected budgets
-    const hasOnlyBudget = budgetPrefs.length === 1 && budgetPrefs[0] === "budget";
-    if (hasOnlyBudget && (priceTier === "premium" || priceTier === "flagship")) {
-      return {
-        points: 3,
-        concern: `${priceDisplay} significantly exceeds your budget preference`,
-      };
-    }
-
-    return {
-      points: 5,
-      concern: `${priceDisplay} (${priceTier}) may not align with your budget preferences`,
-    };
-  },
+  evaluate: (answers, product): RuleResult =>
+    scoreBudget(AUDIO_PRICE_BANDS, answers.budget, product.price_range_usd, 15, 11),
 };
 
 // =============================================================================
-// Rule 6: Bonus Points (weight: 0.05, max: 5 points)
+// Rule 6: Bonus Points (max: 5 points)
 // =============================================================================
 
 /**
@@ -501,7 +451,7 @@ export const budgetRule: ScoringRule<AudioQuizAnswers, AudioProduct> = {
  */
 export const audioBonusPointsRule: ScoringRule<AudioQuizAnswers, AudioProduct> = {
   name: "Bonus Points",
-  weight: 0.05,
+  weight: 0.03,
   maxPoints: 5,
   evaluate: (_answers, product): RuleResult => {
     let points = 0;
@@ -541,7 +491,7 @@ export const audioBonusPointsRule: ScoringRule<AudioQuizAnswers, AudioProduct> =
 };
 
 // =============================================================================
-// Rule 7: Sound Signature (weight: 0.10, max: 10 points) - NEW
+// Rule 7: Sound Signature (max: 10 points)
 // =============================================================================
 
 /**
@@ -550,7 +500,7 @@ export const audioBonusPointsRule: ScoringRule<AudioQuizAnswers, AudioProduct> =
  */
 export const soundSignatureRule: ScoringRule<AudioQuizAnswers, AudioProduct> = {
   name: "Sound Signature",
-  weight: 0.1,
+  weight: 0.08,
   maxPoints: 10,
   evaluate: (answers, product): RuleResult => {
     const prefs = answers["sound-signature"];
@@ -564,10 +514,9 @@ export const soundSignatureRule: ScoringRule<AudioQuizAnswers, AudioProduct> = {
 
     // Direct match
     if (prefs.includes(productSig as typeof prefs[number])) {
-      const sigName = productSig.replace(/_/g, "-");
       return {
         points: 10,
-        reason: `${sigName.charAt(0).toUpperCase() + sigName.slice(1)} sound signature matches your preference`,
+        reason: `${formatSignature(productSig)} sound signature matches your preference`,
       };
     }
 
@@ -588,19 +537,19 @@ export const soundSignatureRule: ScoringRule<AudioQuizAnswers, AudioProduct> = {
     if (isSimilar) {
       return {
         points: 7,
-        reason: `${productSig.replace(/_/g, "-")} sound signature is similar to your preferences`,
+        reason: `${formatSignature(productSig)} sound signature is similar to your preferences`,
       };
     }
 
     return {
       points: 4,
-      concern: `${productSig.replace(/_/g, "-")} sound signature differs from your preferences`,
+      concern: `${formatSignature(productSig)} sound signature differs from your preferences`,
     };
   },
 };
 
 // =============================================================================
-// Rule 8: Wireless Preference (weight: 0.08, max: 8 points) - NEW
+// Rule 8: Wireless Preference (max: 8 points)
 // =============================================================================
 
 /**
@@ -660,7 +609,7 @@ export const wirelessPreferenceRule: ScoringRule<AudioQuizAnswers, AudioProduct>
 };
 
 // =============================================================================
-// Rule 9: Noise Environment (weight: 0.07, max: 7 points) - NEW
+// Rule 9: Noise Environment (max: 7 points)
 // =============================================================================
 
 /**
@@ -669,7 +618,7 @@ export const wirelessPreferenceRule: ScoringRule<AudioQuizAnswers, AudioProduct>
  */
 export const noiseEnvironmentRule: ScoringRule<AudioQuizAnswers, AudioProduct> = {
   name: "Noise Environment",
-  weight: 0.07,
+  weight: 0.06,
   maxPoints: 7,
   evaluate: (answers, product): RuleResult => {
     const env = answers["noise-environment"];
@@ -742,16 +691,7 @@ export const noiseEnvironmentRule: ScoringRule<AudioQuizAnswers, AudioProduct> =
 
 /**
  * Complete set of audio scoring rules in evaluation order.
- * Weights sum to 1.0:
- * - Form Factor: 0.20
- * - Primary Use: 0.15
- * - Microphone: 0.15
- * - Comfort/Session: 0.10
- * - Budget: 0.10
- * - Bonus: 0.05
- * - Sound Signature: 0.10 (NEW)
- * - Wireless Preference: 0.08 (NEW)
- * - Noise Environment: 0.07 (NEW)
+ * Weights sum to 1.
  */
 export const audioRules: ScoringRule<AudioQuizAnswers, AudioProduct>[] = [
   formFactorRule,
@@ -763,5 +703,5 @@ export const audioRules: ScoringRule<AudioQuizAnswers, AudioProduct>[] = [
   soundSignatureRule,
   wirelessPreferenceRule,
   noiseEnvironmentRule,
-  makeQualityRule<AudioQuizAnswers, AudioProduct>(),
+  makeQualityRule<AudioQuizAnswers, AudioProduct>(0.04),
 ];

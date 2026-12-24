@@ -43,11 +43,14 @@ function availability(product: Product & { core_attributes?: { availability_clas
   return product.core_attributes ? (availabilityRank[product.core_attributes.availability_class] ?? 0) : 0;
 }
 
+/** Highest displayed score for a product with at least one concern. */
+const MAX_SCORE_WITH_CONCERNS = 97;
+
 type RankedProduct<T extends Product> = ScoredProduct<T> & { rawScore: number };
 
 /**
  * Score all products against quiz answers using provided rules.
- * Returns scored products sorted by score (highest first).
+ * Returns scored products sorted by displayed score (highest first).
  *
  * @param answers - Quiz answers to match against
  * @param products - Products to score
@@ -63,8 +66,10 @@ export function scoreProducts<TAnswers, TProduct extends Product>(
     scoreProduct(answers, product, rules)
   );
 
-  // Calibration and concern caps are for display only.
+  // The displayed score decides first, so a list never shows a lower
+  // percentage above a higher one.
   return scoredProducts.sort((a, b) =>
+    b.score - a.score ||
     b.rawScore - a.rawScore ||
     confidenceRank[b.product.data_quality.data_confidence] - confidenceRank[a.product.data_quality.data_confidence] ||
     availability(b.product) - availability(a.product) ||
@@ -122,16 +127,11 @@ function scoreProduct<TAnswers, TProduct extends Product>(
     }
   }
 
-  // Apply calibration curve to raw weighted sum before rounding.
-  // This stretches the display score so genuinely strong matches
-  // reach 100% while poor matches remain low.
-  let score = Math.round(calibrateScore(weightedSum));
-
-  // A product with concerns is not a perfect match — cap at 97 so
-  // 100% is reserved for products with zero tradeoffs.
-  if (concerns.length > 0 && score >= 98) {
-    score = Math.max(95, 98 - concerns.length);
-  }
+  // The displayed score is the weighted sum itself, so the breakdown on the
+  // results page adds up to it. Products with concerns stop at 97: only a
+  // product without tradeoffs may read as a (near) perfect match.
+  const rounded = Math.round(weightedSum);
+  const score = concerns.length > 0 ? Math.min(rounded, MAX_SCORE_WITH_CONCERNS) : rounded;
 
   return {
     product,
@@ -141,38 +141,6 @@ function scoreProduct<TAnswers, TProduct extends Product>(
     matchReasons,
     concerns,
   };
-}
-
-// =============================================================================
-// Score Calibration
-// =============================================================================
-
-/**
- * Map a raw 0-100 weighted score to a user-facing display score.
- *
- * Rationale: the scoring rules reward "good enough" answers with partial
- * points, so even a product that perfectly matches the user's stated
- * preferences rarely breaks 90 on the raw scale. This curve stretches
- * strong matches upward so that near-perfect fits read as 100%, while
- * leaving poor and moderate matches roughly unchanged.
- *
- * Segments (raw → display):
- *   0  – 60  → 0  – 60   (unchanged — bad matches stay bad)
- *   60 – 75  → 60 – 80   (moderate matches shown more positively)
- *   75 – 88  → 80 – 99   (good matches shown as very good / excellent)
- *   88 – 100 → 100        (near-perfect matches shown as perfect)
- */
-export function calibrateScore(raw: number): number {
-  if (raw >= 88) return 100;
-  if (raw >= 75) {
-    // linear map 75–88 → 80–99
-    return 80 + ((raw - 75) / 13) * 19;
-  }
-  if (raw >= 60) {
-    // linear map 60–75 → 60–80
-    return 60 + ((raw - 60) / 15) * 20;
-  }
-  return raw;
 }
 
 // =============================================================================
@@ -391,10 +359,11 @@ export function getTopReasons(
   scoredProduct: ScoredProduct,
   count: number = 3
 ): string[] {
+  // An unanswered question explains a neutral score, not why a product matched
+  const reasons = scoredProduct.matchReasons.filter((reason) => !reason.endsWith("not specified"));
+
   // Filter out bonus reasons for primary display
-  const primaryReasons = scoredProduct.matchReasons.filter(
-    (reason) => !reason.startsWith("Bonus:")
-  );
+  const primaryReasons = reasons.filter((reason) => !reason.startsWith("Bonus:"));
 
   // If we have enough primary reasons, use those
   if (primaryReasons.length >= count) {
@@ -402,7 +371,7 @@ export function getTopReasons(
   }
 
   // Include bonus reasons if needed
-  return scoredProduct.matchReasons.slice(0, count);
+  return reasons.slice(0, count);
 }
 
 /**

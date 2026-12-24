@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useLocation, useSearchParams } from "react-router-dom";
 import { toast } from "sonner";
+import type { QuizCategory } from "@/lib/quiz/types";
 
 // Limit individual ID length and total count to prevent oversized URL payloads
 const MAX_ID_LEN = 128;
@@ -14,6 +15,32 @@ function parseExcluded(params: URLSearchParams): string[] {
 }
 
 /**
+ * Picks and alternates without the excluded products. The next best matches
+ * move up, so owning a top pick never empties the top picks.
+ */
+export function promotePicks<T extends { product: { id: string } }>(
+  topPicks: T[],
+  alternates: T[],
+  excludeIds: string[]
+): { topPicks: T[]; alternates: T[] } {
+  const excluded = new Set(excludeIds);
+  const remaining = [...topPicks, ...alternates].filter((sp) => !excluded.has(sp.product.id));
+  return {
+    topPicks: remaining.slice(0, topPicks.length),
+    alternates: remaining.slice(topPicks.length),
+  };
+}
+
+/** Explains why a results link without usable answers opened the quiz instead. */
+export function notifyIncompleteResults(category: QuizCategory) {
+  toast.info("That results link is missing some answers", {
+    // One notice, even when effects run twice
+    id: `incomplete-results-${category}`,
+    description: "Take the quiz to see your matches.",
+  });
+}
+
+/**
  * Owned ("excluded") and compared products on a results page.
  *
  * The `exclude` URL parameter is the only record of excluded products, so the
@@ -24,6 +51,14 @@ export function useResultSelection() {
   const { state } = useLocation();
   const [compareList, setCompareList] = useState<string[]>([]);
   const excludeIds = useMemo(() => parseExcluded(searchParams), [searchParams]);
+
+  // Other answers bring other products, which may not include the compared ones
+  const answersKey = useMemo(() => {
+    const params = new URLSearchParams(searchParams);
+    params.delete("exclude");
+    return params.toString();
+  }, [searchParams]);
+  useEffect(() => setCompareList([]), [answersKey]);
 
   // Undo runs from a toast long after the render that created it
   const latest = useRef({ searchParams, setSearchParams, state });

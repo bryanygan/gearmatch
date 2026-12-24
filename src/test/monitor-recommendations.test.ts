@@ -1031,7 +1031,7 @@ describe("Monitor Budget Match Rule", () => {
     const result = budgetMatchRule.evaluate(answers, product);
 
     expect(result.points).toBe(8);
-    expect(result.reason).toContain("mid-range");
+    expect(result.reason).toBe("Price fits your budget");
   });
 
   it("penalizes products above budget", () => {
@@ -1509,8 +1509,8 @@ describe("Monitor Curved Preference Rule", () => {
 
     const result = curvedPreferenceRule.evaluate(answers, product);
 
-    expect(result.points).toBe(1);
-    expect(result.concern).toContain("curved");
+    expect(result.points).toBe(0);
+    expect(result.concern).toBe("Curved screen, but you asked for flat");
   });
 
   it("penalizes flat when curved preferred", () => {
@@ -1530,8 +1530,8 @@ describe("Monitor Curved Preference Rule", () => {
 
     const result = curvedPreferenceRule.evaluate(answers, product);
 
-    expect(result.points).toBe(1);
-    expect(result.concern).toContain("flat");
+    expect(result.points).toBe(0);
+    expect(result.concern).toBe("Flat screen, but you asked for curved");
   });
 
   it("is neutral for 'either' preference", () => {

@@ -26,14 +26,21 @@ describe("QuizProgress", () => {
   it("calculates progress percentage correctly", () => {
     render(<QuizProgress currentStep={3} totalSteps={5} />);
     // Progress should be ((3-1)/5)*100 = 40%
-    expect(screen.getByText("40%")).toBeDefined();
+    expect(screen.getByText("40% complete")).toBeDefined();
   });
 
   it("exposes the progress to assistive technology", () => {
     render(<QuizProgress currentStep={3} totalSteps={5} />);
     const bar = screen.getByRole("progressbar", { name: "Quiz progress" });
     expect(bar).toHaveAttribute("aria-valuenow", "40");
-    expect(bar).toHaveAttribute("aria-valuetext", "Question 3 of 5");
+    expect(bar).toHaveAttribute("aria-valuetext", "Question 3 of 5, 40% complete");
+  });
+
+  it("agrees with the category badges once the last question is answered", () => {
+    const categories = [{ name: "core" as const, label: "Basics", completed: 3, total: 3 }];
+    render(<QuizProgress currentStep={3} totalSteps={3} categories={categories} />);
+    expect(screen.getByText("Question 3 of 3")).toBeInTheDocument();
+    expect(screen.getByText("100% complete")).toBeInTheDocument();
   });
 
   it("hides categories that have no questions", () => {
