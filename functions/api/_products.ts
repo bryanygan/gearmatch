@@ -38,7 +38,7 @@ const productCache = new WeakMap<Fetcher, Map<string, ProductRecord[]>>();
 
 export type LoadProductsResult =
   | { ok: true; products: ProductRecord[] }
-  | { ok: false; status: 404 | 500; error: string };
+  | { ok: false; status: 404 | 500 | 503; error: string };
 
 /** Loads and caches a static product catalog JSON file for this isolate. */
 export async function loadCategoryProducts(
@@ -52,9 +52,12 @@ export async function loadCategoryProducts(
     return { ok: true, products: cached };
   }
 
-  const assetResponse = await assets.fetch(
-    new URL(`/data/products/${file}`, requestUrl)
-  );
+  let assetResponse: Response;
+  try {
+    assetResponse = await assets.fetch(new URL(`/data/products/${file}`, requestUrl));
+  } catch {
+    return { ok: false, status: 503, error: "Product data unavailable" };
+  }
 
   if (!assetResponse.ok) {
     return { ok: false, status: 404, error: "Product data not found" };

@@ -7,10 +7,10 @@ const payload = JSON.stringify({
   answers: { "primary-use": ["office"], resolution: "any", "size-preference": "any" },
 });
 
-async function post(body: string | ReadableStream<Uint8Array>, headers = {}) {
+async function post(body: string | ReadableStream<Uint8Array>, headers = {}, products: unknown[] = []) {
   const init = { method: "POST", body, headers, duplex: "half" };
   const request = new Request("https://gearmatch.app/api/products/filter", init);
-  const env = { ASSETS: { fetch: async () => Response.json([]) } };
+  const env = { ASSETS: { fetch: async () => Response.json(products) } };
   return onRequestPost({ request, env } as unknown as Parameters<typeof onRequestPost>[0]);
 }
 
@@ -34,4 +34,32 @@ describe("filter body limits", () => {
     expect((await post(stream)).status).toBe(413);
     expect(cancel).toHaveBeenCalledOnce();
   });
+});
+
+it("matches the app's wired and discontinued checks before capping candidates", async () => {
+  // Load the app helpers through Vitest, which resolves the app's @/ aliases.
+  const { supportsWired } = await vi.importActual<{ supportsWired: (p: unknown) => boolean }>(
+    "../src/lib/filtering/mouse-filters"
+  );
+  const { isDiscontinued } = await vi.importActual<{ isDiscontinued: (p: unknown) => boolean }>(
+    "../src/lib/filtering/discontinued-filter"
+  );
+  const dual = { wireless: true, connection_type: ["wired_usb"] };
+  const products = [
+    { id: "tag", core_attributes: dual, recommendation_tags: ["discontinued"] },
+    { id: "nested", core_attributes: { ...dual, mouse_discontinued: true } },
+    { id: "top", core_attributes: dual, mouse_discontinued: true },
+    { id: "usb", core_attributes: dual },
+    { id: "usb-c", core_attributes: { wireless: true, connection_type: ["wired_usb_c"] } },
+    { id: "wired", core_attributes: { wireless: false } },
+    { id: "wireless", core_attributes: { wireless: true } },
+  ];
+  const answers = {
+    "hand-size": "medium", "grip-style": ["claw"], "weight-preference": ["light"],
+    wireless: "wired", "primary-use": ["precision"],
+  };
+  const res = await post(JSON.stringify({ category: "mouse", answers }), {}, products);
+  const expected = products.filter((p) => !isDiscontinued(p) && supportsWired(p)).map((p) => p.id);
+  expect(expected).toEqual(["usb", "usb-c", "wired"]);
+  expect(await res.json()).toMatchObject({ candidateIds: expected, totalProducts: products.length });
 });

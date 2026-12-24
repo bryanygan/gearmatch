@@ -1,13 +1,15 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
-import { Crosshair, ChevronRight } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Skeleton } from "@/components/ui/skeleton";
+import NavbarV2 from "@/components/landing-v2/NavbarV2";
 import FooterV2 from "@/components/landing-v2/FooterV2";
 import { usePageTitle } from "@/hooks/usePageTitle";
 import { cn } from "@/lib/utils";
+import { MAX_QUERY_LENGTH } from "@/lib/search";
 import { getMouseProducts, getAudioProducts, getKeyboardProducts, getMonitorProducts } from "@/data/products";
 import ProductBrowseCard from "@/components/browse/ProductBrowseCard";
 import {
@@ -58,7 +60,7 @@ const SORT_LABELS: Record<SortOption, string> = {
   name: "Name A-Z",
 };
 
-const MAX_SEARCH_LENGTH = 100;
+const MAX_SEARCH_LENGTH = MAX_QUERY_LENGTH;
 
 /** Reads a URL parameter, using the fallback for missing or unknown values. */
 function readOption<T extends string>(params: URLSearchParams, key: string, options: readonly T[], fallback: T): T {
@@ -163,17 +165,19 @@ export default function BrowsePage() {
   }, [category, mice.data, audio.data, keyboards.data, monitors.data]);
 
   const trimmedSearch = search.trim();
-  const filtered = useMemo(
-    () =>
-      sortProducts(
-        allProducts.filter(
-          (p) =>
-            matchesConnection(p, connection) && priceInRange(p, price) && matchesSearch(p, trimmedSearch),
-        ),
-        sort,
-      ),
-    [allProducts, connection, price, trimmedSearch, sort],
-  );
+  const filtered = useMemo(() => {
+    const matches = allProducts.filter((p) =>
+      matchesConnection(p, connection) && priceInRange(p, price) && matchesSearch(p, trimmedSearch)
+    );
+    const sorted = sortProducts(matches, sort);
+    // A global search selection should be visible before similarly named variants.
+    if (sort === "best" && trimmedSearch) {
+      const name = trimmedSearch.toLowerCase();
+      const exact = sorted.findIndex((p) => p.name.toLowerCase() === name);
+      if (exact > 0) sorted.unshift(...sorted.splice(exact, 1));
+    }
+    return sorted;
+  }, [allProducts, connection, price, trimmedSearch, sort]);
 
   const visibleProducts = filtered.slice(0, page * PAGE_SIZE);
   const hasMore = page * PAGE_SIZE < filtered.length;
@@ -188,23 +192,8 @@ export default function BrowsePage() {
 
   return (
     <div className="min-h-screen bg-background">
-      {/* Minimal header */}
-      <header className="sticky top-0 z-50 border-b border-border/50 bg-background/80 backdrop-blur-md">
-        <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-6">
-          <Link to="/" className="flex items-center gap-2">
-            <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-primary/20">
-              <Crosshair className="h-4 w-4 text-primary" />
-            </div>
-            <span className="font-display text-base font-bold">GearMatch</span>
-          </Link>
-          <nav className="flex items-center gap-4 text-sm">
-            <Link to="/" className="text-muted-foreground hover:text-foreground transition-colors">Home</Link>
-            <Link to="/browse" className="text-foreground font-medium">Browse</Link>
-          </nav>
-        </div>
-      </header>
-
-      <main className="mx-auto max-w-6xl px-6 py-8">
+      <NavbarV2 />
+      <main className="mx-auto max-w-6xl px-4 pb-8 pt-24 sm:px-6 md:pt-28">
         {/* Page title */}
         <div className="mb-6">
           <h1 className="font-display text-2xl font-bold">Browse Gear</h1>
@@ -252,7 +241,7 @@ export default function BrowsePage() {
           <div className="flex flex-wrap items-center gap-3">
             {/* Monitors have no wired/wireless choice */}
             {category !== "monitor" && (
-              <div className="flex items-center gap-1.5">
+              <div className="flex flex-wrap items-center gap-1.5">
                 <span className="text-xs text-muted-foreground">Connection:</span>
                 {CONNECTIONS.map(c => (
                   <button
@@ -268,7 +257,7 @@ export default function BrowsePage() {
             )}
 
             {/* Price */}
-            <div className="flex items-center gap-1.5">
+            <div className="flex flex-wrap items-center gap-1.5">
               <span className="text-xs text-muted-foreground">Price:</span>
               {(Object.keys(PRICE_LABELS) as PriceFilter[]).map(v => (
                 <button
@@ -308,7 +297,7 @@ export default function BrowsePage() {
         </p>
 
         {/* Results count */}
-        <div className="mb-4 flex items-center justify-between">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
           <p role="status" className="text-sm text-muted-foreground">
             {isLoading ? "Loading products…" : allProducts.length > 0 && (
               <>

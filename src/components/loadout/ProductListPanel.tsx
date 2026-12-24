@@ -118,7 +118,10 @@ function sortProducts(products: Product[], key: SortKey): Product[] {
 
 // ─── Props ───────────────────────────────────────────────────────────────────
 
+const PAGE_SIZE = 24;
+
 export interface ProductListPanelProps {
+  mobile?: boolean;
   category: LoadoutCategory;
   selectedProductIds: Set<string>;
   onToggleItem: (productId: string, category: LoadoutCategory) => void;
@@ -127,19 +130,24 @@ export interface ProductListPanelProps {
 // ─── Component ───────────────────────────────────────────────────────────────
 
 export default function ProductListPanel({
+  mobile = false,
   category,
   selectedProductIds,
   onToggleItem,
 }: ProductListPanelProps) {
+  const [visible, setVisible] = useState(PAGE_SIZE);
+  const ListContainer = mobile ? "div" : ScrollArea;
   const [sortKey, setSortKey] = useState<SortKey>("price-asc");
   const meta: LoadoutCategoryMeta | undefined = LOADOUT_CATEGORIES.find(
     (c) => c.id === category,
   );
-  const { data: products, isLoading } = useProductsByLoadoutCategory(category);
+  const { data: products, isLoading, isError, refetch } = useProductsByLoadoutCategory(category);
   const Icon = meta ? (ICON_MAP[meta.icon] ?? Mouse) : Mouse;
   const accentColor = meta?.color ?? "#10B981";
 
-  const sortOptions = useMemo(() => getSortOptions(category), [category]);
+  const sortOptions = useMemo(() => mobile ? BASE_SORT_OPTIONS : getSortOptions(category), [mobile, category]);
+
+  useEffect(() => setVisible(PAGE_SIZE), [category, sortKey]);
 
   // Reset sort key when category changes if current key isn't valid
   useEffect(() => {
@@ -165,35 +173,36 @@ export default function ProductListPanel({
 
   return (
     <div
-      className={cn(
+      className={mobile ? "flex flex-col gap-4" : cn(
         "flex h-full w-80 flex-col overflow-hidden rounded-xl",
         "border border-slate-700/50 bg-slate-900/80 backdrop-blur-md",
         "animate-in slide-in-from-right-4 duration-200 ease-out",
       )}
     >
-      {/* Header */}
-      <div className="flex items-center gap-2.5 border-b border-slate-700/50 px-4 py-3">
-        <div
-          className="h-full w-1 self-stretch rounded-full"
-          style={{ backgroundColor: accentColor }}
-        />
-        <Icon size={18} style={{ color: accentColor }} />
-        <span
-          className="font-mono text-sm font-bold uppercase tracking-wider"
-          style={{ color: accentColor }}
-        >
-          {meta?.label ?? category}
-        </span>
-      </div>
+      {!mobile && (
+        <div className="flex items-center gap-2.5 border-b border-slate-700/50 px-4 py-3">
+          <div
+            className="h-full w-1 self-stretch rounded-full"
+            style={{ backgroundColor: accentColor }}
+          />
+          <Icon size={18} style={{ color: accentColor }} />
+          <span
+            className="font-mono text-sm font-bold uppercase tracking-wider"
+            style={{ color: accentColor }}
+          >
+            {meta?.label ?? category}
+          </span>
+        </div>
+      )}
 
       {/* Sort bar */}
       {sorted.length > 0 && (
-        <div className="border-b border-slate-700/30 px-3 py-2">
+        <div className={mobile ? undefined : "border-b border-slate-700/30 px-3 py-2"}>
           <Select
             value={sortKey}
             onValueChange={(v) => setSortKey(v as SortKey)}
           >
-            <SelectTrigger className="h-7 w-full border-slate-700 bg-slate-800/60 text-xs text-slate-300">
+            <SelectTrigger className={cn("w-full border-slate-700 bg-slate-800/60 text-xs text-slate-300", mobile ? "h-9" : "h-7")}>
               <SelectValue />
             </SelectTrigger>
             <SelectContent>
@@ -208,8 +217,8 @@ export default function ProductListPanel({
       )}
 
       {/* Product list */}
-      <ScrollArea className="flex-1">
-        <div className="flex flex-col gap-1 p-2">
+      <ListContainer key={category + sortKey} className="flex-1">
+        <div className={cn("flex flex-col", mobile ? "gap-2" : "gap-1 p-2")}>
           {/* Loading */}
           {isLoading && (
             <div className="py-8 text-center text-sm text-slate-500">
@@ -217,22 +226,19 @@ export default function ProductListPanel({
             </div>
           )}
 
-          {/* Coming Soon — no products in data */}
-          {!isLoading && sorted.length === 0 && (
-            <div className="flex flex-col items-center gap-3 py-12">
-              <Icon
-                size={40}
-                style={{ color: accentColor, opacity: 0.3 }}
-              />
-              <div className="text-center">
-                <p className="font-mono text-sm font-bold uppercase tracking-wider text-slate-400">
-                  Coming Soon
-                </p>
-                <p className="mt-1 text-xs text-slate-500">
-                  Products for this category are on the way.
-                </p>
-              </div>
+          {isError && !products && (
+            <div role="alert" className="py-8 text-center text-sm text-amber-300">
+              <p>Couldn't load products for this category.</p>
+              <button className="min-h-11 underline" onClick={() => void refetch()}>
+                Retry {meta?.label ?? category}
+              </button>
             </div>
+          )}
+
+          {products?.length === 0 && (
+            <p className="py-8 text-center text-sm text-slate-400">
+              No products available in this category.
+            </p>
           )}
 
           {/* All items already selected */}
@@ -255,10 +261,10 @@ export default function ProductListPanel({
           )}
 
           {/* Product rows — staggered entrance */}
-          {sorted.map((product: Product, index: number) => (
+          {sorted.slice(0, visible).map((product: Product, index: number) => (
             <div
               key={product.id}
-              className="loadout-stagger-in"
+              className={mobile ? undefined : "loadout-stagger-in"}
               style={{ animationDelay: `${Math.min(index * 30, 300)}ms` }}
             >
               <ProductListItem
@@ -269,8 +275,16 @@ export default function ProductListPanel({
               />
             </div>
           ))}
+          {sorted.length > visible && (
+            <button
+              className="min-h-11 rounded-md border border-slate-700 text-sm text-slate-200 hover:bg-slate-800"
+              onClick={() => setVisible((count) => count + PAGE_SIZE)}
+            >
+              Show more ({sorted.length - visible} remaining)
+            </button>
+          )}
         </div>
-      </ScrollArea>
+      </ListContainer>
     </div>
   );
 }

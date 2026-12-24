@@ -106,7 +106,7 @@ export default function CuratedLoadoutBrowser({
             {CURATED_LOADOUTS.map((loadout) => (
               <CarouselItem
                 key={loadout.id}
-                className="basis-auto pl-3"
+                className="basis-1/2 pl-3 [&>div]:w-full"
               >
                 <CuratedLoadoutCard loadout={loadout} onLoad={handleLoad} />
               </CarouselItem>

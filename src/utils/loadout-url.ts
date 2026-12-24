@@ -17,40 +17,46 @@ export const loadoutAliases = new Map([
   ["focal_bathys", "focal_bathys_wireless"],
 ]);
 
-/**
- * Encode a list of loadout items into a URL path + query string.
- * Returns "/loadout" if the loadout has no items.
- */
-export function encodeLoadoutUrl(items: LoadoutItem[]): string {
-  if (items.length === 0) return "/loadout";
-  const uniqueIds = [...new Set(items.map((i) => encodeURIComponent(i.productId)))];
-  const encoded = uniqueIds.join(",");
-  // Prevent URL from exceeding browser limits (~8KB)
-  if (encoded.length > 7500) {
-    const truncated = uniqueIds.slice(0, 50).join(",");
-    return `/loadout?items=${truncated}`;
+export const MAX_LOADOUT_ITEMS = 50;
+const MAX_ID_LENGTH = 128;
+
+function limitIds(rawIds: string[]) {
+  const ids = new Set<string>();
+  const trimmed = rawIds.map((raw) => raw.trim()).filter(Boolean);
+  let invalid = rawIds.length > 0 && trimmed.length === 0;
+  for (const id of trimmed) {
+    // Catalog IDs are URL-safe ASCII. With 50 IDs of at most 128 characters
+    // the encoded query stays below the original 7,500-character budget.
+    if (id.length > MAX_ID_LENGTH || !/^[a-z0-9_-]+$/i.test(id)) {
+      invalid = true;
+      continue;
+    }
+    ids.add(loadoutAliases.get(id) ?? id);
+    if (ids.size > MAX_LOADOUT_ITEMS) break;
   }
-  return `/loadout?items=${encoded}`;
+  return {
+    ids: [...ids].slice(0, MAX_LOADOUT_ITEMS),
+    truncated: ids.size > MAX_LOADOUT_ITEMS,
+    invalid,
+  };
 }
 
-/**
- * Decode the `items` search param into an array of product IDs.
- * Filters out empty strings and duplicates.
- */
-export function decodeLoadoutUrl(searchParams: URLSearchParams): string[] {
+export function loadoutLink(items: LoadoutItem[]) {
+  const { ids, truncated, invalid } = limitIds(items.map((item) => item.productId));
+  const path = ids.length ? `/loadout?items=${ids.map(encodeURIComponent).join(",")}` : "/loadout";
+  return { path, truncated, invalid };
+}
+
+export function encodeLoadoutUrl(items: LoadoutItem[]): string {
+  return loadoutLink(items).path;
+}
+
+export function parseLoadoutLink(searchParams: URLSearchParams) {
+  // URLSearchParams has already decoded each value.
   const raw = searchParams.get("items");
-  if (!raw) return [];
-  const MAX_ITEMS = 50;
-  // Reject individual IDs that are suspiciously long (real product IDs
-  // are always well under 128 characters).
-  const MAX_ID_LENGTH = 128;
-  const ids = raw
-    .split(",")
-    .slice(0, MAX_ITEMS)
-    .map((id) => {
-      try { return decodeURIComponent(id.trim()); }
-      catch { return id.trim(); }
-    })
-    .filter((id) => id.length > 0 && id.length <= MAX_ID_LENGTH);
-  return [...new Set(ids)];
+  return limitIds(raw === null ? [] : raw.split(","));
+}
+
+export function decodeLoadoutUrl(searchParams: URLSearchParams): string[] {
+  return parseLoadoutLink(searchParams).ids;
 }
