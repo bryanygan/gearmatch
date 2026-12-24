@@ -15,7 +15,7 @@ import { cn } from "@/lib/utils";
 import type { Product } from "@/types/products";
 import type { LoadoutCategory } from "@/types/loadout";
 import { sanitizeUrl } from "@/utils/sanitize-url";
-import { productLinkName } from "@/lib/retailers";
+import { productLinkName, productLinkText } from "@/lib/retailers";
 import ProductSpecBadges from "./ProductSpecBadges";
 import { formatTag } from "@/lib/format-tag";
 
@@ -126,18 +126,23 @@ const ProductListItem = React.memo(function ProductListItem({
             {priceLabel(min, max)}
           </span>
           {linkUrl && (
-            <a
-              href={linkUrl}
-              target="_blank"
-              rel="sponsored noopener"
-              className="inline-flex shrink-0 items-center gap-1 text-[11px] text-slate-400 hover:text-slate-200 transition-colors"
-              onClick={(e) => e.stopPropagation()}
-              onKeyDown={(e) => e.stopPropagation()}
-              aria-label={`${productLinkName(linkUrl, product.name)} (affiliate link)`}
-            >
-              Affiliate link
-              <ExternalLink size={12} />
-            </a>
+            <span className="inline-flex shrink-0 items-center gap-1 text-[11px] text-slate-400">
+              <a
+                href={linkUrl}
+                target="_blank"
+                rel="sponsored noopener"
+                className="inline-flex items-center gap-1 hover:text-slate-200 transition-colors"
+                onClick={(e) => e.stopPropagation()}
+                onKeyDown={(e) => e.stopPropagation()}
+                aria-label={`${productLinkName(linkUrl, product.name)} (affiliate link)`}
+              >
+                {productLinkText(linkUrl)}
+                <ExternalLink size={12} />
+              </a>
+              <span aria-hidden="true" className="text-[10px] text-slate-400">
+                (affiliate)
+              </span>
+            </span>
           )}
         </div>
 

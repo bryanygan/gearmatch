@@ -34819,12 +34819,11 @@
     "brand": "IROK",
     "category": "mouse",
     "price_range_usd": [
-      5,
-      7
+      0,
+      0
     ],
     "product_url": "https://www.amazon.com/s?k=IROK+HE3&tag=gearmatch-20",
     "recommendation_tags": [
-      "budget_value",
       "ultralight",
       "wireless"
     ],
@@ -34832,8 +34831,8 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "last_verified": "2026-12",
+      "notes": "Auto-imported from eloshapes CSV. Cleared unverified $5-$7 price (retail listings are roughly $31-$47 when in stock; specs and current pricing need verification)."
     },
     "core_attributes": {
       "category_subtype": "mouse",
@@ -47872,12 +47871,11 @@
     "brand": "Madlions",
     "category": "mouse",
     "price_range_usd": [
-      6,
-      18
+      0,
+      0
     ],
     "product_url": "https://www.amazon.com/s?k=Madlions+Mad+G&tag=gearmatch-20",
     "recommendation_tags": [
-      "budget_value",
       "ultralight",
       "wireless"
     ],
@@ -47885,8 +47883,8 @@
       "data_confidence": "low",
       "primary_source_type": "manufacturer",
       "source_name": "eloshapes",
-      "last_verified": "2026-03",
-      "notes": "Auto-imported from eloshapes CSV. Specs need verification."
+      "last_verified": "2026-12",
+      "notes": "Auto-imported from eloshapes CSV. Cleared unverified $6-$18 price (retail listings are roughly $70-$80; specs and current pricing need verification)."
     },
     "core_attributes": {
       "category_subtype": "mouse",

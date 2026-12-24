@@ -181,6 +181,40 @@ const PrivacyPage = () => {
                     <li className="flex items-start gap-3">
                       <span className="text-accent mt-1">•</span>
                       <span>
+                        <strong className="text-foreground">Google Fonts</strong> —
+                        serves site typography via{" "}
+                        <code className="text-xs">fonts.googleapis.com</code> and{" "}
+                        <code className="text-xs">fonts.gstatic.com</code>. When your
+                        browser loads these fonts, Google receives your IP address and
+                        standard HTTP request headers. See{" "}
+                        <a
+                          href="https://policies.google.com/privacy"
+                          target="_blank"
+                          rel="noopener noreferrer" referrerPolicy="no-referrer"
+                          className="text-primary hover:underline"
+                        >
+                          Google's Privacy Policy
+                        </a>
+                        .
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <span className="text-accent mt-1">•</span>
+                      <span>
+                        <strong className="text-foreground">
+                          Third-Party Product Image CDNs
+                        </strong>{" "}
+                        — product photos are loaded directly from third-party retailers
+                        and manufacturers (such as Amazon, Shopify CDNs, Newegg,
+                        Walmart, Best Buy, and brand sites) rather than our servers.
+                        Where supported, images are requested without referrer headers,
+                        but those hosts still receive your IP address and standard HTTP
+                        request details to deliver each image.
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <span className="text-accent mt-1">•</span>
+                      <span>
                         <strong className="text-foreground">Amazon</strong> — when you
                         click an affiliate link to Amazon, Amazon may set its own cookies
                         on your browser to track the referral. We have no control over

@@ -201,9 +201,10 @@ const FooterV2 = () => {
           <p
             style={{
               fontFamily: "var(--v2-font-mono)",
-              fontSize: "10px",
-              color: "var(--v2-text-dim)",
-              letterSpacing: "0.04em",
+              fontSize: "12px",
+              lineHeight: 1.5,
+              color: "#A1A1AA",
+              letterSpacing: "0.02em",
               textAlign: "center",
             }}
           >

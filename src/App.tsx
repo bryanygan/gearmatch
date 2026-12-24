@@ -63,9 +63,18 @@ const RouteChangeListener = ({ onRouteChange }: RouteChangeListenerProps) => {
   const previousPathRef = useRef<string | null>(null);
 
   useEffect(() => {
-    onRouteChange(previousPathRef.current, location.pathname, navigationType);
+    const previousPath = previousPathRef.current;
+    onRouteChange(previousPath, location.pathname, navigationType);
+    if (
+      previousPath !== null &&
+      previousPath !== location.pathname &&
+      navigationType !== "POP" &&
+      !location.hash
+    ) {
+      window.scrollTo(0, 0);
+    }
     previousPathRef.current = location.pathname;
-  }, [location.pathname, navigationType, onRouteChange]);
+  }, [location.pathname, location.hash, navigationType, onRouteChange]);
 
   return null;
 };

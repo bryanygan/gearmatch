@@ -120,7 +120,7 @@ const TrustSectionV2 = () => {
         </div>
 
         {/* Trust Points Grid */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6 mb-16 md:mb-20">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">
           {trustPoints.map((point, index) => (
             <div
               key={point.title}
@@ -202,120 +202,6 @@ const TrustSectionV2 = () => {
               </div>
             </div>
           ))}
-        </div>
-
-        {/* Testimonial - "Communication Received" Style */}
-        <div
-          className={`v2-reveal v2-reveal-d4 ${revealed ? "v2-revealed" : ""}`}
-        >
-          <div className="max-w-3xl mx-auto">
-            <div
-              style={{
-                background: "var(--v2-bg-card)",
-                border: "1px solid var(--v2-border)",
-                overflow: "hidden",
-              }}
-            >
-              {/* Message header */}
-              <div
-                style={{
-                  padding: "10px 16px",
-                  borderBottom: "1px solid var(--v2-border)",
-                  display: "flex",
-                  alignItems: "center",
-                  gap: "10px",
-                  background: "rgba(14, 14, 24, 0.5)",
-                }}
-              >
-                <span
-                  style={{
-                    width: "8px",
-                    height: "8px",
-                    borderRadius: "50%",
-                    background: "var(--v2-primary)",
-                  }}
-                />
-                <span
-                  style={{
-                    fontFamily: "var(--v2-font-mono)",
-                    fontSize: "10px",
-                    letterSpacing: "0.12em",
-                    color: "var(--v2-text-dim)",
-                    textTransform: "uppercase",
-                  }}
-                >
-                  Transmission Received // User Feedback
-                </span>
-              </div>
-
-              {/* Message body */}
-              <div style={{ padding: "28px 32px" }}>
-                <p
-                  style={{
-                    fontFamily: "var(--v2-font-body)",
-                    fontSize: "clamp(18px, 2.5vw, 24px)",
-                    lineHeight: 1.5,
-                    color: "var(--v2-text)",
-                    fontWeight: 600,
-                    marginBottom: "20px",
-                  }}
-                >
-                  "I spent $150 on three different mice before finding one that
-                  fit my claw grip. This would've saved me so much money and
-                  frustration."
-                </p>
-
-                <div className="flex items-center gap-3">
-                  {/* Avatar */}
-                  <div
-                    style={{
-                      width: "40px",
-                      height: "40px",
-                      display: "flex",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      background: "var(--v2-primary-dim)",
-                      border: "1px solid rgba(0, 255, 157, 0.2)",
-                      clipPath:
-                        "polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%)",
-                    }}
-                  >
-                    <span
-                      style={{
-                        fontFamily: "var(--v2-font-ui)",
-                        fontSize: "13px",
-                        fontWeight: 700,
-                        color: "var(--v2-primary)",
-                      }}
-                    >
-                      JK
-                    </span>
-                  </div>
-                  <div>
-                    <div
-                      style={{
-                        fontFamily: "var(--v2-font-ui)",
-                        fontSize: "14px",
-                        fontWeight: 600,
-                      }}
-                    >
-                      Jake K.
-                    </div>
-                    <div
-                      style={{
-                        fontFamily: "var(--v2-font-mono)",
-                        fontSize: "10px",
-                        color: "var(--v2-text-dim)",
-                        letterSpacing: "0.08em",
-                      }}
-                    >
-                      CLAW GRIP • MEDIUM HANDS
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
     </section>

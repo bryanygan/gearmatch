@@ -5,9 +5,18 @@
  * Each loadout can contain multiple items per category.
  */
 
-import type { Loadout } from "@/types/loadout";
+import type { Loadout, LoadoutItem } from "@/types/loadout";
 
-export const CURATED_LOADOUTS: readonly Loadout[] = [
+export interface CuratedLoadoutItem extends LoadoutItem {
+  /** Verified display name matching `product.name` in src/data/products/*.json */
+  name: string;
+}
+
+export interface CuratedLoadout extends Loadout {
+  items: CuratedLoadoutItem[];
+}
+
+export const CURATED_LOADOUTS: readonly CuratedLoadout[] = [
   {
     id: "budget-fps-setup",
     name: "Budget FPS Setup",
@@ -16,21 +25,25 @@ export const CURATED_LOADOUTS: readonly Loadout[] = [
     items: [
       {
         productId: "kysona_mercury_pro",
+        name: "Kysona Mercury Pro",
         category: "mouse",
         addedAt: 1700000000000,
       },
       {
         productId: "truthear_gate",
+        name: "TRUTHEAR GATe",
         category: "audio",
         addedAt: 1700000000000,
       },
       {
         productId: "mchose_ace_60_pro",
+        name: "MCHOSE Ace 60 Pro",
         category: "keyboard",
         addedAt: 1700000000000,
       },
       {
         productId: "asus_tuf_gaming_vg259qmr5a",
+        name: "ASUS TUF Gaming VG259QMR5A",
         category: "monitor",
         addedAt: 1700000000000,
       },
@@ -49,21 +62,25 @@ export const CURATED_LOADOUTS: readonly Loadout[] = [
     items: [
       {
         productId: "logitech_mx_master_4",
+        name: "Logitech MX Master 4",
         category: "mouse",
         addedAt: 1700000000000,
       },
       {
         productId: "audeze_maxwell_2",
+        name: "Audeze Maxwell 2",
         category: "audio",
         addedAt: 1700000000000,
       },
       {
         productId: "keychron_q5_max",
+        name: "Keychron Q5 Max",
         category: "keyboard",
         addedAt: 1700000000000,
       },
       {
         productId: "dell_u2725qe",
+        name: "Dell U2725QE",
         category: "monitor",
         addedAt: 1700000000000,
       },
@@ -82,21 +99,25 @@ export const CURATED_LOADOUTS: readonly Loadout[] = [
     items: [
       {
         productId: "logitech_g_pro_x_superlight_2_dex",
+        name: "Logitech G PRO X SUPERLIGHT 2 DEX",
         category: "mouse",
         addedAt: 1700000000000,
       },
       {
         productId: "hyperx_cloud_alpha_2_wireless",
+        name: "HyperX Cloud Alpha 2 Wireless",
         category: "audio",
         addedAt: 1700000000000,
       },
       {
         productId: "wooting_80he",
+        name: "Wooting 80HE",
         category: "keyboard",
         addedAt: 1700000000000,
       },
       {
         productId: "asus_rog_strix_oled_xg27acdng",
+        name: "ASUS ROG Strix OLED XG27ACDNG",
         category: "monitor",
         addedAt: 1700000000000,
       },
@@ -115,21 +136,25 @@ export const CURATED_LOADOUTS: readonly Loadout[] = [
     items: [
       {
         productId: "logitech_g_pro_x2_superstrike",
+        name: "Logitech G PRO X2 SUPERSTRIKE Wireless",
         category: "mouse",
         addedAt: 1700000000000,
       },
       {
         productId: "razer_blackshark_v3_pro",
+        name: "Razer BlackShark V3 Pro",
         category: "audio",
         addedAt: 1700000000000,
       },
       {
         productId: "wooting_60he_v2",
+        name: "Wooting 60HE v2",
         category: "keyboard",
         addedAt: 1700000000000,
       },
       {
         productId: "dell_alienware_aw2726dm",
+        name: "Dell Alienware AW2726DM",
         category: "monitor",
         addedAt: 1700000000000,
       },
