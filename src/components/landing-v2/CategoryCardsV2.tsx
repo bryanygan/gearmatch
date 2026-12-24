@@ -251,7 +251,7 @@ const CategoryCardsV2 = () => {
                       fontFamily: "var(--v2-font-body)",
                       fontSize: "15px",
                       lineHeight: 1.7,
-                      color: "var(--v2-text-muted)",
+                      color: cat.available ? "var(--v2-text-muted)" : "#A1A1AA",
                       marginBottom: "16px",
                     }}
                   >
@@ -270,7 +270,7 @@ const CategoryCardsV2 = () => {
                           padding: "4px 10px",
                           background: "var(--v2-bg-surface)",
                           border: "1px solid var(--v2-border)",
-                          color: "var(--v2-text-muted)",
+                          color: cat.available ? "var(--v2-text-muted)" : "#A1A1AA",
                           textTransform: "uppercase",
                         }}
                       >

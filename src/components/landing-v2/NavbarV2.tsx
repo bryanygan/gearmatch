@@ -34,7 +34,7 @@ const NavbarV2 = () => {
   useEffect(() => {
     if (!isOpen) return;
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
+      if (e.key === "Escape" && !e.defaultPrevented) {
         setIsOpen(false);
         toggleButtonRef.current?.focus();
       }

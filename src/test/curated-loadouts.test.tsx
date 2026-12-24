@@ -13,6 +13,7 @@ import audio from "@/data/products/audio.json";
 import keyboards from "@/data/products/keyboards.json";
 import mice from "@/data/products/mice.json";
 import monitors from "@/data/products/monitors.json";
+import { isDiscontinued } from "@/lib/filtering/discontinued-filter";
 import type { AnyProduct, MouseProduct } from "@/types/products";
 
 const allProducts = [...mice, ...audio, ...keyboards, ...monitors] as unknown as AnyProduct[];
@@ -27,7 +28,7 @@ describe("curated loadouts", () => {
       const product = productsById.get(item.productId);
       expect(product, `Missing product for ${item.productId}`).toBeDefined();
       expect(product?.category, item.productId).toBe(item.category);
-      expect(product?.recommendation_tags ?? [], item.productId).not.toContain("discontinued");
+      expect(product && isDiscontinued(product), item.productId).toBe(false);
       expect(item.name, item.productId).toBe(product?.name);
       expect(item.name, item.productId).not.toBe(item.productId);
       expect(item.name, item.productId).not.toMatch(/^[a-z0-9]+(_[a-z0-9]+)+$/);
@@ -98,6 +99,27 @@ describe("landing, nav, meta and loadout polish", () => {
 
     const toggle = screen.getByRole("button", { name: "Toggle navigation menu" });
     fireEvent.click(toggle);
+    expect(toggle).toHaveAttribute("aria-expanded", "true");
+
+    fireEvent.keyDown(document, { key: "Escape" });
+    expect(toggle).toHaveAttribute("aria-expanded", "false");
+    expect(document.activeElement).toBe(toggle);
+  });
+
+  it("ignores default-prevented Escape events so dialogs close before the mobile menu", () => {
+    render(
+      <MemoryRouter>
+        <NavbarV2 />
+      </MemoryRouter>,
+    );
+
+    const toggle = screen.getByRole("button", { name: "Toggle navigation menu" });
+    fireEvent.click(toggle);
+    expect(toggle).toHaveAttribute("aria-expanded", "true");
+
+    const consumedEscape = new KeyboardEvent("keydown", { key: "Escape", cancelable: true, bubbles: true });
+    consumedEscape.preventDefault();
+    document.dispatchEvent(consumedEscape);
     expect(toggle).toHaveAttribute("aria-expanded", "true");
 
     fireEvent.keyDown(document, { key: "Escape" });
