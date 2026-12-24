@@ -5419,7 +5419,7 @@
       "audio_repairability": "good",
       "audio_value_pick": false
     },
-    "image_url": "https://www.sennheiser.com//og/SennheiserDefaultOg.jpg"
+    "image_url": "https://us.sennheiser-hearing.com/cdn/shop/files/Sennheiser_HD_800_S_Open_Back_Audiophile_Reference_Headphones_Main_Image.jpg?v=1759794505"
   },
   {
     "id": "sennheiser_hd_490_pro",
@@ -5695,7 +5695,7 @@
   {
     "id": "hifiman_arya_stealth_magnet",
     "name": "HiFiMan Arya Stealth Magnet Version",
-    "brand": "HiFiMan",
+    "brand": "HiFiMAN",
     "category": "audio",
     "price_range_usd": [
       749,
@@ -9970,7 +9970,7 @@
   {
     "id": "moondrop_crinacle_dusk",
     "name": "MOONDROP x Crinacle DUSK",
-    "brand": "MOONDROP",
+    "brand": "Moondrop",
     "category": "audio",
     "price_range_usd": [
       320,
@@ -22075,7 +22075,7 @@
   {
     "id": "tanchjim_tanya",
     "name": "Tanchjim Tanya",
-    "brand": "Tanchjim",
+    "brand": "TANCHJIM",
     "category": "audio",
     "price_range_usd": [
       15,
@@ -22504,7 +22504,7 @@
   {
     "id": "dunu_sa6_mk2",
     "name": "Dunu SA6 MK2",
-    "brand": "Dunu",
+    "brand": "DUNU",
     "category": "audio",
     "price_range_usd": [
       579,
@@ -23921,7 +23921,7 @@
   {
     "id": "simgot_ea500",
     "name": "Simgot EA500",
-    "brand": "Simgot",
+    "brand": "SIMGOT",
     "category": "audio",
     "price_range_usd": [
       92,
@@ -31696,6 +31696,477 @@
       "audio_virtual_surround": [
         "vendor_specific"
       ],
+      "audio_repairability": "good",
+      "audio_value_pick": false
+    }
+  },
+  {
+    "id": "steelseries_arctis_nova_3_wireless",
+    "name": "SteelSeries Arctis Nova 3 Wireless",
+    "brand": "SteelSeries",
+    "category": "audio",
+    "price_range_usd": [
+      110,
+      110
+    ],
+    "image_url": "https://images.ctfassets.net/hmm5mo4qf4mf/6iXmUiisozVNZx3FGKd6jt/cac81a94df79f165d90cff1b3870ca72/arctis_nova_3p_wl_black_pdp_img_buy_01.png",
+    "product_url": "https://www.amazon.com/s?k=SteelSeries+Arctis+Nova+3+Wireless&tag=gearmatch-20",
+    "manufacturer_url": "https://steelseries.com/gaming-headsets/arctis-nova",
+    "recommendation_tags": [
+      "wireless",
+      "lightweight",
+      "multi_platform",
+      "value_pick",
+      "gaming_headset"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "SteelSeries + PCMag",
+      "last_verified": "2026-12",
+      "notes": "260g dual-wireless (2.4GHz USB-C + Bluetooth) with 40+ hr battery and 200+ mobile app EQ presets. Sold in Nova 3P (PS/PC) and Nova 3X (Xbox/PC) variants."
+    },
+    "core_attributes": {
+      "category_subtype": "headset",
+      "price_tier": "midrange",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "switch",
+        "mobile"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth"
+      ],
+      "wireless": true,
+      "battery_life_hr": 40,
+      "latency_class": "low",
+      "software_support": "great",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headset",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "detachable_boom",
+      "audio_mic_quality": "good",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "medium",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 260,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_wireless_codec_support": [
+        "sbc",
+        "aac"
+      ],
+      "audio_virtual_surround": [
+        "steelseries_spatial"
+      ],
+      "audio_repairability": "ok",
+      "audio_value_pick": true
+    }
+  },
+  {
+    "id": "jbl_quantum_950",
+    "name": "JBL Quantum 950",
+    "brand": "JBL",
+    "category": "audio",
+    "price_range_usd": [
+      400,
+      400
+    ],
+    "image_url": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw555bdc78/01.LS_JBL_Quantum-950_Product-Image_Hero_Black.png",
+    "product_url": "https://www.bhphotovideo.com/c/product/1952351-REG/jbl_jblqtum950xblkam_quantum_950_wireless_gaming.html",
+    "manufacturer_url": "https://www.jbl.com/quantum-950/JBLQUANTUM950BLK.html",
+    "recommendation_tags": [
+      "wireless",
+      "anc",
+      "flagship",
+      "replaceable_battery",
+      "multi_platform",
+      "gaming_headset"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "JBL + B&H Photo",
+      "last_verified": "2026-12",
+      "notes": "50mm carbon dynamic drivers, adaptive ANC, dual wireless with base station, head-tracked spatial audio, and user-swappable batteries (~25-30h per battery)."
+    },
+    "core_attributes": {
+      "category_subtype": "headset",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "switch",
+        "mobile"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_3_5mm",
+        "wired_usb"
+      ],
+      "wireless": true,
+      "battery_life_hr": 30,
+      "latency_class": "low",
+      "software_support": "good",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headset",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "detachable_boom",
+      "audio_mic_quality": "good",
+      "audio_sound_signature": "v_shaped",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "great",
+      "audio_isolation": "high",
+      "audio_anc": true,
+      "audio_comfort": "good",
+      "audio_weight_g": 400,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_wireless_codec_support": [
+        "sbc",
+        "aac"
+      ],
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "great",
+      "audio_value_pick": false
+    }
+  },
+  {
+    "id": "corsair_virtuoso_max",
+    "name": "Corsair Virtuoso Max",
+    "brand": "Corsair",
+    "category": "audio",
+    "price_range_usd": [
+      330,
+      330
+    ],
+    "image_url": "https://assets.corsair.com/image/upload/c_scale,q_auto,w_1200/products/Gaming-Headsets/VIRTUOSO%20MAX/gallery/silver/VIRTUOSO_MAX_WIRELESS_SLVR_01.png",
+    "product_url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011373-ww/virtuoso-max-wireless-gaming-headset-silver",
+    "manufacturer_url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011373-ww/virtuoso-max-wireless-gaming-headset-silver",
+    "recommendation_tags": [
+      "wireless",
+      "anc",
+      "flagship",
+      "long_battery",
+      "simultaneous_wireless",
+      "gaming_headset"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Corsair + TechPowerUp + PC Gamer",
+      "last_verified": "2026-12",
+      "notes": "50mm graphene drivers, ANC with transparency mode, Dolby Atmos, Sonarworks SoundID, simultaneous 2.4GHz + BT 5.3, up to 60h battery (RGB off)."
+    },
+    "core_attributes": {
+      "category_subtype": "headset",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "mobile",
+        "mac"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth"
+      ],
+      "wireless": true,
+      "battery_life_hr": 60,
+      "latency_class": "low",
+      "software_support": "good",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headset",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "detachable_boom",
+      "audio_mic_quality": "great",
+      "audio_sound_signature": "warm",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "great",
+      "audio_isolation": "high",
+      "audio_anc": true,
+      "audio_comfort": "good",
+      "audio_weight_g": 417,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_wireless_codec_support": [
+        "sbc",
+        "aac"
+      ],
+      "audio_virtual_surround": [
+        "dolby_atmos"
+      ],
+      "audio_repairability": "ok",
+      "audio_value_pick": false
+    }
+  },
+  {
+    "id": "asus_rog_delta_ii",
+    "name": "ASUS ROG Delta II",
+    "brand": "ASUS",
+    "category": "audio",
+    "price_range_usd": [
+      229,
+      229
+    ],
+    "image_url": "https://dlcdnwebimgs.asus.com/gain/46BDC9FB-449D-4549-BADE-1E5A4EACA111/w717/h525/fwebp",
+    "product_url": "https://rog.asus.com/headsets-audio/wireless-headsets/rog-delta-ii/",
+    "manufacturer_url": "https://rog.asus.com/headsets-audio/wireless-headsets/rog-delta-ii/",
+    "recommendation_tags": [
+      "wireless",
+      "long_battery",
+      "simultaneous_wireless",
+      "gaming_headset"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "ASUS + PC Gamer",
+      "last_verified": "2026-12",
+      "notes": "Tri-mode (2.4GHz SpeedNova, BT, 3.5mm) with DualFlow simultaneous audio, 50mm titanium-plated drivers, 10mm super-wideband mic, up to 110h battery."
+    },
+    "core_attributes": {
+      "category_subtype": "headset",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "switch",
+        "mobile"
+      ],
+      "connection_type": [
+        "wireless_2_4_dongle",
+        "bluetooth",
+        "wired_3_5mm"
+      ],
+      "wireless": true,
+      "battery_life_hr": 110,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "headset",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "detachable_boom",
+      "audio_mic_quality": "great",
+      "audio_sound_signature": "v_shaped",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "great",
+      "audio_isolation": "medium",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_weight_g": 318,
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_wireless_codec_support": [
+        "sbc",
+        "aac"
+      ],
+      "audio_virtual_surround": [
+        "vendor_specific"
+      ],
+      "audio_repairability": "ok",
+      "audio_value_pick": false
+    }
+  },
+  {
+    "id": "kiwi_ears_cadenza_ii",
+    "name": "Kiwi Ears Cadenza II",
+    "brand": "Kiwi Ears",
+    "category": "audio",
+    "price_range_usd": [
+      50,
+      50
+    ],
+    "image_url": "https://www.linsoul.com/cdn/shop/files/Kiwi_Ears_Cadenza_II.jpg?v=1784257693&width=1200",
+    "product_url": "https://www.linsoul.com/products/kiwi-ears-cadenza-ii",
+    "manufacturer_url": "https://kiwiears.com/",
+    "recommendation_tags": [
+      "budget",
+      "iem",
+      "audiophile",
+      "value_pick"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "Kiwi Ears / Linsoul / Bloom Audio",
+      "last_verified": "2026-12",
+      "notes": "10mm titanium-coated dynamic driver with KARS 2.0 resonance system, 18 ohm, 106 dB/mW sensitivity, 0.78mm 2-pin detachable cable."
+    },
+    "core_attributes": {
+      "category_subtype": "iem",
+      "price_tier": "budget",
+      "platform_fit": [
+        "pc",
+        "mobile",
+        "playstation"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "easy",
+      "audio_type": "iem",
+      "audio_open_back": false,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "warm",
+      "audio_competitive_fps": "good",
+      "audio_immersion": "good",
+      "audio_isolation": "high",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 18,
+      "audio_sensitivity_db": 106,
+      "audio_driver_type": "dynamic",
+      "audio_virtual_surround": [],
+      "audio_repairability": "good",
+      "audio_value_pick": true
+    }
+  },
+  {
+    "id": "moondrop_space_travel_2",
+    "name": "Moondrop Space Travel 2",
+    "brand": "Moondrop",
+    "category": "audio",
+    "price_range_usd": [
+      30,
+      30
+    ],
+    "image_url": "https://cdn.prod.website-files.com/627128d862c9a44234848dda/6875c15aeaaf13e443d94f7a_SPACETRAVEL2.jpg",
+    "product_url": "https://moondroplab.com/en/products/space-travel-2",
+    "manufacturer_url": "https://moondroplab.com/en/products/space-travel-2",
+    "recommendation_tags": [
+      "budget",
+      "tws",
+      "anc",
+      "value_pick",
+      "portable"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "Moondrop",
+      "last_verified": "2026-12",
+      "notes": "Bluetooth 6.0 TWS earbuds with single-feedforward ANC, 55ms low-latency game mode, PEQ via Moondrop Link, 7h buds / 24h with case."
+    },
+    "core_attributes": {
+      "category_subtype": "earbud",
+      "price_tier": "budget",
+      "platform_fit": [
+        "mobile",
+        "pc",
+        "switch"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "wireless": true,
+      "battery_life_hr": 7,
+      "latency_class": "medium",
+      "software_support": "good",
+      "eq_support": true,
+      "availability_class": "easy",
+      "audio_type": "earbud",
+      "audio_open_back": false,
+      "audio_has_mic": true,
+      "audio_mic_type": "integrated",
+      "audio_mic_quality": "ok",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "ok",
+      "audio_immersion": "good",
+      "audio_isolation": "medium",
+      "audio_anc": true,
+      "audio_comfort": "good",
+      "audio_needs_amp": "no",
+      "audio_driver_type": "dynamic",
+      "audio_wireless_codec_support": [
+        "sbc",
+        "aac"
+      ],
+      "audio_virtual_surround": [],
+      "audio_repairability": "poor",
+      "audio_value_pick": true
+    }
+  },
+  {
+    "id": "ziigaat_x_fresh_reviews_arete_ii",
+    "name": "ZiiGaat x Fresh Reviews Arete II",
+    "brand": "ZiiGaat",
+    "category": "audio",
+    "price_range_usd": [
+      279,
+      279
+    ],
+    "image_url": "https://www.ziigaat.com/cdn/shop/files/ZiiGaatAreteII_9.jpg?v=1766567625",
+    "product_url": "https://www.ziigaat.com/products/ziigaat-x-fresh-reviews-arete-ii",
+    "manufacturer_url": "https://www.ziigaat.com/products/ziigaat-x-fresh-reviews-arete-ii",
+    "recommendation_tags": [
+      "iem",
+      "competitive_fps",
+      "audiophile",
+      "hybrid_driver",
+      "flagship"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "ZiiGaat",
+      "last_verified": "2026-12",
+      "notes": "5-driver hybrid gaming/audiophile IEM (1x 10mm DD + 4x Knowles BA), CNC aluminum shell with tuning switch, modular 3.5mm/4.4mm cable."
+    },
+    "core_attributes": {
+      "category_subtype": "iem",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc",
+        "playstation",
+        "mobile",
+        "switch"
+      ],
+      "connection_type": [
+        "wired_3_5mm"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "none",
+      "eq_support": false,
+      "availability_class": "sometimes",
+      "audio_type": "iem",
+      "audio_open_back": false,
+      "audio_has_mic": false,
+      "audio_mic_type": "none",
+      "audio_sound_signature": "neutral",
+      "audio_competitive_fps": "great",
+      "audio_immersion": "great",
+      "audio_isolation": "high",
+      "audio_anc": false,
+      "audio_comfort": "great",
+      "audio_needs_amp": "no",
+      "audio_impedance_ohm": 24,
+      "audio_sensitivity_db": 104,
+      "audio_driver_type": "hybrid",
+      "audio_virtual_surround": [],
       "audio_repairability": "good",
       "audio_value_pick": false
     }

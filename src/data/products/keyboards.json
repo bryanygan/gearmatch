@@ -619,7 +619,7 @@
   {
     "id": "das_keyboard_4_professional",
     "name": "Das Keyboard 4 Professional",
-    "brand": "Das",
+    "brand": "Das Keyboard",
     "category": "keyboard",
     "price_range_usd": [
       199,
@@ -5280,7 +5280,7 @@
   {
     "id": "dream_machines_dreamkey",
     "name": "Dream Machines DreamKey",
-    "brand": "Dream",
+    "brand": "Dream Machines",
     "category": "keyboard",
     "price_range_usd": [
       0,
@@ -8682,7 +8682,7 @@
   {
     "id": "glorious_gmmk_2",
     "name": "GLORIOUS GMMK 2",
-    "brand": "GLORIOUS",
+    "brand": "Glorious",
     "category": "keyboard",
     "price_range_usd": [
       80,
@@ -8769,7 +8769,7 @@
   {
     "id": "glorious_gmmk_3_pro_he",
     "name": "GLORIOUS GMMK 3 PRO HE",
-    "brand": "GLORIOUS",
+    "brand": "Glorious",
     "category": "keyboard",
     "price_range_usd": [
       225,
@@ -8866,7 +8866,7 @@
   {
     "id": "glorious_gmmk_3",
     "name": "GLORIOUS GMMK 3",
-    "brand": "GLORIOUS",
+    "brand": "Glorious",
     "category": "keyboard",
     "price_range_usd": [
       100,
@@ -8950,7 +8950,7 @@
   {
     "id": "glorious_gmmk_pro",
     "name": "GLORIOUS GMMK PRO",
-    "brand": "GLORIOUS",
+    "brand": "Glorious",
     "category": "keyboard",
     "price_range_usd": [
       104,
@@ -9037,7 +9037,7 @@
   {
     "id": "glorious_gmmk",
     "name": "GLORIOUS GMMK",
-    "brand": "GLORIOUS",
+    "brand": "Glorious",
     "category": "keyboard",
     "price_range_usd": [
       40,
@@ -16134,7 +16134,7 @@
   {
     "id": "cooler_master_mk730",
     "name": "Cooler Master MK730",
-    "brand": "Cooler",
+    "brand": "Cooler Master",
     "category": "keyboard",
     "price_range_usd": [
       80,
@@ -16380,7 +16380,7 @@
   {
     "id": "das_keyboard_model_s_professional",
     "name": "Das Keyboard Model S Professional",
-    "brand": "Das",
+    "brand": "Das Keyboard",
     "category": "keyboard",
     "price_range_usd": [
       149,
@@ -19135,13 +19135,15 @@
     "product_url": "https://www.amazon.com/dp/B0CR7HN22S?tag=gearmatch-20",
     "recommendation_tags": [
       "wireless",
-      "hot_swappable"
+      "hot_swappable",
+      "discontinued"
     ],
     "data_quality": {
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-12"
+      "last_verified": "2026-12",
+      "notes": "Duplicate multi-model RTINGS entry; see keychron_q5_max."
     },
     "core_attributes": {
       "category_subtype": "keyboard",
@@ -19956,7 +19958,7 @@
   {
     "id": "royal_kludge_rk61",
     "name": "ROYAL KLUDGE RK61",
-    "brand": "ROYAL",
+    "brand": "ROYAL KLUDGE",
     "category": "keyboard",
     "price_range_usd": [
       45,
@@ -21343,7 +21345,8 @@
       "data_confidence": "high",
       "primary_source_type": "lab_test",
       "source_name": "RTINGS",
-      "last_verified": "2026-01"
+      "last_verified": "2026-01",
+      "notes": "Hidden: non-keyboard iPad TPU case."
     },
     "rtings_scores": {
       "gaming": 5,
@@ -23129,7 +23132,7 @@
   {
     "id": "das_keyboard_x50q",
     "name": "Das Keyboard X50Q",
-    "brand": "Das",
+    "brand": "Das Keyboard",
     "category": "keyboard",
     "price_range_usd": [
       0,
@@ -26238,5 +26241,621 @@
       "keyboard_value_pick": false
     },
     "image_url": "https://www.bequiet.com/cdn/shop/files/ImageServer_f3d78e81-e1ce-4559-86bd-a7219c1b776a.webp?v=1795683530&width=1200"
+  },
+  {
+    "id": "keychron_q19_he_8k",
+    "name": "Keychron Q19 HE 8K",
+    "brand": "Keychron",
+    "category": "keyboard",
+    "price_range_usd": [
+      255,
+      255
+    ],
+    "image_url": "https://www.keychron.com/cdn/shop/files/Keychron-Q19-HE-8K-Keychron-Ultra-Fast-Lime-Magnetic-Switch-Keyboard-1.jpg?crop=center&height=1200&v=1793266112&width=1200",
+    "product_url": "https://www.keychron.com/products/keychron-q19-he-8k-magnetic-switch-keyboard-vintage-edition",
+    "manufacturer_url": "https://www.keychron.com/products/keychron-q19-he-8k-magnetic-switch-keyboard-vintage-edition",
+    "recommendation_tags": [
+      "hall_effect",
+      "rapid_trigger",
+      "8k_polling",
+      "aluminum",
+      "competitive_gaming",
+      "enthusiast"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Keychron + TechPowerUp",
+      "last_verified": "2026-12",
+      "notes": "60% CNC 6063 aluminum top-mount HE keyboard (~1.49 kg) with Ultra-Fast Lime Magnetic switches, 8K wired polling, 0.005mm RT, SOCD, and Keychron Launcher web app."
+    },
+    "core_attributes": {
+      "category_subtype": "keyboard",
+      "price_tier": "flagship",
+      "platform_fit": [
+        "pc",
+        "mac"
+      ],
+      "connection_type": [
+        "wired_usb_c"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "great",
+      "availability_class": "easy",
+      "keyboard_form_factor": "60_percent",
+      "keyboard_switch_type": "magnetic_hall_effect",
+      "keyboard_switch_feel": "linear",
+      "keyboard_switch_name": "Keychron Ultra-Fast Lime Magnetic",
+      "keyboard_output_type": "analog",
+      "keyboard_hot_swappable": true,
+      "keyboard_case_material": "aluminum",
+      "keyboard_mount_style": "top_mount",
+      "keyboard_keycap_material": "pbt",
+      "keyboard_keycap_profile": "cherry",
+      "keyboard_polling_rate_max_hz": "8000",
+      "keyboard_build_quality": "excellent",
+      "keyboard_weight_g": 1490,
+      "keyboard_has_rgb": true,
+      "keyboard_has_per_key_rgb": true,
+      "keyboard_shine_through_keycaps": false,
+      "keyboard_has_knob": false,
+      "keyboard_macro_key_count": 0,
+      "keyboard_supports_rapid_trigger": true,
+      "keyboard_supports_socd": true,
+      "keyboard_supports_analog": true,
+      "keyboard_has_onboard_memory": true,
+      "keyboard_nkro": true,
+      "keyboard_feature_tags": [
+        "hot_swappable",
+        "rapid_trigger",
+        "socd",
+        "analog_output",
+        "adjustable_actuation",
+        "rgb_per_key",
+        "onboard_memory",
+        "dks",
+        "mod_tap",
+        "usb_c",
+        "gaming_grade_latency",
+        "premium",
+        "enthusiast"
+      ],
+      "keyboard_use_fit": [
+        "competitive_gaming",
+        "casual_gaming",
+        "typing"
+      ],
+      "keyboard_value_pick": false
+    }
+  },
+  {
+    "id": "asus_rog_falchion_ace_75_he",
+    "name": "ASUS ROG Falchion Ace 75 HE",
+    "brand": "ASUS",
+    "category": "keyboard",
+    "price_range_usd": [
+      220,
+      220
+    ],
+    "image_url": "https://dlcdnwebimgs.asus.com/gain/ABD68970-AA02-47CE-9D1B-E59EE60C1ACD/w717/h525/fwebp",
+    "product_url": "https://rog.asus.com/keyboards/keyboards/75-percent/rog-falchion-ace-75-he/",
+    "manufacturer_url": "https://rog.asus.com/keyboards/keyboards/75-percent/rog-falchion-ace-75-he/",
+    "recommendation_tags": [
+      "hall_effect",
+      "rapid_trigger",
+      "8k_polling",
+      "competitive_gaming",
+      "portable"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "ASUS + ThinkComputers",
+      "last_verified": "2026-12",
+      "notes": "75% wired 8K HE keyboard with ROG HFX V2/V2X magnetic switches, six-layer dampening, side touch panel, Rapid Trigger toggle, and protective carry case."
+    },
+    "core_attributes": {
+      "category_subtype": "keyboard",
+      "price_tier": "premium",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wired_usb_c"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "keyboard_form_factor": "75_percent",
+      "keyboard_switch_type": "magnetic_hall_effect",
+      "keyboard_switch_feel": "linear",
+      "keyboard_switch_name": "ROG HFX V2 Magnetic",
+      "keyboard_output_type": "adjustable_actuation",
+      "keyboard_hot_swappable": true,
+      "keyboard_case_material": "mixed",
+      "keyboard_mount_style": "unknown",
+      "keyboard_keycap_material": "pbt",
+      "keyboard_keycap_profile": "unknown",
+      "keyboard_polling_rate_max_hz": "8000",
+      "keyboard_build_quality": "great",
+      "keyboard_has_rgb": true,
+      "keyboard_has_per_key_rgb": true,
+      "keyboard_shine_through_keycaps": true,
+      "keyboard_has_knob": true,
+      "keyboard_macro_key_count": 0,
+      "keyboard_supports_rapid_trigger": true,
+      "keyboard_supports_socd": true,
+      "keyboard_supports_analog": false,
+      "keyboard_has_onboard_memory": true,
+      "keyboard_nkro": true,
+      "keyboard_feature_tags": [
+        "hot_swappable",
+        "rapid_trigger",
+        "socd",
+        "adjustable_actuation",
+        "rgb_per_key",
+        "shine_through_keycaps",
+        "knob",
+        "onboard_memory",
+        "usb_c",
+        "gaming_grade_latency"
+      ],
+      "keyboard_use_fit": [
+        "competitive_gaming",
+        "casual_gaming",
+        "portable"
+      ],
+      "keyboard_value_pick": false
+    }
+  },
+  {
+    "id": "chilkey_slice75_he",
+    "name": "Chilkey Slice75 HE",
+    "brand": "Chilkey",
+    "category": "keyboard",
+    "price_range_usd": [
+      149,
+      199
+    ],
+    "image_url": "https://chilkey.com/cdn/shop/files/Slice75_MainImage_GunmetalGrey_01_5a1f44ff-23c1-4ac0-a06a-eaf884674f85.png",
+    "product_url": "https://chilkey.com/products/chilkey-slice75-he-keyboard",
+    "manufacturer_url": "https://chilkey.com/products/chilkey-slice75-he-keyboard",
+    "recommendation_tags": [
+      "hall_effect",
+      "rapid_trigger",
+      "8k_polling",
+      "aluminum",
+      "gasket_mount",
+      "competitive_gaming"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "Chilkey",
+      "last_verified": "2026-12",
+      "notes": "CNC aluminum 75% HE keyboard (1.85 kg) with silicone bead gasket mount, 8K polling, 0.01mm RT, and Gateron Jade Pro or WS Flux HE switches."
+    },
+    "core_attributes": {
+      "category_subtype": "keyboard",
+      "price_tier": "upper_midrange",
+      "platform_fit": [
+        "pc",
+        "mac"
+      ],
+      "connection_type": [
+        "wired_usb_c"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "keyboard_form_factor": "75_percent",
+      "keyboard_switch_type": "magnetic_hall_effect",
+      "keyboard_switch_feel": "linear",
+      "keyboard_switch_name": "Gateron Magnetic Jade Pro",
+      "keyboard_output_type": "adjustable_actuation",
+      "keyboard_hot_swappable": true,
+      "keyboard_case_material": "aluminum",
+      "keyboard_mount_style": "gasket",
+      "keyboard_keycap_material": "pbt",
+      "keyboard_keycap_profile": "cherry",
+      "keyboard_polling_rate_max_hz": "8000",
+      "keyboard_build_quality": "excellent",
+      "keyboard_weight_g": 1850,
+      "keyboard_width_mm": 322,
+      "keyboard_depth_mm": 138.3,
+      "keyboard_height_mm": 35.2,
+      "keyboard_has_rgb": true,
+      "keyboard_has_per_key_rgb": true,
+      "keyboard_shine_through_keycaps": false,
+      "keyboard_has_knob": false,
+      "keyboard_macro_key_count": 0,
+      "keyboard_supports_rapid_trigger": true,
+      "keyboard_supports_socd": true,
+      "keyboard_supports_analog": false,
+      "keyboard_has_onboard_memory": true,
+      "keyboard_nkro": true,
+      "keyboard_feature_tags": [
+        "hot_swappable",
+        "rapid_trigger",
+        "socd",
+        "adjustable_actuation",
+        "rgb_per_key",
+        "gasket_mount",
+        "pre_lubed",
+        "onboard_memory",
+        "usb_c",
+        "gaming_grade_latency",
+        "enthusiast"
+      ],
+      "keyboard_use_fit": [
+        "competitive_gaming",
+        "casual_gaming",
+        "typing"
+      ],
+      "keyboard_value_pick": true
+    }
+  },
+  {
+    "id": "evoworks_evo80",
+    "name": "Evoworks Evo80",
+    "brand": "Evoworks",
+    "category": "keyboard",
+    "price_range_usd": [
+      148,
+      170
+    ],
+    "image_url": "https://divinikey.com/cdn/shop/files/evoworks-evo80-keyboard-146551.webp?v=1726067493",
+    "product_url": "https://divinikey.com/products/evoworks-evo80-keyboard",
+    "manufacturer_url": "https://www.qwertykeys.com/",
+    "recommendation_tags": [
+      "enthusiast",
+      "aluminum",
+      "wireless",
+      "gasket_mount",
+      "qmk_via",
+      "hot_swappable",
+      "value_pick"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Qwertykeys / Divinikey",
+      "last_verified": "2026-12",
+      "notes": "CNC 6063 aluminum TKL (1.87 kg) with butterfly leaf spring mount, ball-catch quick release, tri-mode connectivity, 8000mAh dual battery, and QMK/VIA."
+    },
+    "core_attributes": {
+      "category_subtype": "keyboard",
+      "price_tier": "upper_midrange",
+      "platform_fit": [
+        "pc",
+        "mac"
+      ],
+      "connection_type": [
+        "wired_usb_c",
+        "wireless_2_4_dongle",
+        "bluetooth"
+      ],
+      "wireless": true,
+      "latency_class": "low",
+      "software_support": "great",
+      "availability_class": "easy",
+      "keyboard_form_factor": "tkl_80_percent",
+      "keyboard_switch_type": "mechanical",
+      "keyboard_switch_feel": "linear",
+      "keyboard_switch_name": "Keygeek Oat / Azur",
+      "keyboard_output_type": "non_adjustable",
+      "keyboard_hot_swappable": true,
+      "keyboard_case_material": "aluminum",
+      "keyboard_mount_style": "gasket",
+      "keyboard_keycap_material": "pbt",
+      "keyboard_keycap_profile": "cherry",
+      "keyboard_polling_rate_max_hz": "1000",
+      "keyboard_build_quality": "excellent",
+      "keyboard_weight_g": 1870,
+      "keyboard_width_mm": 357,
+      "keyboard_depth_mm": 136.4,
+      "keyboard_has_rgb": true,
+      "keyboard_has_per_key_rgb": true,
+      "keyboard_shine_through_keycaps": false,
+      "keyboard_has_knob": false,
+      "keyboard_macro_key_count": 0,
+      "keyboard_supports_rapid_trigger": false,
+      "keyboard_supports_socd": false,
+      "keyboard_supports_analog": false,
+      "keyboard_has_onboard_memory": true,
+      "keyboard_nkro": true,
+      "keyboard_feature_tags": [
+        "hot_swappable",
+        "rgb_per_key",
+        "gasket_mount",
+        "pre_lubed",
+        "qmk_via",
+        "onboard_memory",
+        "multi_device_bluetooth",
+        "2_4ghz_wireless",
+        "usb_c",
+        "value_pick",
+        "premium",
+        "enthusiast"
+      ],
+      "keyboard_use_fit": [
+        "typing",
+        "office",
+        "programming",
+        "casual_gaming"
+      ],
+      "keyboard_value_pick": true
+    }
+  },
+  {
+    "id": "wobkey_crush_80_reboot_pro",
+    "name": "WOBKEY Crush 80 Reboot Pro",
+    "brand": "WOBKEY",
+    "category": "keyboard",
+    "price_range_usd": [
+      170,
+      170
+    ],
+    "image_url": "https://divinikey.com/cdn/shop/files/wobkey-crush80-reboot-keyboard-790367.webp?v=1733334874&width=1214",
+    "product_url": "https://www.amazon.com/s?k=WOBKEY+Crush+80+Reboot+Pro&tag=gearmatch-20",
+    "manufacturer_url": "https://www.wobkey.com/",
+    "recommendation_tags": [
+      "enthusiast",
+      "aluminum",
+      "wireless",
+      "gasket_mount",
+      "qmk_via",
+      "hot_swappable"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "WOBKEY / MechanicalKeyboards / IGN",
+      "last_verified": "2026-12",
+      "notes": "CNC 6063 aluminum TKL (~2.38 kg) with 5-second ball-catch quick release, magnetic pogo pins, Kailh Cocoa linears, 7500mAh battery, tri-mode, and VIA support."
+    },
+    "core_attributes": {
+      "category_subtype": "keyboard",
+      "price_tier": "upper_midrange",
+      "platform_fit": [
+        "pc",
+        "mac"
+      ],
+      "connection_type": [
+        "wired_usb_c",
+        "wireless_2_4_dongle",
+        "bluetooth"
+      ],
+      "wireless": true,
+      "latency_class": "low",
+      "software_support": "great",
+      "availability_class": "easy",
+      "keyboard_form_factor": "tkl_80_percent",
+      "keyboard_switch_type": "mechanical",
+      "keyboard_switch_feel": "linear",
+      "keyboard_switch_name": "Kailh Cocoa",
+      "keyboard_output_type": "non_adjustable",
+      "keyboard_hot_swappable": true,
+      "keyboard_case_material": "aluminum",
+      "keyboard_mount_style": "gasket",
+      "keyboard_keycap_material": "pbt",
+      "keyboard_keycap_profile": "cherry",
+      "keyboard_polling_rate_max_hz": "1000",
+      "keyboard_build_quality": "excellent",
+      "keyboard_weight_g": 2380,
+      "keyboard_width_mm": 355,
+      "keyboard_depth_mm": 137,
+      "keyboard_height_mm": 40,
+      "keyboard_has_rgb": true,
+      "keyboard_has_per_key_rgb": true,
+      "keyboard_shine_through_keycaps": false,
+      "keyboard_has_knob": false,
+      "keyboard_macro_key_count": 0,
+      "keyboard_supports_rapid_trigger": false,
+      "keyboard_supports_socd": false,
+      "keyboard_supports_analog": false,
+      "keyboard_has_onboard_memory": true,
+      "keyboard_nkro": true,
+      "keyboard_feature_tags": [
+        "hot_swappable",
+        "rgb_per_key",
+        "gasket_mount",
+        "pre_lubed",
+        "qmk_via",
+        "onboard_memory",
+        "multi_device_bluetooth",
+        "2_4ghz_wireless",
+        "usb_c",
+        "premium",
+        "enthusiast"
+      ],
+      "keyboard_use_fit": [
+        "typing",
+        "office",
+        "programming",
+        "casual_gaming"
+      ],
+      "keyboard_value_pick": true
+    }
+  },
+  {
+    "id": "mchose_jet_75",
+    "name": "MCHOSE Jet 75",
+    "brand": "MCHOSE",
+    "category": "keyboard",
+    "price_range_usd": [
+      59,
+      89
+    ],
+    "image_url": "https://www.mchose.store/cdn/shop/files/mchose-official-white-kailh-magnetic-god-switch-mchose-jet-75-hall-effect-magnetic-switch-gaming-keyboard-1166639420.jpg?v=1773831262&width=2000",
+    "product_url": "https://www.amazon.com/s?k=MCHOSE+Jet+75&tag=gearmatch-20",
+    "manufacturer_url": "https://www.mchose.store/",
+    "recommendation_tags": [
+      "budget",
+      "hall_effect",
+      "rapid_trigger",
+      "8k_polling",
+      "value_pick",
+      "competitive_gaming"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "manufacturer",
+      "source_name": "MCHOSE",
+      "last_verified": "2026-12",
+      "notes": "Budget 75% wired 8K HE keyboard (~1.03 kg) with Kailh Magnetic God switches, gasket mount, 0.005mm RT accuracy, SOCD, and DKS."
+    },
+    "core_attributes": {
+      "category_subtype": "keyboard",
+      "price_tier": "budget",
+      "platform_fit": [
+        "pc"
+      ],
+      "connection_type": [
+        "wired_usb_c"
+      ],
+      "wireless": false,
+      "latency_class": "very_low",
+      "software_support": "good",
+      "availability_class": "easy",
+      "keyboard_form_factor": "75_percent",
+      "keyboard_switch_type": "magnetic_hall_effect",
+      "keyboard_switch_feel": "linear",
+      "keyboard_switch_name": "Kailh Magnetic God",
+      "keyboard_output_type": "adjustable_actuation",
+      "keyboard_hot_swappable": true,
+      "keyboard_case_material": "plastic",
+      "keyboard_mount_style": "gasket",
+      "keyboard_keycap_material": "pbt",
+      "keyboard_keycap_profile": "cherry",
+      "keyboard_polling_rate_max_hz": "8000",
+      "keyboard_build_quality": "good",
+      "keyboard_weight_g": 1030,
+      "keyboard_has_rgb": true,
+      "keyboard_has_per_key_rgb": true,
+      "keyboard_shine_through_keycaps": true,
+      "keyboard_has_knob": false,
+      "keyboard_macro_key_count": 0,
+      "keyboard_supports_rapid_trigger": true,
+      "keyboard_supports_socd": true,
+      "keyboard_supports_analog": false,
+      "keyboard_has_onboard_memory": true,
+      "keyboard_nkro": true,
+      "keyboard_feature_tags": [
+        "hot_swappable",
+        "rapid_trigger",
+        "socd",
+        "adjustable_actuation",
+        "rgb_per_key",
+        "shine_through_keycaps",
+        "gasket_mount",
+        "onboard_memory",
+        "dks",
+        "mod_tap",
+        "usb_c",
+        "gaming_grade_latency",
+        "value_pick"
+      ],
+      "keyboard_use_fit": [
+        "competitive_gaming",
+        "casual_gaming",
+        "typing"
+      ],
+      "keyboard_value_pick": true
+    }
+  },
+  {
+    "id": "shortcut_studio_bridge75",
+    "name": "Shortcut Studio Bridge75",
+    "brand": "Shortcut Studio",
+    "category": "keyboard",
+    "price_range_usd": [
+      85,
+      104
+    ],
+    "image_url": "https://divinikey.com/cdn/shop/files/shortcut-studio-bridge75-keyboard-225110.webp?crop=center&height=1200&v=1718196559&width=1200",
+    "product_url": "https://divinikey.com/products/shortcut-studio-bridge75-keyboard",
+    "manufacturer_url": "https://shortcutofficial.com/",
+    "recommendation_tags": [
+      "budget",
+      "aluminum",
+      "wireless",
+      "gasket_mount",
+      "qmk_via",
+      "hot_swappable",
+      "value_pick",
+      "enthusiast"
+    ],
+    "data_quality": {
+      "data_confidence": "medium",
+      "primary_source_type": "mixed",
+      "source_name": "Shortcut Studio / Divinikey",
+      "last_verified": "2026-12",
+      "notes": "CNC aluminum 75% gasket-mount keyboard with ball-catch quick release, tri-mode connectivity, QMK/VIA, 4000mAh (Standard) or 8000mAh (Plus/Max) battery."
+    },
+    "core_attributes": {
+      "category_subtype": "keyboard",
+      "price_tier": "midrange",
+      "platform_fit": [
+        "pc",
+        "mac"
+      ],
+      "connection_type": [
+        "wired_usb_c",
+        "wireless_2_4_dongle",
+        "bluetooth"
+      ],
+      "wireless": true,
+      "latency_class": "low",
+      "software_support": "great",
+      "availability_class": "easy",
+      "keyboard_form_factor": "75_percent",
+      "keyboard_switch_type": "mechanical",
+      "keyboard_switch_feel": "linear",
+      "keyboard_switch_name": "MMD Princess Linear",
+      "keyboard_output_type": "non_adjustable",
+      "keyboard_hot_swappable": true,
+      "keyboard_case_material": "aluminum",
+      "keyboard_mount_style": "gasket",
+      "keyboard_keycap_material": "pbt",
+      "keyboard_keycap_profile": "cherry",
+      "keyboard_polling_rate_max_hz": "1000",
+      "keyboard_build_quality": "great",
+      "keyboard_width_mm": 317.4,
+      "keyboard_depth_mm": 133.8,
+      "keyboard_has_rgb": true,
+      "keyboard_has_per_key_rgb": true,
+      "keyboard_shine_through_keycaps": false,
+      "keyboard_has_knob": false,
+      "keyboard_macro_key_count": 0,
+      "keyboard_supports_rapid_trigger": false,
+      "keyboard_supports_socd": false,
+      "keyboard_supports_analog": false,
+      "keyboard_has_onboard_memory": true,
+      "keyboard_nkro": true,
+      "keyboard_feature_tags": [
+        "hot_swappable",
+        "rgb_per_key",
+        "gasket_mount",
+        "pre_lubed",
+        "qmk_via",
+        "onboard_memory",
+        "multi_device_bluetooth",
+        "2_4ghz_wireless",
+        "usb_c",
+        "value_pick",
+        "enthusiast"
+      ],
+      "keyboard_use_fit": [
+        "typing",
+        "office",
+        "programming",
+        "casual_gaming"
+      ],
+      "keyboard_value_pick": true
+    }
   }
 ]
