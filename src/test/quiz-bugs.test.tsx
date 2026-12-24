@@ -36,7 +36,7 @@ beforeEach(() => localStorage.clear());
 describe("edit mode", () => {
   const url =
     "/quiz/mouse?edit=1&hand-size=small&grip-style=claw&wireless=wired" +
-    "&weight-preference=light,medium&primary-use=mixed&handedness=right" +
+    "&weight-preference=light,medium&primary-use=mixed" +
     "&shape-profile=any&gaming-genre=general&button-needs=standard&exclude=p1&utm_source=x";
 
   it("keeps a multi-select question that has a single saved answer", () => {
@@ -49,6 +49,14 @@ describe("edit mode", () => {
   it("does not make a quick-quiz user walk through every question", () => {
     renderQuiz(url);
     expect(screen.getAllByRole("button", { name: /^Edit answer/ })).toHaveLength(3);
+    fireEvent.click(screen.getByRole("button", { name: /See My Matches/ }));
+    expect(resultParams().has("handedness")).toBe(false);
+  });
+
+  it("preserves an explicit right-handed preference when editing", () => {
+    renderQuiz(url + "&handedness=right");
+    fireEvent.click(screen.getByRole("button", { name: /See My Matches/ }));
+    expect(resultParams().get("handedness")).toBe("right");
   });
 
   it("does not treat unrelated params as answers", () => {

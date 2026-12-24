@@ -5,7 +5,7 @@
  * ranked recommendations with explanations.
  */
 
-import type { Product, MouseProduct, AudioProduct, KeyboardProduct } from "@/types/products";
+import type { Availability, DataConfidence, Product, MouseProduct, AudioProduct, KeyboardProduct } from "@/types/products";
 import type { MonitorProduct } from "@/types/monitor";
 import { getMouseProducts, getAudioProducts, getKeyboardProducts, getMonitorProducts } from "@/data/products";
 import { mouseRules } from "./mouse-rules";
@@ -34,6 +34,17 @@ import type {
 // Core Scoring Function
 // =============================================================================
 
+const confidenceRank: Record<DataConfidence, number> = { high: 3, medium: 2, low: 1 };
+const availabilityRank: Record<Availability, number> = {
+  easy: 4, sometimes: 3, hard: 2, limited_release: 1,
+};
+
+function availability(product: Product & { core_attributes?: { availability_class: Availability } }) {
+  return product.core_attributes ? (availabilityRank[product.core_attributes.availability_class] ?? 0) : 0;
+}
+
+type RankedProduct<T extends Product> = ScoredProduct<T> & { rawScore: number };
+
 /**
  * Score all products against quiz answers using provided rules.
  * Returns scored products sorted by score (highest first).
@@ -47,13 +58,18 @@ export function scoreProducts<TAnswers, TProduct extends Product>(
   answers: TAnswers,
   products: TProduct[],
   rules: ScoringRule<TAnswers, TProduct>[]
-): ScoredProduct<TProduct>[] {
+): RankedProduct<TProduct>[] {
   const scoredProducts = products.map((product) =>
     scoreProduct(answers, product, rules)
   );
 
-  // Sort by score descending
-  return scoredProducts.sort((a, b) => b.score - a.score);
+  // Calibration and concern caps are for display only.
+  return scoredProducts.sort((a, b) =>
+    b.rawScore - a.rawScore ||
+    confidenceRank[b.product.data_quality.data_confidence] - confidenceRank[a.product.data_quality.data_confidence] ||
+    availability(b.product) - availability(a.product) ||
+    (a.product.id < b.product.id ? -1 : a.product.id > b.product.id ? 1 : 0)
+  );
 }
 
 /**
@@ -68,7 +84,7 @@ function scoreProduct<TAnswers, TProduct extends Product>(
   answers: TAnswers,
   product: TProduct,
   rules: ScoringRule<TAnswers, TProduct>[]
-): ScoredProduct<TProduct> {
+): RankedProduct<TProduct> {
   const breakdown: ScoreBreakdown = {};
   const matchReasons: string[] = [];
   const concerns: string[] = [];
@@ -119,6 +135,7 @@ function scoreProduct<TAnswers, TProduct extends Product>(
 
   return {
     product,
+    rawScore: weightedSum,
     score,
     breakdown,
     matchReasons,
@@ -182,7 +199,7 @@ export async function getMouseRecommendations(
   const allProducts = await getMouseProducts();
 
   // Pre-filter: eliminate obvious mismatches
-  const { filtered: products, eliminatedProducts } = applyPreFilters(answers, allProducts, mousePreFilters);
+  const { filtered: products, eliminatedProducts, total: totalEvaluated } = applyPreFilters(answers, allProducts, mousePreFilters);
 
   // Score remaining products
   const scoredProducts = scoreProducts(answers, products, mouseRules);
@@ -199,7 +216,7 @@ export async function getMouseRecommendations(
       category: "mouse",
       wireless: answers.wireless === "wireless" ? true : undefined,
     },
-    totalEvaluated: allProducts.length,
+    totalEvaluated,
   };
 }
 
@@ -227,7 +244,7 @@ export async function getAudioRecommendations(
   const allProducts = await getAudioProducts();
 
   // Pre-filter: eliminate obvious mismatches
-  const { filtered: products, eliminatedProducts } = applyPreFilters(answers, allProducts, audioPreFilters);
+  const { filtered: products, eliminatedProducts, total: totalEvaluated } = applyPreFilters(answers, allProducts, audioPreFilters);
 
   // Score remaining products
   const scoredProducts = scoreProducts(answers, products, audioRules);
@@ -242,7 +259,7 @@ export async function getAudioRecommendations(
     filters: {
       category: "audio",
     },
-    totalEvaluated: allProducts.length,
+    totalEvaluated,
   };
 }
 
@@ -270,7 +287,7 @@ export async function getKeyboardRecommendations(
   const allProducts = await getKeyboardProducts();
 
   // Pre-filter: eliminate obvious mismatches
-  const { filtered: products, eliminatedProducts } = applyPreFilters(answers, allProducts, keyboardPreFilters);
+  const { filtered: products, eliminatedProducts, total: totalEvaluated } = applyPreFilters(answers, allProducts, keyboardPreFilters);
 
   // Score remaining products
   const scoredProducts = scoreProducts(answers, products, keyboardRules);
@@ -286,7 +303,7 @@ export async function getKeyboardRecommendations(
       category: "keyboard",
       wireless: answers.connectivity === "wireless-essential" ? true : undefined,
     },
-    totalEvaluated: allProducts.length,
+    totalEvaluated,
   };
 }
 
@@ -314,7 +331,7 @@ export async function getMonitorRecommendations(
   const allProducts = await getMonitorProducts();
 
   // Pre-filter: eliminate obvious mismatches
-  const { filtered: products, eliminatedProducts } = applyPreFilters(answers, allProducts, monitorPreFilters);
+  const { filtered: products, eliminatedProducts, total: totalEvaluated } = applyPreFilters(answers, allProducts, monitorPreFilters);
 
   // Score remaining products
   const scoredProducts = scoreProducts(answers, products, monitorRules);
@@ -329,7 +346,7 @@ export async function getMonitorRecommendations(
     filters: {
       category: "monitor",
     },
-    totalEvaluated: allProducts.length,
+    totalEvaluated,
   };
 }
 

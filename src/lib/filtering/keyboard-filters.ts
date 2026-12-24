@@ -2,7 +2,6 @@ import type { KeyboardProduct } from "@/types/products";
 import type { KeyboardQuizAnswers } from "@/lib/scoring/types";
 import type { PreFilter } from "./types";
 import { KEYBOARD_SIZE_FIT } from "@/lib/keyboard-labels";
-import { discontinuedFilter } from "./discontinued-filter";
 
 /**
  * Eliminate wired-only keyboards when user requires wireless.
@@ -45,7 +44,6 @@ export const keyboardPreFilters: PreFilter<
   KeyboardQuizAnswers,
   KeyboardProduct
 >[] = [
-  discontinuedFilter as PreFilter<KeyboardQuizAnswers, KeyboardProduct>,
   connectivityFilter,
   sizeFilter,
 ];

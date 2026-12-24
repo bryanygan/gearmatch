@@ -222,7 +222,6 @@ export const mouseQuestions: EnhancedQuizQuestion<ExtendedMouseQuizAnswers>[] = 
       "Left-handed users may prefer ambidextrous or left-handed ergonomic mice. Most ergonomic mice are right-handed only.",
     category: "standard",
     importance: 8,
-    defaultValue: "right",
     options: [
       {
         id: "right",
