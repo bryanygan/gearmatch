@@ -46,24 +46,39 @@ export function useInitSearchIndex(options?: { enabled?: boolean }) {
     enabled: options?.enabled !== false,
     staleTime: Infinity,
     gcTime: Infinity,
+    // Fail visibly when offline instead of pausing, and leave retries to the user
+    networkMode: "always",
+    retry: 1,
   });
 }
+
+export type ProductSearchStatus = "loading" | "error" | "ready";
 
 export interface UseProductSearchResult {
   results: SearchResult[];
   query: string;
   setQuery: (query: string) => void;
+  /** Whether the product index can be searched yet */
+  status: ProductSearchStatus;
+  /** True while the results still belong to an earlier query */
+  isDebouncing: boolean;
+  /** Loads the product index again after an error */
+  retry: () => void;
 }
 
 /**
  * Hook for fuzzy product search with 150ms debounce.
+ * Loads the index when enabled; a query typed meanwhile runs once it is ready.
  */
 export function useProductSearch(options?: {
   category?: Product["category"];
   limit?: number;
+  enabled?: boolean;
 }): UseProductSearchResult {
   const category = options?.category;
   const limit = options?.limit;
+  const index = useInitSearchIndex({ enabled: options?.enabled });
+  const isReady = index.isSuccess;
 
   const [query, setQuery] = useState("");
   const [debouncedQuery, setDebouncedQuery] = useState("");
@@ -74,13 +89,16 @@ export function useProductSearch(options?: {
   }, [query]);
 
   const results = useMemo(() => {
-    if (debouncedQuery.length < 2) return [];
+    if (!isReady || debouncedQuery.length < 2) return [];
     return searchProducts(debouncedQuery, { category, limit });
-  }, [debouncedQuery, category, limit]);
+  }, [isReady, debouncedQuery, category, limit]);
 
   return {
     results,
     query,
     setQuery,
+    status: isReady ? "ready" : index.isError && !index.isFetching ? "error" : "loading",
+    isDebouncing: query !== debouncedQuery,
+    retry: () => void index.refetch(),
   };
 }

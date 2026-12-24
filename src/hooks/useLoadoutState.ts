@@ -6,7 +6,9 @@ import { priceLabel } from "@/lib/price";
  * and computed totals like price range and item count.
  *
  * Hydration priority: URL params > localStorage > empty state.
- * Every mutation is persisted to localStorage automatically.
+ * Every mutation is persisted to localStorage automatically, except while a
+ * linked loadout is previewed over a different saved one: then nothing is
+ * written until the user replaces or keeps their own.
  */
 
 import { useState, useCallback, useMemo, useEffect, useRef } from "react";
@@ -21,76 +23,12 @@ import {
 import { CURATED_LOADOUTS } from "@/data/curated-loadouts";
 import { useQuery } from "@tanstack/react-query";
 import { encodeLoadoutUrl, loadoutAliases } from "@/utils/loadout-url";
-
-// ─── Constants ───────────────────────────────────────────────────────────────
-
-const STORAGE_KEY = "gearmatch_loadout";
-
-// ─── localStorage helpers ────────────────────────────────────────────────────
-
-interface PersistedLoadout {
-  items: LoadoutItem[];
-  activeCuratedLoadout: string | null;
-  updatedAt: number;
-}
-
-function saveToStorage(
-  items: Map<string, LoadoutItem>,
-  activeCuratedLoadout: string | null,
-): void {
-  try {
-    const payload: PersistedLoadout = {
-      items: Array.from(items.values()),
-      activeCuratedLoadout,
-      updatedAt: Date.now(),
-    };
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
-  } catch {
-    // localStorage may be full or unavailable — fail silently
-  }
-}
-
-const VALID_CATEGORIES: readonly LoadoutCategory[] = [
-  "mouse", "audio", "keyboard", "monitor",
-];
-
-// Product IDs in the data files follow the pattern "brand_model" and are
-// well under 100 characters.  Reject anything suspiciously long to prevent
-// a crafted localStorage payload from bloating state/memory.
-const MAX_PRODUCT_ID_LENGTH = 128;
-
-function isValidItem(item: unknown): item is LoadoutItem {
-  if (!item || typeof item !== "object") return false;
-  const obj = item as Record<string, unknown>;
-  return (
-    typeof obj.productId === "string" &&
-    obj.productId.length > 0 &&
-    obj.productId.length <= MAX_PRODUCT_ID_LENGTH &&
-    typeof obj.category === "string" &&
-    (VALID_CATEGORIES as readonly string[]).includes(obj.category)
-  );
-}
-
-function loadFromStorage(): PersistedLoadout | null {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return null;
-    const parsed = JSON.parse(raw);
-    if (!parsed || typeof parsed !== "object" || !Array.isArray(parsed.items))
-      return null;
-    const validItems = parsed.items.filter(isValidItem);
-    if (validItems.length === 0) return null;
-    return {
-      items: validItems,
-      activeCuratedLoadout: typeof parsed.activeCuratedLoadout === "string"
-        ? parsed.activeCuratedLoadout
-        : null,
-      updatedAt: typeof parsed.updatedAt === "number" ? parsed.updatedAt : Date.now(),
-    };
-  } catch {
-    return null;
-  }
-}
+import {
+  LOADOUT_CATEGORY_IDS,
+  loadSavedLoadout,
+  saveLoadout,
+  type SavedLoadout,
+} from "@/lib/loadout-storage";
 
 // ─── Product loader by category ──────────────────────────────────────────────
 
@@ -149,13 +87,19 @@ function useAllProducts() {
 
 // ─── Initialiser (runs once) ─────────────────────────────────────────────────
 
-interface InitialState {
-  items: Map<string, LoadoutItem>;
-  activeCuratedLoadout: string | null;
+const EMPTY_LOADOUT: SavedLoadout = { items: new Map(), activeCuratedLoadout: null };
+
+function curatedLoadout(loadoutId: string): SavedLoadout | null {
+  const loadout = CURATED_LOADOUTS.find((l) => l.id === loadoutId);
+  if (!loadout) return null;
+  return {
+    items: new Map(loadout.items.map((item) => [item.productId, item])),
+    activeCuratedLoadout: loadoutId,
+  };
 }
 
-function buildInitialState(urlProductIds?: string[]): InitialState {
-  // Priority 1: URL params
+/** The loadout named by the URL: shared product IDs first, then a curated one. */
+function linkedLoadout(urlProductIds?: string[], urlLoadoutId?: string): SavedLoadout | null {
   if (urlProductIds && urlProductIds.length > 0) {
     const items = new Map<string, LoadoutItem>();
     for (const rawId of urlProductIds) {
@@ -165,20 +109,28 @@ function buildInitialState(urlProductIds?: string[]): InitialState {
     }
     return { items, activeCuratedLoadout: null };
   }
+  return urlLoadoutId ? curatedLoadout(urlLoadoutId) : null;
+}
 
-  // Priority 2: localStorage
-  const stored = loadFromStorage();
-  if (stored && stored.items.length > 0) {
-    const items = new Map<string, LoadoutItem>();
-    for (const item of stored.items) {
-      const productId = loadoutAliases.get(item.productId) ?? item.productId;
-      items.set(productId, { ...item, productId });
-    }
-    return { items, activeCuratedLoadout: stored.activeCuratedLoadout };
+function buildInitialState(
+  urlProductIds?: string[],
+  urlLoadoutId?: string,
+): SavedLoadout & { savedItemCount: number | null } {
+  const saved = loadSavedLoadout();
+  const linked = linkedLoadout(urlProductIds, urlLoadoutId);
+  if (!linked || !saved) {
+    return { ...(linked ?? saved ?? EMPTY_LOADOUT), savedItemCount: null };
   }
-
-  // Priority 3: empty
-  return { items: new Map(), activeCuratedLoadout: null };
+  const sameItems =
+    saved.items.size === linked.items.size &&
+    [...linked.items.keys()].every((id) => saved.items.has(id));
+  return sameItems
+    ? {
+        items: saved.items,
+        activeCuratedLoadout: linked.activeCuratedLoadout ?? saved.activeCuratedLoadout,
+        savedItemCount: null,
+      }
+    : { ...linked, savedItemCount: saved.items.size };
 }
 
 // ─── Main hook ───────────────────────────────────────────────────────────────
@@ -189,6 +141,11 @@ export interface LoadoutState {
   loadoutItems: Map<string, LoadoutItem>;
   activeCuratedLoadout: string | null;
   isModified: boolean;
+  /**
+   * Number of saved items while a linked loadout is previewed over them,
+   * otherwise null. Nothing is saved during a preview.
+   */
+  savedItemCount: number | null;
 
   /* actions */
   selectCategory: (category: LoadoutCategory) => void;
@@ -198,6 +155,10 @@ export interface LoadoutState {
   removeItem: (productId: string) => void;
   loadCuratedLoadout: (loadoutId: string) => void;
   clearAll: () => void;
+  /** Ends a preview by saving the previewed loadout over the saved one */
+  replaceSaved: () => void;
+  /** Ends a preview by going back to the saved loadout */
+  keepSaved: () => void;
   getShareUrl: () => string;
 
   /* computed */
@@ -207,11 +168,14 @@ export interface LoadoutState {
   productMap: Map<string, Product>;
 }
 
-export function useLoadoutState(urlProductIds?: string[]): LoadoutState {
+export function useLoadoutState(
+  urlProductIds?: string[],
+  urlLoadoutId?: string,
+): LoadoutState {
   const [selectedCategory, setSelectedCategory] =
     useState<LoadoutCategory | null>(null);
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  const initialState = useMemo(() => buildInitialState(urlProductIds), []);
+  const initialState = useMemo(() => buildInitialState(urlProductIds, urlLoadoutId), []);
   const [loadoutItems, setLoadoutItems] = useState<Map<string, LoadoutItem>>(
     () => initialState.items,
   );
@@ -219,12 +183,15 @@ export function useLoadoutState(urlProductIds?: string[]): LoadoutState {
     string | null
   >(() => initialState.activeCuratedLoadout);
   const [isModified, setIsModified] = useState(false);
+  const [savedItemCount, setSavedItemCount] = useState(initialState.savedItemCount);
+  const isPreviewing = savedItemCount !== null;
 
   const { productMap, allLoaded } = useAllProducts();
 
   // ── Fix up categories for URL-hydrated items as products load ─────────
   // Runs on every productMap change so items from late-loading categories
   // still get corrected. Items are kept until all categories have loaded.
+  // Runs again after a preview, which may bring back unchecked saved items.
   useEffect(() => {
     if (productMap.size === 0) return;
     setLoadoutItems((prev) => {
@@ -242,7 +209,7 @@ export function useLoadoutState(urlProductIds?: string[]): LoadoutState {
           continue;
         }
         if (
-          VALID_CATEGORIES.includes(product.category as LoadoutCategory) &&
+          LOADOUT_CATEGORY_IDS.includes(product.category as LoadoutCategory) &&
           product.category !== item.category
         ) {
           next.set(id, {
@@ -255,12 +222,13 @@ export function useLoadoutState(urlProductIds?: string[]): LoadoutState {
       if (!changed) return prev;
       return next;
     });
-  }, [productMap, allLoaded]);
+  }, [productMap, allLoaded, isPreviewing]);
 
   // ── Persist to localStorage on every change ────────────────────────────
   useEffect(() => {
-    saveToStorage(loadoutItems, activeCuratedLoadout);
-  }, [loadoutItems, activeCuratedLoadout]);
+    if (isPreviewing) return;
+    saveLoadout({ items: loadoutItems, activeCuratedLoadout });
+  }, [loadoutItems, activeCuratedLoadout, isPreviewing]);
 
   // ── Actions ──────────────────────────────────────────────────────────────
 
@@ -316,13 +284,9 @@ export function useLoadoutState(urlProductIds?: string[]): LoadoutState {
   );
 
   const loadCuratedLoadout = useCallback((loadoutId: string) => {
-    const loadout = CURATED_LOADOUTS.find((l) => l.id === loadoutId);
+    const loadout = curatedLoadout(loadoutId);
     if (!loadout) return;
-    const next = new Map<string, LoadoutItem>();
-    for (const item of loadout.items) {
-      next.set(item.productId, item);
-    }
-    setLoadoutItems(next);
+    setLoadoutItems(loadout.items);
     setActiveCuratedLoadout(loadoutId);
     setIsModified(false);
   }, []);
@@ -331,6 +295,17 @@ export function useLoadoutState(urlProductIds?: string[]): LoadoutState {
     setLoadoutItems(new Map());
     setActiveCuratedLoadout(null);
     setIsModified(false);
+  }, []);
+
+  const replaceSaved = useCallback(() => setSavedItemCount(null), []);
+
+  const keepSaved = useCallback(() => {
+    // Read it again: another tab may have changed it during the preview
+    const saved = loadSavedLoadout() ?? EMPTY_LOADOUT;
+    setLoadoutItems(saved.items);
+    setActiveCuratedLoadout(saved.activeCuratedLoadout);
+    setIsModified(false);
+    setSavedItemCount(null);
   }, []);
 
   const getShareUrl = useCallback(() => {
@@ -378,6 +353,7 @@ export function useLoadoutState(urlProductIds?: string[]): LoadoutState {
     loadoutItems,
     activeCuratedLoadout,
     isModified,
+    savedItemCount,
     selectCategory,
     deselectCategory,
     toggleItem,
@@ -385,6 +361,8 @@ export function useLoadoutState(urlProductIds?: string[]): LoadoutState {
     removeItem,
     loadCuratedLoadout,
     clearAll,
+    replaceSaved,
+    keepSaved,
     getShareUrl,
     totalPriceLabel,
     itemCount,

@@ -45,7 +45,7 @@ const steps = [
     num: "03",
     title: "Compare & Choose",
     description:
-      "See exactly why each pick works for your needs. Honest tradeoffs, real-world insights, and links to buy when you're ready.",
+      "See exactly why each pick works for your needs. Honest tradeoffs, a full score breakdown, and links to buy when you're ready.",
     icon: (
       <svg
         width="28"

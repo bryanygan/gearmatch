@@ -15,6 +15,7 @@ import { cn } from "@/lib/utils";
 import type { Product } from "@/types/products";
 import type { LoadoutCategory } from "@/types/loadout";
 import { sanitizeUrl } from "@/utils/sanitize-url";
+import { productLinkName } from "@/lib/retailers";
 import ProductSpecBadges from "./ProductSpecBadges";
 import { formatTag } from "@/lib/format-tag";
 
@@ -115,28 +116,30 @@ const ProductListItem = React.memo(function ProductListItem({
 
       {/* Product info */}
       <div className="min-w-0 flex-1">
-        <div className="flex items-center gap-1">
-          <p className="truncate text-sm font-semibold text-slate-100">
-            {product.name}
-          </p>
+        <p className="truncate text-sm font-semibold text-slate-100">
+          {product.name}
+        </p>
+
+        <p className="text-xs text-slate-400">{product.brand}</p>
+        <div className="mt-0.5 flex flex-wrap items-center gap-x-2">
+          <span className="text-xs font-mono font-bold text-emerald-400">
+            {priceLabel(min, max)}
+          </span>
           {linkUrl && (
             <a
               href={linkUrl}
               target="_blank"
               rel="sponsored noopener"
-              className="shrink-0 text-slate-500 hover:text-slate-300 transition-colors"
+              className="inline-flex shrink-0 items-center gap-1 text-[11px] text-slate-400 hover:text-slate-200 transition-colors"
               onClick={(e) => e.stopPropagation()}
-              aria-label={`View ${product.name} product page`}
+              onKeyDown={(e) => e.stopPropagation()}
+              aria-label={`${productLinkName(linkUrl, product.name)} (affiliate link)`}
             >
+              Affiliate link
               <ExternalLink size={12} />
             </a>
           )}
         </div>
-
-        <p className="text-xs text-slate-400">{product.brand}</p>
-        <p className="mt-0.5 text-xs font-mono font-bold text-emerald-400">
-          {priceLabel(min, max)}
-        </p>
 
         {/* Spec badges */}
         <div className="mt-1">

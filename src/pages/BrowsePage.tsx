@@ -1,18 +1,27 @@
-import { useState, useMemo } from "react";
-import { Link } from "react-router-dom";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { Link, useSearchParams } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { Crosshair, ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Skeleton } from "@/components/ui/skeleton";
 import FooterV2 from "@/components/landing-v2/FooterV2";
 import { usePageTitle } from "@/hooks/usePageTitle";
 import { cn } from "@/lib/utils";
 import { getMouseProducts, getAudioProducts, getKeyboardProducts, getMonitorProducts } from "@/data/products";
 import ProductBrowseCard from "@/components/browse/ProductBrowseCard";
-import { priceInRange, sortProducts, type PriceFilter, type SortOption } from "@/lib/browse";
+import {
+  matchesConnection,
+  matchesSearch,
+  priceInRange,
+  sortProducts,
+  type ConnectionFilter,
+  type PriceFilter,
+  type SortOption,
+} from "@/lib/browse";
 import type { MouseProduct, AudioProduct, KeyboardProduct, MonitorProduct } from "@/types/products";
 
 type Category = "all" | "mouse" | "audio" | "keyboard" | "monitor";
-type WirelessFilter = "all" | "wireless" | "wired";
 
 type AnyProduct = MouseProduct | AudioProduct | KeyboardProduct | MonitorProduct;
 
@@ -33,63 +42,141 @@ const CATEGORY_NOUNS: Record<Exclude<Category, "all">, string> = {
   monitor: "monitors",
 };
 
+const CONNECTIONS: ConnectionFilter[] = ["all", "wireless", "wired"];
+
+const PRICE_LABELS: Record<PriceFilter, string> = {
+  any: "Any",
+  budget: "Budget",
+  "mid-range": "Mid",
+  premium: "Premium",
+};
+
+const SORT_LABELS: Record<SortOption, string> = {
+  best: "Verified data first",
+  "price-asc": "Price: Low to High",
+  "price-desc": "Price: High to Low",
+  name: "Name A-Z",
+};
+
+const MAX_SEARCH_LENGTH = 100;
+
+/** Reads a URL parameter, using the fallback for missing or unknown values. */
+function readOption<T extends string>(params: URLSearchParams, key: string, options: readonly T[], fallback: T): T {
+  const value = params.get(key);
+  return options.find((option) => option === value) ?? fallback;
+}
+
+const QUERY_OPTIONS = {
+  // Fail visibly when offline instead of pausing, and leave retries to the user
+  networkMode: "always",
+  retry: 1,
+} as const;
+
 export default function BrowsePage() {
   usePageTitle("Browse Gear");
-  const [category, setCategory] = useState<Category>("all");
-  const [wireless, setWireless] = useState<WirelessFilter>("all");
-  const [price, setPrice] = useState<PriceFilter>("any");
-  const [sort, setSort] = useState<SortOption>("best");
+
+  // The URL holds the filters, so links, refresh and the back button keep them
+  const [searchParams, setSearchParams] = useSearchParams();
+  const category = readOption(searchParams, "category", Object.keys(CATEGORY_LABELS) as Category[], "all");
+  const connection = category === "monitor" ? "all" : readOption(searchParams, "connection", CONNECTIONS, "all");
+  const price = readOption(searchParams, "price", Object.keys(PRICE_LABELS) as PriceFilter[], "any");
+  const sort = readOption(searchParams, "sort", Object.keys(SORT_LABELS) as SortOption[], "best");
+  const urlSearch = (searchParams.get("q") ?? "").slice(0, MAX_SEARCH_LENGTH);
+
+  const [search, setSearch] = useState(urlSearch);
   const [page, setPage] = useState(1);
 
-  const { data: mice = [] } = useQuery({
+  /** Applies filters together with any search text still waiting to be written */
+  const updateParams = (changes: Record<string, string | null>, options?: { replace: boolean }) => {
+    const next = new URLSearchParams(searchParams);
+    for (const [key, value] of Object.entries({ q: search.trim(), ...changes })) {
+      if (value) next.set(key, value);
+      else next.delete(key);
+    }
+    writtenSearch.current = next.get("q") ?? "";
+    setSearchParams(next, options);
+    setPage(1);
+  };
+
+  // Typing filters at once and reaches the URL after a pause. The URL only
+  // changes the text when something else changed it, such as the back button.
+  const writtenSearch = useRef(urlSearch);
+  useEffect(() => {
+    if (urlSearch === writtenSearch.current) return;
+    writtenSearch.current = urlSearch;
+    setSearch(urlSearch);
+    setPage(1);
+  }, [urlSearch]);
+  useEffect(() => {
+    if (search.trim() === writtenSearch.current) return;
+    const timer = setTimeout(() => updateParams({}, { replace: true }), 300);
+    return () => clearTimeout(timer);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [search, searchParams]);
+
+  const shows = (cat: Category) => category === "all" || category === cat;
+  const mice = useQuery({
     queryKey: ["products", "mouse"],
     queryFn: getMouseProducts,
-    enabled: category === "all" || category === "mouse",
+    enabled: shows("mouse"),
+    ...QUERY_OPTIONS,
   });
-  const { data: audio = [] } = useQuery({
+  const audio = useQuery({
     queryKey: ["products", "audio"],
     queryFn: getAudioProducts,
-    enabled: category === "all" || category === "audio",
+    enabled: shows("audio"),
+    ...QUERY_OPTIONS,
   });
-  const { data: keyboards = [] } = useQuery({
+  const keyboards = useQuery({
     queryKey: ["products", "keyboard"],
     queryFn: getKeyboardProducts,
-    enabled: category === "all" || category === "keyboard",
+    enabled: shows("keyboard"),
+    ...QUERY_OPTIONS,
   });
-  const { data: monitors = [] } = useQuery({
+  const monitors = useQuery({
     queryKey: ["products", "monitor"],
     queryFn: getMonitorProducts,
-    enabled: category === "all" || category === "monitor",
+    enabled: shows("monitor"),
+    ...QUERY_OPTIONS,
   });
 
-  const allProducts = useMemo((): AnyProduct[] => {
-    const pools: AnyProduct[][] = [];
-    if (category === "all" || category === "mouse") pools.push(mice as AnyProduct[]);
-    if (category === "all" || category === "audio") pools.push(audio as AnyProduct[]);
-    if (category === "all" || category === "keyboard") pools.push(keyboards as AnyProduct[]);
-    if (category === "all" || category === "monitor") pools.push(monitors as AnyProduct[]);
-    return pools.flat();
-  }, [category, mice, audio, keyboards, monitors]);
+  const activeQueries = [
+    ...(shows("mouse") ? [mice] : []),
+    ...(shows("audio") ? [audio] : []),
+    ...(shows("keyboard") ? [keyboards] : []),
+    ...(shows("monitor") ? [monitors] : []),
+  ];
+  // Without data, a query is either still fetching (also on retry) or has failed
+  const missing = activeQueries.filter((q) => !q.data);
+  const isLoading = missing.some((q) => q.isFetching || q.isPending);
+  const hasError = !isLoading && missing.length > 0;
+  const handleRetry = () => missing.forEach((q) => void q.refetch());
 
-  const filtered = useMemo(() => {
-    let result = allProducts;
-    if (wireless !== "all") {
-      result = result.filter(p => {
-        const isWireless = (p.core_attributes as { wireless?: boolean }).wireless ?? false;
-        return wireless === "wireless" ? isWireless : !isWireless;
-      });
-    }
-    result = result.filter(p => priceInRange(p, price));
-    return sortProducts(result, sort);
-  }, [allProducts, wireless, price, sort]);
+  const allProducts = useMemo((): AnyProduct[] => {
+    const pools: Record<Exclude<Category, "all">, AnyProduct[]> = {
+      mouse: mice.data ?? [],
+      audio: audio.data ?? [],
+      keyboard: keyboards.data ?? [],
+      monitor: monitors.data ?? [],
+    };
+    return category === "all" ? Object.values(pools).flat() : pools[category];
+  }, [category, mice.data, audio.data, keyboards.data, monitors.data]);
+
+  const trimmedSearch = search.trim();
+  const filtered = useMemo(
+    () =>
+      sortProducts(
+        allProducts.filter(
+          (p) =>
+            matchesConnection(p, connection) && priceInRange(p, price) && matchesSearch(p, trimmedSearch),
+        ),
+        sort,
+      ),
+    [allProducts, connection, price, trimmedSearch, sort],
+  );
 
   const visibleProducts = filtered.slice(0, page * PAGE_SIZE);
   const hasMore = page * PAGE_SIZE < filtered.length;
-
-  const handleCategoryChange = (cat: Category) => {
-    setCategory(cat);
-    setPage(1);
-  };
 
   const filterBtnClass = (active: boolean) =>
     cn(
@@ -134,12 +221,25 @@ export default function BrowsePage() {
 
         {/* Filters */}
         <div className="mb-6 space-y-3">
+          <Input
+            type="search"
+            value={search}
+            onChange={(e) => { setSearch(e.target.value); setPage(1); }}
+            maxLength={MAX_SEARCH_LENGTH}
+            placeholder="Search by name, brand or feature"
+            aria-label="Search products"
+            className="h-11 max-w-md"
+          />
+
           {/* Category tabs */}
           <div className="flex flex-wrap gap-2">
             {(Object.keys(CATEGORY_LABELS) as Category[]).map(cat => (
               <button
                 key={cat}
-                onClick={() => handleCategoryChange(cat)}
+                onClick={() => updateParams({
+                  category: cat === "all" ? null : cat,
+                  ...(cat === "monitor" && { connection: null }),
+                })}
                 className={filterBtnClass(category === cat)}
                 aria-pressed={category === cat}
               >
@@ -150,22 +250,34 @@ export default function BrowsePage() {
 
           {/* Other filters row */}
           <div className="flex flex-wrap items-center gap-3">
-            {/* Wireless */}
-            <div className="flex items-center gap-1.5">
-              <span className="text-xs text-muted-foreground">Connection:</span>
-              {(["all", "wireless", "wired"] as WirelessFilter[]).map(w => (
-                <button key={w} onClick={() => { setWireless(w); setPage(1); }} className={filterBtnClass(wireless === w)}>
-                  {w.charAt(0).toUpperCase() + w.slice(1)}
-                </button>
-              ))}
-            </div>
+            {/* Monitors have no wired/wireless choice */}
+            {category !== "monitor" && (
+              <div className="flex items-center gap-1.5">
+                <span className="text-xs text-muted-foreground">Connection:</span>
+                {CONNECTIONS.map(c => (
+                  <button
+                    key={c}
+                    onClick={() => updateParams({ connection: c === "all" ? null : c })}
+                    className={filterBtnClass(connection === c)}
+                    aria-pressed={connection === c}
+                  >
+                    {c.charAt(0).toUpperCase() + c.slice(1)}
+                  </button>
+                ))}
+              </div>
+            )}
 
             {/* Price */}
             <div className="flex items-center gap-1.5">
               <span className="text-xs text-muted-foreground">Price:</span>
-              {([["any", "Any"], ["budget", "Budget"], ["mid-range", "Mid"], ["premium", "Premium"]] as [PriceFilter, string][]).map(([v, label]) => (
-                <button key={v} onClick={() => { setPrice(v); setPage(1); }} className={filterBtnClass(price === v)}>
-                  {label}
+              {(Object.keys(PRICE_LABELS) as PriceFilter[]).map(v => (
+                <button
+                  key={v}
+                  onClick={() => updateParams({ price: v === "any" ? null : v })}
+                  className={filterBtnClass(price === v)}
+                  aria-pressed={price === v}
+                >
+                  {PRICE_LABELS[v]}
                 </button>
               ))}
             </div>
@@ -175,14 +287,13 @@ export default function BrowsePage() {
               <span className="text-xs text-muted-foreground">Sort:</span>
               <select
                 value={sort}
-                onChange={e => { setSort(e.target.value as SortOption); setPage(1); }}
+                onChange={e => updateParams({ sort: e.target.value === "best" ? null : e.target.value })}
                 className="min-h-11 rounded-md border border-border bg-background px-2 py-1.5 text-sm text-foreground focus:outline-none focus:ring-1 focus:ring-primary"
                 aria-label="Sort products"
               >
-                <option value="best">Best Match</option>
-                <option value="price-asc">Price: Low to High</option>
-                <option value="price-desc">Price: High to Low</option>
-                <option value="name">Name A-Z</option>
+                {(Object.keys(SORT_LABELS) as SortOption[]).map(v => (
+                  <option key={v} value={v}>{SORT_LABELS[v]}</option>
+                ))}
               </select>
             </div>
           </div>
@@ -198,9 +309,13 @@ export default function BrowsePage() {
 
         {/* Results count */}
         <div className="mb-4 flex items-center justify-between">
-          <p className="text-sm text-muted-foreground">
-            {filtered.length} product{filtered.length !== 1 ? "s" : ""}
-            {filtered.length !== allProducts.length && ` (filtered from ${allProducts.length})`}
+          <p role="status" className="text-sm text-muted-foreground">
+            {isLoading ? "Loading products…" : allProducts.length > 0 && (
+              <>
+                {filtered.length} product{filtered.length !== 1 ? "s" : ""}
+                {filtered.length !== allProducts.length && ` (filtered from ${allProducts.length})`}
+              </>
+            )}
           </p>
           {category !== "all" && (
             <Link
@@ -213,8 +328,24 @@ export default function BrowsePage() {
           )}
         </div>
 
+        {hasError && (
+          <div role="alert" className="mb-6 rounded-lg border border-destructive/50 p-6 text-center">
+            <p className="text-sm">
+              {allProducts.length > 0 ? "Some products couldn't be loaded." : "Products couldn't be loaded."}{" "}
+              Check your connection and try again.
+            </p>
+            <Button variant="outline" onClick={handleRetry} className="mt-3 min-h-11">
+              Try again
+            </Button>
+          </div>
+        )}
+
         {/* Product grid */}
-        {visibleProducts.length > 0 ? (
+        {isLoading ? (
+          <div aria-hidden="true" className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {Array.from({ length: 8 }, (_, i) => <Skeleton key={i} className="h-52" />)}
+          </div>
+        ) : visibleProducts.length > 0 ? (
           <>
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
               {visibleProducts.map(product => (
@@ -235,11 +366,11 @@ export default function BrowsePage() {
               </div>
             )}
           </>
-        ) : (
+        ) : allProducts.length > 0 && (
           <div className="py-16 text-center">
             <p className="text-muted-foreground">No products match your filters.</p>
             <button
-              onClick={() => { setWireless("all"); setPrice("any"); setPage(1); }}
+              onClick={() => { setSearch(""); updateParams({ q: null, connection: null, price: null }); }}
               className="mt-3 text-sm text-primary hover:underline"
             >
               Clear filters

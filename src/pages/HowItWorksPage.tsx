@@ -312,7 +312,7 @@ const HowItWorksPage = () => {
               {
                 icon: UserX,
                 title: "No Account Required",
-                description: "Jump straight into a quiz. No sign-ups, no tracking, no spam.",
+                description: "Jump straight into a quiz. No sign-ups, no analytics scripts, no spam.",
               },
               {
                 icon: Heart,

@@ -45,8 +45,8 @@ const faqCategories: FAQCategory[] = [
             <p className="mb-3">
               GearMatch is a free recommendation platform that helps you find the perfect
               gaming peripherals based on your unique needs. Instead of throwing generic
-              "top 10" lists at you, we start with a quiz about your hand size, grip style,
-              use case, budget, and preferences.
+              "top 10" lists at you, we start with a quiz about how you use your gear, such as
+              hand size and grip style for mice, or size, features, and budget for monitors.
             </p>
             <p>
               Your answers are evaluated against our weighted scoring algorithm, which rates
@@ -84,19 +84,22 @@ const faqCategories: FAQCategory[] = [
         answer: (
           <ul className="space-y-2">
             <li>
-              <strong>Excellent Match (90%+)</strong>: Near-perfect fit for your needs
+              <strong>Perfect Match (100%)</strong>: Fits your answers with no concerns found
             </li>
             <li>
-              <strong>Great Match (80-89%)</strong>: Strong fit with minor compromises
+              <strong>Excellent Match (95-99%)</strong>: Near-perfect fit for your needs
             </li>
             <li>
-              <strong>Good Match (70-79%)</strong>: Solid choice that meets most requirements
+              <strong>Great Match (85-94%)</strong>: Strong fit with minor compromises
             </li>
             <li>
-              <strong>Decent Match (60-69%)</strong>: Workable option with some trade-offs
+              <strong>Good Match (75-84%)</strong>: Solid choice that meets most requirements
             </li>
             <li>
-              <strong>Fair Match (50-59%)</strong>: May work but has notable gaps
+              <strong>Decent Match (65-74%)</strong>: Workable option with some trade-offs
+            </li>
+            <li>
+              <strong>Fair Match (50-64%)</strong>: May work but has notable gaps
             </li>
             <li>
               <strong>Partial Match (below 50%)</strong>: Significant mismatches with your preferences
@@ -120,7 +123,7 @@ const faqCategories: FAQCategory[] = [
               </li>
               <li>
                 <strong>Filtered out</strong> — Some of your answers may have created hard
-                filters (like budget or connection type) that excluded it.
+                filters (like requiring a wireless connection) that excluded it.
               </li>
             </ul>
             <p>
@@ -163,7 +166,7 @@ const faqCategories: FAQCategory[] = [
       {
         question: "Can I retake a quiz?",
         answer:
-          "Absolutely. You can retake quizzes as many times as you want. Each time you complete a quiz, you'll get fresh results based on your new answers. This is helpful if your needs change or you want to explore different scenarios (like different budget ranges).",
+          "Absolutely. You can retake quizzes as many times as you want. Each time you complete a quiz, you'll get fresh results based on your new answers. This is helpful if your needs change or you want to explore different scenarios (like wireless versus wired).",
       },
       {
         question: "Can I save or share my quiz results?",
@@ -234,12 +237,12 @@ const faqCategories: FAQCategory[] = [
           <>
             <p className="mb-3">
               This usually happens when your requirements are highly specific or contradictory.
-              For example, wanting an ultra-lightweight wireless mouse under $30 may not match
-              any products well.
+              For example, wanting a wireless keyboard with every gaming feature on the lowest
+              budget may not match any products well.
             </p>
             <p className="mb-2">Try:</p>
             <ul className="list-disc list-inside space-y-1">
-              <li>Relaxing some constraints (like expanding your budget range)</li>
+              <li>Relaxing some constraints (like allowing more sizes, or a wider budget where the quiz asks for one)</li>
               <li>Using fewer hard requirements</li>
               <li>Trying the Personalized or Quick mode instead of Expert</li>
             </ul>

@@ -79,26 +79,6 @@ const categories = [
     btnClass: "v2-btn-tertiary",
   },
   {
-    id: "switches",
-    title: "KEYBOARD SWITCHES",
-    description:
-      "Linear, tactile, or clicky — find the perfect switch for your typing feel and sound preference. Coming soon.",
-    icon: (
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-        <rect x="4" y="8" width="16" height="12" rx="2" />
-        <path d="M8 8V6a4 4 0 018 0v2" />
-        <circle cx="12" cy="15" r="2" />
-      </svg>
-    ),
-    factors: ["Switch type", "Actuation force", "Sound level", "Travel distance"],
-    available: false,
-    cta: "Coming Soon",
-    href: "#",
-    accent: "var(--v2-text-dim)",
-    accentBg: "rgba(63, 63, 80, 0.1)",
-    btnClass: "v2-btn-ghost",
-  },
-  {
     id: "controllers",
     title: "CONTROLLERS",
     description:

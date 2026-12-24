@@ -122,7 +122,16 @@ const ResultsLayout = ({
       </header>
 
       {/* Main content */}
-      <main className="mx-auto max-w-5xl px-6 pb-16 pt-24">{children}</main>
+      <main className="mx-auto max-w-5xl px-6 pb-16 pt-24">
+        <p className="mb-6 text-center text-xs text-muted-foreground">
+          As an Amazon Associate, GearMatch earns from qualifying purchases. Product links may be
+          affiliate links, at no extra cost to you, and never affect rankings.{" "}
+          <Link to="/affiliate-disclosure" className="underline hover:text-foreground">
+            Learn more
+          </Link>
+        </p>
+        {children}
+      </main>
 
       {/* Decorative background elements */}
       <div className="pointer-events-none fixed inset-0 overflow-hidden">

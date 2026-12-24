@@ -15,8 +15,8 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { toast } from "sonner";
-import { formatRetailerName } from "@/lib/retailers";
-import { isAmazonUrl, sanitizeUrl } from "@/utils/sanitize-url";
+import { formatRetailerName, productLinkName, productLinkText } from "@/lib/retailers";
+import { sanitizeUrl } from "@/utils/sanitize-url";
 import { Button } from "@/components/ui/button";
 import {
   Popover,
@@ -223,7 +223,8 @@ export default function LoadoutSummary({
 
         {itemCount > 0 && (
           <p className="mb-3 text-[11px] text-slate-400">
-            Prices are approximate{hasUnpricedItems && ", and items without prices are excluded"}.
+            Prices are approximate{hasUnpricedItems && ", and items without prices are excluded"}. Product links are
+            affiliate links — same price for you.
           </p>
         )}
 
@@ -318,7 +319,7 @@ function RetailerLinks({ product }: { product: Product }) {
         target="_blank"
         rel="sponsored noopener"
         className="shrink-0 rounded p-1 text-slate-500 hover:bg-slate-700 hover:text-slate-300 transition-colors"
-        aria-label={`View ${product.name}`}
+        aria-label={productLinkName(safePrimaryUrl, product.name)}
       >
         <ExternalLink size={13} />
       </a>
@@ -356,7 +357,7 @@ function RetailerLinks({ product }: { product: Product }) {
             className="flex items-center gap-2 rounded-md px-2 py-1.5 text-xs text-slate-200 hover:bg-slate-800 transition-colors"
           >
             <ExternalLink size={11} className="shrink-0 text-slate-500" />
-            {isAmazonUrl(safePrimaryUrl) ? "Amazon" : "Search"}
+            {productLinkText(safePrimaryUrl)}
           </a>
         )}
         {retailers &&

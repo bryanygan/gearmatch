@@ -2,24 +2,19 @@ import { useMemo, useEffect, useRef } from "react";
 import { useSearchParams } from "react-router-dom";
 import { useLoadoutState } from "@/hooks/useLoadoutState";
 import { useMediaQuery } from "@/hooks/useMediaQuery";
+import { LOADOUT_CATEGORY_IDS } from "@/lib/loadout-storage";
 import { decodeLoadoutUrl } from "@/utils/loadout-url";
 import type { LoadoutCategory } from "@/types/loadout";
 import RadialBuyMenu from "./RadialBuyMenu";
 import MobileBuyMenu from "./MobileBuyMenu";
 import MobileLoadoutBar from "./MobileLoadoutBar";
+import LoadoutPreviewBanner from "./LoadoutPreviewBanner";
 
 // ─── Helpers ──────────────────────────────────────────────────────────────────
 
-const VALID_CATEGORIES: readonly LoadoutCategory[] = [
-  "mouse",
-  "audio",
-  "keyboard",
-  "monitor",
-];
-
 function parseCategory(raw: string | null): LoadoutCategory | null {
   if (!raw) return null;
-  return VALID_CATEGORIES.includes(raw as LoadoutCategory)
+  return LOADOUT_CATEGORY_IDS.includes(raw as LoadoutCategory)
     ? (raw as LoadoutCategory)
     : null;
 }
@@ -34,9 +29,10 @@ function parseCategory(raw: string | null): LoadoutCategory | null {
  * persist across orientation changes (tablet rotation, etc.).
  *
  * URL param priority: ?items= > ?loadout= > ?category= > localStorage
+ * A linked loadout never overwrites a different saved one without asking.
  */
 export default function LoadoutPageWrapper() {
-  const [searchParams] = useSearchParams();
+  const [searchParams, setSearchParams] = useSearchParams();
   const isDesktop = useMediaQuery("(min-width: 900px)");
 
   // ── Decode URL params ───────────────────────────────────────────────────
@@ -51,21 +47,17 @@ export default function LoadoutPageWrapper() {
   // ── Shared state ────────────────────────────────────────────────────────
   const state = useLoadoutState(
     urlProductIds.length > 0 ? urlProductIds : undefined,
+    urlLoadout ?? undefined,
   );
 
-  // ── Apply ?loadout= and ?category= on mount (once) ─────────────────────
+  // ── Apply ?category= on mount (once) ───────────────────────────────────
   const hasHandledParams = useRef(false);
   useEffect(() => {
     if (hasHandledParams.current) return;
     hasHandledParams.current = true;
 
-    // items already hydrated via useLoadoutState — skip other params
-    if (urlProductIds.length > 0) return;
-
-    if (urlLoadout) {
-      state.loadCuratedLoadout(urlLoadout);
-      return;
-    }
+    // items and loadout already hydrated via useLoadoutState and take priority
+    if (urlProductIds.length > 0 || urlLoadout) return;
 
     if (urlCategory) {
       state.selectCategory(urlCategory);
@@ -73,14 +65,38 @@ export default function LoadoutPageWrapper() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  // ── Shared or curated link over a saved loadout ─────────────────────────
+  const endPreview = (finish: () => void) => {
+    finish();
+    // Otherwise a refresh would load the link and ask again
+    const params = new URLSearchParams(searchParams);
+    params.delete("items");
+    params.delete("loadout");
+    setSearchParams(params, { replace: true });
+  };
+
+  const previewBanner = state.savedItemCount !== null && (
+    <LoadoutPreviewBanner
+      savedItemCount={state.savedItemCount}
+      onReplace={() => endPreview(state.replaceSaved)}
+      onKeep={() => endPreview(state.keepSaved)}
+    />
+  );
+
   // ── Render ──────────────────────────────────────────────────────────────
 
   if (isDesktop) {
-    return <RadialBuyMenu state={state} />;
+    return (
+      <>
+        {previewBanner}
+        <RadialBuyMenu state={state} />
+      </>
+    );
   }
 
   return (
     <>
+      {previewBanner}
       <MobileBuyMenu state={state} initialCategory={urlCategory} />
       <MobileLoadoutBar state={state} />
     </>

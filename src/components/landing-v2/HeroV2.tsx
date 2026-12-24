@@ -151,13 +151,8 @@ const HeroV2 = () => {
               PERIPHERAL MATCHING SYSTEM
             </div>
 
-            {/* Main Headline */}
+            {/* Headline and description render at once: they are the largest paint */}
             <h1
-              className={`transition-all duration-700 delay-100 ${
-                mounted
-                  ? "opacity-100 translate-y-0"
-                  : "opacity-0 translate-y-6"
-              }`}
               style={{
                 fontFamily: "var(--v2-font-display)",
                 fontSize: "clamp(36px, 6vw, 72px)",
@@ -173,11 +168,6 @@ const HeroV2 = () => {
 
             {/* Gradient Sub-headline */}
             <h2
-              className={`transition-all duration-700 delay-200 ${
-                mounted
-                  ? "opacity-100 translate-y-0"
-                  : "opacity-0 translate-y-6"
-              }`}
               style={{
                 fontFamily: "var(--v2-font-display)",
                 fontSize: "clamp(24px, 3.5vw, 44px)",
@@ -195,11 +185,6 @@ const HeroV2 = () => {
 
             {/* Description */}
             <p
-              className={`transition-all duration-700 delay-300 ${
-                mounted
-                  ? "opacity-100 translate-y-0"
-                  : "opacity-0 translate-y-6"
-              }`}
               style={{
                 fontFamily: "var(--v2-font-body)",
                 fontSize: "clamp(14px, 2vw, 17px)",
