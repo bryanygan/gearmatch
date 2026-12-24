@@ -258,6 +258,7 @@ describe("budgetRule", () => {
   it("handles no-limit budget", () => {
     const answers = { ...baseAnswers, budget: ["no-limit"] as AudioQuizAnswers["budget"] };
     const product = createMockAudioProduct({ price_tier: "flagship" });
+    product.price_range_usd = [350, 400];
     const result = budgetRule.evaluate(answers, product);
     expect(result.points).toBe(15);
   });

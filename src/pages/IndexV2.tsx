@@ -18,11 +18,13 @@ const IndexV2 = ({ skipAnimations = false }: IndexV2Props) => {
       data-landing-animations={skipAnimations ? "off" : "on"}
     >
       <NavbarV2 />
-      <HeroV2 />
-      <HowItWorksV2 />
-      <CategoryCardsV2 />
-      <TrustSectionV2 />
-      <FinalCTAV2 />
+      <main>
+        <HeroV2 />
+        <HowItWorksV2 />
+        <CategoryCardsV2 />
+        <TrustSectionV2 />
+        <FinalCTAV2 />
+      </main>
       <FooterV2 />
     </div>
   );

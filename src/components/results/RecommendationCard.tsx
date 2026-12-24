@@ -1,5 +1,5 @@
-import { memo, useMemo } from "react";
-import { Check, AlertTriangle, Trophy, Star, ExternalLink, Building2, ShoppingBag, PackageX, Plus, Scale, Sliders } from "lucide-react";
+import { memo, useMemo, useState } from "react";
+import { Check, AlertTriangle, Trophy, Star, ExternalLink, Building2, ShoppingBag, PackageX, Plus, Scale, Sliders, Mouse, Headphones, Keyboard, Monitor } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { toast } from "sonner";
 import { KEYBOARD_FORM_FACTOR_LABELS } from "@/lib/keyboard-labels";
@@ -12,7 +12,7 @@ import { Badge } from "@/components/ui/badge";
 import ScoreBreakdown from "./ScoreBreakdown";
 import { cn } from "@/lib/utils";
 import { addToSavedLoadout } from "@/lib/loadout-storage";
-import { formatRetailerName, isAmazonSearchUrl, productLinkName, productLinkText } from "@/lib/retailers";
+import { formatRetailerName, productLinkName, productLinkText } from "@/lib/retailers";
 import { isAmazonUrl, sanitizeUrl } from "@/utils/sanitize-url";
 
 interface RecommendationCardProps {
@@ -218,6 +218,80 @@ function formatPriceRange(range: [number, number]): string {
   return `$${range[0]} - $${range[1]}`;
 }
 
+const categoryIcons = {
+  mouse: Mouse,
+  audio: Headphones,
+  keyboard: Keyboard,
+  monitor: Monitor,
+} as const;
+
+/**
+ * Photos live on other sites, so any of them can disappear: try each link,
+ * then show the category icon. The product name is always next to it, which
+ * makes the picture decorative.
+ */
+function ProductThumbnail({
+  product,
+  className,
+}: {
+  product: RecommendationCardProps["scoredProduct"]["product"];
+  className: string;
+}) {
+  const [failed, setFailed] = useState(0);
+  const source = [product.image_url, product.image_url_fallback]
+    .map(sanitizeUrl)
+    .filter(Boolean)[failed];
+  const Icon = categoryIcons[product.category];
+
+  return (
+    <div
+      className={cn(
+        "flex shrink-0 items-center justify-center overflow-hidden rounded-lg",
+        source ? "bg-white" : "bg-secondary",
+        className
+      )}
+    >
+      {source ? (
+        <img
+          key={source}
+          src={source}
+          alt=""
+          loading="lazy"
+          decoding="async"
+          referrerPolicy="no-referrer"
+          className="h-full w-full object-contain p-1"
+          onError={() => setFailed((n) => n + 1)}
+        />
+      ) : (
+        <Icon aria-hidden="true" className="h-1/2 w-1/2 text-muted-foreground" />
+      )}
+    </div>
+  );
+}
+
+/** Main shop link; dark ink on Amazon orange, as white there is unreadable. */
+function ProductLink({ url, productName }: { url: string; productName: string }) {
+  const isAmazon = isAmazonUrl(url);
+  const Icon = isAmazon ? ShoppingBag : ExternalLink;
+  return (
+    <a
+      href={url}
+      target="_blank"
+      rel="sponsored noopener"
+      aria-label={productLinkName(url, productName)}
+      className={cn(
+        "inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-md px-3 py-1.5 text-sm font-medium transition-colors",
+        isAmazon
+          ? "bg-[#FF9900] text-[#111111] hover:bg-[#E68A00]"
+          : "bg-secondary text-secondary-foreground hover:bg-secondary/80"
+      )}
+    >
+      <Icon aria-hidden="true" className="h-3.5 w-3.5" />
+      {productLinkText(url)}
+    </a>
+  );
+}
+
 const RecommendationCard = memo(function RecommendationCard({
   scoredProduct,
   rank,
@@ -274,9 +348,68 @@ const RecommendationCard = memo(function RecommendationCard({
     );
   };
 
+  const productUrl = sanitizeUrl(product.product_url);
+  const actionClass =
+    "inline-flex min-h-11 items-center gap-1.5 rounded-md px-3 py-1 text-xs text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground";
+
+  // Same actions in both views
+  const actions = (
+    <>
+      <button
+        type="button"
+        onClick={handleAddToLoadout}
+        aria-label={`Add to loadout: ${product.name}`}
+        className={actionClass}
+      >
+        <Plus aria-hidden="true" className="h-3.5 w-3.5" />
+        Add to loadout
+      </button>
+      {onExclude && (
+        <button
+          type="button"
+          onClick={onExclude}
+          aria-label={`I own ${product.name}`}
+          title="Own it: hide from these results"
+          className={actionClass}
+        >
+          <PackageX aria-hidden="true" className="h-3.5 w-3.5" />
+          Own it
+        </button>
+      )}
+      {isTopPick && (
+        <button
+          type="button"
+          onClick={handleFindSimilar}
+          aria-label={`Find similar products to ${product.name}`}
+          className={actionClass}
+        >
+          <Sliders aria-hidden="true" className="h-3.5 w-3.5" />
+          Find Similar
+        </button>
+      )}
+      {onCompareToggle && (
+        <button
+          type="button"
+          onClick={onCompareToggle}
+          disabled={compareDisabled}
+          aria-pressed={isCompareSelected}
+          aria-label={`Compare ${product.name}${compareDisabled ? " (max 2)" : ""}`}
+          title={compareDisabled ? "Max 2 products: remove one first" : undefined}
+          className={cn(
+            actionClass,
+            isCompareSelected && "bg-primary/10 text-primary hover:bg-primary/20 hover:text-primary",
+            compareDisabled && "cursor-not-allowed opacity-50 hover:bg-transparent hover:text-muted-foreground"
+          )}
+        >
+          <Scale aria-hidden="true" className="h-3.5 w-3.5" />
+          {isCompareSelected ? "Selected" : compareDisabled ? "Compare (max 2)" : "Compare"}
+        </button>
+      )}
+    </>
+  );
+
   // Compact (list) view
   if (compact) {
-    const primaryUrl = sanitizeUrl(product.product_url);
     return (
       <Card className="border border-border/50 hover:border-border transition-all">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2 px-4 py-3">
@@ -287,69 +420,19 @@ const RecommendationCard = memo(function RecommendationCard({
             {score}%
           </span>
           <div className="min-w-[8rem] flex-1">
-            <p className="font-medium truncate">{product.name}</p>
+            <h3 className="font-medium truncate">{product.name}</h3>
             <p className="text-xs text-muted-foreground">{product.brand}</p>
           </div>
           <span className="shrink-0 text-sm text-muted-foreground">
             {formatPriceRange(product.price_range_usd)}
           </span>
-          <div className="ml-auto flex max-w-full flex-wrap items-center justify-end gap-1">
-            {primaryUrl && (
-              <div className="mr-1 flex flex-wrap items-center justify-end gap-x-2">
-                <span className="text-[11px] text-muted-foreground">Affiliate link</span>
-                <a
-                  href={primaryUrl}
-                  target="_blank"
-                  rel="sponsored noopener"
-                  aria-label={isAmazonSearchUrl(primaryUrl) ? productLinkName(primaryUrl, product.name) : `Buy ${product.name}`}
-                  className="shrink-0 inline-flex min-h-11 items-center gap-1 px-3 py-1 rounded-md text-xs font-medium bg-secondary text-secondary-foreground hover:bg-secondary/80 transition-colors"
-                >
-                  <ExternalLink className="h-3 w-3" />
-                  {isAmazonSearchUrl(primaryUrl) ? "Search Amazon" : "Buy"}
-                </a>
-              </div>
-            )}
-            <button
-              type="button"
-              onClick={handleAddToLoadout}
-              aria-label={`Add ${product.name} to loadout`}
-              title="Add to loadout"
-              className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors"
-            >
-              <Plus className="h-3.5 w-3.5" />
-            </button>
-            {onCompareToggle && (
-              <button
-                type="button"
-                onClick={onCompareToggle}
-                disabled={compareDisabled}
-                aria-pressed={isCompareSelected}
-                aria-label={`Compare ${product.name}`}
-                title="Compare"
-                className={cn(
-                  "inline-flex h-11 w-11 shrink-0 items-center justify-center rounded transition-colors",
-                  isCompareSelected
-                    ? "bg-primary/10 text-primary"
-                    : compareDisabled
-                    ? "cursor-not-allowed text-muted-foreground/40"
-                    : "text-muted-foreground hover:bg-secondary hover:text-foreground"
-                )}
-              >
-                <Scale className="h-3.5 w-3.5" />
-              </button>
-            )}
-            {onExclude && (
-              <button
-                type="button"
-                onClick={onExclude}
-                aria-label="I own this product"
-                title="Own it"
-                className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors"
-              >
-                <PackageX className="h-3.5 w-3.5" />
-              </button>
-            )}
-          </div>
+          {productUrl && (
+            <div className="flex flex-wrap items-center justify-end gap-x-2">
+              <span className="text-[11px] text-muted-foreground">Affiliate link</span>
+              <ProductLink url={productUrl} productName={product.name} />
+            </div>
+          )}
+          <div className="flex w-full flex-wrap items-center gap-1 sm:justify-end">{actions}</div>
         </div>
       </Card>
     );
@@ -389,7 +472,12 @@ const RecommendationCard = memo(function RecommendationCard({
       <div className={cn("p-6", isTopPick ? "space-y-4" : "space-y-3")}>
         {/* Header row */}
         <div className="flex items-start justify-between gap-4">
-          <div className="flex-1 space-y-1">
+          <ProductThumbnail
+            key={product.id}
+            product={product}
+            className={isTopPick ? "h-20 w-20 sm:h-24 sm:w-24" : "h-16 w-16"}
+          />
+          <div className="min-w-0 flex-1 space-y-1">
             {/* Rank badge */}
             <div className="mb-2 flex items-center gap-2">
               {isTopPick ? (
@@ -534,37 +622,11 @@ const RecommendationCard = memo(function RecommendationCard({
         </div>
 
         {/* Retailer buttons */}
-        {(sanitizeUrl(product.product_url) || sanitizeUrl(product.manufacturer_url) || (product.retailer_urls && Object.keys(product.retailer_urls).length > 0)) && (
+        {(productUrl || sanitizeUrl(product.manufacturer_url) || (product.retailer_urls && Object.keys(product.retailer_urls).length > 0)) && (
           <div className="flex flex-wrap items-center gap-2 pt-2">
             <span className="w-full text-xs text-muted-foreground">Affiliate links — same price for you. Prices are approximate.</span>
             {/* Product URL button - Amazon-branded if amazon domain, neutral otherwise */}
-            {sanitizeUrl(product.product_url) && (() => {
-              const safeUrl = sanitizeUrl(product.product_url)!;
-              const isAmazon = isAmazonUrl(safeUrl);
-              return isAmazon ? (
-                <a
-                  href={safeUrl}
-                  target="_blank"
-                  rel="sponsored noopener"
-                  aria-label={productLinkName(safeUrl, product.name)}
-                  className="inline-flex min-h-11 items-center gap-1.5 px-3 py-1.5 rounded-md text-sm font-medium text-white bg-[#FF9900] hover:bg-[#E68A00] transition-colors"
-                >
-                  <ShoppingBag className="w-3.5 h-3.5" />
-                  {productLinkText(safeUrl)}
-                </a>
-              ) : (
-                <a
-                  href={safeUrl}
-                  target="_blank"
-                  rel="sponsored noopener"
-                  aria-label={productLinkName(safeUrl, product.name)}
-                  className="inline-flex min-h-11 items-center gap-1.5 px-3 py-1.5 rounded-md text-sm font-medium bg-secondary text-secondary-foreground hover:bg-secondary/80 transition-colors"
-                >
-                  <ExternalLink className="w-3.5 h-3.5" />
-                  View product
-                </a>
-              );
-            })()}
+            {productUrl && <ProductLink url={productUrl} productName={product.name} />}
 
             {/* Manufacturer/Brand button */}
             {sanitizeUrl(product.manufacturer_url) && (
@@ -601,59 +663,11 @@ const RecommendationCard = memo(function RecommendationCard({
         )}
 
         {/* Action buttons row */}
-        <div className="flex flex-wrap items-center gap-2 pt-1">
-          <button
-            type="button"
-            onClick={handleAddToLoadout}
-            aria-label={`Add to loadout: ${product.name}`}
-            className="inline-flex min-h-11 items-center gap-1.5 rounded-md px-3 py-1 text-xs text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors"
-          >
-            <Plus className="h-3.5 w-3.5" />
-            Add to loadout
-          </button>
-          {onExclude && (
-            <button
-              onClick={onExclude}
-              aria-label="I own this product"
-              className="inline-flex min-h-11 items-center gap-1.5 rounded-md px-3 py-1 text-xs text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors"
-            >
-              <PackageX className="h-3.5 w-3.5" />
-              Own it
-            </button>
-          )}
-          {isTopPick && (
-            <button
-              onClick={handleFindSimilar}
-              aria-label="Find similar products"
-              className="inline-flex min-h-11 items-center gap-1.5 rounded-md px-3 py-1 text-xs text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors"
-            >
-              <Sliders className="h-3.5 w-3.5" />
-              Find Similar
-            </button>
-          )}
-          {onCompareToggle && (
-            <button
-              onClick={onCompareToggle}
-              disabled={compareDisabled}
-              aria-label={isCompareSelected ? "Remove from comparison" : "Add to comparison"}
-              className={cn(
-                "inline-flex min-h-11 items-center gap-1.5 rounded-md px-3 py-1 text-xs transition-colors",
-                isCompareSelected
-                  ? "bg-primary/10 text-primary"
-                  : compareDisabled
-                  ? "cursor-not-allowed text-muted-foreground/40"
-                  : "text-muted-foreground hover:bg-secondary hover:text-foreground"
-              )}
-            >
-              <Scale className="h-3.5 w-3.5" />
-              {isCompareSelected ? "Comparing" : "Compare"}
-            </button>
-          )}
-        </div>
+        <div className="flex flex-wrap items-center gap-2 pt-1">{actions}</div>
 
         {/* Score breakdown (collapsible) */}
         {isTopPick && (
-          <ScoreBreakdown breakdown={breakdown} accentColor={accentColor} />
+          <ScoreBreakdown breakdown={breakdown} score={score} accentColor={accentColor} />
         )}
       </div>
     </Card>

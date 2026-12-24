@@ -14,8 +14,9 @@
   --v2-border: #1C1C30;
   --v2-border-bright: #2A2A44;
   --v2-text: #E4E4E7;
-  --v2-text-muted: #71717A;
-  --v2-text-dim: #3F3F50;
+  /* Both keep at least 4.5:1 on every V2 background */
+  --v2-text-muted: #A1A1AA;
+  --v2-text-dim: #85859A;
   --v2-primary: #00FF9D;
   --v2-primary-dim: rgba(0, 255, 157, 0.08);
   --v2-primary-glow: rgba(0, 255, 157, 0.25);
@@ -162,6 +163,13 @@
   clip-path: polygon(14px 0, 100% 0, calc(100% - 14px) 100%, 0 100%);
   text-decoration: none;
   white-space: nowrap;
+}
+
+/* clip-path would cut the outline off, so the focused button is a full rectangle */
+.v2-btn:focus-visible {
+  clip-path: none;
+  outline: 3px solid var(--v2-text);
+  outline-offset: 3px;
 }
 
 .v2-btn-primary {

@@ -385,18 +385,18 @@ describe("buttonNeedsRule", () => {
     expect(result.points).toBe(5);
   });
 
-  it("gives 3 for adjacent button count", () => {
+  it("gives 4 for a button count next to standard", () => {
     const answers = { ...baseAnswers, "button-needs": ["standard"] as MouseQuizAnswers["button-needs"] };
     const product = createMockMouseProduct({ mouse_button_count_class: "low" });
     const result = buttonNeedsRule.evaluate(answers, product);
-    expect(result.points).toBe(3);
+    expect(result.points).toBe(4);
   });
 
-  it("gives 1 for mismatched button needs", () => {
+  it("gives 0 for a minimal mouse when an MMO grid is needed", () => {
     const answers = { ...baseAnswers, "button-needs": ["mmo_grid"] as MouseQuizAnswers["button-needs"] };
     const product = createMockMouseProduct({ mouse_button_count_class: "low" });
     const result = buttonNeedsRule.evaluate(answers, product);
-    expect(result.points).toBe(1);
+    expect(result.points).toBe(0);
   });
 
   it("gives 3 when not specified", () => {
@@ -454,8 +454,8 @@ describe("bonusPointsRule", () => {
 // =============================================================================
 
 describe("mouseRules", () => {
-  it("includes all 11 rules", () => {
-    expect(mouseRules).toHaveLength(11);
+  it("includes all 12 rules", () => {
+    expect(mouseRules).toHaveLength(12);
   });
 
   it("all rules have valid weights", () => {
@@ -471,9 +471,8 @@ describe("mouseRules", () => {
     }
   });
 
-  it("weights sum to approximately 1", () => {
+  it("weights sum to 1", () => {
     const totalWeight = mouseRules.reduce((sum, r) => sum + r.weight, 0);
-    expect(totalWeight).toBeGreaterThan(0.9);
-    expect(totalWeight).toBeLessThan(1.15);
+    expect(totalWeight).toBeCloseTo(1);
   });
 });

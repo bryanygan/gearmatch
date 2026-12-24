@@ -8,10 +8,11 @@
 import type { MouseProduct, MouseGripFit, MouseSizeClass } from "@/types/products";
 import { supportsWired } from "@/lib/filtering/mouse-filters";
 import type { MouseQuizAnswers, ScoringRule, RuleResult } from "./types";
+import { MOUSE_PRICE_BANDS, scoreBudget } from "./budget";
 import { makeQualityRule } from "./quality-rule";
 
 // =============================================================================
-// Rule 1: Grip Fit (weight: 0.25, max: 25 points)
+// Rule 1: Grip Fit (max: 25 points)
 // =============================================================================
 
 /**
@@ -93,10 +94,13 @@ function evaluateSingleGrip(
 
 export const gripFitRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
   name: "Grip Fit",
-  weight: 0.2, // Reduced from 0.25 to accommodate new rules
+  weight: 0.16,
   maxPoints: 25,
   evaluate: (answers, product): RuleResult => {
     const userGrips = answers["grip-style"];
+    // "Not sure" scores every shape alike
+    if (userGrips.includes("any")) return { points: 20 };
+
     const supportedGrips = product.core_attributes.mouse_grip_fit;
     const isSafeShape = product.core_attributes.mouse_feel_tags.includes("safe_shape");
 
@@ -122,7 +126,7 @@ export const gripFitRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
 };
 
 // =============================================================================
-// Rule 2: Size/Hand Match (weight: 0.20, max: 20 points)
+// Rule 2: Size/Hand Match (max: 20 points)
 // =============================================================================
 
 /**
@@ -130,10 +134,13 @@ export const gripFitRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
  */
 export const sizeHandMatchRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
   name: "Size & Hand Match",
-  weight: 0.17, // Reduced from 0.20 to accommodate new rules
+  weight: 0.13,
   maxPoints: 20,
   evaluate: (answers, product): RuleResult => {
     const handSize = answers["hand-size"];
+    // "Not sure" scores every size alike
+    if (handSize === "any") return { points: 16 };
+
     const mouseSize = product.core_attributes.mouse_size_class;
     const feelTags = product.core_attributes.mouse_feel_tags;
 
@@ -181,6 +188,7 @@ export const sizeHandMatchRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
     }
 
     if (isAcceptable) {
+      const runsLarge = mouseSize === "large" || handSize === "small";
       // Bonus if it has the matching hand-friendly tag
       if (hasMatchingTag) {
         return {
@@ -191,7 +199,7 @@ export const sizeHandMatchRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
       return {
         points: 12,
         reason: `${mouseSize.charAt(0).toUpperCase() + mouseSize.slice(1)} size is workable for ${handSize} hands`,
-        concern: `Might feel slightly ${handSize === "small" ? "large" : "small"} for your hands`,
+        concern: `Might feel slightly ${runsLarge ? "large" : "small"} for your hands`,
       };
     }
 
@@ -214,7 +222,7 @@ export const sizeHandMatchRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
 };
 
 // =============================================================================
-// Rule 3: Weight Preference (weight: 0.20, max: 20 points)
+// Rule 3: Weight Preference (max: 20 points)
 // =============================================================================
 
 /**
@@ -222,7 +230,7 @@ export const sizeHandMatchRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
  */
 export const weightPreferenceRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
   name: "Weight Preference",
-  weight: 0.17, // Reduced from 0.20 to accommodate new rules
+  weight: 0.13,
   maxPoints: 20,
   evaluate: (answers, product): RuleResult => {
     const selected = answers["weight-preference"];
@@ -307,7 +315,7 @@ export const weightPreferenceRule: ScoringRule<MouseQuizAnswers, MouseProduct> =
 };
 
 // =============================================================================
-// Rule 4: Connection Type (weight: 0.15, max: 15 points)
+// Rule 4: Connection Type (max: 15 points)
 // =============================================================================
 
 /**
@@ -315,7 +323,7 @@ export const weightPreferenceRule: ScoringRule<MouseQuizAnswers, MouseProduct> =
  */
 export const connectionTypeRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
   name: "Connection Type",
-  weight: 0.13, // Reduced from 0.15 to accommodate new rules
+  weight: 0.11,
   maxPoints: 15,
   evaluate: (answers, product): RuleResult => {
     const preference = answers.wireless;
@@ -378,8 +386,31 @@ export const connectionTypeRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
 };
 
 // =============================================================================
-// Rule 5: Use Case Fit (weight: 0.15, max: 15 points)
+// Rule 5: Use Case Fit (max: 15 points)
 // =============================================================================
+
+const USE_LABELS: Record<string, string> = {
+  gaming: "gaming",
+  precision: "precision work",
+  productivity: "productivity",
+  creative: "creative work",
+  mixed: "mixed use",
+};
+
+const FIT_LABELS: Record<string, string> = {
+  fps: "FPS",
+  moba: "MOBA",
+  mmo: "MMO",
+  general: "general use",
+  productivity: "productivity",
+};
+
+/** ["fps", "moba"] reads as "FPS and MOBA". */
+function formatFits(fits: readonly string[]): string {
+  const labels = fits.map((fit) => FIT_LABELS[fit] ?? fit);
+  if (labels.length < 2) return labels.join("");
+  return `${labels.slice(0, -1).join(", ")} and ${labels.at(-1)}`;
+}
 
 /**
  * Evaluates how well the mouse fits the user's primary use case.
@@ -394,8 +425,13 @@ function evaluateSingleUseCaseFit(
   const gameFit = product.core_attributes.mouse_game_fit;
   const buttonCount = product.core_attributes.mouse_button_count_class;
 
-  // Map primary use to relevant game_fit values
+  // Map primary use to relevant game_fit values. "precision" used to be the
+  // gaming answer as well, and older links still carry it.
   const useCaseMap: Record<string, { primary: string[]; secondary: string[] }> = {
+    gaming: {
+      primary: ["fps", "moba", "mmo"],
+      secondary: ["general"],
+    },
     precision: {
       primary: ["fps"],
       secondary: ["general"],
@@ -429,6 +465,11 @@ function evaluateSingleUseCaseFit(
     let reason = "";
 
     switch (primaryUse) {
+      case "gaming": {
+        const genres = gameFit.filter((fit) => mapping.primary.includes(fit));
+        reason = `Built for ${formatFits(genres)} gaming`;
+        break;
+      }
       case "precision":
         reason = "Optimized for precision work with excellent sensor and control";
         break;
@@ -462,7 +503,7 @@ function evaluateSingleUseCaseFit(
   if (hasSecondaryFit) {
     return {
       points: 10,
-      reason: `Works for ${primaryUse} use, though not specifically optimized for it`,
+      reason: `Works for ${USE_LABELS[primaryUse]}, though not specifically optimized for it`,
     };
   }
 
@@ -476,13 +517,13 @@ function evaluateSingleUseCaseFit(
 
   return {
     points: 5,
-    concern: `Primarily designed for ${gameFit.join("/")} rather than ${primaryUse} use`,
+    concern: `Primarily designed for ${formatFits(gameFit)} rather than ${USE_LABELS[primaryUse]}`,
   };
 }
 
 export const useCaseFitRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
   name: "Use Case Fit",
-  weight: 0.08, // Reduced from 0.15 to accommodate new rules
+  weight: 0.07,
   maxPoints: 15,
   evaluate: (answers, product): RuleResult => {
     const primaryUses = answers["primary-use"];
@@ -509,7 +550,7 @@ export const useCaseFitRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
 };
 
 // =============================================================================
-// Rule 6: Bonus Points (weight: 0.05, max: 5 points)
+// Rule 6: Bonus Points (max: 5 points)
 // =============================================================================
 
 /**
@@ -517,7 +558,7 @@ export const useCaseFitRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
  */
 export const bonusPointsRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
   name: "Bonus Points",
-  weight: 0.05,
+  weight: 0.03,
   maxPoints: 5,
   evaluate: (_answers, product): RuleResult => {
     let points = 0;
@@ -557,7 +598,7 @@ export const bonusPointsRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
 };
 
 // =============================================================================
-// Rule 7: Handedness (weight: 0.10, max: 10 points) - NEW
+// Rule 7: Handedness (max: 10 points)
 // =============================================================================
 
 /**
@@ -566,7 +607,7 @@ export const bonusPointsRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
  */
 export const handednessRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
   name: "Handedness",
-  weight: 0.1,
+  weight: 0.06,
   maxPoints: 10,
   evaluate: (answers, product): RuleResult => {
     const userHand = answers.handedness;
@@ -605,7 +646,7 @@ export const handednessRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
       // Ergonomic still works, just not symmetric
       return {
         points: 7,
-        reason: `${mouseHand.replace("_", " ")} design works but is not symmetric`,
+        reason: `${mouseHand.includes("left") ? "Left" : "Right"}-handed design works but is not symmetric`,
       };
     }
 
@@ -614,7 +655,7 @@ export const handednessRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
 };
 
 // =============================================================================
-// Rule 8: Shape Profile (weight: 0.05, max: 5 points) - NEW
+// Rule 8: Shape Profile (max: 5 points)
 // =============================================================================
 
 /**
@@ -623,7 +664,7 @@ export const handednessRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
  */
 export const shapeProfileRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
   name: "Shape Profile",
-  weight: 0.05,
+  weight: 0.04,
   maxPoints: 5,
   evaluate: (answers, product): RuleResult => {
     const prefs = answers["shape-profile"];
@@ -635,12 +676,14 @@ export const shapeProfileRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
 
     const mouseProfile = product.core_attributes.mouse_shape_profile;
 
+    const words = mouseProfile.replace("ergo_", "ergonomic ").replace(/_/g, " ");
+    const profileName = words.charAt(0).toUpperCase() + words.slice(1);
+
     // Check for direct match
     if (prefs.includes(mouseProfile as typeof prefs[number])) {
-      const profileName = mouseProfile.replace(/_/g, " ");
       return {
         points: 5,
-        reason: `${profileName.charAt(0).toUpperCase() + profileName.slice(1)} profile matches your preference`,
+        reason: `${profileName} profile matches your preference`,
       };
     }
 
@@ -661,20 +704,27 @@ export const shapeProfileRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
     if (similarToPrefs) {
       return {
         points: 3,
-        reason: `${mouseProfile.replace(/_/g, " ")} profile is similar to your preference`,
+        reason: `${profileName} profile is similar to your preference`,
       };
     }
 
     return {
       points: 1,
-      concern: `${mouseProfile.replace(/_/g, " ")} profile differs from your preferred shapes`,
+      concern: `${profileName} profile differs from your preferred shapes`,
     };
   },
 };
 
 // =============================================================================
-// Rule 9: Gaming Genre (weight: 0.05, max: 5 points) - NEW
+// Rule 9: Gaming Genre (max: 5 points)
 // =============================================================================
+
+const GENRE_LABELS: Record<string, string> = {
+  fps: "FPS",
+  moba: "MOBA",
+  mmo: "MMO",
+  general: "a mix of games",
+};
 
 /**
  * Evaluates how well the mouse fits specific gaming genres.
@@ -728,7 +778,9 @@ export const gamingGenreRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
 
       return {
         points: 4,
-        reason: `Well-suited for ${genreMatches.join("/")} gaming`,
+        reason: genreMatches.every((genre) => genre === "general")
+          ? "Well-suited for a mix of games"
+          : `Well-suited for ${formatFits(genreMatches.filter((genre) => genre !== "general"))} gaming`,
       };
     }
 
@@ -742,14 +794,28 @@ export const gamingGenreRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
 
     return {
       points: 2,
-      concern: `Optimized for ${gameFit.join("/")} rather than ${genres.join("/")}`,
+      concern: `Optimized for ${formatFits(gameFit)} rather than ${genres.map((g) => GENRE_LABELS[g]).join(" or ")}`,
     };
   },
 };
 
 // =============================================================================
-// Rule 10: Button Needs (weight: 0.05, max: 5 points) - NEW
+// Rule 10: Button Needs (max: 5 points)
 // =============================================================================
+
+const BUTTON_CLASS_LABELS: Record<string, string> = {
+  low: "Minimal button layout",
+  medium: "Standard button layout",
+  high: "7+ button layout",
+  mmo_grid: "12+ button thumb grid",
+};
+
+const BUTTON_NEED_LABELS: Record<string, string> = {
+  minimal: "minimal layout",
+  standard: "standard 4-6 buttons",
+  many: "7+ buttons",
+  mmo_grid: "12+ button MMO grid",
+};
 
 /**
  * Evaluates if the mouse button count matches user preference.
@@ -757,7 +823,7 @@ export const gamingGenreRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
  */
 export const buttonNeedsRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
   name: "Button Needs",
-  weight: 0.05,
+  weight: 0.08,
   maxPoints: 5,
   evaluate: (answers, product): RuleResult => {
     const needs = answers["button-needs"];
@@ -806,28 +872,41 @@ export const buttonNeedsRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
       }
     }
 
-    // Check for adjacent matches (e.g., user wants "many" but product has "standard")
-    const adjacentMatches: Record<string, string[]> = {
-      minimal: ["medium"],
-      standard: ["low", "high"],
-      many: ["medium", "mmo_grid"],
-      mmo_grid: ["high"],
+    // A layout one step away gets partial credit. A thumb grid has no close
+    // substitute, so the most that a high button count can do is help a little.
+    const adjacentMatches: Record<string, Record<string, number>> = {
+      minimal: { medium: 3 },
+      standard: { low: 4, high: 4 },
+      many: { medium: 2, mmo_grid: 4 },
+      mmo_grid: { high: 2 },
     };
 
-    for (const need of needs) {
-      const adjacent = adjacentMatches[need];
-      if (adjacent && adjacent.includes(buttonClass)) {
-        return {
-          points: 3,
-          reason: `${buttonClass} button count is close to your ${need} preference`,
-        };
-      }
+    const layout = BUTTON_CLASS_LABELS[buttonClass];
+    const wanted = needs.map((need) => BUTTON_NEED_LABELS[need]).join(" or ");
+    const points = Math.max(...needs.map((need) => adjacentMatches[need]?.[buttonClass] ?? 0));
+    if (points >= 3) {
+      return { points, reason: `${layout} is close to the ${wanted} you asked for` };
     }
+    return { points, concern: `${layout} instead of the ${wanted} you asked for` };
+  },
+};
 
-    return {
-      points: 1,
-      concern: `${buttonClass} button count doesn't match your preferences (${needs.join("/")})`,
-    };
+// =============================================================================
+// Rule 11: Budget (max: 10 points)
+// =============================================================================
+
+/**
+ * Evaluates the listed price against the price ranges the user would consider.
+ * Links from before the quiz asked for a budget have none and score neutrally.
+ */
+export const budgetMatchRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
+  name: "Budget Match",
+  weight: 0.1,
+  maxPoints: 10,
+  evaluate: (answers, product): RuleResult => {
+    const anyPrice = !answers.budget || answers.budget.includes("any");
+    const selected = anyPrice ? undefined : answers.budget?.filter((band) => band !== "any");
+    return scoreBudget(MOUSE_PRICE_BANDS, selected, product.price_range_usd, 10, 8);
   },
 };
 
@@ -837,17 +916,7 @@ export const buttonNeedsRule: ScoringRule<MouseQuizAnswers, MouseProduct> = {
 
 /**
  * Complete set of mouse scoring rules in evaluation order.
- * Weights sum to ~1.05 (normalized by the scoring engine):
- * - Grip Fit: 0.20
- * - Size/Hand: 0.17
- * - Weight: 0.17
- * - Connection: 0.13
- * - Use Case: 0.08
- * - Bonus: 0.05
- * - Handedness: 0.10
- * - Shape Profile: 0.05
- * - Gaming Genre: 0.05
- * - Button Needs: 0.05
+ * Weights sum to 1.
  */
 export const mouseRules: ScoringRule<MouseQuizAnswers, MouseProduct>[] = [
   gripFitRule,
@@ -860,5 +929,6 @@ export const mouseRules: ScoringRule<MouseQuizAnswers, MouseProduct>[] = [
   shapeProfileRule,
   gamingGenreRule,
   buttonNeedsRule,
-  makeQualityRule<MouseQuizAnswers, MouseProduct>(),
+  budgetMatchRule,
+  makeQualityRule<MouseQuizAnswers, MouseProduct>(0.04),
 ];

@@ -15,7 +15,11 @@ import {
 import ResultsViewToggle from "@/components/results/ResultsViewToggle";
 import CompareModal from "@/components/results/CompareModal";
 import { useAudioRecommendations } from "@/hooks/use-recommendations";
-import { useResultSelection } from "@/hooks/use-result-selection";
+import {
+  notifyIncompleteResults,
+  promotePicks,
+  useResultSelection,
+} from "@/hooks/use-result-selection";
 import {
   validateAudioAnswers,
   searchParamsToObject,
@@ -63,6 +67,7 @@ const AudioResults = () => {
   // Redirect to quiz if no answers
   useEffect(() => {
     if (!answers) {
+      notifyIncompleteResults("audio");
       navigate("/quiz/audio", { replace: true });
     }
   }, [answers, navigate]);
@@ -117,9 +122,15 @@ const AudioResults = () => {
   }
 
   const { topPicks: rawTopPicks, alternates: rawAlternates, filteredOut: rawFilteredOut = [], totalEvaluated } = recommendations;
-  const topPicks = rawTopPicks.filter(sp => !excludeIds.includes(sp.product.id));
-  const alternates = rawAlternates.filter(sp => !excludeIds.includes(sp.product.id));
+  const { topPicks, alternates } = promotePicks(rawTopPicks, rawAlternates, excludeIds);
   const filteredOut = rawFilteredOut.filter(sp => !excludeIds.includes(sp.product.id));
+  const queued = compareList.length === 1
+    ? [...topPicks, ...alternates].find(sp => sp.product.id === compareList[0])
+    : undefined;
+  const similarId = searchParams.get("similar");
+  const similarTo = similarId
+    ? [...rawTopPicks, ...rawAlternates, ...rawFilteredOut].find(sp => sp.product.id === similarId)?.product.name
+    : undefined;
 
   // Determine if this is the first render with results - animate only once
   const shouldAnimateInitial = !hasAnimatedRef.current;
@@ -138,7 +149,11 @@ const AudioResults = () => {
   };
 
   return (
-    <ResultsLayout category="audio" onRetakeQuiz={handleRetakeQuiz}>
+    <ResultsLayout
+      category="audio"
+      onRetakeQuiz={handleRetakeQuiz}
+      compareQueue={queued && { name: queued.product.name, onClear: clearCompare }}
+    >
       <div className="space-y-10">
         {/* Header */}
         <div className="space-y-4 text-center">
@@ -155,13 +170,14 @@ const AudioResults = () => {
             Your Curated Audio Matches
           </h1>
           <div className="mx-auto max-w-2xl">
-            <AnswerSummary answers={answers} category="audio" />
+            <AnswerSummary answers={answers} category="audio" similarTo={similarTo} />
           </div>
         </div>
 
         {/* Top picks */}
         {topPicks.length > 0 && (
           <div className={cn(view === "list" ? "space-y-2" : "space-y-6")}>
+            <h2 className="font-display text-xl font-semibold">Top Picks</h2>
             {view === "list" ? (
               topPicks.map((scored, index) => (
                 <RecommendationCard
@@ -281,14 +297,17 @@ const AudioResults = () => {
         {/* Outside filters section */}
         {filteredOut.length > 0 && (
           <div className="space-y-4 border-t border-border/30 pt-6">
-            <button
-              onClick={() => setShowFilteredOut(prev => !prev)}
-              aria-expanded={showFilteredOut}
-              className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
-            >
-              <ChevronDown className={cn("h-4 w-4 transition-transform", showFilteredOut && "rotate-180")} />
-              Show products outside your filters ({filteredOut.length})
-            </button>
+            <h2>
+              <button
+                type="button"
+                onClick={() => setShowFilteredOut(prev => !prev)}
+                aria-expanded={showFilteredOut}
+                className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
+              >
+                <ChevronDown className={cn("h-4 w-4 transition-transform", showFilteredOut && "rotate-180")} />
+                Show products outside your filters ({filteredOut.length})
+              </button>
+            </h2>
             {showFilteredOut && (
               <div className={cn(view === "list" ? "space-y-2" : "grid gap-4 sm:grid-cols-2", "opacity-70")}>
                 {filteredOut.slice(0, 10).map((scored, index) => (

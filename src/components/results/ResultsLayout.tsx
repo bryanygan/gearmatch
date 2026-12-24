@@ -1,6 +1,6 @@
 import { ReactNode } from "react";
 import { Link } from "react-router-dom";
-import { RotateCcw, Mouse, Headphones, Keyboard, Monitor, Share2 } from "lucide-react";
+import { RotateCcw, Mouse, Headphones, Keyboard, Monitor, Scale, Share2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { toast } from "sonner";
@@ -9,6 +9,8 @@ interface ResultsLayoutProps {
   children: ReactNode;
   category: "mouse" | "audio" | "keyboard" | "monitor";
   onRetakeQuiz: () => void;
+  /** The one product picked for a comparison that still needs a second */
+  compareQueue?: { name: string; onClear: () => void };
 }
 
 const categoryConfig = {
@@ -22,6 +24,7 @@ const ResultsLayout = ({
   children,
   category,
   onRetakeQuiz,
+  compareQueue,
 }: ResultsLayoutProps) => {
   const config = categoryConfig[category];
 
@@ -132,6 +135,21 @@ const ResultsLayout = ({
         </p>
         {children}
       </main>
+
+      {/* Always present, so that screen readers announce its changes */}
+      <div role="status" className="pointer-events-none fixed inset-x-0 bottom-4 z-40 flex justify-center px-4">
+        {compareQueue && (
+          <div className="pointer-events-auto flex max-w-full items-center gap-3 rounded-xl border border-border bg-card py-2 pl-4 pr-2 text-sm shadow-lg">
+            <Scale aria-hidden="true" className="h-4 w-4 shrink-0 text-primary" />
+            <p className="min-w-0">
+              <span className="font-medium">{compareQueue.name}</span> selected (1 of 2). Pick one more to compare.
+            </p>
+            <Button variant="ghost" size="sm" onClick={compareQueue.onClear} className="h-11 shrink-0 sm:h-9">
+              Clear
+            </Button>
+          </div>
+        )}
+      </div>
 
       {/* Decorative background elements */}
       <div className="pointer-events-none fixed inset-0 overflow-hidden">

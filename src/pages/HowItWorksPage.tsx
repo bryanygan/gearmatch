@@ -22,7 +22,33 @@ import {
 import { Button } from "@/components/ui/button";
 import NavbarV2 from "@/components/landing-v2/NavbarV2";
 import FooterV2 from "@/components/landing-v2/FooterV2";
+import { getRuleLabel, getRuleShares } from "@/components/results/score-rules";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { audioRules } from "@/lib/scoring/audio-rules";
+import { keyboardRules } from "@/lib/scoring/keyboard-rules";
+import { monitorRules } from "@/lib/scoring/monitor-rules";
+import { mouseRules } from "@/lib/scoring/mouse-rules";
+
+// Read from the scoring rules, so this page cannot drift from the results
+const ruleCounts = [mouseRules, audioRules, keyboardRules, monitorRules].map((rules) => rules.length);
+const ruleCountRange = `${Math.min(...ruleCounts)}-${Math.max(...ruleCounts)}`;
+const mouseShares = getRuleShares(mouseRules);
+const mouseShare = (name: string) => `${Math.round(mouseShares[name])}%`;
+
+/** Points earned per mouse rule in the example, in percent. Others earn 80%. */
+const exampleScores: Record<string, number> = {
+  "Grip Fit": 100,
+  "Size & Hand Match": 90,
+  "Weight Preference": 90,
+  "Connection Type": 100,
+  "Budget Match": 100,
+  "Button Needs": 100,
+  "Use Case Fit": 67,
+};
+const example = Object.entries(mouseShares)
+  .map(([name, share]) => ({ name, share, score: exampleScores[name] ?? 80 }))
+  .sort((a, b) => b.share - a.share);
+const exampleTotal = Math.round(example.reduce((sum, { share, score }) => sum + (share * score) / 100, 0));
 
 const HowItWorksPage = () => {
   usePageTitle("How It Works");
@@ -30,6 +56,7 @@ const HowItWorksPage = () => {
     <div className="min-h-screen bg-background">
       <NavbarV2 />
 
+      <main>
       {/* Hero Section */}
       <section className="pt-32 pb-16 md:pt-40 md:pb-24">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -68,8 +95,8 @@ const HowItWorksPage = () => {
                 <div className="text-sm font-medium text-primary mb-2">Step 01</div>
                 <h3 className="font-display text-xl font-semibold mb-3">Take the Quiz</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Choose your quiz depth and answer questions about your hand size, grip style,
-                  primary use case, and preferences. No account needed.
+                  Choose your quiz depth and answer questions about how you use your gear, such as
+                  hand size, grip style and budget for mice. No account needed.
                 </p>
               </div>
             </div>
@@ -84,7 +111,7 @@ const HowItWorksPage = () => {
                 <div className="text-sm font-medium text-accent mb-2">Step 02</div>
                 <h3 className="font-display text-xl font-semibold mb-3">Get Matched</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Your answers are evaluated against 9-11 weighted scoring rules per category.
+                  Your answers are evaluated against {ruleCountRange} weighted scoring rules per category.
                   Each product gets a match score based on how well it fits your needs.
                 </p>
               </div>
@@ -130,7 +157,7 @@ const HowItWorksPage = () => {
               <h3 className="font-display text-xl font-semibold mb-2">Quick Match</h3>
               <div className="text-sm text-muted-foreground mb-4">~1 minute</div>
               <p className="text-muted-foreground leading-relaxed">
-                Just the essentials. Answer 3-5 core questions and get solid recommendations
+                Just the essentials. Answer 3-4 core questions and get solid recommendations
                 based on the most important factors.
               </p>
             </div>
@@ -185,8 +212,20 @@ const HowItWorksPage = () => {
                   <div>
                     <div className="font-medium">Weighted Rule System</div>
                     <div className="text-sm text-muted-foreground">
-                      Each category uses 9-11 scoring rules like Grip Fit (20%), Size Match (17%),
-                      and Weight Preference (17%) for mice.
+                      Each category uses {ruleCountRange} scoring rules, like Grip Fit ({mouseShare("Grip Fit")}),
+                      Weight Preference ({mouseShare("Weight Preference")}) and Budget Match ({mouseShare("Budget Match")}) for
+                      mice. The match score is their plain weighted sum.
+                    </div>
+                  </div>
+                </div>
+                <div className="flex items-start gap-3">
+                  <CheckCircle2 className="w-5 h-5 text-primary mt-0.5 shrink-0" />
+                  <div>
+                    <div className="font-medium">Quality Factors</div>
+                    <div className="text-sm text-muted-foreground">
+                      A small share doesn't depend on your answers: availability, how reliable our
+                      data is, value picks, and RTINGS scores where available. RTINGS measurements
+                      also feed several monitor rules.
                     </div>
                   </div>
                 </div>
@@ -215,18 +254,12 @@ const HowItWorksPage = () => {
             <div className="bg-card border border-border rounded-2xl p-6">
               <div className="text-sm text-muted-foreground mb-4">Example Scoring Breakdown</div>
               <div className="space-y-3">
-                {[
-                  { name: "Grip Fit", weight: "20%", score: 92 },
-                  { name: "Size & Hand Match", weight: "17%", score: 88 },
-                  { name: "Weight Preference", weight: "17%", score: 95 },
-                  { name: "Connection Type", weight: "13%", score: 100 },
-                  { name: "Use Case Fit", weight: "8%", score: 85 },
-                ].map((rule) => (
+                {example.map((rule) => (
                   <div key={rule.name} className="flex items-center gap-4">
                     <div className="flex-1">
                       <div className="flex justify-between text-sm mb-1">
-                        <span>{rule.name}</span>
-                        <span className="text-muted-foreground">{rule.weight}</span>
+                        <span>{getRuleLabel(rule.name)}</span>
+                        <span className="text-muted-foreground">{Math.round(rule.share)}% of total</span>
                       </div>
                       <div className="h-2 bg-secondary rounded-full overflow-hidden">
                         <div
@@ -240,7 +273,7 @@ const HowItWorksPage = () => {
                 ))}
                 <div className="pt-3 mt-3 border-t border-border flex justify-between items-center">
                   <span className="font-semibold">Overall Match</span>
-                  <span className="text-2xl font-bold text-primary">91%</span>
+                  <span className="text-2xl font-bold text-primary">{exampleTotal}%</span>
                 </div>
               </div>
             </div>
@@ -256,7 +289,7 @@ const HowItWorksPage = () => {
               Our <span className="text-gradient">Database</span>
             </h2>
             <p className="text-muted-foreground text-lg">
-              2,400+ products across 4 categories, with detailed specs and real performance data.
+              2,400+ products across 4 categories, with detailed specs, and lab measurements where available.
             </p>
           </div>
 
@@ -302,7 +335,7 @@ const HowItWorksPage = () => {
               {
                 icon: ShieldCheck,
                 title: "Zero Sponsored Picks",
-                description: "Recommendations based purely on fit. No paid placements or affiliate-driven rankings.",
+                description: "Ranked by fit with your answers, plus a small disclosed quality factor. No paid placements or affiliate-driven rankings.",
               },
               {
                 icon: Eye,
@@ -374,6 +407,7 @@ const HowItWorksPage = () => {
           </div>
         </div>
       </section>
+      </main>
 
       <FooterV2 />
     </div>

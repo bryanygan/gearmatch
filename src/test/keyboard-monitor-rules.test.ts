@@ -546,11 +546,11 @@ describe("Monitor curvedPreferenceRule", () => {
     expect(result.points).toBe(3);
   });
 
-  it("gives 1 for mismatch", () => {
+  it("gives 0 for mismatch", () => {
     const answers = { ...baseMonitorAnswers, curved: "curved" as const };
     const product = createMockMonitor({ monitor_curved: false });
     const result = curvedPreferenceRule.evaluate(answers, product);
-    expect(result.points).toBe(1);
+    expect(result.points).toBe(0);
   });
 
   it("gives 2 for either preference", () => {

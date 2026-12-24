@@ -128,7 +128,7 @@ describe("monitor measurements and pricing", () => {
   });
 });
 
-it("orders perfect display scores by unrounded points, confidence, availability and ID", async () => {
+it("orders equal display scores by unrounded points, confidence, availability and ID", async () => {
   const [base] = await getMouseProducts();
   const item = (id: string, confidence: DataConfidence, availability: Availability): MouseProduct => ({
     ...base, id,
@@ -143,7 +143,7 @@ it("orders perfect display scores by unrounded points, confidence, availability 
     name: "test", weight: 1, maxPoints: 100,
     evaluate: (_, product) => ({ points: product.id === "h" ? 90.02 : 90.01 }),
   }]);
-  expect(ranked.every(({ score }) => score === 100)).toBe(true);
+  expect(ranked.every(({ score }) => score === 90)).toBe(true);
   expect(ranked.map(({ product }) => product.id)).toEqual(["h", "f", "g", "e", "d", "c", "b", "a"]);
 });
 

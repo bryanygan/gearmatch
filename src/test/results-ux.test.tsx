@@ -1,4 +1,4 @@
-import { act, fireEvent, render, screen, within } from "@testing-library/react";
+import { act, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { MemoryRouter, useLocation } from "react-router-dom";
 import { toast } from "sonner";
@@ -71,6 +71,7 @@ describe("ScoreBreakdown", () => {
     render(
       <ScoreBreakdown
         accentColor="primary"
+        score={80}
         breakdown={{ "Grip Fit": { score: 8, maxScore: 10, weight: 0.2, details: "Fits" } }}
       />
     );
@@ -80,6 +81,50 @@ describe("ScoreBreakdown", () => {
     expect(toggle).toHaveAttribute("aria-expanded", "true");
     fireEvent.click(screen.getByRole("button", { name: "About Grip Fit" }));
     expect(screen.getByRole("tooltip")).toHaveTextContent(SCORE_RULE_HELP["Grip Fit"]);
+  });
+});
+
+describe("ScoreBreakdown arithmetic", () => {
+  const open = (score: number) => {
+    render(
+      <ScoreBreakdown
+        accentColor="primary"
+        score={score}
+        breakdown={{
+          "Grip Fit": { score: 20, maxScore: 20, weight: 0.75, details: "Fits" },
+          "Budget Match": { score: 9, maxScore: 10, weight: 0.25, details: "Close" },
+        }}
+      />
+    );
+    fireEvent.click(screen.getByRole("button", { name: "Score breakdown" }));
+  };
+
+  it("shows each rule's share, and shares that add up to the total", () => {
+    open(98);
+    expect(screen.getByText("75.0 of 75.0%")).toBeInTheDocument();
+    expect(screen.getByText("22.5 of 25.0%")).toBeInTheDocument();
+    expect(screen.getByText("97.5%")).toBeInTheDocument();
+    expect(screen.queryByText(/highest score/)).toBeNull();
+  });
+
+  it("explains a capped score", () => {
+    open(97);
+    expect(screen.getByText(/Shown as 97%/)).toBeInTheDocument();
+  });
+});
+
+describe("CompareModal semantics", () => {
+  it("is a described table with readable values", () => {
+    const unpriced = { ...mouse, id: "b", name: "Other", price_range_usd: [0, 0] as [number, number] };
+    unpriced.core_attributes = {
+      ...mouse.core_attributes, mouse_grip_fit: ["fingertip", "palm"], mouse_sensor_class: "budget_ok",
+    };
+    render(<CompareModal products={[mouse, unpriced]} scores={[90, 80]} open onClose={() => {}} />);
+    expect(screen.getByRole("dialog")).toHaveAccessibleDescription(/compared with Other/);
+    expect(screen.getByRole("columnheader", { name: /Other/ })).toBeInTheDocument();
+    expect(within(screen.getByRole("row", { name: /^Grip/ })).getByText("Fingertip, Palm")).toBeInTheDocument();
+    expect(within(screen.getByRole("row", { name: /^Sensor/ })).getByText("Budget")).toBeInTheDocument();
+    expect(within(screen.getByRole("row", { name: /^Price/ })).getByText("Price unavailable")).toBeInTheDocument();
   });
 });
 
@@ -106,8 +151,30 @@ describe("RecommendationCard", () => {
     expect(screen.getByRole("link", { name: `Search Amazon for ${mouse.name}` })).toHaveTextContent("Search Amazon");
   });
 
-  it("keeps the Amazon label for a product listing", () => {
-    renderCard({ scoredProduct: scored({ product_url: DP_URL }) });
+  it("tries the fallback photo, then shows an icon", () => {
+    const { container } = renderCard({
+      scoredProduct: scored({ image_url: "https://a.test/1.jpg", image_url_fallback: "https://a.test/2.jpg" }),
+    });
+    const photo = () => container.querySelector("img");
+    expect(photo()).toHaveAttribute("loading", "lazy");
+    fireEvent.error(photo()!);
+    expect(photo()).toHaveAttribute("src", "https://a.test/2.jpg");
+    fireEvent.error(photo()!);
+    expect(photo()).toBeNull();
+  });
+
+  it.each([true, false])("offers every action by product name (compact: %s)", (compact) => {
+    renderCard({ compact, isTopPick: true, onExclude: vi.fn(), onCompareToggle: vi.fn(), compareDisabled: true });
+    for (const name of [
+      `I own ${mouse.name}`, `Find similar products to ${mouse.name}`,
+      `Add to loadout: ${mouse.name}`, `Compare ${mouse.name} (max 2)`,
+    ]) expect(screen.getByRole("button", { name })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /^Compare/ })).toBeDisabled();
+    expect(screen.getByRole("heading", { level: 3, name: mouse.name })).toBeInTheDocument();
+  });
+
+  it.each([true, false])("keeps the Amazon label for a product listing (compact: %s)", (compact) => {
+    renderCard({ compact, scoredProduct: scored({ product_url: DP_URL }) });
     expect(screen.getByRole("link", { name: `View ${mouse.name} on Amazon` })).toHaveTextContent(/^Amazon$/);
   });
 
@@ -155,12 +222,14 @@ describe("results page", () => {
     const name = (await screen.findAllByRole("heading", { level: 3 }))[0].textContent!;
     expect(screen.getByRole("main")).toHaveTextContent("As an Amazon Associate");
 
-    fireEvent.click(screen.getAllByRole("button", { name: "Add to comparison" })[0]);
-    expect(screen.getAllByRole("button", { name: "Remove from comparison" })).toHaveLength(1);
-    fireEvent.click(screen.getAllByRole("button", { name: "I own this product" })[0]);
+    fireEvent.click(screen.getAllByRole("button", { name: /^Compare / })[0]);
+    expect(screen.getAllByRole("button", { pressed: true, name: /^Compare / })).toHaveLength(1);
+    expect(screen.getByText(/1 of 2/)).toBeInTheDocument();
+    fireEvent.click(screen.getAllByRole("button", { name: /^I own / })[0]);
 
     expect(screen.queryByRole("heading", { level: 3, name })).toBeNull();
-    expect(screen.queryByRole("button", { name: "Remove from comparison" })).toBeNull();
+    expect(screen.queryByRole("button", { pressed: true, name: /^Compare / })).toBeNull();
+    expect(screen.queryByText(/1 of 2/)).toBeNull();
     expect(excluded()).toBeTruthy();
     expect(await screen.findAllByText(/removed from your results/)).toHaveLength(1);
 
@@ -172,9 +241,9 @@ describe("results page", () => {
   it("keeps later exclusions when an earlier one is undone", async () => {
     renderPage(`/quiz/mouse/results?${ANSWERS}`);
     await screen.findAllByRole("heading", { level: 3 });
-    fireEvent.click(screen.getAllByRole("button", { name: "I own this product" })[0]);
+    fireEvent.click(screen.getAllByRole("button", { name: /^I own / })[0]);
     const first = excluded()!;
-    fireEvent.click(screen.getAllByRole("button", { name: "I own this product" })[0]);
+    fireEvent.click(screen.getAllByRole("button", { name: /^I own / })[0]);
     const second = excluded()!.split(",")[1];
     const firstName = mice.find((m) => m.id === first)!.name;
     const firstToast = (await screen.findByText(`${firstName} removed from your results`)).closest("li")!;
@@ -189,9 +258,51 @@ describe("results page", () => {
     };
     renderPage({ pathname: "/quiz/mouse/results", state: { answers } });
     await screen.findAllByRole("heading", { level: 3 });
-    fireEvent.click(screen.getAllByRole("button", { name: "I own this product" })[0]);
+    fireEvent.click(screen.getAllByRole("button", { name: /^I own / })[0]);
     expect(excluded()).toBeTruthy();
     expect(screen.getAllByRole("heading", { level: 3 }).length).toBeGreaterThan(0);
+  });
+
+  it("fills the top picks again when all of them are owned", async () => {
+    renderPage(`/quiz/mouse/results?${ANSWERS}`);
+    const picks = () => screen.getAllByText(/^(Best Match|#\d Pick)$/);
+    await screen.findByText("Best Match");
+    const before = screen.getAllByRole("heading", { level: 3 }).slice(0, 3).map((h) => h.textContent);
+    for (let i = 0; i < 3; i++) fireEvent.click(screen.getAllByRole("button", { name: /^I own / })[0]);
+    expect(picks()).toHaveLength(3);
+    for (const name of before) expect(screen.queryByRole("heading", { level: 3, name: name! })).toBeNull();
+  });
+
+  it("orders headings without skipping a level", async () => {
+    renderPage(`/quiz/mouse/results?${ANSWERS}`);
+    await screen.findByText("Best Match");
+    const levels = screen.getAllByRole("heading").map((h) => Number(h.tagName[1]));
+    expect(levels[0]).toBe(1);
+    levels.slice(1).forEach((level, i) => expect(level - levels[i]).toBeLessThanOrEqual(1));
+  });
+
+  it("returns focus to the button that completed a comparison", async () => {
+    renderPage(`/quiz/mouse/results?${ANSWERS}`);
+    await screen.findByText("Best Match");
+    fireEvent.click(screen.getAllByRole("button", { name: /^Compare / })[0]);
+    const second = screen.getAllByRole("button", { name: /^Compare / })[1];
+    second.focus();
+    fireEvent.click(second);
+    fireEvent.click(within(screen.getByRole("dialog")).getByRole("button", { name: "Close" }));
+    await waitFor(() => expect(second).toHaveFocus());
+  });
+
+  it("shows budget, handedness and the source of a similar search", async () => {
+    renderPage(`/quiz/mouse/results?${ANSWERS}&budget=mid-range&handedness=right&similar=${mouse.id}`);
+    await screen.findByText("Best Match");
+    expect(screen.getByRole("button", { name: "$50-100" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Right-handed" })).toBeInTheDocument();
+    expect(screen.getByText(/^Similar to/)).toHaveTextContent(`Similar to ${mouse.name}`);
+  });
+
+  it("explains why an incomplete link opens the quiz", async () => {
+    renderPage("/quiz/mouse/results?hand-size=medium");
+    expect(await screen.findByText(/missing some answers/)).toBeInTheDocument();
   });
 
   it("announces whether the filtered-out products are shown", async () => {

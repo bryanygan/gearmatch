@@ -799,7 +799,7 @@ describe("Audio Scoring Rules", () => {
       const result = budgetRule.evaluate(answers, product);
 
       expect(result.points).toBe(15);
-      expect(result.reason).toContain("Budget-friendly");
+      expect(result.reason).toBe("Price fits your budget");
     });
 
     it("penalizes premium products for budget preference", () => {

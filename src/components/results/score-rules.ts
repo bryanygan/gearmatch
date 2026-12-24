@@ -1,3 +1,14 @@
+/** Rule names already read well, apart from this one. */
+export function getRuleLabel(name: string): string {
+  return name === "quality_availability" ? "Quality & Availability" : name;
+}
+
+/** Percentage of the total score that each rule decides, keyed by rule name. */
+export function getRuleShares(rules: { name: string; weight: number }[]): Record<string, number> {
+  const total = rules.reduce((sum, rule) => sum + rule.weight, 0);
+  return Object.fromEntries(rules.map((rule) => [rule.name, (rule.weight / total) * 100]));
+}
+
 /**
  * Explanations for the scoring rules, keyed by the rule's `name` in
  * src/lib/scoring. Rules with the same name in several categories share a text.
@@ -42,6 +53,6 @@ export const SCORE_RULE_HELP: Record<string, string> = {
   "Form Factor": "Whether the size and form factor match your preference",
   Budget: "How well the price fits your budget",
   "Budget Match": "How well the price fits your budget",
-  "Bonus Points": "Extra points for features that complement your setup",
-  quality_availability: "Product availability and verification quality bonus",
+  "Bonus Points": "Extra points for value picks and standout features",
+  quality_availability: "How easy it is to buy, how reliable our data is, RTINGS scores where available, and value picks",
 };

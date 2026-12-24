@@ -38,7 +38,7 @@ const startQuick = () => {
   click("radio", /Quick Match/);
   click("button", "Start Quiz");
 };
-/** Answers the three quick questions, ending on the review step */
+/** Answers the four quick questions, ending on the review step */
 const finishQuick = () => {
   startQuick();
   press("1");
@@ -47,11 +47,13 @@ const finishQuick = () => {
   press("Enter");
   press("3");
   press("Enter");
+  press("2");
+  press("Enter");
 };
 
 const HAND = "What's your hand size?";
 const GRIP = "How do you grip your mouse?";
-const WIRELESS = "Wireless or wired?";
+const BUDGET = "What's your budget?";
 const REVIEW = "Review your answers";
 
 beforeEach(() => {
@@ -64,9 +66,9 @@ afterEach(() => vi.useRealTimers());
 describe("mode selection", () => {
   it("shows the question count per mode", () => {
     renderMouse();
-    expect(screen.getByText("3 questions")).toBeInTheDocument();
-    expect(screen.getByText("6 questions")).toBeInTheDocument();
-    expect(screen.getByText("Up to 9 questions")).toBeInTheDocument();
+    expect(screen.getByText("4 questions")).toBeInTheDocument();
+    expect(screen.getByText("7 questions")).toBeInTheDocument();
+    expect(screen.getByText("Up to 10 questions")).toBeInTheDocument();
   });
 });
 
@@ -78,7 +80,7 @@ describe("semantics and focus", () => {
     press("1");
     press("Enter");
     const group = screen.getByRole("group", { name: GRIP });
-    expect(within(group).getAllByRole("checkbox")).toHaveLength(4);
+    expect(within(group).getAllByRole("checkbox")).toHaveLength(5);
     expect(screen.getByRole("heading", { level: 1 })).toHaveFocus();
   });
 });
@@ -89,7 +91,7 @@ describe("keyboard", () => {
     expect(heading()).toBe(REVIEW);
     press("Enter");
     expect(onComplete).toHaveBeenCalledWith(
-      expect.objectContaining({ "hand-size": "small", "grip-style": ["claw"], wireless: "either" }),
+      expect.objectContaining({ "hand-size": "small", "grip-style": ["claw"], wireless: "either", budget: ["mid-range"] }),
       "quick"
     );
   });
@@ -167,7 +169,10 @@ describe("auto-advance", () => {
     click("button", "Continue");
     click("radio", "Wired", 1);
     act(() => vi.advanceTimersByTime(500));
-    expect(heading()).toBe(WIRELESS);
+    expect(heading()).toBe(BUDGET);
+    click("checkbox", "Under $50", 1);
+    act(() => vi.advanceTimersByTime(500));
+    expect(heading()).toBe(BUDGET);
   });
 
   it("advances once when the user continues before the delay ends", () => {
@@ -186,14 +191,14 @@ describe("back and skip", () => {
     click("button", "Back to quiz length");
     click("radio", /Personalized/);
     click("button", "Start Quiz");
-    expect(screen.getByText("Question 1 of 6")).toBeInTheDocument();
+    expect(screen.getByText("Question 1 of 7")).toBeInTheDocument();
     expect(screen.getByRole("radio", { name: "Small" })).toBeChecked();
   });
 
   it("applies the default, named by its titles, when skipping", () => {
     renderMouse({
       mode: "personalized",
-      answers: { "hand-size": "small", "grip-style": ["claw"], wireless: "wired" },
+      answers: { "hand-size": "small", "grip-style": ["claw"], wireless: "wired", budget: ["any"] },
     });
     expect(heading()).toBe("What weight do you prefer?");
     click("button", "Skip, use Light, Medium");
@@ -254,7 +259,7 @@ describe("review", () => {
   it("goes back to the last question", () => {
     finishQuick();
     press("Backspace");
-    expect(heading()).toBe(WIRELESS);
+    expect(heading()).toBe(BUDGET);
   });
 });
 
@@ -272,7 +277,7 @@ describe("resume", () => {
     expect(screen.getByText(/Quick Match, 1 question answered/)).toBeInTheDocument();
     click("button", "Resume");
     expect(heading()).toBe(GRIP);
-    expect(screen.getByText("Question 2 of 3")).toBeInTheDocument();
+    expect(screen.getByText("Question 2 of 4")).toBeInTheDocument();
     press("Backspace");
     expect(screen.getByRole("radio", { name: "Small" })).toBeChecked();
   });
@@ -314,7 +319,7 @@ describe("resume", () => {
     const before = localStorage.getItem("gearmatch:quiz:mouse");
     renderMouse({
       mode: "quick",
-      answers: { "hand-size": "large", "grip-style": ["palm"], wireless: "wired" },
+      answers: { "hand-size": "large", "grip-style": ["palm"], wireless: "wired", budget: ["any"] },
     });
     click("button", "See My Matches");
     expect(localStorage.getItem("gearmatch:quiz:mouse")).toBe(before);

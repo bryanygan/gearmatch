@@ -1,11 +1,15 @@
+import { useId, useState } from "react";
 import {
   Dialog,
   DialogContent,
+  DialogDescription,
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
 import { KEYBOARD_FORM_FACTOR_LABELS } from "@/lib/keyboard-labels";
 import type { MouseProduct, AudioProduct, KeyboardProduct, MonitorProduct } from "@/types/products";
+import { formatTag } from "@/lib/format-tag";
+import { priceLabel } from "@/lib/price";
 import { cn } from "@/lib/utils";
 
 type AnyProduct = MouseProduct | AudioProduct | KeyboardProduct | MonitorProduct;
@@ -24,6 +28,14 @@ interface SpecRow {
   lowerIsBetter?: boolean;
 }
 
+const SENSOR_LABELS: Record<MouseProduct["core_attributes"]["mouse_sensor_class"], string> = {
+  basic: "Basic",
+  budget_ok: "Budget",
+  good: "Good",
+  great: "Great",
+  flagship: "Flagship",
+};
+
 function formatMouse(products: MouseProduct[]): SpecRow[] {
   return [
     {
@@ -37,11 +49,11 @@ function formatMouse(products: MouseProduct[]): SpecRow[] {
     },
     {
       label: "Grip",
-      values: products.map(p => p.core_attributes.mouse_grip_fit.join(", ")),
+      values: products.map(p => p.core_attributes.mouse_grip_fit.map(formatTag).join(", ")),
     },
     {
       label: "Size",
-      values: products.map(p => p.core_attributes.mouse_size_class.charAt(0).toUpperCase() + p.core_attributes.mouse_size_class.slice(1)),
+      values: products.map(p => formatTag(p.core_attributes.mouse_size_class)),
     },
     {
       label: "Polling Rate",
@@ -50,14 +62,11 @@ function formatMouse(products: MouseProduct[]): SpecRow[] {
     },
     {
       label: "Sensor",
-      values: products.map(p => p.core_attributes.mouse_sensor_class),
+      values: products.map(p => SENSOR_LABELS[p.core_attributes.mouse_sensor_class]),
     },
     {
       label: "Price",
-      values: products.map(p => {
-        const [min, max] = p.price_range_usd;
-        return min === 0 && max === 0 ? "N/A" : min === max ? `$${min}` : `$${min}-$${max}`;
-      }),
+      values: products.map(p => priceLabel(...p.price_range_usd)),
       lowerIsBetter: true,
     },
   ];
@@ -71,7 +80,7 @@ function formatAudio(products: AudioProduct[]): SpecRow[] {
     },
     {
       label: "Driver Type",
-      values: products.map(p => p.core_attributes.audio_driver_type),
+      values: products.map(p => formatTag(p.core_attributes.audio_driver_type)),
     },
     {
       label: "Open/Closed",
@@ -83,18 +92,15 @@ function formatAudio(products: AudioProduct[]): SpecRow[] {
     },
     {
       label: "Comfort",
-      values: products.map(p => p.core_attributes.audio_comfort.charAt(0).toUpperCase() + p.core_attributes.audio_comfort.slice(1)),
+      values: products.map(p => formatTag(p.core_attributes.audio_comfort)),
     },
     {
       label: "Isolation",
-      values: products.map(p => p.core_attributes.audio_isolation.charAt(0).toUpperCase() + p.core_attributes.audio_isolation.slice(1)),
+      values: products.map(p => formatTag(p.core_attributes.audio_isolation)),
     },
     {
       label: "Price",
-      values: products.map(p => {
-        const [min, max] = p.price_range_usd;
-        return min === 0 && max === 0 ? "N/A" : min === max ? `$${min}` : `$${min}-$${max}`;
-      }),
+      values: products.map(p => priceLabel(...p.price_range_usd)),
       lowerIsBetter: true,
     },
   ];
@@ -108,7 +114,7 @@ function formatKeyboard(products: KeyboardProduct[]): SpecRow[] {
     },
     {
       label: "Switch Type",
-      values: products.map(p => (p.core_attributes.keyboard_switch_feel ?? "Unknown").charAt(0).toUpperCase() + (p.core_attributes.keyboard_switch_feel ?? "Unknown").slice(1)),
+      values: products.map(p => formatTag(p.core_attributes.keyboard_switch_feel ?? "unknown")),
     },
     {
       label: "Wireless",
@@ -125,10 +131,7 @@ function formatKeyboard(products: KeyboardProduct[]): SpecRow[] {
     },
     {
       label: "Price",
-      values: products.map(p => {
-        const [min, max] = p.price_range_usd;
-        return min === 0 && max === 0 ? "N/A" : min === max ? `$${min}` : `$${min}-$${max}`;
-      }),
+      values: products.map(p => priceLabel(...p.price_range_usd)),
       lowerIsBetter: true,
     },
   ];
@@ -142,7 +145,7 @@ function formatMonitor(products: MonitorProduct[]): SpecRow[] {
     },
     {
       label: "Resolution",
-      values: products.map(p => p.core_attributes.monitor_resolution_class.toUpperCase()),
+      values: products.map(p => p.core_attributes.monitor_resolution_class.replace(/k$/, "K")),
     },
     {
       label: "Panel Type",
@@ -155,20 +158,17 @@ function formatMonitor(products: MonitorProduct[]): SpecRow[] {
     },
     {
       label: "Response Time",
-      values: products.map(p => p.core_attributes.monitor_response_time_ms != null ? `${p.core_attributes.monitor_response_time_ms}ms` : "N/A"),
+      values: products.map(p => p.core_attributes.monitor_response_time_ms != null ? `${p.core_attributes.monitor_response_time_ms}ms` : "Not listed"),
       lowerIsBetter: true,
     },
     {
       label: "Input Lag",
-      values: products.map(p => p.core_attributes.monitor_input_lag_ms != null ? `${p.core_attributes.monitor_input_lag_ms}ms` : "N/A"),
+      values: products.map(p => p.core_attributes.monitor_input_lag_ms != null ? `${p.core_attributes.monitor_input_lag_ms}ms` : "Not listed"),
       lowerIsBetter: true,
     },
     {
       label: "Price",
-      values: products.map(p => {
-        const [min, max] = p.price_range_usd;
-        return min === 0 && max === 0 ? "N/A" : min === max ? `$${min}` : `$${min}-$${max}`;
-      }),
+      values: products.map(p => priceLabel(...p.price_range_usd)),
       lowerIsBetter: true,
     },
   ];
@@ -204,47 +204,72 @@ function getBetterIndex(row: SpecRow): number | null {
 
 const CompareModal = ({ products, scores, open, onClose }: CompareModalProps) => {
   const rows = getSpecRows(products);
+  const descriptionId = useId();
+  // The dialog opens on mount, so this is the button that opened it
+  const [opener] = useState(() => document.activeElement);
 
   return (
     <Dialog open={open} onOpenChange={(o) => { if (!o) onClose(); }}>
-      <DialogContent className="max-w-2xl">
+      <DialogContent
+        className="max-w-2xl"
+        aria-describedby={descriptionId}
+        onCloseAutoFocus={(event) => {
+          event.preventDefault();
+          if (opener instanceof HTMLElement) opener.focus();
+        }}
+      >
         <DialogHeader>
           <DialogTitle>Side-by-Side Comparison</DialogTitle>
+          <DialogDescription id={descriptionId}>
+            {products.map((p) => p.name).join(" compared with ")}. The better value in a row is
+            highlighted where one can be measured.
+          </DialogDescription>
         </DialogHeader>
 
-        {/* Product headers */}
-        <div className="grid grid-cols-3 gap-4 border-b border-border pb-4">
-          <div className="text-xs text-muted-foreground uppercase tracking-wider font-medium">Spec</div>
-          {products.map((p, i) => (
-            <div key={p.id} className="space-y-0.5">
-              <p className="font-semibold text-sm leading-tight">{p.name}</p>
-              <p className="text-xs text-muted-foreground">{p.brand}</p>
-              <p className="text-sm font-bold">{scores[i]}% match</p>
-            </div>
-          ))}
-        </div>
-
-        {/* Spec rows */}
-        <div className="space-y-1 max-h-[50vh] overflow-y-auto">
-          {rows.map((row) => {
-            const betterIdx = getBetterIndex(row);
-            return (
-              <div key={row.label} className="grid grid-cols-3 gap-4 rounded-md px-2 py-1.5 hover:bg-secondary/50 transition-colors">
-                <div className="text-xs text-muted-foreground self-center">{row.label}</div>
-                {row.values.map((val, i) => (
-                  <div
-                    key={i}
-                    className={cn(
-                      "text-sm self-center rounded px-1",
-                      betterIdx === i && "bg-green-500/10 text-green-600 font-medium"
-                    )}
-                  >
-                    {val}
-                  </div>
+        <div
+          role="region"
+          aria-label="Comparison table"
+          tabIndex={0}
+          className="max-h-[60vh] overflow-y-auto rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+        >
+          <table className="w-full table-fixed border-collapse text-left">
+            <thead>
+              <tr className="border-b border-border align-top">
+                <th scope="col" className="px-2 pb-4 text-xs font-medium uppercase tracking-wider text-muted-foreground">
+                  Spec
+                </th>
+                {products.map((p, i) => (
+                  <th key={p.id} scope="col" className="space-y-0.5 px-2 pb-4 font-normal">
+                    <span className="block text-sm font-semibold leading-tight">{p.name}</span>
+                    <span className="block text-xs text-muted-foreground">{p.brand}</span>
+                    <span className="block text-sm font-bold">{scores[i]}% match</span>
+                  </th>
                 ))}
-              </div>
-            );
-          })}
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map((row) => {
+                const betterIdx = getBetterIndex(row);
+                return (
+                  <tr key={row.label} className="transition-colors hover:bg-secondary/50">
+                    <th scope="row" className="px-2 py-1.5 text-xs font-normal text-muted-foreground">{row.label}</th>
+                    {row.values.map((val, i) => (
+                      <td
+                        key={i}
+                        className={cn(
+                          "break-words px-2 py-1.5 text-sm",
+                          betterIdx === i && "bg-green-500/10 text-green-600 dark:text-green-400 font-medium"
+                        )}
+                      >
+                        {val}
+                        {betterIdx === i && <span className="sr-only"> (better)</span>}
+                      </td>
+                    ))}
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
         </div>
       </DialogContent>
     </Dialog>

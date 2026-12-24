@@ -35,7 +35,7 @@ beforeEach(() => localStorage.clear());
 
 describe("edit mode", () => {
   const url =
-    "/quiz/mouse?edit=1&hand-size=small&grip-style=claw&wireless=wired" +
+    "/quiz/mouse?edit=1&hand-size=small&grip-style=claw&wireless=wired&budget=any" +
     "&weight-preference=light,medium&primary-use=mixed" +
     "&shape-profile=any&gaming-genre=general&button-needs=standard&exclude=p1&utm_source=x";
 
@@ -48,9 +48,19 @@ describe("edit mode", () => {
 
   it("does not make a quick-quiz user walk through every question", () => {
     renderQuiz(url);
-    expect(screen.getAllByRole("button", { name: /^Edit answer/ })).toHaveLength(3);
+    expect(screen.getAllByRole("button", { name: /^Edit answer/ })).toHaveLength(4);
     fireEvent.click(screen.getByRole("button", { name: /See My Matches/ }));
     expect(resultParams().has("handedness")).toBe(false);
+  });
+
+  it("asks only for the budget when editing a link from before that question", () => {
+    renderQuiz(url.replace("&budget=any", ""));
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("What's your budget?");
+    fireEvent.click(screen.getByRole("checkbox", { name: "Under $50" }));
+    fireEvent.click(screen.getByRole("button", { name: /Review Answers/ }));
+    fireEvent.click(screen.getByRole("button", { name: /See My Matches/ }));
+    expect(resultParams().get("budget")).toBe("budget");
+    expect(resultParams().get("hand-size")).toBe("small");
   });
 
   it("preserves an explicit right-handed preference when editing", () => {
@@ -144,7 +154,7 @@ describe("engine: other state bugs", () => {
   it("clamps an imported index that is out of range", () => {
     const engine = new QuizEngine(mouseQuestions, "quick");
     engine.importState({ currentQuestionIndex: 50 });
-    expect(engine.getCurrentQuestion()?.id).toBe("wireless");
+    expect(engine.getCurrentQuestion()?.id).toBe("budget");
   });
 });
 

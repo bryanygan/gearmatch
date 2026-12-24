@@ -19,6 +19,11 @@ import {
 } from "@/components/ui/accordion";
 import NavbarV2 from "@/components/landing-v2/NavbarV2";
 import FooterV2 from "@/components/landing-v2/FooterV2";
+import { getRuleLabel, getRuleShares } from "@/components/results/score-rules";
+import { audioRules } from "@/lib/scoring/audio-rules";
+import { keyboardRules } from "@/lib/scoring/keyboard-rules";
+import { monitorRules } from "@/lib/scoring/monitor-rules";
+import { mouseRules } from "@/lib/scoring/mouse-rules";
 
 interface FAQItem {
   question: string;
@@ -31,6 +36,20 @@ interface FAQCategory {
   iconColor: string;
   items: FAQItem[];
 }
+
+// Read from the scoring rules, so this page cannot drift from the results
+const ruleSets = [
+  { label: "Mice", rules: mouseRules },
+  { label: "Audio", rules: audioRules },
+  { label: "Keyboards", rules: keyboardRules },
+  { label: "Monitors", rules: monitorRules },
+].map(({ label, rules }) => ({
+  label,
+  count: rules.length,
+  shares: Object.entries(getRuleShares(rules)).sort(([, a], [, b]) => b - a),
+}));
+const ruleCounts = ruleSets.map(({ count }) => count);
+const ruleCountRange = `${Math.min(...ruleCounts)}-${Math.max(...ruleCounts)}`;
 
 const faqCategories: FAQCategory[] = [
   {
@@ -77,34 +96,41 @@ const faqCategories: FAQCategory[] = [
       {
         question: "How accurate are the recommendations?",
         answer:
-          "Our recommendations are based on objective product specifications matched against your stated preferences. We use weighted scoring rules (9-11 per category) that prioritize the factors most important for each product type. While no algorithm is perfect, our system eliminates the guesswork and bias found in typical reviews. The more accurately you answer the quiz questions, the better your results will be.",
+          `Our recommendations match product specifications, and lab measurements where we have them, against your stated preferences. We use ${ruleCountRange} weighted scoring rules per category that prioritize the factors most important for each product type. No algorithm is perfect, and specifications cannot tell you how something feels in your hand, so use the results as a shortlist. The more accurately you answer the quiz questions, the better your results will be.`,
       },
       {
         question: "What do the match quality scores mean?",
         answer: (
-          <ul className="space-y-2">
-            <li>
-              <strong>Perfect Match (100%)</strong>: Fits your answers with no concerns found
-            </li>
-            <li>
-              <strong>Excellent Match (95-99%)</strong>: Near-perfect fit for your needs
-            </li>
-            <li>
-              <strong>Great Match (85-94%)</strong>: Strong fit with minor compromises
-            </li>
-            <li>
-              <strong>Good Match (75-84%)</strong>: Solid choice that meets most requirements
-            </li>
-            <li>
-              <strong>Decent Match (65-74%)</strong>: Workable option with some trade-offs
-            </li>
-            <li>
-              <strong>Fair Match (50-64%)</strong>: May work but has notable gaps
-            </li>
-            <li>
-              <strong>Partial Match (below 50%)</strong>: Significant mismatches with your preferences
-            </li>
-          </ul>
+          <>
+            <p className="mb-3">
+              The score is the plain weighted sum of the scoring rules, with no curve on top.
+              Strong picks usually land in the high 80s and low 90s. A product with any concern
+              can't score above 97%.
+            </p>
+            <ul className="space-y-2">
+              <li>
+                <strong>Perfect Match (100%)</strong>: Full points on every rule, which is very rare
+              </li>
+              <li>
+                <strong>Excellent Match (95-99%)</strong>: Near-perfect fit for your needs
+              </li>
+              <li>
+                <strong>Great Match (85-94%)</strong>: Strong fit with minor compromises
+              </li>
+              <li>
+                <strong>Good Match (75-84%)</strong>: Solid choice that meets most requirements
+              </li>
+              <li>
+                <strong>Decent Match (65-74%)</strong>: Workable option with some trade-offs
+              </li>
+              <li>
+                <strong>Fair Match (50-64%)</strong>: May work but has notable gaps
+              </li>
+              <li>
+                <strong>Partial Match (below 50%)</strong>: Significant mismatches with your preferences
+              </li>
+            </ul>
+          </>
         ),
       },
       {
@@ -135,7 +161,7 @@ const faqCategories: FAQCategory[] = [
       {
         question: "Are recommendations sponsored or biased?",
         answer:
-          "No. We have zero sponsored picks. Our recommendations are based purely on how well products match your stated preferences. We don't accept payment for product placement or artificially boost any brand. While we may earn affiliate commissions when you purchase through our links, this never influences which products we recommend or how they're ranked.",
+          "No. We have zero sponsored picks. Rankings come from how well products match your answers, plus a small share for general quality: how easy a product is to buy, how reliable our data on it is, value picks, and RTINGS scores where available. We don't accept payment for product placement or boost any brand. While we may earn affiliate commissions when you purchase through our links, this never influences which products we recommend or how they're ranked.",
       },
     ],
   },
@@ -150,7 +176,7 @@ const faqCategories: FAQCategory[] = [
           <ul className="space-y-3">
             <li>
               <strong>Quick Match (~1 min)</strong>: Best if you just want fast, solid
-              recommendations based on the essentials.
+              recommendations based on the essentials. For mice, that includes your budget.
             </li>
             <li>
               <strong>Personalized (~2 min)</strong>: Recommended for most users. Covers
@@ -184,7 +210,7 @@ const faqCategories: FAQCategory[] = [
         question: "How many products are in the database?",
         answer: (
           <>
-            <p className="mb-3">We currently have 2,400+ products across 4 categories:</p>
+            <p className="mb-3">We currently have 2,400+ products (2,401 at last count) across 4 categories:</p>
             <ul className="list-disc list-inside space-y-1 mb-3">
               <li>
                 <strong>Mice</strong>: 1,161 products
@@ -254,14 +280,46 @@ const faqCategories: FAQCategory[] = [
         answer: (
           <>
             <p className="mb-3">
-              Each category uses 9-11 weighted scoring rules. For example, the mouse quiz
-              evaluates grip fit (20%), size &amp; hand match (17%), weight preference (17%),
-              connection type (13%), use case fit (8%), and more.
+              Each product earns points on every rule. The points are scaled by the rule's
+              share of the total and added up. Expand "Score breakdown" on a top pick to check
+              the sum yourself. These are the shares, rounded to whole percentages:
             </p>
+            <dl className="mb-3 space-y-3">
+              {ruleSets.map(({ label, count, shares }) => (
+                <div key={label}>
+                  <dt className="font-semibold">
+                    {label} ({count} rules)
+                  </dt>
+                  <dd>
+                    {shares
+                      .map(([name, share]) => `${getRuleLabel(name)} ${Math.round(share)}%`)
+                      .join(", ")}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mb-3">
+              Most rules compare a product with your answers, and questions you skip or answer
+              with "Not Sure" affect every product alike. A few factors count whatever you answer:
+            </p>
+            <ul className="mb-3 list-disc list-inside space-y-1">
+              <li>
+                <strong>Availability</strong>: products that are easy to buy earn more
+              </li>
+              <li>
+                <strong>Data confidence</strong>: well-documented products earn more
+              </li>
+              <li>
+                <strong>Value</strong>: products we flag as good value earn a little extra
+              </li>
+              <li>
+                <strong>RTINGS scores</strong>: where RTINGS has tested a product, high scores
+                earn extra. For monitors, they also feed the rules for primary use, color and HDR
+              </li>
+            </ul>
             <p>
-              Each product receives a score (0-100) for each rule, then scores are combined
-              using the weights. You can see the full breakdown on your results page by
-              expanding the "Score Breakdown" section.
+              These sit in "Quality &amp; Availability" and "Bonus Points", which together are a
+              small part of the total.
             </p>
           </>
         ),
@@ -359,6 +417,7 @@ const FAQPage = () => {
     <div className="min-h-screen bg-background">
       <NavbarV2 />
 
+      <main>
       {/* Hero Section */}
       <section className="pt-32 pb-16 md:pt-40 md:pb-24">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -460,6 +519,7 @@ const FAQPage = () => {
           </div>
         </div>
       </section>
+      </main>
 
       <FooterV2 />
     </div>

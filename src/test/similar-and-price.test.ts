@@ -34,6 +34,18 @@ describe("getSimilarAnswers", () => {
     expect(all.filter((p) => getSimilarAnswers(p).get("exclude") !== p.id)).toEqual([]);
   });
 
+  it("looks for mice and monitors in the price range of the source product", () => {
+    const price = (list: unknown[], range: [number, number]) =>
+      getSimilarAnswers({ ...(list[0] as AnyProduct), price_range_usd: range }).get("budget");
+    expect(price(mice, [160, 180])).toBe("enthusiast");
+    expect(price(mice, [30, 45])).toBe("budget");
+    expect(price(monitors, [628, 1203])).toBe("premium");
+    expect(price(monitors, [250, 300])).toBe("budget");
+    // An unknown price must not restrict the search
+    expect(price(mice, [0, 0])).toBeNull();
+    expect(price(monitors, [0, 0])).toBeNull();
+  });
+
   it("gives a valid results link for every product in the catalog", () => {
     const broken = all
       .filter((p) => !validate[p.category](searchParamsToObject(getSimilarAnswers(p))))
@@ -64,14 +76,15 @@ describe("browse prices", () => {
 });
 
 describe("audio budget rule", () => {
-  it("handles every price tier in the catalog", () => {
-    const product = (audio as unknown as AudioProduct[]).find(
-      (p) => p.core_attributes.price_tier === "lower_midrange"
-    )!;
-    const points = (budget: "budget" | "mid-range") =>
-      budgetRule.evaluate({ budget: [budget] } as never, product).points;
-    expect(points("mid-range")).toBe(15);
-    expect(points("budget")).toBe(10);
+  it.each([
+    [[60, 90], 15],
+    [[80, 130], 8],
+    [[100, 120], 3],
+    [[199, 249], 0],
+    [[0, 0], 11],
+  ] as const)("scores a price of %j against an under-$75 budget: %i/15", (price, points) => {
+    const product = { ...audio[0], price_range_usd: price } as unknown as AudioProduct;
+    expect(budgetRule.evaluate({ budget: ["budget"] } as never, product).points).toBe(points);
   });
 });
 
