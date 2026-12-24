@@ -57,7 +57,10 @@ export function loadSavedLoadout(): SavedLoadout | null {
     const items = new Map<string, LoadoutItem>();
     for (const item of parsed.items.filter(isValidItem)) {
       const productId = loadoutAliases.get(item.productId) ?? item.productId;
-      items.set(productId, { ...item, productId });
+      const addedAt = Number.isSafeInteger(item.addedAt) && item.addedAt >= 0 && item.addedAt <= Date.now()
+        ? item.addedAt
+        : Date.now();
+      items.set(productId, { productId, category: item.category, addedAt });
     }
     if (items.size === 0) return null;
     return {

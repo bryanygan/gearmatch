@@ -7,6 +7,7 @@
 import { useState, useEffect, useMemo } from "react";
 import { useQuery } from "@tanstack/react-query";
 import {
+  MAX_QUERY_LENGTH,
   searchProducts,
   initSearchIndex,
   isSearchIndexReady,
@@ -88,17 +89,18 @@ export function useProductSearch(options?: {
     return () => clearTimeout(timer);
   }, [query]);
 
+  const isDebouncing = query !== debouncedQuery;
   const results = useMemo(() => {
-    if (!isReady || debouncedQuery.length < 2) return [];
+    if (!isReady || isDebouncing || debouncedQuery.length < 2) return [];
     return searchProducts(debouncedQuery, { category, limit });
-  }, [isReady, debouncedQuery, category, limit]);
+  }, [isReady, isDebouncing, debouncedQuery, category, limit]);
 
   return {
     results,
     query,
-    setQuery,
+    setQuery: (value) => setQuery(value.slice(0, MAX_QUERY_LENGTH)),
     status: isReady ? "ready" : index.isError && !index.isFetching ? "error" : "loading",
-    isDebouncing: query !== debouncedQuery,
+    isDebouncing,
     retry: () => void index.refetch(),
   };
 }

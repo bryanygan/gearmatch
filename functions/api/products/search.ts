@@ -94,21 +94,23 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
       context.request.url,
       CATEGORY_FILE_MAP[cat]
     );
-    if (!loaded.ok) continue;
+    if (!loaded.ok) {
+      return jsonResponse({ error: "Product catalog unavailable" }, { status: 503 });
+    }
     for (const product of loaded.products) {
       if (matchesSearch(product, terms)) {
         allResults.push(product);
-        if (allResults.length >= limit) break;
+        if (allResults.length > limit) break;
       }
     }
-    if (allResults.length >= limit) break;
+    if (allResults.length > limit) break;
   }
 
   return jsonResponse({
     data: allResults.slice(0, limit),
     query,
-    returnedResults: allResults.length,
-    hasMore: allResults.length >= limit,
+    returnedResults: Math.min(allResults.length, limit),
+    hasMore: allResults.length > limit,
     category: categoryParam || null,
   });
 };

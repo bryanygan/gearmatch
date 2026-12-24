@@ -5,6 +5,8 @@ import {
   searchProducts,
   isSearchIndexReady,
 } from "@/lib/search";
+import mice from "@/data/products/mice.json";
+import audio from "@/data/products/audio.json";
 import type { Product } from "@/types/products";
 
 // =============================================================================
@@ -155,4 +157,18 @@ describe("searchProducts", () => {
       expect(r.score).toBeLessThanOrEqual(1);
     }
   });
+});
+
+it("prioritizes real model names and matching category/tag combinations", () => {
+  initSearchIndex([...mice, ...audio] as unknown as Product[]);
+  const names = searchProducts("Superlight", { limit: 7 }).map(({ product }) => product.name.toLowerCase());
+  expect(names).toContain("logitech g pro x superlight");
+  expect(names).not.toContain("superlux hd 668b");
+  expect(searchProducts("Superlight 2")[0].product.name).toBe("Logitech G Pro X Superlight 2");
+  const wireless = searchProducts("wireless mouse");
+  expect(wireless).toHaveLength(20);
+  for (const { product } of wireless) {
+    expect(product.category).toBe("mouse");
+    expect(mice.find((p) => p.id === product.id)?.core_attributes.wireless).toBe(true);
+  }
 });

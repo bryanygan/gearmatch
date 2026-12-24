@@ -12,7 +12,7 @@ import { Button } from "@/components/ui/button";
 import { Mouse, Headphones, Keyboard, Monitor } from "lucide-react";
 import { useProductSearch } from "@/hooks/use-product-search";
 import { OPEN_SEARCH_EVENT } from "./open-search";
-import type { SearchableProduct } from "@/lib/search";
+import { MAX_QUERY_LENGTH, type SearchableProduct } from "@/lib/search";
 
 const CATEGORY_ICONS = {
   mouse: Mouse,
@@ -69,7 +69,8 @@ export function SearchBar() {
     (product: SearchableProduct) => {
       setOpen(false);
       setQuery("");
-      navigate(`/quiz/${product.category}`);
+      const params = new URLSearchParams({ category: product.category, q: product.name });
+      navigate(`/browse?${params}`);
     },
     [navigate, setQuery]
   );
@@ -110,11 +111,13 @@ export function SearchBar() {
     >
       <CommandInput
         placeholder="Search products... (e.g. 'Razer Viper', 'wireless mouse')"
+        className="min-w-0"
+        maxLength={MAX_QUERY_LENGTH}
         value={query}
         onValueChange={setQuery}
       />
       <div role="status">
-        {message && <p className="px-4 pt-6 text-center text-sm">{message}</p>}
+        {message && <p className="break-words px-4 pt-6 text-center text-sm [overflow-wrap:anywhere]">{message}</p>}
       </div>
       {status === "error" && (
         <Button variant="outline" onClick={retry} className="mx-auto mt-3 min-h-11">

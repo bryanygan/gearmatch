@@ -44,6 +44,8 @@ export function useProductsByLoadoutCategory(category: LoadoutCategory | null) {
     queryKey: ["loadout-products", category],
     queryFn: () => (category ? loaders[category]() : Promise.resolve([])),
     enabled: category !== null,
+    networkMode: "always",
+    retry: false,
     staleTime: 5 * 60 * 1000,
   });
 }
@@ -51,26 +53,10 @@ export function useProductsByLoadoutCategory(category: LoadoutCategory | null) {
 // ─── All products (for price lookups) ────────────────────────────────────────
 
 function useAllProducts() {
-  const mice = useQuery({
-    queryKey: ["loadout-products", "mouse"],
-    queryFn: () => loaders.mouse(),
-    staleTime: 5 * 60 * 1000,
-  });
-  const audio = useQuery({
-    queryKey: ["loadout-products", "audio"],
-    queryFn: () => loaders.audio(),
-    staleTime: 5 * 60 * 1000,
-  });
-  const keyboards = useQuery({
-    queryKey: ["loadout-products", "keyboard"],
-    queryFn: () => loaders.keyboard(),
-    staleTime: 5 * 60 * 1000,
-  });
-  const monitors = useQuery({
-    queryKey: ["loadout-products", "monitor"],
-    queryFn: () => loaders.monitor(),
-    staleTime: 5 * 60 * 1000,
-  });
+  const mice = useProductsByLoadoutCategory("mouse");
+  const audio = useProductsByLoadoutCategory("audio");
+  const keyboards = useProductsByLoadoutCategory("keyboard");
+  const monitors = useProductsByLoadoutCategory("monitor");
 
   const productMap = useMemo(() => {
     const map = new Map<string, Product>();
@@ -82,7 +68,13 @@ function useAllProducts() {
 
   const allLoaded = Boolean(mice.data && audio.data && keyboards.data && monitors.data);
 
-  return { productMap, allLoaded };
+  const failures = [mice, audio, keyboards, monitors].filter((q) => !q.data && q.isError);
+  return {
+    productMap,
+    allLoaded,
+    catalogFailed: failures.length > 0,
+    retryCatalog: () => failures.forEach((query) => void query.refetch()),
+  };
 }
 
 // ─── Initialiser (runs once) ─────────────────────────────────────────────────
@@ -100,7 +92,7 @@ function curatedLoadout(loadoutId: string): SavedLoadout | null {
 
 /** The loadout named by the URL: shared product IDs first, then a curated one. */
 function linkedLoadout(urlProductIds?: string[], urlLoadoutId?: string): SavedLoadout | null {
-  if (urlProductIds && urlProductIds.length > 0) {
+  if (urlProductIds) {
     const items = new Map<string, LoadoutItem>();
     for (const rawId of urlProductIds) {
       const id = loadoutAliases.get(rawId) ?? rawId;
@@ -146,6 +138,12 @@ export interface LoadoutState {
    * otherwise null. Nothing is saved during a preview.
    */
   savedItemCount: number | null;
+  canReplace: boolean;
+  linkedItemsUnavailable: "all" | "some" | null;
+  saveFailed: boolean;
+  retrySave: () => void;
+  catalogFailed: boolean;
+  retryCatalog: () => void;
 
   /* actions */
   selectCategory: (category: LoadoutCategory) => void;
@@ -156,7 +154,7 @@ export interface LoadoutState {
   loadCuratedLoadout: (loadoutId: string) => void;
   clearAll: () => void;
   /** Ends a preview by saving the previewed loadout over the saved one */
-  replaceSaved: () => void;
+  replaceSaved: () => boolean;
   /** Ends a preview by going back to the saved loadout */
   keepSaved: () => void;
   getShareUrl: () => string;
@@ -186,14 +184,26 @@ export function useLoadoutState(
   const [savedItemCount, setSavedItemCount] = useState(initialState.savedItemCount);
   const isPreviewing = savedItemCount !== null;
 
-  const { productMap, allLoaded } = useAllProducts();
+  const { productMap, allLoaded, catalogFailed, retryCatalog } = useAllProducts();
+  const [saveFailed, setSaveFailed] = useState(false);
+  const persisted = useRef<Map<string, LoadoutItem> | null>(null);
+
+  // Compare with the original link so user edits never count as missing products.
+  let linkedItemsUnavailable: LoadoutState["linkedItemsUnavailable"] = null;
+  if (allLoaded && urlProductIds) {
+    const available = urlProductIds.filter((id) => productMap.has(loadoutAliases.get(id) ?? id));
+    if (available.length === 0) linkedItemsUnavailable = "all";
+    else if (available.length < urlProductIds.length) linkedItemsUnavailable = "some";
+  }
+  const resolved = [...loadoutItems].every(([id, item]) => productMap.get(id)?.category === item.category);
+  const canReplace = allLoaded && resolved && loadoutItems.size > 0 && linkedItemsUnavailable !== "all";
 
   // ── Fix up categories for URL-hydrated items as products load ─────────
   // Runs on every productMap change so items from late-loading categories
   // still get corrected. Items are kept until all categories have loaded.
   // Runs again after a preview, which may bring back unchecked saved items.
   useEffect(() => {
-    if (productMap.size === 0) return;
+    if (!allLoaded && productMap.size === 0) return;
     setLoadoutItems((prev) => {
       let changed = false;
       const next = new Map(prev);
@@ -222,13 +232,23 @@ export function useLoadoutState(
       if (!changed) return prev;
       return next;
     });
-  }, [productMap, allLoaded, isPreviewing]);
+  }, [productMap, allLoaded, isPreviewing, activeCuratedLoadout]);
 
   // ── Persist to localStorage on every change ────────────────────────────
+  const persist = useCallback(() => {
+    const saved = saveLoadout({ items: loadoutItems, activeCuratedLoadout });
+    if (saved) persisted.current = loadoutItems;
+    setSaveFailed(!saved);
+    return saved;
+  }, [loadoutItems, activeCuratedLoadout]);
+
   useEffect(() => {
-    if (isPreviewing) return;
-    saveLoadout({ items: loadoutItems, activeCuratedLoadout });
-  }, [loadoutItems, activeCuratedLoadout, isPreviewing]);
+    if (isPreviewing || persisted.current === loadoutItems) return;
+    // Don't persist URL placeholders or overwrite storage with an expired link.
+    if (urlProductIds && !resolved) return;
+    if (urlProductIds && !persisted.current && !loadoutItems.size) return;
+    persist();
+  }, [loadoutItems, isPreviewing, urlProductIds, resolved, persist]);
 
   // ── Actions ──────────────────────────────────────────────────────────────
 
@@ -297,11 +317,17 @@ export function useLoadoutState(
     setIsModified(false);
   }, []);
 
-  const replaceSaved = useCallback(() => setSavedItemCount(null), []);
+  const replaceSaved = useCallback(() => {
+    if (!isPreviewing || !canReplace || !persist()) return false;
+    setSavedItemCount(null);
+    return true;
+  }, [isPreviewing, canReplace, persist]);
 
   const keepSaved = useCallback(() => {
     // Read it again: another tab may have changed it during the preview
     const saved = loadSavedLoadout() ?? EMPTY_LOADOUT;
+    persisted.current = saved.items;
+    setSaveFailed(false);
     setLoadoutItems(saved.items);
     setActiveCuratedLoadout(saved.activeCuratedLoadout);
     setIsModified(false);
@@ -321,7 +347,7 @@ export function useLoadoutState(
     let partial = false;
     for (const id of loadoutItems.keys()) {
       const product = productMap.get(id);
-      if (!product) return "Loading prices…";
+      if (!product) return catalogFailed ? "Price unavailable" : "Loading prices…";
       const [low, high] = product.price_range_usd;
       if (!high) partial = true;
       min += low;
@@ -329,7 +355,7 @@ export function useLoadoutState(
     }
     const price = priceLabel(min, max);
     return partial && max > 0 ? "Subtotal " + price : price;
-  }, [loadoutItems, productMap]);
+  }, [loadoutItems, productMap, catalogFailed]);
 
   const itemCount = loadoutItems.size;
 
@@ -354,6 +380,12 @@ export function useLoadoutState(
     activeCuratedLoadout,
     isModified,
     savedItemCount,
+    canReplace,
+    linkedItemsUnavailable,
+    saveFailed,
+    retrySave: () => { if (!isPreviewing) persist(); },
+    catalogFailed,
+    retryCatalog,
     selectCategory,
     deselectCategory,
     toggleItem,

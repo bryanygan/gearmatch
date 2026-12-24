@@ -10,6 +10,8 @@ import keyboards from "@/data/products/keyboards.json";
 import mice from "@/data/products/mice.json";
 import monitors from "@/data/products/monitors.json";
 import { matchesConnection, matchesSearch } from "@/lib/browse";
+import { supportsWired } from "@/lib/filtering/mouse-filters";
+import ProductBrowseCard from "@/components/browse/ProductBrowseCard";
 import BrowsePage from "@/pages/BrowsePage";
 import type { AnyProduct } from "@/types/products";
 
@@ -87,6 +89,24 @@ describe("SearchBar", () => {
     expect((await screen.findAllByRole("option"))[0]).toHaveTextContent(mouse.name);
   }, 10_000);
 
+  it("hides stale results, limits pasted input and sends the selected product to Browse", async () => {
+    openSearch();
+    const input = screen.getByRole("combobox");
+    expect(input).toHaveAttribute("maxlength", "100");
+    fireEvent.change(input, { target: { value: "Superlight" } });
+    await screen.findAllByRole("option");
+    fireEvent.change(input, { target: { value: "x".repeat(120) } });
+    expect(input).toHaveValue("x".repeat(100));
+    expect(screen.queryByRole("option")).toBeNull();
+    fireEvent.keyDown(input, { key: "Enter" });
+    expect(url()).toBe("/");
+    fireEvent.change(input, { target: { value: "Superlight 2" } });
+    const [selected] = await screen.findAllByRole("option");
+    expect(selected).toHaveTextContent("Logitech G Pro X Superlight 2");
+    fireEvent.click(selected);
+    expect(url()).toBe("/browse?category=mouse&q=Logitech+G+Pro+X+Superlight+2");
+  });
+
   it("finds products by tag and shows no unexplained percentage", async () => {
     const dialog = openSearch();
     fireEvent.change(screen.getByRole("combobox"), { target: { value: "wireless" } });
@@ -102,8 +122,13 @@ describe("connection filter", () => {
     expect(matchesConnection(monitor, "all")).toBe(true);
   });
 
-  it("splits everything else into wired and wireless", () => {
-    for (const p of [...mice, ...audio, ...keyboards] as unknown as AnyProduct[]) {
+  it("includes dual-mode mice in both filters", () => {
+    for (const p of mice as unknown as AnyProduct[]) {
+      if (p.category !== "mouse") throw new Error("Unexpected category");
+      expect(matchesConnection(p, "wired")).toBe(supportsWired(p));
+      expect(matchesConnection(p, "wireless")).toBe(p.core_attributes.wireless);
+    }
+    for (const p of [...audio, ...keyboards] as unknown as AnyProduct[]) {
       expect(matchesConnection(p, "wired")).toBe(!matchesConnection(p, "wireless"));
     }
   });
@@ -115,9 +140,29 @@ it("matches search words in any order across name, brand and tags", () => {
   expect(matchesSearch(product, "razer deathadder")).toBe(false);
 });
 
+it("reserves a thumbnail, tries the alternate photo and falls back to an icon", () => {
+  render(<ProductBrowseCard product={{ ...mouse, image_url: "/a.jpg", image_url_fallback: "/b.jpg" }} />);
+  const image = screen.getByRole("img", { name: mouse.name });
+  expect(image).toHaveAttribute("loading", "lazy");
+  fireEvent.error(image);
+  expect(image).toHaveAttribute("src", "/b.jpg");
+  fireEvent.error(image);
+  expect(screen.getByRole("img", { name: "Product photo unavailable" })).toBeInTheDocument();
+});
+
 describe("BrowsePage", () => {
-  const wiredCount = [...mice, ...audio, ...keyboards].filter((p) => !p.core_attributes.wireless).length;
+  const wiredCount = [...audio, ...keyboards].filter((p) => !p.core_attributes.wireless).length +
+    (mice as unknown as Parameters<typeof supportsWired>[0][]).filter(supportsWired).length;
   const total = mice.length + audio.length + keyboards.length + monitors.length;
+
+  it("shows an exact search selection first even when a variant is verified", async () => {
+    const exact = { ...mouse, name: "Example Mouse", data_quality: { data_confidence: "low" } };
+    const variant = { ...mouse, id: "variant", name: "Example Mouse Pro" };
+    vi.mocked(products.getMouseProducts).mockResolvedValueOnce([variant, exact] as never);
+    renderAt("/browse?category=mouse&q=Example+Mouse", <BrowsePage />);
+    expect((await screen.findAllByRole("heading", { level: 3, name: /Example Mouse/ }))[0])
+      .toHaveTextContent(/^Example Mouse$/);
+  });
 
   it("restores filters from the URL and leaves monitors out of Wired", async () => {
     renderAt("/browse?connection=wired", <BrowsePage />);

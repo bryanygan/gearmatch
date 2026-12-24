@@ -1,6 +1,8 @@
-import { ExternalLink, ShoppingBag } from "lucide-react";
+import { useState } from "react";
+import { ExternalLink, Headphones, Keyboard, Monitor, Mouse, ShoppingBag } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import { supportsWired } from "@/lib/filtering/mouse-filters";
 import { cn } from "@/lib/utils";
 import { isAmazonUrl, sanitizeUrl } from "@/utils/sanitize-url";
 import { productLinkName, productLinkText } from "@/lib/retailers";
@@ -18,7 +20,7 @@ function getSpecTags(product: AnyProduct): string[] {
     const m = (product as MouseProduct).core_attributes;
     return [
       `${m.mouse_weight_g}g`,
-      m.wireless ? "Wireless" : "Wired",
+      m.wireless ? (supportsWired(product) ? "Wired + Wireless" : "Wireless") : "Wired",
       m.mouse_size_class.charAt(0).toUpperCase() + m.mouse_size_class.slice(1),
     ];
   }
@@ -61,6 +63,28 @@ const categoryColors: Record<string, string> = {
   monitor: "bg-violet-500/10 text-violet-600",
 };
 
+function ProductThumbnail({ product }: ProductBrowseCardProps) {
+  const [failed, setFailed] = useState(0);
+  const source = [product.image_url, product.image_url_fallback].filter(Boolean)[failed];
+  const Icon = { mouse: Mouse, keyboard: Keyboard, audio: Headphones, monitor: Monitor }[product.category];
+  return (
+    <div className="flex aspect-[2/1] items-center justify-center overflow-hidden rounded-md bg-secondary/40">
+      {source ? (
+        <img
+          src={source}
+          alt={product.name}
+          loading="lazy"
+          referrerPolicy="no-referrer"
+          className="h-full w-full object-contain"
+          onError={() => setFailed((count) => count + 1)}
+        />
+      ) : (
+        <Icon role="img" aria-label="Product photo unavailable" className="h-9 w-9 text-muted-foreground" />
+      )}
+    </div>
+  );
+}
+
 const ProductBrowseCard = ({ product }: ProductBrowseCardProps) => {
   const specTags = getSpecTags(product);
   const primaryUrl = sanitizeUrl(product.product_url);
@@ -81,9 +105,11 @@ const ProductBrowseCard = ({ product }: ProductBrowseCardProps) => {
           )}
         </div>
 
+        <ProductThumbnail key={product.id} product={product} />
+
         {/* Name + brand */}
         <div>
-          <h3 className="font-display text-base font-semibold leading-tight">{product.name}</h3>
+          <h3 className="font-display break-words text-base font-semibold leading-tight">{product.name}</h3>
           <p className="text-xs text-muted-foreground">{product.brand}</p>
         </div>
 

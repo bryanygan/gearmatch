@@ -1,3 +1,4 @@
+import { supportsWired } from "@/lib/filtering/mouse-filters";
 import type { AnyProduct } from "@/types/products";
 
 export type PriceFilter = "any" | "budget" | "mid-range" | "premium";
@@ -29,6 +30,7 @@ export function priceInRange(product: AnyProduct, priceFilter: PriceFilter): boo
 export function matchesConnection(product: AnyProduct, connection: ConnectionFilter): boolean {
   if (connection === "all") return true;
   if (product.category === "monitor") return false;
+  if (product.category === "mouse" && connection === "wired") return supportsWired(product);
   return product.core_attributes.wireless === (connection === "wireless");
 }
 

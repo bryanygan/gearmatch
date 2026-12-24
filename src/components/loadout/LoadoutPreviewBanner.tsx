@@ -4,6 +4,8 @@ import { Button } from "@/components/ui/button";
 
 interface LoadoutPreviewBannerProps {
   savedItemCount: number;
+  canReplace: boolean;
+  notice: string | null;
   onReplace: () => void;
   onKeep: () => void;
 }
@@ -11,6 +13,8 @@ interface LoadoutPreviewBannerProps {
 /** Shown while a linked loadout is on screen and the user's own is untouched. */
 export default function LoadoutPreviewBanner({
   savedItemCount,
+  canReplace,
+  notice,
   onReplace,
   onKeep,
 }: LoadoutPreviewBannerProps) {
@@ -27,8 +31,9 @@ export default function LoadoutPreviewBanner({
           Your saved loadout ({savedItemCount} {savedItemCount === 1 ? "item" : "items"}) hasn't
           changed. Nothing here is saved unless you replace it.
         </p>
+        {notice && <p role="status" className="mt-2 text-amber-300">{notice}</p>}
         <div className="mt-3 flex flex-wrap gap-2">
-          <Button size="sm" className="min-h-11" onClick={onReplace}>
+          <Button size="sm" className="min-h-11" disabled={!canReplace} onClick={onReplace}>
             Replace mine
           </Button>
           <Button size="sm" variant="outline" className="min-h-11" onClick={onKeep}>

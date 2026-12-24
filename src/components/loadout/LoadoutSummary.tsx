@@ -37,7 +37,7 @@ import {
 import { LOADOUT_CATEGORIES } from "@/data/loadout-categories";
 import type { LoadoutCategory, LoadoutItem } from "@/types/loadout";
 import type { Product } from "@/types/products";
-import { encodeLoadoutUrl } from "@/utils/loadout-url";
+import { loadoutLink, MAX_LOADOUT_ITEMS } from "@/utils/loadout-url";
 
 // ─── Icon map ────────────────────────────────────────────────────────────────
 
@@ -76,27 +76,37 @@ export default function LoadoutSummary({
   const handleShare = async () => {
     const items = Array.from(loadoutItems.values());
     if (items.length === 0) return;
-    const url = `${window.location.origin}${encodeLoadoutUrl(items)}`;
+    const { path, truncated, invalid } = loadoutLink(items);
+    if (invalid && path === "/loadout") {
+      toast.error("These items can't be shared. Select available products and try again.");
+      return;
+    }
+    const url = window.location.origin + path;
     try {
       await navigator.clipboard.writeText(url);
-      window.history.replaceState(null, "", encodeLoadoutUrl(items));
-      toast.success("Loadout link copied to clipboard!");
     } catch {
-      // Fallback for non-HTTPS or restricted contexts
+      const textarea = document.createElement("textarea");
       try {
-        const textarea = document.createElement("textarea");
         textarea.value = url;
         textarea.style.position = "fixed";
         textarea.style.opacity = "0";
         document.body.appendChild(textarea);
         textarea.select();
-        document.execCommand("copy");
-        document.body.removeChild(textarea);
-        window.history.replaceState(null, "", encodeLoadoutUrl(items));
-        toast.success("Loadout link copied to clipboard!");
+        if (!document.execCommand("copy")) throw new Error("Copy denied");
       } catch {
-        toast.error("Failed to copy link");
+        toast.error("Couldn't copy the link. Allow clipboard access and try again.");
+        return;
+      } finally {
+        textarea.remove();
       }
+    }
+    if (truncated) {
+      toast.warning(`Link copied with only the first ${MAX_LOADOUT_ITEMS} items.`);
+    } else if (invalid) {
+      toast.warning("Link copied without invalid items.");
+    } else {
+      window.history.replaceState(window.history.state, "", path);
+      toast.success("Loadout link copied to clipboard!");
     }
   };
 
@@ -347,7 +357,7 @@ function RetailerLinks({ product }: { product: Product }) {
           Buy from
         </p>
         <p className="px-2 pb-1 text-[11px] text-slate-400">
-          affiliate links — same price for you
+          Affiliate links — same price for you
         </p>
         {safePrimaryUrl && (
           <a

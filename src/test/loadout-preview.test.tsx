@@ -11,7 +11,10 @@ import { loadSavedLoadout } from "@/lib/loadout-storage";
 vi.stubGlobal("ResizeObserver", class { observe() {} unobserve() {} disconnect() {} });
 vi.stubGlobal("IntersectionObserver", class { observe() {} unobserve() {} disconnect() {} });
 
-const mine = mice[0].id;
+// Use the first two visible rows in the default price sort.
+const price = (p: typeof mice[number]) => p.price_range_usd[1] ? p.price_range_usd[0] + p.price_range_usd[1] : Infinity;
+const [first, second] = [...mice].sort((a, b) => price(a) - price(b));
+const mine = first.id;
 const shared = keyboards[0].id;
 const curated = CURATED_LOADOUTS[0];
 
@@ -41,31 +44,85 @@ describe("opening a linked loadout", () => {
     open(`?items=${shared}`);
     expect(banner()).toHaveTextContent("1 item");
     // Changes during the preview are not saved either
-    fireEvent.click(await screen.findByRole("button", { name: `Add ${mice[1].name} to loadout` }));
+    fireEvent.click(await screen.findByRole("button", { name: `Add ${second.name} to loadout` }));
     expect(savedIds()).toEqual([mine]);
 
     fireEvent.click(screen.getByRole("button", { name: "Keep mine" }));
     expect(banner()).toBeNull();
     expect(savedIds()).toEqual([mine]);
-    expect(screen.getByRole("button", { name: `Remove ${mice[0].name} from loadout` })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: `Remove ${first.name} from loadout` })).toBeInTheDocument();
     expect(screen.getByTestId("search")).toBeEmptyDOMElement();
   });
 
-  it("saves the shared items once the user replaces theirs", () => {
+  it("saves the shared items once the user replaces theirs", async () => {
     save(mine);
     open(`?items=${shared}`);
+    await waitFor(() => expect(screen.getByRole("button", { name: "Replace mine" })).toBeEnabled());
     fireEvent.click(screen.getByRole("button", { name: "Replace mine" }));
     expect(savedIds()).toEqual([shared]);
     expect(screen.getByTestId("search")).toBeEmptyDOMElement();
   });
 
-  it("asks before a curated loadout replaces saved items", () => {
+  it("asks before a curated loadout replaces saved items", async () => {
     save(mine);
     open(`?loadout=${curated.id}`);
     expect(banner()).toBeInTheDocument();
     expect(savedIds()).toEqual([mine]);
+    await waitFor(() => expect(screen.getByRole("button", { name: "Replace mine" })).toBeEnabled());
     fireEvent.click(screen.getByRole("button", { name: "Replace mine" }));
     expect(savedIds()).toEqual(curated.items.map((i) => i.productId));
+  });
+
+  it.each(["outdated", "x".repeat(129), ""])("protects saved items from an unavailable link (%s)", async (ids) => {
+    save(mine);
+    open(`?items=${ids}`);
+    const replace = screen.getByRole("button", { name: "Replace mine" });
+    expect(replace).toBeDisabled();
+    await screen.findByText(/The linked items are unavailable/);
+    expect(replace).toBeDisabled();
+    fireEvent.click(replace);
+    expect(savedIds()).toEqual([mine]);
+  });
+
+  it("explains partial links and preserves the preview on a failed write", async () => {
+    save(mine);
+    const link = `?items=outdated,${shared}`;
+    open(link);
+    await screen.findByText(/Some linked items are unavailable/);
+    const replace = screen.getByRole("button", { name: "Replace mine" });
+    await waitFor(() => expect(replace).toBeEnabled());
+    const write = vi.spyOn(Storage.prototype, "setItem").mockImplementationOnce(() => {
+      throw new Error("quota");
+    });
+    fireEvent.click(replace);
+    write.mockRestore();
+    expect(screen.getByText(/Couldn't save your loadout/)).toBeInTheDocument();
+    expect(savedIds()).toEqual([mine]);
+    expect(screen.getByTestId("search")).toHaveTextContent(link);
+    fireEvent.click(replace);
+    expect(savedIds()).toEqual([shared]);
+    expect(loadSavedLoadout()?.items.get(shared)?.category).toBe("keyboard");
+    expect(banner()).toBeNull();
+  });
+
+  it("replaces stale URL items with a curated link", async () => {
+    open("?items=outdated");
+    await screen.findByText(/The linked items are unavailable/);
+    fireEvent.click(screen.getAllByRole("button", { name: "Load Loadout" })[0]);
+    expect(screen.getByTestId("search")).toHaveTextContent(`?loadout=${curated.id}`);
+    expect(screen.queryByText(/The linked items are unavailable/)).toBeNull();
+  });
+
+  it("renders 24 mobile products at a time and resets on category change", async () => {
+    open("");
+    const more = await screen.findByRole("button", { name: /Show more/ });
+    const rows = () => screen.getAllByRole("button", { name: /^Add .* to loadout$/ });
+    expect(rows()).toHaveLength(24);
+    fireEvent.click(more);
+    expect(rows()).toHaveLength(48);
+    fireEvent.mouseDown(screen.getAllByRole("tab")[1], { button: 0 });
+    expect(screen.getAllByRole("tab")[1]).toHaveAttribute("aria-selected", "true");
+    await waitFor(() => expect(rows()).toHaveLength(24));
   });
 
   it("does not ask when nothing would be lost", async () => {

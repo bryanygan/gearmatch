@@ -21,6 +21,7 @@ interface Env {
 
 interface ProductRecord {
   id: string;
+  recommendation_tags?: string[];
   core_attributes: Record<string, unknown>;
   [key: string]: unknown;
 }
@@ -127,6 +128,20 @@ function getNeighborValues(ordered: string[], target: string): Set<string> {
   return result;
 }
 
+// Keep in sync with src/lib/filtering. The Functions tsconfig cannot resolve
+// the app's @/ type imports. tests/filter.test.ts checks both implementations.
+function isDiscontinued(product: ProductRecord): boolean {
+  return product.recommendation_tags?.includes("discontinued") ||
+    product.mouse_discontinued === true ||
+    product.core_attributes?.mouse_discontinued === true;
+}
+
+function supportsWired(product: ProductRecord): boolean {
+  const { wireless, connection_type } = product.core_attributes;
+  return wireless === false || (Array.isArray(connection_type) &&
+    (connection_type.includes("wired_usb") || connection_type.includes("wired_usb_c")));
+}
+
 // Category-specific hard filters
 function filterMouse(products: ProductRecord[], answers: Record<string, unknown>): ProductRecord[] {
   return products.filter((p) => {
@@ -134,7 +149,7 @@ function filterMouse(products: ProductRecord[], answers: Record<string, unknown>
 
     // Wireless filter
     if (answers.wireless === "wireless" && attrs.wireless !== true) return false;
-    if (answers.wireless === "wired" && attrs.wireless !== false) return false;
+    if (answers.wireless === "wired" && !supportsWired(p)) return false;
 
     // Handedness filter: mirrors client-side handednessFilter
     if (answers.handedness === "left") {
@@ -309,7 +324,10 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
 
   // Apply hard filters
   const filterFn = CATEGORY_FILTERS[category];
-  const candidates = filterFn(allProducts, answersResult.data as Record<string, unknown>);
+  const candidates = filterFn(
+    allProducts.filter((product) => !isDiscontinued(product)),
+    answersResult.data as Record<string, unknown>
+  );
 
   // Cap at maxCandidates
   const cappedCandidates = candidates.slice(0, maxCandidates);
