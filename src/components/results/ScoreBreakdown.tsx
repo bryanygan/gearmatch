@@ -34,7 +34,7 @@ const ScoreBreakdown = ({ breakdown, score, accentColor: _accentColor }: ScoreBr
     contribution: (data.score / data.maxScore) * shares[key],
   }));
   const total = categories.reduce((sum, { contribution }) => sum + contribution, 0);
-  const isCapped = Math.round(total) > score;
+  const isCapped = score === 97 && Math.round(total) > score;
 
   return (
     <div className="mt-4 border-t border-border/50 pt-4">
